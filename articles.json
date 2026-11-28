@@ -1,5 +1,37 @@
 [
   {
+    "id": "d7b132808e0313c3a47f386c9a6279d2",
+    "source": "Mediapart",
+    "title": "«Au bout du compte, on se bat toutes contre le patriarcat»: à Paris, deux manifestations féministes pour symboliser les désaccords",
+    "link": "https://www.mediapart.fr/journal/france/281126/au-bout-du-compte-se-bat-toutes-contre-le-patriarcat-paris-deux-manifestations-feministes-pour-symboliser",
+    "date": "Sat, 28 Nov 2026 21:45:10 +0100",
+    "summary": "Pour la première fois depuis 2018 et les premières manifs post-#MeToo, les mouvements Grève féministe et #NousToutes ont choisi de battre le pavé séparément. Une incapacité à défiler ensemble qui illustre les traces laissées par les désaccords au sein du mouvement féministe autour de la loi intégrale."
+  },
+  {
+    "id": "dda07e3073d33f462fb9abefde7ea821",
+    "source": "Mediapart",
+    "title": "En Espagne, les affaires impliquant des figures socialistes dopent la mobilisation des droites",
+    "link": "https://www.mediapart.fr/journal/international/281126/en-espagne-les-affaires-impliquant-des-figures-socialistes-dopent-la-mobilisation-des-droites",
+    "date": "Sat, 28 Nov 2026 18:55:16 +0100",
+    "summary": "La droite et l’extrême droite espagnoles n’ont cessé d’instruire le procès d’un Parti socialiste corrompu durant la campagne des législatives du 29 novembre. Affaibli par les déboires judiciaires de son allié Zapatero, le chef du gouvernement sortant, Pedro Sánchez, défend sa ligne: «tolérance zéro»."
+  },
+  {
+    "id": "29157cea937ecbbb38ed73a107eab4dc",
+    "source": "Mediapart",
+    "title": "Dans une Espagne très polarisée, les gauches espèrent un sursaut de la participation pour l’emporter",
+    "link": "https://www.mediapart.fr/journal/international/281126/dans-une-espagne-tres-polarisee-les-gauches-esperent-un-sursaut-de-la-participation-pour-l-emporter",
+    "date": "Sat, 28 Nov 2026 18:55:06 +0100",
+    "summary": "Droite et extrême droite, qui n’ont cessé de diaboliser le «sanchisme», envisagent de gouverner ensemble après les législatives du dimanche 29 novembre. Le sort de Pedro Sánchez, l’un des derniers dirigeants de gauche en Europe, dépend du score de son allié, le Frente Amplio."
+  },
+  {
+    "id": "c2b68d5f48749d0e608a55ad591ebb07",
+    "source": "Mediapart",
+    "title": "Éreinté par la Cour des comptes, le 119, numéro dédié aux enfants en danger, joue son avenir",
+    "link": "https://www.mediapart.fr/journal/france/281126/ereinte-par-la-cour-des-comptes-le-119-numero-dedie-aux-enfants-en-danger-joue-son-avenir",
+    "date": "Sat, 28 Nov 2026 18:27:58 +0100",
+    "summary": "\"\"Dans un rapport que «Mediapart» a pu consulter, les magistrats financiers jugent le traitement des appels «très insatisfaisant». Trop peu nombreux, les écoutants s’alarment que le gouvernement en profite pour reprendre la main sur la plateforme, voire préparer sa privatisation."
+  },
+  {
     "id": "87e8932d05c99367d17ae6de72da3f20",
     "source": "Mediapart",
     "title": "La grenade assourdissante EF-SON retirée de l’arsenal policier «jusqu’à nouvel ordre»",
@@ -48,156 +80,212 @@
     "summary": "Le parquet de Bobigny a requis de la prison ferme, dont deux peines avec mandat de dépôt, et une interdiction définitive d’exercer contre trois agents de la BAC. Ils sont accusés d’avoir embarqué et frappé un vendeur à la sauvette, puis maquillé les faits dans un faux procès-verbal."
   },
   {
-    "id": "40e0ff3834b87a953788ff6dc5846c0f",
-    "source": "Mediapart",
-    "title": "Législatives en Espagne: la gauche européenne menacée d’effacement",
-    "link": "https://www.mediapart.fr/journal/international/281126/legislatives-en-espagne-la-gauche-europeenne-menacee-d-effacement",
-    "date": "Sat, 28 Nov 2026 10:47:37 +0100",
-    "summary": "Les exécutifs de gauche, même modérée, se comptent désormais sur les doigts d’une main au sein de l’Union européenne. Dimanche 29 novembre, Pedro Sánchez, à la tête de l’un des derniers, joue sa survie lors des législatives anticipées espagnoles. Sa défaite accentuerait le déclin de la social-démocratie."
-  },
-  {
-    "id": "bcf447d107682b7984120170f7196a34",
-    "source": "Mediapart",
-    "title": "À Saint-Lô, Édouard Philippe maintient le cap malgré une campagne qui patine",
-    "link": "https://www.mediapart.fr/journal/politique/281126/saint-lo-edouard-philippe-maintient-le-cap-malgre-une-campagne-qui-patine",
-    "date": "Sat, 28 Nov 2026 10:38:08 +0100",
-    "summary": "Le candidat Horizons à la présidentielle 2027 poursuit sa tournée de réunions publiques en petit comité. Dans la Manche, il a répondu à son principal soutien, Gérald Darmanin, qui réclame «plus d’émotion», sans infléchir sa stratégie. Une ligne dont même ses sympathisants semblent douter de plus en plus."
-  },
-  {
-    "id": "87c6e58f449f258fac9b9012da805155",
-    "source": "Mediapart",
-    "title": "À Lille, les fermetures de l’université à répétition crispent, isolent et inquiètent les étudiants",
-    "link": "https://www.mediapart.fr/journal/france/271126/lille-les-fermetures-de-l-universite-repetition-crispent-isolent-et-inquietent-les-etudiants",
-    "date": "Fri, 27 Nov 2026 19:16:44 +0100",
-    "summary": "Depuis près de deux mois, les portes de la majorité des campus lillois restent closes, symptôme d’une politique de fermetures administratives qui dure et éloigne durablement le corps étudiant des campus. Au risque d’accentuer l’isolement et les tensions qui traversent les universités."
-  },
-  {
-    "id": "cfe0eca37bacc63dd82538de8644be22",
-    "source": "Mediapart",
-    "title": "Dans les universités, la mobilisation tient bon, loin des projecteurs",
-    "link": "https://www.mediapart.fr/journal/france/271126/dans-les-universites-la-mobilisation-tient-bon-loin-des-projecteurs",
-    "date": "Fri, 27 Nov 2026 19:15:43 +0100",
-    "summary": "Le gouvernement martèle que le mouvement s’essouffle. Si les cortèges ont fondu, la lutte s’est déplacée au sein même des universités, où blocages et occupations se poursuivent. À l’approche des examens, on reste très loin d’un retour à la normale dans de nombreuses facultés."
-  },
-  {
-    "id": "842f36ab86f156e234e6735c2866b4b8",
+    "id": "cf90450692c00b9e2cc1bb7fda4927fe",
     "source": "Le Monde",
-    "title": "Guerre en Ukraine : Kiev assume l’extension du conflit sur de nouveaux fronts",
-    "link": "https://www.lemonde.fr/international/article/2026/11/28/guerre-en-ukraine-kiev-assume-l-extension-du-conflit-sur-de-nouveaux-fronts_6816064_3210.html",
-    "date": "Sat, 28 Nov 2026 06:00:09 +0100",
-    "summary": "Ces derniers jours, l’Ukraine s’est enhardie, frappant des navires russes en mer Baltique et en Méditerranée, jusque dans le port libyen de Benghazi. Kiev cherche à motiver l’alliance occidentale à continuer d’aider le pays. Mais face à cette nouvelle escalade, les Européens sont partagés entre le soutien et l’inquiétude."
+    "title": "Fuites de Beauvau vers le RN : Ambroise de Rancourt, l’émissaire de Marine Le Pen auprès des grands patrons et de la haute fonction publique",
+    "link": "https://www.lemonde.fr/politique/article/2026/11/28/fuites-de-beauvau-vers-le-rn-ambroise-de-rancourt-le-missi-dominici-de-marine-le-pen-aupres-des-grands-patrons-et-de-la-haute-fonction-publique_6816116_823448.html",
+    "date": "Sat, 28 Nov 2026 15:52:22 +0100",
+    "summary": "Les échanges de l’énarque de 39 ans, mélenchoniste déçu, avec l’ex-préfet du Loiret Hugues Moutouh ont provoqué la perquisition de son domicile et de son bureau, d’où il coordonne le programme présidentiel de la candidate RN."
   },
   {
-    "id": "e232687b73b6924261f14ddca56ca069",
+    "id": "9b8730600773dd5c7a9c0d7f988191fa",
     "source": "Le Monde",
-    "title": "La vie brisée des victimes de balles perdues, drame collatéral des fusillades du narcotrafic",
-    "link": "https://www.lemonde.fr/societe/article/2026/11/28/derriere-les-morts-en-cascade-et-les-blesses-graves-la-balle-perdue-repand-son-parfum-de-suspicion_6816068_3224.html",
-    "date": "Sat, 28 Nov 2026 06:00:20 +0100",
-    "summary": "La multiplication de fusillades et l’emploi d’armes de guerre, souvent liés au narcotrafic, ont conduit à une hausse des victimes indirectes de tirs d’armes à feu. Celles qui survivent voient leur existence bouleversée par des séquelles physiques et psychologiques. Avec, parfois, une certaine défiance à leur égard liée aux circonstances de leur accident."
+    "title": "Guerre en Ukraine : dans les tranchées d’une forêt de la banlieue de Kiev, des adolescents s’entraînent à la guerre",
+    "link": "https://www.lemonde.fr/international/article/2026/11/28/guerre-en-ukraine-dans-les-tranchees-d-une-foret-de-la-banlieue-de-kiev-des-adolescents-s-entrainent-a-la-guerre_6816126_3210.html",
+    "date": "Sat, 28 Nov 2026 17:00:07 +0100",
+    "summary": "Au printemps 2023, un petit groupe d’adolescents s’est constitué sur TikTok pour s’exercer à combattre. Trop jeunes pour être mobilisés, ils sont aujourd’hui une trentaine, âgés de 14 à 17 ans, à creuser des tranchées et monter à l’assaut, près de la capitale ukrainienne."
   },
   {
-    "id": "aafb7220bf6f78ef6e81f8acad7c4164",
+    "id": "fd7cdaf13adb1125e5ea2ee98c8c953f",
     "source": "Le Monde",
-    "title": "Présidentielle 2027 : Teddy Riner, un candidat hors système en quête de crédibilité",
-    "link": "https://www.lemonde.fr/politique/article/2026/11/28/presidentielle-2027-teddy-riner-un-candidat-hors-systeme-en-quete-de-credibilite_6816104_823448.html",
-    "date": "Sat, 28 Nov 2026 13:30:16 +0100",
-    "summary": "L’effet de surprise autour du champion olympique, qui collectionne ces derniers jours les déclarations approximatives et les lieux communs, a laissé place au doute. Son entourage se défend de toute naïveté et montre du doigt les commentateurs prompts à s’en prendre à ceux « qui ne sont pas du sérail »."
+    "title": "Le Musée Kanal, à Bruxelles, ouvre enfin ses portes en collaboration avec le Centre Pompidou, après de nombreuses polémiques",
+    "link": "https://www.lemonde.fr/culture/article/2026/11/28/le-musee-kanal-a-bruxelles-ouvre-enfin-ses-portes-en-collaboration-avec-le-centre-pompidou-apres-de-nombreuses-polemiques_6816061_3246.html",
+    "date": "Sat, 28 Nov 2026 05:30:08 +0100",
+    "summary": "Malgré un emplacement contesté, une explosion du budget initialement prévu, l’absence de collection et la dépendance aux grands musées, ce nouveau centre contemporain, inauguré samedi, est une réussite qui met Bruxelles sur la carte des grandes institutions culturelles européennes."
   },
   {
-    "id": "42598dd80ea5e6aff74c143077b1ca11",
+    "id": "bb03c42370843fe05c54dc8c629c77bd",
     "source": "Le Monde",
-    "title": "Partir ou rester en cas de victoire du RN à la présidentielle 2027, le dilemme des hauts fonctionnaires",
-    "link": "https://www.lemonde.fr/politique/article/2026/11/28/partir-ou-rester-en-cas-de-victoire-du-rn-a-la-presidentielle-2027-le-dilemme-des-hauts-fonctionnaires_6816058_823448.html",
-    "date": "Sat, 28 Nov 2026 05:00:17 +0100",
-    "summary": "Jusqu’où rester fidèle à ses valeurs et convictions sans manquer à son devoir de loyauté, ni compromettre sa carrière ? A près de cinq mois de l’élection présidentielle, nombreux sont les cadres de l’Etat à s’interroger sur l’attitude qu’ils adopteront dans l’hypothèse où le Rassemblement national accéderait au pouvoir."
+    "title": "Elections législatives en Espagne : l’ultime pari de Pedro Sanchez",
+    "link": "https://www.lemonde.fr/international/visuel/2026/11/28/elections-legislatives-en-espagne-l-ultime-pari-de-pedro-sanchez_6816122_3210.html",
+    "date": "Sat, 28 Nov 2026 16:30:00 +0100",
+    "summary": "« Le modèle espagnol sous pression » (3/3). Fragilisé par les scandales politico-judiciaires, le premier ministre socialiste espagnol, à la tête de l’Etat depuis 2018, joue dimanche son va-tout, face à la droite et à l’extrême droite, impatientes de provoquer sa chute."
   },
   {
-    "id": "36991e49c37b8a43e637817fb48e903f",
+    "id": "eda042494a7621848c0b38bf3bcc7445",
     "source": "Le Monde",
-    "title": "Dans le Pacifique Sud, un « super El Niño » menace de battre tous les records et provoque une sécheresse exceptionnelle",
-    "link": "https://www.lemonde.fr/planete/article/2026/11/28/dans-le-pacifique-sud-un-super-el-nino-menace-de-battre-tous-les-records-et-provoque-une-secheresse-exceptionnelle_6816106_3244.html",
-    "date": "Sat, 28 Nov 2026 14:00:09 +0100",
-    "summary": "Les Fidji et les Tonga ont pris, les 18 et 19 novembre, des mesures d’urgence face aux pénuries d’eau. Dans le nord-ouest de la Nouvelle-Calédonie, des restrictions d’usage sont en vigueur depuis octobre. Le déficit pluviométrique devrait persister dans la région jusqu’à la fin du premier trimestre 2027."
+    "title": "Israël : Le parti de Benyamin Nétanyahou annonce qu’il rencontrera Gadi Eisenkot dimanche matin pour des négociations",
+    "link": "https://www.lemonde.fr/international/article/2026/11/28/israel-benyamin-netanyahou-propose-a-son-rival-gadi-eisenkot-d-etre-le-premier-a-exercer-le-poste-de-premier-ministre-en-cas-d-accord-sur-un-cabinet-a-direction-alternee_6816132_3210.html",
+    "date": "Sat, 28 Nov 2026 18:21:55 +0100",
+    "summary": "M. Eisenkot est chargé de former un gouvernement à la suite des législatives de la fin d’octobre, qui n’ont dégagé aucune majorité absolue, ni pour son camp ni pour celui du premier ministre sortant."
   },
   {
-    "id": "03cb751d1f46ae5841ad4e2cd6c2fe71",
+    "id": "dea37d36db1fecef1a61c5c54f6496d7",
     "source": "Le Monde",
-    "title": "A Tokyo, la grand-messe des fous de Polo Ralph Lauren",
-    "link": "https://www.lemonde.fr/m-styles/article/2026/11/28/a-tokyo-la-grand-messe-des-fous-de-polo-ralph-lauren_6816073_4497319.html",
-    "date": "Sat, 28 Nov 2026 07:00:06 +0100",
-    "summary": "La ligne du créateur américain Ralph Lauren, fondée en 1967, fait l’objet d’un véritable culte, de Brooklyn à Tokyo, où elle est collectionnée par des passionnés de pièces vintage. La capitale nipponne vient d’accueillir le premier PoloFest, rassemblement d’amateurs venus du monde entier, férus de blazers chics, pulls à torsades et polos rayés, emblématiques de la culture « Americana »."
+    "title": "« En Chine, si je me tais, je vis heureux. Mais on est en cage » : Chiang Mai, en Thaïlande, paradis précaire pour intellectuels chinois",
+    "link": "https://www.lemonde.fr/international/article/2026/11/28/en-chine-si-je-me-tais-je-vis-heureux-mais-on-est-en-cage-chiang-mai-en-thailande-paradis-precaire-pour-intellectuels-chinois_6816142_3210.html",
+    "date": "Sat, 28 Nov 2026 20:00:03 +0100",
+    "summary": "Depuis la pandémie de Covid-19, en 2020, artistes et lettrés chinois ont afflué à Chiang Mai, la plus bohème des villes thaïlandaises, où ils se sentent incomparablement plus libres. Mais l’ombre croissante de Pékin obscurcit leur horizon."
   },
   {
-    "id": "9ac0adbe37fd08f8af8e3a5797649182",
+    "id": "44aa695b2c14d5b7180e0c0ad01e6ce5",
     "source": "Le Monde",
-    "title": "Cinq euros par jour de prison : le Sénat vote en faveur d’une contribution pour les détenus",
-    "link": "https://www.lemonde.fr/politique/article/2026/11/28/cinq-euros-par-jour-de-prison-le-senat-vote-en-faveur-d-une-contribution-pour-les-detenus_6816114_823448.html",
-    "date": "Sat, 28 Nov 2026 15:19:01 +0100",
-    "summary": "Cette « contribution forfaitaire aux frais d’incarcération », proposée par plusieurs sénateurs Les Républicains, cible tous les détenus exécutant une condamnation définitive qui travaillent ou qui disposent de ressources suffisantes."
+    "title": "Violences faites aux femmes : à Paris, plusieurs milliers de manifestants pour réclamer la loi intégrale",
+    "link": "https://www.lemonde.fr/societe/article/2026/11/28/a-paris-plusieurs-milliers-de-manifestants-pour-reclamer-la-loi-integrale-contre-les-violences-faites-aux-femmes_6816141_3224.html",
+    "date": "Sat, 28 Nov 2026 19:48:15 +0100",
+    "summary": "Deux manifestations féministes se sont tenues samedi 28 novembre à Paris, rassemblant 12 500 personnes, selon la préfecture de police."
   },
   {
-    "id": "8c10c79c427f9636efb65db56cf1f661",
+    "id": "048cb288cb50c4bc5e22b23ce8348fda",
     "source": "Le Monde",
-    "title": "A un banquet du Canon français, à Biarritz, des manifestants bloquent les participants, qu’ils accusent de véhiculer des idées d’extrême droite",
-    "link": "https://www.lemonde.fr/societe/article/2026/11/28/a-un-banquet-du-canon-francais-a-biarritz-des-manifestants-bloquent-les-participants-qu-ils-accusent-de-vehiculer-des-idees-d-extreme-droite_6816103_3224.html",
-    "date": "Sat, 28 Nov 2026 13:00:14 +0100",
-    "summary": "Des convives de cet événement cofinancé par le milliardaire Pierre-Edouard Stérin ont été pris à partie par les manifestants, qui avaient annoncé un « rempart humain » pour empêcher les 1 500 participants attendus de rejoindre le site."
+    "title": "Palestine : huit pays, dont la France et le Royaume-Uni, appellent à l’organisation d’élections présidentielle et législatives « au premier trimestre 2027 »",
+    "link": "https://www.lemonde.fr/international/article/2026/11/28/palestine-huit-pays-dont-la-france-et-le-royaume-uni-appellent-a-l-organisation-d-elections-presidentielle-et-legislatives-au-premier-trimestre-2027_6816138_3210.html",
+    "date": "Sat, 28 Nov 2026 19:04:31 +0100",
+    "summary": "« La tenue d’élections libres et transparentes est indispensable pour préserver les principes démocratiques », écrivent ces pays dans une déclaration conjointe. Les dernières législatives en Palestine remontent à 2006, lors desquelles le Hamas avait remporté le scrutin en battant le Fatah de Mahmoud Abbas."
   },
   {
-    "id": "cae67dcad8bf9c65562931d64f88b487",
+    "id": "df6e9fdfa218ad77df177965c3b36d03",
     "source": "Le Monde",
-    "title": "Ariane Chemin récompensée du Grand Prix de la presse internationale 2026",
-    "link": "https://www.lemonde.fr/international/article/2026/11/28/ariane-chemin-recompensee-du-grand-prix-de-la-presse-internationale-2026_6816105_3210.html",
-    "date": "Sat, 28 Nov 2026 14:00:05 +0100",
-    "summary": "L’Association de la presse étrangère (APE) salue « le parcours et la contribution remarquable au traitement et à la diffusion de l’information internationale au sein des médias français » de la journaliste, grand reporter au « Monde »."
+    "title": "Binance, géant mondial des cryptomonnaies, prépare sa sortie de l’Europe, faute de visa des régulateurs",
+    "link": "https://www.lemonde.fr/economie/article/2026/11/28/binance-geant-mondial-des-cryptomonnaies-prepare-sa-sortie-de-l-europe-faute-de-visa-des-regulateurs_6816107_3234.html",
+    "date": "Sat, 28 Nov 2026 14:00:12 +0100",
+    "summary": "La plateforme d’échange de cryptoactifs n’a pas obtenu l’agrément devenu indispensable pour opérer dans l’Union européenne. Avant de fermer ses serveurs le 31 décembre, elle facture désormais des commissions à ses clients européens, ainsi incités à clôturer leurs comptes."
   },
   {
-    "id": "90eb41d9149b33287f49bc3adefbe3a7",
+    "id": "5fa3999f8d3af98fc1440505deeaa160",
     "source": "Le Monde",
-    "title": "Bronson Reed, star du catch, est mort à 38 ans « à la suite de complications médicales », quelques semaines après un combat à Riyad",
-    "link": "https://www.lemonde.fr/disparitions/article/2026/11/28/bronson-reed-star-du-catch-est-mort-a-38-ans-a-la-suite-de-complications-medicales-quelques-semaines-apres-un-combat-a-riyad_6816112_3382.html",
-    "date": "Sat, 28 Nov 2026 15:06:39 +0100",
-    "summary": "La World Wrestling Entertainment (WWE), la principale ligue de la discipline aux Etats-Unis, a rendu hommage au catcheur australien en le qualifiant de « figure emblématique de la WWE (…) Mais surtout, une personne extraordinaire, un père de famille dévoué et un collègue très apprécié »."
+    "title": "L’interdiction de la vente des mortiers d’artifice, utilisés dans les manifestations et dans certains lycées, prolongée jusqu’au 12 décembre",
+    "link": "https://www.lemonde.fr/societe/article/2026/11/28/l-interdiction-de-la-vente-des-mortiers-d-artifice-utilises-dans-les-manifestations-et-dans-certains-lycees-prolongee-jusqu-au-12-decembre_6816139_3224.html",
+    "date": "Sat, 28 Nov 2026 19:24:44 +0100",
+    "summary": "Le gouvernement avait déjà interdit la vente de certains mortiers d’artifice du 14 au 27 novembre, dénonçant alors quelque 6 000 tirs contre les forces de l’ordre depuis le 17 octobre."
   },
   {
-    "id": "24e33c2de6ddf60fca6b309e4f51037f",
+    "id": "eb9f89d241663ba6f75840ad77a7a6c9",
     "source": "Le Monde",
-    "title": "Ecrits antisémites : la défense de Jordan Bardella patine, Marine Le Pen maintient timidement sa confiance",
-    "link": "https://www.lemonde.fr/politique/article/2026/11/27/ecrits-antisemites-la-defense-de-jordan-bardella-patine-marine-le-pen-maintient-timidement-sa-confiance_6815931_823448.html",
-    "date": "Fri, 27 Nov 2026 21:14:22 +0100",
-    "summary": "Interrogé sur le contenu de la plainte du président du RN contre « Mediapart » pour « faux et usage de faux », son avocat a évoqué des courriels périphériques aux échanges incriminés."
+    "title": "Ligue 1 : Abdallah Sima inscrit un quintuplé à Angers et permet à Lens de se relancer",
+    "link": "https://www.lemonde.fr/sport/article/2026/11/28/ligue-1-abdallah-sima-inscrit-un-quintuple-a-angers-et-permet-a-lens-de-se-relancer_6816140_3242.html",
+    "date": "Sat, 28 Nov 2026 19:44:49 +0100",
+    "summary": "L’attaquant sénégalais de 25 ans a réalisé une prestation exceptionnelle, samedi, lors de la victoire des Sang et Or sur la pelouse angevine (5-2). Il a inscrit les cinq buts lensois, dont quatre en deuxième période."
   },
   {
-    "id": "68d5cbf34b6b84218e1742799af945e3",
+    "id": "8a166f14fb7d8659054d3a6291ed5bf4",
     "source": "Le Monde",
-    "title": "La Cour suprême canadienne consacre la laïcité au Québec dans une décision historique",
-    "link": "https://www.lemonde.fr/international/article/2026/11/27/la-cour-supreme-canadienne-consacre-la-laicite-au-quebec-dans-une-decision-historique_6815937_3210.html",
-    "date": "Fri, 27 Nov 2026 23:06:52 +0100",
-    "summary": "Cette loi consacre le fait laïc au Québec et tranche avec le multiculturalisme de l’Etat fédéral canadien, ce qui crée des remous dans la classe politique."
+    "title": "« Je n’aurais pas réussi si j’avais gardé mon prénom arabe » : confrontés au racisme, ils ont été contraints de changer de nom pour pouvoir travailler",
+    "link": "https://www.lemonde.fr/intimites/article/2026/11/28/je-n-aurais-pas-reussi-si-j-avais-garde-mon-prenom-arabe-confrontes-au-racisme-ils-ont-ete-contraints-de-changer-de-nom-pour-pouvoir-travailler_6816131_6190330.html",
+    "date": "Sat, 28 Nov 2026 18:00:06 +0100",
+    "summary": "Ils se prénomment Karim, Hakima, Khadija mais, au travail, se font appeler Alexandre, Isabelle, Hélène. Dissimuler ses origines pour décrocher un emploi ou un contrat est un choix qui, même quand il est assumé, peut avoir un fort impact identitaire."
   },
   {
-    "id": "11d8402276b10c1eaafe395019c29148",
+    "id": "8f48ff484dafe9e47a59701f23c07578",
     "source": "Le Monde",
-    "title": "En Gironde, des viticulteurs se diversifient dans la culture de chanvre",
-    "link": "https://www.lemonde.fr/economie/article/2026/11/28/en-gironde-des-viticulteurs-se-diversifient-dans-la-culture-de-chanvre_6816084_3234.html",
-    "date": "Sat, 28 Nov 2026 09:00:04 +0100",
-    "summary": "Dans un département dominé par la vigne, des exploitants, déjà fragilisés par le recul de la consommation de vin bordelais et le réchauffement climatique, expérimentent la culture du chanvre. Si ses débouchés, notamment dans la construction, suscitent des espoirs, la filière reste à structurer."
+    "title": "Violences après le sacre du PSG : cinq personnes mises en examen pour « meurtre en bande organisée » d’un homme près des Champs-Elysées",
+    "link": "https://www.lemonde.fr/societe/article/2026/11/28/violences-apres-le-sacre-du-psg-cinq-personnes-mises-en-examen-pour-meurtre-en-bande-organisee-d-un-homme-pres-des-champs-elysees_6816127_3224.html",
+    "date": "Sat, 28 Nov 2026 17:23:38 +0100",
+    "summary": "L’homme, roué de coups, avait été retrouvé par les policiers vers 4 heures du matin dans la nuit du 30 au 31 mai, après la victoire du PSG face à Arsenal en finale de la Ligue des champions, « saignant abondamment du visage », a rappelé le parquet."
   },
   {
-    "id": "3b954bc3bd81ff0c195143db498ea14e",
+    "id": "f2ac798b11e2bfa8e661f74277984b60",
     "source": "Le Monde",
-    "title": "L’horlogerie suisse rattrapée par les faiblesses de sa stratégie de montée en gamme",
-    "link": "https://www.lemonde.fr/economie/article/2026/11/28/l-horlogerie-suisse-rattrapee-par-les-faiblesses-de-sa-strategie-de-montee-en-gamme_6816102_3234.html",
-    "date": "Sat, 28 Nov 2026 13:00:03 +0100",
-    "summary": "Les plans sociaux se multiplient dans les manufactures, alors que les exportations affichent pourtant cinq mois de hausse consécutifs. Derrière ce paradoxe, le secteur paie le prix d’une brutale réorganisation vers l’ultraluxe pour compenser la baisse des ventes en Chine et au Moyen-Orient."
+    "title": "En Géorgie, des dizaines de milliers de manifestants pro-européens se réunissent dans la capitale",
+    "link": "https://www.lemonde.fr/international/article/2026/11/28/en-georgie-des-dizaines-de-milliers-de-manifestants-pro-europeens-se-reunissent-dans-la-capitale_6816143_3210.html",
+    "date": "Sat, 28 Nov 2026 20:32:36 +0100",
+    "summary": "Malgré la répression, des centaines de personnes manifestent quotidiennement depuis la suspension, en novembre 2024, du processus d’intégration à l’Union européenne."
   },
   {
-    "id": "3470daa9d6177c28e6a685362dfa36b3",
+    "id": "7a5ea2d42891cd1db03c56f325e53321",
     "source": "Le Monde",
-    "title": "Marquée par la guerre au Proche-Orient, l’écrivaine Elisa Shua Dusapin raconte comment elle a renoncé au roman pour « Sauf la frontière »",
-    "link": "https://www.lemonde.fr/livres/article/2026/11/28/marquee-par-la-guerre-au-proche-orient-l-ecrivaine-elisa-shua-dusapin-raconte-comment-elle-a-renonce-au-roman-pour-sauf-la-frontiere_6816077_3260.html",
-    "date": "Sat, 28 Nov 2026 07:00:24 +0100",
-    "summary": "Au Liban, en octobre 2023, l’écrivaine s’est retrouvée en zone de guerre. Elle a ensuite passé environ deux ans entre la Jordanie, la Palestine et Israël, pour comprendre et pour réinventer son écriture."
+    "title": "« Being Heumann », sur Apple TV : l’incroyable combativité d’une activiste en fauteuil roulant",
+    "link": "https://www.lemonde.fr/culture/article/2026/11/28/being-heumann-sur-apple-tv-l-incroyable-combativite-d-une-activiste-en-fauteuil-roulant_6816129_3246.html",
+    "date": "Sat, 28 Nov 2026 17:30:07 +0100",
+    "summary": "La réalisatrice Sian Heder met en lumière la lutte de l’Américaine Judy Heumann, méconnue en France, qui a œuvré vaillamment pour faire avancer les droits des personnes en situation de handicap."
+  },
+  {
+    "id": "0e65dc0627a7669f65f1b9d6d0b2d269",
+    "source": "Libération",
+    "title": "«Je ne veux pas vous entendre vous plaindre» : Marine Le Pen veut des jeunes militants «polis» et «optimistes»",
+    "link": "https://www.liberation.fr/politique/elections/je-ne-veux-pas-vous-entendre-vous-plaindre-marine-le-pen-veut-des-jeunes-militants-polis-et-optimistes-20261128_5ZWGJ3U5ANCYRPB7S5PMYF22K4/",
+    "date": "Sat, 28 Nov 2026 19:48:51 +0000",
+    "summary": "Alors que sa campagne est lestée par plusieurs révélations dont celles sur des écrits antisémites de Jordan Bardella, la candidate du RN a exhorté les militants et responsables locaux de son mouvement de jeunesse, réunis samedi 28 novembre à Paris, à refuser toute «victimisation»."
+  },
+  {
+    "id": "c92305ac3cfd1aeb6c7ea4bd2a34e84e",
+    "source": "Libération",
+    "title": "«Tu ne vas pas apprendre aux Basques à faire des banquets» : à Biarritz, le Canon français se cogne au «rempart»",
+    "link": "https://www.liberation.fr/societe/tu-ne-vas-pas-apprendre-aux-basques-a-faire-des-banquets-a-biarritz-le-canon-francais-se-cogne-au-rempart-20261128_Z6OVYTVBANHIVJFNUZ4ZH5LMY4/",
+    "date": "Sat, 28 Nov 2026 19:40:24 +0000",
+    "summary": "Heurts, barrages humains, «Marseillaise» a cappella… Dans les Pyrénées-Atlantiques, le raout de l’entreprise liée au milliardaire ultraréac Pierre-Edouard Stérin a cristallisé six mois de fronde. Sur une terre où l’extrême droite progresse, une riposte d’une ampleur inédite s’est efforcée d’ériger la mémoire basque en muraille."
+  },
+  {
+    "id": "6abb3174eca6695018e7f1352c22be9d",
+    "source": "Libération",
+    "title": "Dans la manifestation féministe à Paris : «Le masculinisme est une menace réelle»",
+    "link": "https://www.liberation.fr/societe/droits-des-femmes/dans-la-manifestation-feministe-a-paris-le-masculinisme-est-une-menace-reelle-20261128_PHVCZJJ4OJDWXDJXO3VHOIF63I/",
+    "date": "Sat, 28 Nov 2026 18:34:02 +0000",
+    "summary": "Dans le sillage de la Journée internationale pour l’élimination de la violence à l’égard des femmes, quelque 45 000 personnes ont défilé dans le pays ce samedi 28 novembre. Dans la capitale, une foule inquiète témoigne des dangers du masculinisme."
+  },
+  {
+    "id": "208b6d2ac21eb9d8713cce198a7fe48f",
+    "source": "Libération",
+    "title": "5 euros par jour de prison : le Sénat vote pour taxer les détenus",
+    "link": "https://www.liberation.fr/politique/5-euros-par-jour-de-prison-le-senat-vote-pour-taxer-les-detenus-20261128_DVB27JZ6YRDAFOZ73FCH5SAM6U/",
+    "date": "Sat, 28 Nov 2026 17:53:40 +0000",
+    "summary": "Proposé par plusieurs sénateurs LR et adopté ce samedi à main levée, le dispositif prévoit une «contribution forfaitaire aux frais d’incarcération» qui concernerait ceux qui travaillent en détention ou qui disposent de ressources suffisantes. Le gouvernement ne s’y est pas opposé."
+  },
+  {
+    "id": "a8b39ce7790bdb99218971206a48df20",
+    "source": "Libération",
+    "title": "A Taiwan, les pro-Pékin conservent la mairie de Taipei",
+    "link": "https://www.liberation.fr/international/asie-pacifique/a-taiwan-les-pro-pekin-conservent-la-mairie-de-taipei-20261128_7SGF3HAFINDA3NQNJRS64L64BM/",
+    "date": "Sat, 28 Nov 2026 16:42:29 +0000",
+    "summary": "Dans la capitale de l’île, Taipei, le Kuomintang a conservé le contrôle de la mairie face à un jeune novice en politique qui figure sur la liste noire chinoise des indépendantistes."
+  },
+  {
+    "id": "e48e8115307656152965223d33465001",
+    "source": "Libération",
+    "title": "Heurts entre opposants et participants à un banquet du «Canon français» à Biarritz, plusieurs blessés dont un policier",
+    "link": "https://www.liberation.fr/societe/heurts-entre-opposants-et-participants-a-un-banquet-du-canon-francais-a-biarritz-20261128_ESH6BA55X5HO7KCP3AEJNJWEAU/",
+    "date": "Sat, 28 Nov 2026 16:35:34 +0000",
+    "summary": "Des syndicats, collectifs, partis politiques ou associations avaient appelé à la mobilisation pour empêcher la tenue de la manifestation, cofinancée par le milliardaire ultraconservateur Pierre-Édouard Stérin."
+  },
+  {
+    "id": "441b661ef9fe545590513d26292abd4c",
+    "source": "Libération",
+    "title": "Quatre policiers de Saint-Denis jugés pour des violences aggravées : un «moment d’égarement» pour les agents, les coups d’une «mafia» pour la victime",
+    "link": "https://www.liberation.fr/societe/police-justice/quatre-policiers-de-saint-denis-juges-pour-des-violences-aggravees-un-moment-degarement-pour-les-agents-les-coups-dune-mafia-pour-la-victime-20261128_U7RTVQDNNZBSJPG3XFRO4YTWZU/",
+    "date": "Sat, 28 Nov 2026 15:44:36 +0000",
+    "summary": "Frédéric B., Nelson A., Arthur C. et Nicolas H. comparaissaient vendredi 27 novembre devant le tribunal correctionnel de Bobigny pour plusieurs délits. Les trois premiers sont notamment poursuivis pour avoir roué de coups Samir T., un vendeur à la sauvette."
+  },
+  {
+    "id": "9e36732e05c8fca8f041b1e595ef9381",
+    "source": "Libération",
+    "title": "En Algérie, les «enfants de l’aube» suscitent la polémique",
+    "link": "https://www.liberation.fr/international/afrique/en-algerie-les-enfants-de-laube-suscitent-la-polemique-20261128_3C7NCZ7WGJGZZCJHTWNAM3A6JY/",
+    "date": "Sat, 28 Nov 2026 15:22:00 +0000",
+    "summary": "Une opération très médiatisée envoie de jeunes garçons à la prière dans les mosquées avant le lever du soleil. Critiquée par une frange de la population algérienne, dont la directrice du quotidien «El Fadjr» qui doit comparaître devant la justice dimanche 29 novembre, l’affaire a pris une tournure politique."
+  },
+  {
+    "id": "a32a65b2cb84d071a7d9e945e887d094",
+    "source": "Libération",
+    "title": "Allemagne : le parti de gauche radicale BSW assume une collaboration ponctuelle avec l’extrême droite",
+    "link": "https://www.liberation.fr/international/europe/allemagne-le-parti-de-gauche-radicale-bsw-assume-une-collaboration-ponctuelle-avec-lextreme-droite-20261128_I7CPNJHDLBENLP2OAHDQNDFUBM/",
+    "date": "Sat, 28 Nov 2026 15:21:25 +0000",
+    "summary": "La proposition de la direction de la formation, adoptée lors d’un congrès national ce samedi 28 novembre, valide sa stratégie dans le Land de Saxe-Anhalt, où le parti d’extrême-droite AfD espère parvenir au pouvoir grâce au BSW."
+  },
+  {
+    "id": "6ec87ed6a9cb60c2009aa6082bb7cb42",
+    "source": "Libération",
+    "title": "Deux employés de Médecins sans frontières tués par l’armée israélienne à Gaza",
+    "link": "https://www.liberation.fr/international/moyen-orient/deux-employes-de-medecins-sans-frontieres-tues-par-larmee-israelienne-a-gaza-20261128_N7BPZZ3ARREATDRI3EFK6JR6LA/",
+    "date": "Sat, 28 Nov 2026 14:55:57 +0000",
+    "summary": "L’organisme humanitaire s’est dit ce samedi 28 novembre «bouleversé par le meurtre» de deux gardiens d’une clinique dans la ville de Gaza. Tsahal a confirmé la frappe mais a affirmé qu’il s’agissait de «terroristes» du Hamas."
+  },
+  {
+    "id": "678f47c94860227357630765fcfeab18",
+    "source": "Libération",
+    "title": "«Made in Europe» : la Turquie, victime collatérale de la guerre commerciale entre Bruxelles et Pékin ?",
+    "link": "https://www.liberation.fr/economie/transports/made-in-europe-la-turquie-victime-collaterale-de-la-guerre-commerciale-entre-bruxelles-et-pekin-20261128_JKUFBAHCKZBHVD2IOVOU53DBI4/",
+    "date": "Sat, 28 Nov 2026 14:42:00 +0000",
+    "summary": "Au nom du sauvetage de la filière automobile européenne, l’UE souhaite revenir sur l’accord de libre-échange avec la Turquie. De quoi contrarier les constructeurs automobiles européens implantés de l’autre côté du Bosphore et inquiéter Ankara."
   },
   {
     "id": "fff700857a69a302fd1d7a588171a55c",
@@ -232,97 +320,9 @@
     "summary": "Touchés en mer Baltique et en Libye par des drones aériens et navals ukrainiens, les deux bateaux civils russes faisaient du transport d’armes depuis plusieurs années pour l’armée."
   },
   {
-    "id": "15fd6ebbb1ce07a18dd1ad0534d87c7d",
-    "source": "Libération",
-    "title": "Finale France-Afrique du Sud : c’est reparti pour un round de Boks",
-    "link": "https://www.liberation.fr/sports/rugby/finale-france-afrique-du-sud-cest-reparti-pour-un-round-de-boks-20261128_ZGRHN7T465FK5FXVCMH55VH4TM/",
-    "date": "Sat, 28 Nov 2026 14:08:00 +0000",
-    "summary": "Quinze jours après leur succès au Stade de France, les Bleus retrouvent les champions du monde en titre en finale du premier Championnat des nations, le dimanche 29 novembre à Twickenham. Un sommet de la planète rugby."
-  },
-  {
-    "id": "724602bda5bb6f1b96cdc8ae5c7d22e7",
-    "source": "Libération",
-    "title": "Electric Rescue : «Aux confins de la réalité et du fantasme»",
-    "link": "https://www.liberation.fr/culture/musique/electric-rescue-aux-confins-de-la-realite-et-du-fantasme-20261128_JYWCGXZTONCHPLSQDQKUVDQEOE/",
-    "date": "Sat, 28 Nov 2026 13:58:00 +0000",
-    "summary": "Vétéran de l’underground techno français, compagnon de route de Manu le Malin, Antoine Husson alias Electric Rescue publie un excellent album en forme de voyage mental dans lequel sa techno viscérale flirte avec l’ambient, illustré par une pochette fantomatique qu’il décrit."
-  },
-  {
-    "id": "e85e098f7ce08bdb7027d5eee9e9fe1a",
-    "source": "Libération",
-    "title": "Essonne : trois policiers condamnés à de la prison avec sursis et une interdiction d’exercer pour des violences aggravées",
-    "link": "https://www.liberation.fr/societe/police-justice/essonne-trois-policiers-condamnes-a-de-la-prison-avec-sursis-et-une-interdiction-dexercer-pour-des-violences-aggravees-20261128_EUSU6GBM5NAGXH5R4SW52DXH7M/",
-    "date": "Sat, 28 Nov 2026 13:49:07 +0000",
-    "summary": "Les agents ont été jugés début septembre pour des violences sur un jeune homme, qu’ils ont filmé par mégarde avec leur caméra-piéton, révèle ce samedi 28 novembre «le Parisien». On entend également l’un d’eux tenir des propos racistes."
-  },
-  {
-    "id": "e48e8115307656152965223d33465001",
-    "source": "Libération",
-    "title": "Heurts entre opposants et participants à un banquet du «Canon français» à Biarritz",
-    "link": "https://www.liberation.fr/societe/heurts-entre-opposants-et-participants-a-un-banquet-du-canon-francais-a-biarritz-20261128_ESH6BA55X5HO7KCP3AEJNJWEAU/",
-    "date": "Sat, 28 Nov 2026 13:44:25 +0000",
-    "summary": "Des syndicats, collectifs, partis politiques ou associations ont appelé à la mobilisation pour empêcher la tenue de la manifestation, cofinancée par le milliardaire ultraconservateur Pierre-Édouard Stérin."
-  },
-  {
-    "id": "0a1c78f076d2a595e6df4b69726170a0",
-    "source": "Libération",
-    "title": "Regarder du porno gay, un plaisir «libérateur» pour les femmes : «C’est attirant de voir des hommes consentir à se soumettre et à s’abandonner»",
-    "link": "https://www.liberation.fr/lifestyle/intimites/regarder-du-porno-gay-un-plaisir-liberateur-pour-les-femmes-cest-attirant-de-voir-des-hommes-consentir-a-se-soumettre-et-a-sabandonner-20261128_M4DYKGPAF5FCFL3OCIGKQZW7IU/",
-    "date": "Sat, 28 Nov 2026 13:38:00 +0000",
-    "summary": "Mater des hommes qui baisent, un truc de meufs  ? Si l’on en croit Pornhub, 49,7 % de leurs spectateurs dans cette catégorie sont des femmes. Interrogées par «Libé», plusieurs amatrices apprécient une représentation du plaisir plus «authentique» dans le X homo, qui leur permet de libérer leur désir."
-  },
-  {
-    "id": "72a7e050e9eb91a9a3af74621d0e938a",
-    "source": "Libération",
-    "title": "Plus de 500 000 cartouches de protoxyde d’azote saisies en Seine-Saint-Denis",
-    "link": "https://www.liberation.fr/societe/police-justice/plus-de-500-000-cartouches-de-protoxyde-dazote-saisies-en-seine-saint-denis-20261128_B7KDYGGQPFFZ7FLAFPPVZ2SKOQ/",
-    "date": "Sat, 28 Nov 2026 13:36:30 +0000",
-    "summary": "Il s’agit de l’une des plus importantes prises de gaz hilarant jamais effectuées en France. La valeur de la marchandise est proche de 900 000 euros"
-  },
-  {
-    "id": "9b0bfe2226e72a60defdf8e39ced0dd2",
-    "source": "Libération",
-    "title": "Les groupes de parole de Terreur Graphique : «Bonjour, je m’appelle Grozilla…»",
-    "link": "https://www.liberation.fr/culture/bd/les-groupes-de-parole-de-terreur-graphique-bonjour-je-mappelle-grozilla-20261128_THDKSBB5F5EQHOIO7ZF3V26DEM/",
-    "date": "Sat, 28 Nov 2026 13:25:00 +0000",
-    "summary": "Parce que ça va mieux en le disant, tour d’horizon des groupes de parole."
-  },
-  {
-    "id": "63a49553f5d8c13746f9b570b03e8515",
-    "source": "Libération",
-    "title": "Aéroports de Paris : un préavis de grève déposé au début des vacances de Noël",
-    "link": "https://www.liberation.fr/economie/social/aeroports-de-paris-un-preavis-de-greve-depose-au-debut-des-vacances-de-noel-20261128_Y7IDDYNOXZB25KYUPB2CPNZ6MM/",
-    "date": "Sat, 28 Nov 2026 12:45:42 +0000",
-    "summary": "Deux syndicats du groupe aéroportuaire, qui exploite Roissy et Orly, menacent de faire grève du 17 au 20 décembre prochain pour soutenir des revendications sur l’emploi et les salaires."
-  },
-  {
-    "id": "7e521e8f8df33b200e8522d070ab7a0a",
-    "source": "Libération",
-    "title": "Au large des îles Canaries, 14 migrants retrouvés morts dans le naufrage d’une embarcation",
-    "link": "https://www.liberation.fr/international/europe/au-large-des-iles-canaries-14-migrants-retrouves-morts-dans-le-naufrage-dune-embarcation-20261128_VPOPSO6ZTJDVHFEXOYOKM7RR6E/",
-    "date": "Sat, 28 Nov 2026 12:30:35 +0000",
-    "summary": "Le drame est survenu vendredi 27 novembre sur l’île d’El Hierro, en Espagne, où un important afflux de migrants en provenance d’Afrique a poussé les autorités à décréter l’état d’urgence."
-  },
-  {
-    "id": "3f1532513fad19c05cad9005cd1c0335",
-    "source": "Libération",
-    "title": "La semaine vue par Coco : la campagne présidentielle accélère",
-    "link": "https://www.liberation.fr/idees-et-debats/editorial/la-semaine-vue-par-coco-la-campagne-presidentielle-accelere-20261128_GD6GNBUXXJAM3EEI6QDXVEVG5I/",
-    "date": "Sat, 28 Nov 2026 11:00:00 +0000",
-    "summary": "L’actualité croquée par notre dessinatrice."
-  },
-  {
-    "id": "eec42e4bce2506c712ac2976a9a4bcd4",
-    "source": "Libération",
-    "title": "Fuite d’infos du ministère de l’Intérieur vers le RN : Ambroise de Rancourt, responsable du programme du parti, soupçonné d’être le principal destinataire",
-    "link": "https://www.liberation.fr/politique/fuite-dinfos-du-ministere-de-linterieur-vers-le-rn-ambroise-de-rancourt-responsable-du-programme-du-parti-soupconne-detre-le-principal-destinataire-20261127_EUCHKEJEYNGQFF4CHZADDU7HCQ/",
-    "date": "Sat, 28 Nov 2026 10:39:45 +0000",
-    "summary": "«Le Monde» a révélé vendredi 27 novembre que le bureau et le domicile personnel du cadre du parti d’extrême droite ont été perquisitionnés par l’Inspection générale de la police nationale."
-  },
-  {
     "id": "7d310fde33f92ab46b76b2ce7e8697cc",
     "source": "Reporterre",
-    "title": "« La sécheresse les a empêchés de pousser » : les sapins de Noël français, menacés par le chaos climatique",
+    "title": "« C'est pas récupérable » : le sapin de Noël français va-t-il disparaître ?",
     "link": "https://reporterre.net/Le-sapin-de-Noel-francais-va-t-il-disparaitre",
     "date": "2026-11-28T08:46:08Z",
     "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/img_5630-16112.jpg?1795855587\" width=\"700\" />\n<p>Les sécheresses ont fait un carnage parmi les jeunes sapins destinés aux prochains Noëls. Dans le Morvan, une exploitation bio expérimente de nouvelles espèces, dates de plantation et méthodes face à la nouvelle donne climatique. <br class=\"autobr\" />\nQuarré-les-Tombes (Yonne), reportage <br class=\"autobr\" />\nEn cet après-midi de fin novembre, Bertand Dumay, 64 ans, nous fait signe de le suivre au milieu des rangées de conifères parfaitement alignés. Un casque antibruit sur les oreilles, son fils, Ronan Dumay, 34 ans, s'empare (…)</p>\n\n            <a href=\"https://reporterre.net/Le-sapin-de-Noel-francais-va-t-il-disparaitre?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Reportage\" rel=\"directory\">Reportage</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Nature\" rel=\"tag\">Nature</a>\n            , \n                <a href=\"https://reporterre.net/Quotidien\" rel=\"tag\">Quotidien</a>\n            , \n                <a href=\"https://reporterre.net/Forets\" rel=\"tag\">Forêts</a>\n            , \n                <a href=\"https://reporterre.net/Noel\" rel=\"tag\">Noël</a>"
@@ -440,123 +440,123 @@
     "summary": "<img alt=\"\" class=\"spip_logo\" height=\"466\" src=\"https://reporterre.net/local/cache-vignettes/L700xH466/afp__20221207__hl_acornu_1913929__v1__highres__francenationalassemblyrassemblementna-0eeff.jpg?1795699301\" width=\"700\" />\n<p>Le projet de loi «<small class=\"fine d-inline\"> </small>de relance et de décentralisation<small class=\"fine d-inline\"> </small>» du logement initié par le ministre de la Ville Vincent Jeanbrun a été adopté à l'Assemblée nationale le 24 novembre. Parmi les mesures entérinées par ce texte, revenant sur l'un des piliers majeur de la loi Climat et résilience, figure la fin de l'interdiction de louer des passoires thermiques. <br class=\"autobr\" />\nCette mesure, critiquée par les associations de droit au logement, fait suite à un amendement déposé par le Rassemblement national (<span class=\"caps\">RN</span>), et a (…)</p>\n\n            <a href=\"https://reporterre.net/Derriere-la-reautorisation-des-passoires-thermiques-un-depute-RN-qui-fait-fortune-dans-l?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Breves-20\" rel=\"directory\">En bref</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Politique\" rel=\"tag\">Politique</a>"
   },
   {
-    "id": "32f5ad52d00b9933b3fa1289906964df",
+    "id": "547dc5ae5217231c901d44bbcc1ee48d",
     "source": "BFMTV",
-    "title": "Plus d'un demi-million de cartouches de protoxyde d’azote saisies en Seine-Saint-Denis",
-    "link": "https://www.bfmtv.com/police-justice/plus-d-un-demi-million-de-cartouches-de-protoxyde-d-azote-saisies-en-seine-saint-denis_AD-202611280318.html",
-    "date": "Sat, 28 Nov 2026 14:23:22 GMT",
-    "summary": "Environ 900.000 euros de cartouches de protoxyde d’azote ont été saisies par la police à Rosny-sous-Bois (Seine-Saint-Denis).<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/v7ModjlVKn_1vG7lSbnR7FGpgTU=/0x106:2048x1258/800x0/images/CREAM-DELUXE-GAZ-HILARANT-2274017.jpg\" />"
+    "title": "Primaire de la droite et du centre: Gabriel Attal veut que les \"modalités de départage\" soient fixées avant Noël",
+    "link": "https://www.bfmtv.com/politique/elections/presidentielle/primaire-de-la-droite-et-du-centre-gabriel-attal-veut-que-les-modalites-de-departage-soient-fixees-avant-noel_AD-202611280446.html",
+    "date": "Sat, 28 Nov 2026 21:51:06 GMT",
+    "summary": "Ce samedi 28 novembre, le patron de Renaissance et candidat à la présidentielle a appelé Édouard Philippe à proposer \"une alternative\" s'il continue de \"torpiller\" l'hypothèse d'une primaire. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/Q9U9aJ1pJlOzZJWYiZUGSSIa-kw=/14x126:2046x1269/800x0/images/Le-patron-de-Renaissance-Gabriel-Attal-le-6-novembre-2026-a-Lambres-lez-Douai-dans-le-Nord-2379232.jpg\" />"
   },
   {
-    "id": "789c8b6cc5a70c85aa58ec89ba0ef8c3",
+    "id": "b326b8d7e2c3eb6fca0d6a95a8357336",
     "source": "BFMTV",
-    "title": "\"Ça pourrait nuire à sa santé\": viral sur les réseaux sociaux, ce léopard obèse est dispensé de régime en Chine",
-    "link": "https://www.bfmtv.com/animaux/ca-pourrait-nuire-a-sa-sante-viral-sur-les-reseaux-sociaux-ce-leopard-obese-est-dispense-de-regime-en-chine_AN-202611280315.html",
-    "date": "Sat, 28 Nov 2026 14:19:10 GMT",
-    "summary": "Devenu une star des réseaux sociaux à cause de son surpoids, Pan Baobao, un léopard d'un zoo chinois, est désormais dispensé de régime. La raison? Son âge avancé.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/el7YAbM9Fmud4luCb1uNoRRvm-Y=/0x106:2048x1258/800x0/images/Pan-Baobao-est-un-leopard-obese-vivant-dans-un-zoo-chinois-le-28-novembre-2026-2392333.jpg\" />"
+    "title": "Le Mans-Lille: les Manceaux enchainent un deuxième succès de haute volée en Ligue 1",
+    "link": "https://rmcsport.bfmtv.com/football/ligue-1/direct-le-mans-lille-suivez-le-match-de-la-12e-journee-de-ligue-1-en-live_LS-202611280330.html",
+    "date": "Sat, 28 Nov 2026 17:50:41 GMT",
+    "summary": "Une semaine après la superbe victoire des Manceaux face à l'Olympique de Marseille, Le Mans enchaine en venant à bout du LOSC (1-0) ce samedi soir lors de la 12e journée de Ligue 1. Les Dogues manquent l'opportunité de devenir le nouveau dauphin du PSG. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/irUQv0OLcObI-1ESFu_Inza4Dto=/0x61:2048x1213/800x0/images/Louis-Mafouta-buteur-pour-Le-Mans-28-novembre-2026-2392474.jpg\" />"
   },
   {
-    "id": "47ebe6437792004dea01ce0f88c1cae9",
+    "id": "7db095b7fb56754806fe7a8ffa49b98d",
     "source": "BFMTV",
-    "title": "New York accueille le grand défilé de Thanksgiving après son report en raison des intempéries",
-    "link": "https://www.bfmtv.com/international/video-new-york-accueille-le-grand-defile-de-thanksgiving-apres-son-report-en-raison-des-intemperies_VN-202611280317.html",
-    "date": "Sat, 28 Nov 2026 14:18:21 GMT",
-    "summary": "New York accueille le grand défilé de Thanksgiving ce samedi 28 novembre, après son report en raison des intempéries il y a deux jours.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/T0IPQH39a-e58-YhGMyndufSxSc=/0x0:1280x720/800x0/images/New-York-accueille-le-grand-defile-de-Thanksgiving-apres-son-report-en-raison-des-intemperies-2392353.jpg\" />"
+    "title": "Quelques dizaines de manifestants se sont regroupés autour du Chalet du Lac avant le discours à la jeunesse de Marine Le Pen",
+    "link": "https://www.bfmtv.com/politique/elections/presidentielle/video-quelques-dizaines-de-manifestants-se-sont-regroupes-autour-du-chalet-du-lac-avant-le-discours-a-la-jeunesse-de-marine-le-pen_VN-202611280444.html",
+    "date": "Sat, 28 Nov 2026 21:42:09 GMT",
+    "summary": "La campagne présidentielle continue de battre son plein ce samedi 28 novembre. Marine Le Pen a lancé le mouvement des jeunes de sa campagne, Jean-Luc Mélenchon est toujours en Allemagne et Gabriel Attal, de même que François Hollande et Dominique de Villepin, participent au Grand débat des Gracques.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/YZ3iccOQmpOTWeGeg6wtVGDs25Y=/0x0:1280x720/800x0/images/Quelques-dizaines-de-manifestants-se-sont-regroupes-autour-du-Chalet-du-Lac-avant-le-discours-a-la-jeunesse-de-Marine-Le-Pen-2392475.jpg\" />"
   },
   {
-    "id": "75b2f2aababd1432021bffc549f1e151",
+    "id": "90e0bb3d6cfba555031a805c4d99a8b6",
     "source": "BFMTV",
-    "title": "Manifestation contre le Canon français: \"C'est scandaleux [...] il y a eu une violence inouïe\", dénonce Géraud du Fayet de La Tour, co-fondateur de l'entreprise événementielle",
-    "link": "https://www.bfmtv.com/police-justice/video-manifestation-contre-le-canon-francais-c-est-scandaleux-il-y-a-eu-une-violence-inouie-denonce-geraud-du-fayet-de-la-tour-co-fondateur-de-l-entreprise-evenementielle_VN-202611280316.html",
-    "date": "Sat, 28 Nov 2026 14:17:21 GMT",
-    "summary": "Des convives devant participer à un banquet ont été pris à partie par les manifestants, qui avaient annoncé un \"rempart humain\" pour empêcher les participants de rejoindre la halle d'Iraty. Les forces de l'ordre ont fait usage de lacrymogènes.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/-sVazZsfB6W7FKiT-XDNrbeIArg=/0x0:1280x720/800x0/images/Manifestation-contre-le-Canon-francais-C-est-scandaleux-il-y-a-eu-une-violence-inouie-denonce-Geraud-du-Fayet-de-La-Tour-co-fondateur-de-l-entreprise-evenementielle-2392352.jpg\" />"
+    "title": "\"J’avais le sentiment d’être écoutée\": Émilie König explique comment elle a \"adhéré\" à l’idéologie de l’État islamique",
+    "link": "https://www.bfmtv.com/police-justice/direct-proces-d-emilie-konig-l-accusee-doit-etre-interrogee-sur-les-faits-ce-samedi_LN-202611280215.html",
+    "date": "Sat, 28 Nov 2026 08:39:52 GMT",
+    "summary": "Émilie König comparaît depuis jeudi 26 novembre pour \"association de malfaiteurs terroriste criminelle\" devant la cour d'assises spéciale de Paris. Cette Bretonne, partie rejoindre Daesh en Syrie est soupçonnée par sa propagande active d'avoir contribué au recrutement d'autres femmes.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/u_zzGIYGtQ-0cEYg9YioMBldSrs=/0x106:2048x1258/800x0/images/Dessin-d-audience-representant-Emilie-Koenig-ex-propagandiste-de-Daesh-jugee-a-Paris-pour-association-de-malfaiteurs-terroriste-2391241.jpg\" />"
   },
   {
-    "id": "005e1a6079a8959205287a936ea39351",
+    "id": "328ae8285503d3963a75f2071ac6aedb",
     "source": "BFMTV",
-    "title": "Manifestation contre le Canon français à Biarritz: un policier blessé",
-    "link": "https://www.bfmtv.com/police-justice/video-manifestation-contre-le-canon-francais-a-biarritz-un-policier-blesse_VN-202611280314.html",
-    "date": "Sat, 28 Nov 2026 14:12:18 GMT",
-    "summary": "Des convives devant participer à un banquet ont été pris à partie par les manifestants, qui avaient annoncé un \"rempart humain\" pour empêcher les participants de rejoindre la halle d'Iraty. Les forces de l'ordre ont fait usage de lacrymogènes.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/WAh1U93HpyXJcSJAZhkkGYa85m0=/0x0:1280x720/800x0/images/Manifestation-contre-le-Canon-francais-a-Biarritz-un-policier-blesse-2392351.jpg\" />"
+    "title": "Lorie Rolland (Com'Rénov) : Com'Rénov, accompagner les professionnels du bâtiment - 28/11",
+    "link": "https://www.bfmtv.com/economie/replay-emissions/l-hebdo-des-pme/video-lorie-rolland-com-renov-com-renov-accompagner-les-professionnels-du-batiment-28-11_VN-202611280441.html",
+    "date": "Sat, 28 Nov 2026 21:28:13 GMT",
+    "summary": "BFM BUSINESS PARTENAIRE - Ce samedi 28 novembre, Lorie Rolland, directrice générale et co-fondatrice de Com'Rénov, s'est penchée sur les services d’accompagnement proposés aux professionnels de la rénovation de l’habitat dans leurs démarches de demande d’aides financières, notamment MaPrimeRénov’, dans l'émission Paroles d'entreprises présentée par Vincent Touraine. Paroles d'entreprises est à voir ou écouter le samedi sur BFM Business. Cette émission a été réalisée par notre partenaire Médias France.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/G0KA7WvUoGpyRcWPuaWDUo0813c=/0x0:1280x720/800x0/images/Lorie-Rolland-Com-Renov-Com-Renov-accompagner-les-professionnels-du-batiment-28-11-2392472.jpg\" />"
   },
   {
-    "id": "ce97cc0929c650a779b9725b010a1f55",
+    "id": "0bd15107762e754d9133868c84deb0b6",
     "source": "BFMTV",
-    "title": "Un concert \"Rock antiwokisme\", organisé par \"une mouvance identitaire nationaliste, voire néonazie\", interdit dans le Rhône et l'Isère",
-    "link": "https://www.bfmtv.com/police-justice/un-concert-rock-antiwokisme-organise-par-une-mouvance-identitaire-nationaliste-voire-neonazie-interdit-dans-le-rhone-et-l-isere_AD-202611280312.html",
-    "date": "Sat, 28 Nov 2026 14:07:21 GMT",
-    "summary": "Les préfectures du Rhône et de l'Isère ont interdit un concert organisé par une figure de l'ultra-droite prévu ce samedi 28 novembre. Les autorités redoutent de graves troubles à l'ordre public.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/saE7KrCqn921mxeECsCxW1zsYDo=/0x108:2048x1260/800x0/images/La-prefecture-de-la-region-Auvergne-Rhone-Alpes-illustration-2212368.jpg\" />"
+    "title": "\"La honte me reste dans la gorge\": devant la cour d’assises de Paris, le récit chaotique de l’ancienne jihadiste Émilie König",
+    "link": "https://www.bfmtv.com/police-justice/terrorisme/la-honte-me-reste-dans-la-gorge-devant-la-cour-d-assises-de-paris-le-recit-chaotique-de-l-ancienne-jihadiste-emilie-konig_AD-202611280439.html",
+    "date": "Sat, 28 Nov 2026 21:25:07 GMT",
+    "summary": "Émilie König comparaît depuis jeudi 26 novembre pour \"association de malfaiteurs terroriste criminelle\" devant la cour d'assises spéciale de Paris. Cette Bretonne, partie rejoindre Daesh en Syrie est soupçonnée par sa propagande active d'avoir contribué au recrutement d'autres femmes.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/lMf4MH67WFTdC1mS4pv2Jw8QRks=/0x7:768x439/800x0/images/La-jihadiste-francaise-Emilie-Koenig-c-lors-de-son-proces-devant-une-cour-d-assises-speciale-au-palais-de-justice-de-Paris-le-26-novembre-2026-2392079.jpg\" />"
   },
   {
-    "id": "0049dc793aba96ec2a1bcde6a1a9c19c",
+    "id": "349fd3a8f12b5db00f4c1cff5d99a152",
     "source": "BFMTV",
-    "title": "L'Argentine réclamait la suspension d'un projet pétrolier autorisé par le Royaume-Uni au large des îles Malouines: le Tribunal du droit de la mer rejette la demande de Buenos Aires et donne raison à Londres",
-    "link": "https://www.bfmtv.com/economie/international/l-argentine-reclamait-la-suspension-d-un-projet-petrolier-autorise-par-le-royaume-uni-au-large-des-iles-malouines-le-tribunal-du-droit-de-la-mer-rejette-la-demande-de-buenos-aires-et-donne-raison-a-londres_AD-202611280311.html",
-    "date": "Sat, 28 Nov 2026 14:07:09 GMT",
-    "summary": "Buenos Aires avait demandé de prendre des mesures d'urgence afin \"qu'aucun nouveau forage aux fins d'exploitation ni aucune installation d'infrastructures de production n'ait lieu\" en attendant la constitution d'un tribunal arbitral pour se prononcer sur le fond du litige. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/odQzCrgnYNKytqMV7_5WMZohaIM=/0x106:2048x1258/800x0/images/Malouines-2392331.jpg\" />"
+    "title": "Résultats Loto FDJ: le tirage du samedi 28 novembre 2026",
+    "link": "https://www.bfmtv.com/loto/resultats-loto-fdj-le-tirage-du-samedi-28-novembre-2026_AN-202611280041.html",
+    "date": "Sat, 28 Nov 2026 21:20:00 GMT",
+    "summary": "Le samedi 28 novembre 2026, le troisième tirage du Loto de la semaine a été effectué. Les numéros tirés au sort sont disponibles sur cette page. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/jLILeGsU22lAemRjU2ox6ZzNWEE=/6x69:1254x771/800x0/images/Resultats-Loto-du-samedi-1656361.jpg\" />"
   },
   {
-    "id": "2caccfb7c78e94adbc52660149037eb4",
+    "id": "166433d1b7a468f607db081afaa9e718",
     "source": "BFMTV",
-    "title": "Manifestation contre le Canon français à Biarritz: le ministre de l'Intérieur annonce qu'un membre des forces de l'ordre \"a dû être transporté à l’hôpital\"",
-    "link": "https://www.bfmtv.com/politique/video-manifestation-contre-le-canon-francais-a-biarritz-le-ministre-de-l-interieur-annonce-qu-un-membre-des-forces-de-l-ordre-a-du-etre-transporte-a-l-hopital_VN-202611280313.html",
-    "date": "Sat, 28 Nov 2026 14:07:05 GMT",
-    "summary": "Des convives devant participer à un banquet ont été pris à partie par les manifestants, qui avaient annoncé un \"rempart humain\" pour empêcher les participants de rejoindre la halle d'Iraty. Les forces de l'ordre ont fait usage de lacrymogènes.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/Uw13uIlZKoXD-4YtWhbz4ti_9as=/0x0:1280x720/800x0/images/Manifestation-contre-le-Canon-francais-a-Biarritz-le-ministre-de-l-Interieur-annonce-qu-un-membre-des-forces-de-l-ordre-a-du-etre-transporte-a-l-hopital-2392349.jpg\" />"
+    "title": "\"Marseillais sales singes\": la banderole raciste des supporters de la Lazio en direction des fans de l'OM",
+    "link": "https://rmcsport.bfmtv.com/football/serie-a/marseillais-sales-singes-la-banderole-raciste-des-supporters-de-la-lazio-en-direction-des-fans-de-l-om_AV-202611280435.html",
+    "date": "Sat, 28 Nov 2026 20:53:30 GMT",
+    "summary": "Avant le match de la Lazio face au Torino ce samedi, les supporters de la Lazio ont déployé une banderole à caractère raciste à destination des supporters de l'OM. Les deux clans ont un passif chargé.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/SSTW8OGMnUJIvDKwFV7hBcfRcFI=/7x11:551x317/800x0/images/La-banderole-raciste-des-supporters-de-la-Lazio-le-28-novembre-2026-2392464.jpg\" />"
   },
   {
-    "id": "b60824b5a18a37d1c12dd101bc61d77e",
+    "id": "ab36a45211f174737286898d3ea25ff8",
     "source": "BFMTV",
-    "title": "\"Il faut se dire que ça peut arriver à tout moment\": comment les entraîneurs de Ligue 1 vivent la grande instabilité sur les bancs des clubs français",
-    "link": "https://rmcsport.bfmtv.com/football/ligue-1/il-faut-se-dire-que-ca-peut-arriver-a-tout-moment-comment-les-entraineurs-de-ligue-1-vivent-la-grande-instabilite-sur-les-bancs-des-clubs-francais_AV-202611280309.html",
-    "date": "Sat, 28 Nov 2026 14:02:38 GMT",
-    "summary": "Si elle ne date pas des dernières semaines, l'instabilité chronique sur les bancs de Ligue 1 s'est encore confirmée avec l'éviction de Franck Haise à Rennes. Sans être fatalistes, les entraîneurs du championnat ont bien conscience que \"la patience n'est pas la norme\".<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/Nk80TCVKpVEJ5jm93j9NxokBSB4=/4x155:2020x1289/800x0/images/Franck-HAISE-et-Bruno-GENESIO-2392342.jpg\" />"
+    "title": "\"Une tentative d'accès non autorisé à nos systèmes\": le service des retraites britannique confirme avoir été victime d'une cyberattaque",
+    "link": "https://www.bfmtv.com/international/europe/angleterre/une-tentative-d-acces-non-autorise-a-nos-systemes-le-service-des-retraites-britannique-confirme-avoir-ete-victime-d-une-cyberattaque_AD-202611280433.html",
+    "date": "Sat, 28 Nov 2026 20:41:10 GMT",
+    "summary": "Le ministère britannique du Travail et des Retraites a été la cible d'une cyberattaque vendredi 27 novembre, qui l'a contraint à mettre hors ligne certains de ses services \"par mesure de précaution\".<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/53wtmGph4J8_tIpW4e4ozR5UOhw=/0x106:2048x1258/800x0/images/Illustration-cyberattaque-IA-2377810.jpg\" />"
   },
   {
-    "id": "be64d6aba50c2f790954b2589a737a92",
+    "id": "95794cdabfda8f6b7d139f8b0c527d10",
     "source": "BFMTV",
-    "title": "Émission du 28 novembre 2026",
-    "link": "https://www.bfmtv.com/economie/replay-emissions/check-up-sante/video-emission-du-28-novembre-2026_VN-202611280302.html",
-    "date": "Sat, 28 Nov 2026 14:00:00 GMT",
-    "summary": "Chaque semaine, Check up Santé, la 1ère émission dédiée aux professionnels de santé en France. Fabien Guez et ses invités abordent tous les enjeux du secteur : économie de la santé, politique, éthique, nouvelles technologies…<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/E6GMo9WQ6VMuou-ZRR0W3Y6l6n4=/0x0:1280x720/800x0/images/Emission-du-28-novembre-2026-2392339.jpg\" />"
+    "title": "\"Je n'avais marqué que des doublés\": la joie immense de Sima après son quintuplé historique lors d'Angers-Lens",
+    "link": "https://rmcsport.bfmtv.com/football/clubs/rc-lens/je-n-avais-marque-que-des-doubles-la-joie-immense-de-sima-apres-son-quintuple-historique-lors-d-angers-lens_AV-202611280428.html",
+    "date": "Sat, 28 Nov 2026 20:09:43 GMT",
+    "summary": "Abdallah Sima a été l'homme du match de la victoire de Lens sur la pelouse d'Angers ce samedi lors de la 12e journée de Ligue 1. Auteur d'un quintuplé, l'attaquant des Sang et Or entre dans l'histoire du championnat et a vécu l'un des plus beaux moments de sa carrière.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/NYDYWvKhxzcH8CWIAJO68ImAY_M=/0x106:2048x1258/800x0/images/Abdallah-Sima-lors-d-Angers-Lens-le-28-novembre-2026-2392453.jpg\" />"
   },
   {
-    "id": "d2b86470381f541c460ac23ad5555a1d",
+    "id": "0c856adeb69c1161980738d2c5018f81",
     "source": "BFMTV",
-    "title": "Procès d'Émilie König: l'interrogatoire de la Française de 42 ans,  jugée pour \"association de malfaiteurs terroriste criminelle\", attendu ce samedi",
-    "link": "https://www.bfmtv.com/police-justice/video-proces-d-emilie-konig-l-interrogatoire-de-la-francaise-de-42-ans-jugee-pour-association-de-malfaiteurs-terroriste-criminelle-attendu-ce-samedi_VN-202611280307.html",
-    "date": "Sat, 28 Nov 2026 13:53:35 GMT",
-    "summary": "Émilie König comparaît depuis jeudi 26 novembre pour \"association de malfaiteurs terroriste criminelle\" devant la cour d'assises spéciale de Paris. Cette Bretonne, partie rejoindre Daesh en Syrie est soupçonnée par sa propagande active d'avoir contribué au recrutement d'autres femmes.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/8c0F-cmqJHhuDVbe3A_pYFpeUGA=/0x0:1280x720/800x0/images/Proces-d-Emilie-Koenig-l-interrogatoire-de-la-Francaise-de-42-ans-jugee-pour-association-de-malfaiteurs-terroriste-criminelle-attendu-ce-samedi-2392345.jpg\" />"
+    "title": "Présidentielle 2027: \"Je préfère Raphaël Glucksmann à David Lisnard\", déclare Bernard Henri-Lévy, écrivain et philosophe",
+    "link": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-je-prefere-raphael-glucksmann-a-david-lisnard-declare-bernard-henri-levy-ecrivain-et-philosophe_VN-202611280427.html",
+    "date": "Sat, 28 Nov 2026 20:02:32 GMT",
+    "summary": "La campagne présidentielle continue de battre son plein ce samedi 28 novembre. Marine Le Pen a lancé le mouvement des jeunes de sa campagne, Jean-Luc Mélenchon est toujours en Allemagne et Gabriel Attal, de même que François Hollande et Dominique de Villepin, participent au Grand débat des Gracques.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/bXKqXILFXEZVQvKHvB2bRSOlzqg=/0x0:1280x720/800x0/images/Presidentielle-2027-Je-prefere-Raphael-Glucksmann-a-David-Lisnard-declare-Bernard-Henri-Levy-ecrivain-et-philosophe-2392461.jpg\" />"
   },
   {
-    "id": "faa0e5530cd4cd5e311d6fc793246a12",
+    "id": "385730617f7934df8830051114ed8016",
     "source": "BFMTV",
-    "title": "DIRECT. Présidentielle: Gabriel Attal n’envisage “pas du tout” de retirer sa candidature",
-    "link": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-marine-le-pen-lance-le-mouvement-des-jeunes-de-sa-campagne-gabriel-attal-a-verdun-jean-luc-melenchon-poursuit-son-deplacement-en-allemagne_LN-202611280216.html",
-    "date": "Sat, 28 Nov 2026 08:40:06 GMT",
-    "summary": "La campagne présidentielle continue de battre son plein ce samedi 28 novembre. Marine Le Pen lance le mouvement des jeunes de sa campagne, Jean-Luc Mélenchon est toujours en Allemagne et Gabriel Attal, de même que François Hollande et Dominique de Villepin, participent au Grand débat des Gracques.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/Q9U9aJ1pJlOzZJWYiZUGSSIa-kw=/14x126:2046x1269/800x0/images/Le-patron-de-Renaissance-Gabriel-Attal-le-6-novembre-2026-a-Lambres-lez-Douai-dans-le-Nord-2379232.jpg\" />"
+    "title": "Propos antisémites attribués à Jordan Bardella: \"L'enquête est accablante\" pour le président du RN, déclare Bernard Henri-Lévy, écrivain et philosophe",
+    "link": "https://www.bfmtv.com/politique/video-propos-antisemites-attribues-a-jordan-bardella-l-enquete-est-accablante-pour-le-president-du-rn-declare-bernard-henri-levy-ecrivain-et-philosophe_VN-202611280426.html",
+    "date": "Sat, 28 Nov 2026 19:55:16 GMT",
+    "summary": "Le président du Rassemblement national est accusé, dans un article de Mediapart datant du 28 septembre, d'avoir écrit des propos antisémites lorsqu'il était jeune militant du Front national. Il conteste \"catégoriquement\".<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/3rvNrFp9WBdLGv77VIeGA94t5TM=/0x0:1280x720/800x0/images/Propos-antisemites-attribues-a-Jordan-Bardella-L-enquete-est-accablante-pour-le-president-du-RN-declare-Bernard-Henri-Levy-ecrivain-et-philosophe-2392459.jpg\" />"
   },
   {
-    "id": "10f38fc1b4ece6415bb048b4948668dc",
+    "id": "058a810e61a00b80dadb2b51fca62eeb",
     "source": "BFMTV",
-    "title": "Manifestation contre le Canon français: \"Nous avons cinq collégues blessés dont un grièvement\", explique Daniel Domengé, du syndicat police Alliance 64",
-    "link": "https://www.bfmtv.com/police-justice/video-manifestation-contre-le-canon-francais-nous-avons-cinq-collegues-blesses-dont-un-grievement-explique-daniel-domenge-du-syndicat-police-alliance-64_VN-202611280305.html",
-    "date": "Sat, 28 Nov 2026 13:48:16 GMT",
-    "summary": "Des convives devant participer à un banquet ont été pris à partie par les manifestants, qui avaient annoncé un \"rempart humain\" pour empêcher les participants de rejoindre la halle d'Iraty. Les forces de l'ordre ont fait usage de lacrymogènes.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/rxOW3XReC0Q2e1yiPW3fWpRG1Wc=/0x0:1280x720/800x0/images/Manifestation-contre-le-Canon-francais-Nous-avons-cinq-collegues-blesses-dont-un-grievement-explique-Daniel-Domenge-du-syndicat-police-Alliance-64-2392341.jpg\" />"
+    "title": "Guerre en Ukraine: Volodymyr Zelensky va restreindre les informations des médias sur l'impact des frappes russes",
+    "link": "https://www.bfmtv.com/international/europe/ukraine/guerre-en-ukraine-volodymyr-zelensky-va-restreindre-les-informations-des-medias-sur-l-impact-des-frappes-russes_AD-202611280422.html",
+    "date": "Sat, 28 Nov 2026 19:44:10 GMT",
+    "summary": "L'Ukraine va désormais restreindre la possibilité des médias de publier des détails sur l'impact des frappes russes et sur l'avancée de la reconstruction de certaines infrastructures. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/CEvWbvE1_c6k4nx9cEU4ryBuyq4=/0x106:2048x1258/800x0/images/Volodymyr-Zelensky-2370154.jpg\" />"
   },
   {
-    "id": "bd71a3616da9f25e68b3ca93a2419f70",
+    "id": "ca6ce1c97230bf1eab8ab6b98e56adbd",
     "source": "BFMTV",
-    "title": "DIRECT. Angers-Lens: suivez en live le match de la 12e journée de Ligue 1",
-    "link": "https://rmcsport.bfmtv.com/football/ligue-1/direct-angers-lens-suivez-en-live-le-match-de-la-12e-journee-de-ligue-1_LS-202611280263.html",
-    "date": "Sat, 28 Nov 2026 13:45:21 GMT",
-    "summary": "Tombé à Leipzig (3-1) mardi soir en Ligue des champions, ce qui a valu une sortie musclée et commentée de Florian Thauvin, Lens va tenter de rebondir en Ligue 1 ce samedi sur la pelouse d'Angers. À suivre à partir de 17h15 dans le direct commenté de RMC Sport.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/AGIe4RCYoxlUJAxpIZy1PvO-XpY=/0x131:2048x1283/800x0/images/Florian-Thauvin-avec-Lens-en-novembre-2026-2392308.jpg\" />"
+    "title": "Aux États-Unis, Elon Musk promet d'offrir deux actions de Space X à chaque enfant",
+    "link": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-aux-etats-unis-elon-musk-promet-d-offrir-deux-actions-de-space-x-a-chaque-enfant_VN-202611280416.html",
+    "date": "Sat, 28 Nov 2026 19:26:46 GMT",
+    "summary": "Dans un post sur X, aux États-Unis, Elon Musk promet d'offrir deux actions de Space X à chaque enfant<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/zn7wvbuzalP4q09vlaQmIz5TGtI=/0x0:1280x720/800x0/images/Aux-Etats-Unis-Elon-Musk-promet-d-offrir-deux-actions-de-Space-X-a-chaque-enfant-2392455.jpg\" />"
   },
   {
-    "id": "2577d1c0b96d21e7eae3e79dd496f881",
+    "id": "570a1e2affa8f80f77814569905fa5e5",
     "source": "BFMTV",
-    "title": "Manifestation contre les violences faites aux femmes: \"On a un nombre de féminicides qui est grandissant\", alerte Yéléna Mandengué, membre du collectif #NousToutes",
-    "link": "https://www.bfmtv.com/societe/manifestations/video-manifestation-contre-les-violences-faites-aux-femmes-on-a-un-nombre-de-feminicides-qui-est-grandissant-alerte-yelena-mandengue-membre-du-collectif-nous-toutes_VN-202611280300.html",
-    "date": "Sat, 28 Nov 2026 13:44:18 GMT",
-    "summary": "Uune nouvelle journée de mobilisation est prévue ce samedi 28 novembre. Une source sécuritaire indique à BFMTV que 15.000 à 30.000 personnes devraient défiler entre République et Nation et 1.000 à 2.000 entre le Panthéon et Place d'Italie, pour une autre manifestation contre les violences faites aux femmes.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/g6S6TQ5OGfnPs6923Fqj6ljqSmQ=/0x0:1280x720/800x0/images/Manifestation-contre-les-violences-faites-aux-femmes-On-a-un-nombre-de-feminicides-qui-est-grandissant-alerte-Yelena-Mandengue-membre-du-collectif-NousToutes-2392338.jpg\" />"
+    "title": "Alexis Corbière, député L'Après, à Manuel Bompard, coordinateur national de LFI: \"Tu crois que tu vas gagner comme ça, en nous envoyant promener? Ce n'est pas sérieux\"",
+    "link": "https://www.bfmtv.com/politique/elections/presidentielle/video-alexis-corbiere-depute-l-apres-a-manuel-bompard-coordinateur-national-de-lfi-tu-crois-que-tu-vas-gagner-comme-ca-en-nous-envoyant-promener-ce-n-est-pas-serieux_VN-202611280414.html",
+    "date": "Sat, 28 Nov 2026 19:26:15 GMT",
+    "summary": "La campagne présidentielle continue de battre son plein ce samedi 28 novembre. Marine Le Pen a lancé le mouvement des jeunes de sa campagne, Jean-Luc Mélenchon est toujours en Allemagne et Gabriel Attal, de même que François Hollande et Dominique de Villepin, participent au Grand débat des Gracques.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/UkS7CF7RaiomY3ncGqNqhzzqm7A=/0x0:1280x720/800x0/images/Alexis-Corbiere-depute-L-Apres-a-Manuel-Bompard-coordinateur-national-de-LFI-Tu-crois-que-tu-vas-gagner-comme-ca-en-nous-envoyant-promener-Ce-n-est-pas-serieux-2392454.jpg\" />"
   }
 ]
