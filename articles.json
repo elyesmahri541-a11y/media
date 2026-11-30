@@ -1,323 +1,371 @@
 [
   {
+    "id": "f1cd4b8ae97cd205d89d04a31f1b7054",
+    "source": "Mediapart",
+    "title": "«Nicolas Sarkozy a conclu un pacte corruptif avec le régime libyen»: la cour d’appel confirme la condamnation de l’ex-président de la République",
+    "link": "https://www.mediapart.fr/journal/france/301126/nicolas-sarkozy-conclu-un-pacte-corruptif-avec-le-regime-libyen-la-cour-d-appel-confirme-la-condamnation-d",
+    "date": "Mon, 30 Nov 2026 20:29:34 +0100",
+    "summary": "L’ancien président de la République a été condamné à cinq ans de prison ferme par la cour d’appel de Paris. Il devra rembourser 5 millions d’euros à l’État libyen, solidairement avec Brice Hortefeux et Claude Guéant."
+  },
+  {
+    "id": "ab0058a8ad1ead5cfcf2a4ca814642ca",
+    "source": "Mediapart",
+    "title": "Nicolas Sarkozy condamné: le journalisme est une nécessité",
+    "link": "https://www.mediapart.fr/journal/france/301126/nicolas-sarkozy-condamne-le-journalisme-est-une-necessite",
+    "date": "Mon, 30 Nov 2026 20:08:45 +0100",
+    "summary": "L’État de droit est conforté par la décision en appel de la justice, nourrie des révélations de «Mediapart», de condamner un ex-président à cinq ans de prison ferme. Face aux vents contraires, défendre la liberté d’informer est impérieux pour garantir le fonctionnement démocratique des institutions."
+  },
+  {
+    "id": "ee9114846aa3f9efcee2bcd8860581d6",
+    "source": "Mediapart",
+    "title": "Pourquoi Nicolas Sarkozy n’ira pas en prison dans l’immédiat",
+    "link": "https://www.mediapart.fr/journal/france/301126/pourquoi-nicolas-sarkozy-n-ira-pas-en-prison-dans-l-immediat",
+    "date": "Mon, 30 Nov 2026 19:52:30 +0100",
+    "summary": "L’ancien chef de l’État ne sera incarcéré que si la Cour de cassation rejette son pourvoi, et pas forcément pour très longtemps."
+  },
+  {
+    "id": "c76972a6455f68ce356bbd598063a07c",
+    "source": "Mediapart",
+    "title": "Espagne: à quoi pourrait ressembler un pacte de gouvernement entre la droite et l’extrême droite?",
+    "link": "https://www.mediapart.fr/journal/international/301126/espagne-quoi-pourrait-ressembler-un-pacte-de-gouvernement-entre-la-droite-et-l-extreme-droite",
+    "date": "Mon, 30 Nov 2026 19:33:18 +0100",
+    "summary": "Si le Parti populaire et Vox espèrent diriger ensemble l’Espagne, il leur reste à négocier un accord de gouvernement. De l’immigration à la lutte contre les violences sexuelles, leurs programmes, et les coalitions nouées dans les régions, en donnent un avant-goût."
+  },
+  {
+    "id": "9d7bad4ad1829c5e779623d44213348f",
+    "source": "Mediapart",
+    "title": "«Cela ne devrait pas arriver en allant à l’école»: des lycéens dénoncent des fouilles et palpations au faciès",
+    "link": "https://www.mediapart.fr/journal/france/301126/cela-ne-devrait-pas-arriver-en-allant-l-ecole-des-lyceens-denoncent-des-fouilles-et-palpations-au-facies",
+    "date": "Mon, 30 Nov 2026 17:39:32 +0100",
+    "summary": "Selon les témoignages recueillis par «Mediapart», des élèves ont été contrôlés par la police à l’entrée d’un lycée de Seine-Saint-Denis, en plein mouvement social. Étaient ciblés les garçons et essentiellement des adolescents noirs, d’après des lycéens et des enseignants."
+  },
+  {
+    "id": "38484855f5080986bbb5961dfc6ac420",
+    "source": "Mediapart",
+    "title": "Apologie du terrorisme: six mois avec sursis pour Rima Hassan, mais pas d’inéligibilité",
+    "link": "https://www.mediapart.fr/journal/france/301126/apologie-du-terrorisme-six-mois-avec-sursis-pour-rima-hassan-mais-pas-d-ineligibilite",
+    "date": "Mon, 30 Nov 2026 16:14:41 +0100",
+    "summary": "L’eurodéputée insoumise a été condamnée lundi à six mois de prison avec sursis pour apologie du terrorisme, en raison d’un post faisant référence à l’auteur d’un attentat à Tel-Aviv en 1972. Ses accusateurs se disent satisfaits, son avocat réfléchit à un appel."
+  },
+  {
+    "id": "b564377f32629957e717c0895041f66e",
+    "source": "Mediapart",
+    "title": "Syrie: pour se relever, la ville de Jobar mène une nouvelle bataille",
+    "link": "https://www.mediapart.fr/journal/international/301126/syrie-pour-se-relever-la-ville-de-jobar-mene-une-nouvelle-bataille",
+    "date": "Mon, 30 Nov 2026 13:16:24 +0100",
+    "summary": "Deux ans après la chute de Bachar al-Assad, la reconstruction est un défi que l’État syrien ne sait toujours pas relever. À Jobar, entièrement détruite, il veut la confier à un consortium international privé. Ce que les habitants refusent avec obstination."
+  },
+  {
+    "id": "8a815316e54fa9d221204312d4f28d3f",
+    "source": "Mediapart",
+    "title": "Le président syrien al-Charaa, pilote d’une économie à deux vitesses",
+    "link": "https://www.mediapart.fr/journal/international/301126/le-president-syrien-al-charaa-pilote-d-une-economie-deux-vitesses",
+    "date": "Mon, 30 Nov 2026 13:16:21 +0100",
+    "summary": "Le chef de l’État syrien a fait le choix de libéraliser l’économie et d’attirer les investissements étrangers pour financer la reconstruction. La population, majoritairement sous le seuil de pauvreté, souffre de la hausse des prix. Et le manifeste."
+  },
+  {
+    "id": "236f41b21bbea7296e7cfacf410eee5c",
+    "source": "Mediapart",
+    "title": "En direct: Nicolas Sarkozy condamné à cinq ans de prison pour association de malfaiteurs",
+    "link": "https://www.mediapart.fr/journal/france/301126/en-direct-nicolas-sarkozy-condamne-cinq-ans-de-prison-pour-association-de-malfaiteurs",
+    "date": "Mon, 30 Nov 2026 11:48:33 +0100",
+    "summary": "L’ancien chef de l’État a été condamné en appel à cinq ans de prison pour association de malfaiteurs dans l’affaire libyenne. Claude Guéant est condamné à cinq ans d’emprisonnement ferme, Brice Hortefeux à deux ans d’emprisonnement ferme, aménageables sous bracelet électronique."
+  },
+  {
     "id": "1a12d2e2891883c1a393b6bac40aef51",
     "source": "Mediapart",
     "title": "En Espagne, la nette progression de l’extrême droite éjecte le socialiste Sánchez du pouvoir",
     "link": "https://www.mediapart.fr/journal/international/301126/en-espagne-la-nette-progression-de-l-extreme-droite-ejecte-le-socialiste-sanchez-du-pouvoir",
     "date": "Mon, 30 Nov 2026 07:51:35 +0100",
-    "summary": "Droite et extrême droite ont remporté dimanche la majorité absolue au Congrès, mettant un terme à huit ans de pouvoir socialiste en Espagne. Alberto Núñez Feijóo devrait diriger le prochain gouvernement. Il reste à voir si Vox décidera d’envoyer des ministres."
+    "summary": "Droite et extrême droite ont remporté dimanche la majorité absolue au Congrès, mettant un terme à huit ans de pouvoir socialiste en Espagne. Le premier ministre sortant a démissionné de la tête de son parti. Alberto Núñez Feijóo devrait diriger le prochain gouvernement. Il reste à voir si Vox décidera d’envoyer des ministres."
   },
   {
-    "id": "679a2a68bffa25eab7a0884d8d8fe2d6",
-    "source": "Mediapart",
-    "title": "Perpignan: deux femmes victimes d’agressions racistes en quinze jours, le maire RN dans le déni",
-    "link": "https://www.mediapart.fr/journal/france/301126/perpignan-deux-femmes-victimes-d-agressions-racistes-en-quinze-jours-le-maire-rn-dans-le-deni",
-    "date": "Mon, 30 Nov 2026 07:29:10 +0100",
-    "summary": "Insultes racistes, menaces de mort, gestes évoquant le salut nazi… À Perpignan, deux femmes ont été agressées en raison de leurs origines, réelles ou supposées, en l’espace de quinze jours. Dans le même temps, des locaux de partis de gauche ont été tagués. Interrogé, le maire RN, Louis Aliot, minimise."
-  },
-  {
-    "id": "55a4b95b55786fc81ae32dd29d2e6dc9",
-    "source": "Mediapart",
-    "title": "Les chaînes d’info ont zappé le procès Sarkozy-Kadhafi en appel: la preuve par les chiffres",
-    "link": "https://www.mediapart.fr/journal/france/291126/les-chaines-d-info-ont-zappe-le-proces-sarkozy-kadhafi-en-appel-la-preuve-par-les-chiffres",
-    "date": "Sun, 29 Nov 2026 18:24:25 +0100",
-    "summary": "Alors que la cour d’appel rend son arrêt lundi 30 novembre, «Mediapart» a mesuré la place accordée par les chaînes d’info au procès Sarkozy-Kadhafi en appel: 0,13% de leurs bandeaux, quatre fois moins que l’actualité du pape. Et, à durée égale, trente fois moins que le procès Jubillar."
-  },
-  {
-    "id": "03d7cfc655276c4c07846d3954da2ee5",
-    "source": "Mediapart",
-    "title": "Financements libyens: Nicolas Sarkozy a rendez-vous avec son destin judiciaire",
-    "link": "https://www.mediapart.fr/journal/france/291126/financements-libyens-nicolas-sarkozy-rendez-vous-avec-son-destin-judiciaire",
-    "date": "Sun, 29 Nov 2026 18:24:17 +0100",
-    "summary": "Condamnation confirmée, peine alourdie ou relaxe? L’ancien chef de l’État connaîtra lundi 30 novembre, à partir de 13 h 30, la décision de la cour d’appel de Paris dans l’affaire des financements libyens, à la portée historique. Le parquet général a requis sept ans de prison contre lui."
-  },
-  {
-    "id": "d978d34aef4345d0af6d594278bc4fc5",
-    "source": "Mediapart",
-    "title": "À Mayotte, trois adolescents morts en quatre jours: les alertes ignorées du lycée de Kahani",
-    "link": "https://www.mediapart.fr/journal/france/291126/mayotte-trois-adolescents-morts-en-quatre-jours-les-alertes-ignorees-du-lycee-de-kahani",
-    "date": "Sun, 29 Nov 2026 16:13:29 +0100",
-    "summary": "Entre le 22 et le 26 novembre, trois adolescents sont morts dans des violences à Mayotte, dont deux élèves du lycée Gustave-Eiffel de Kahani. Depuis plusieurs semaines, les personnels de l’établissement s’inquiétaient de la dégradation du climat scolaire et des difficultés à assurer la sécurité."
-  },
-  {
-    "id": "c83ebeb4d8ddb3a543b785447ec9b58b",
-    "source": "Mediapart",
-    "title": "Santé des femmes: le drame sans fin des bandelettes contre les fuites urinaires",
-    "link": "https://www.mediapart.fr/journal/france/291126/sante-des-femmes-le-drame-sans-fin-des-bandelettes-contre-les-fuites-urinaires",
-    "date": "Sun, 29 Nov 2026 14:31:53 +0100",
-    "summary": "De nombreuses femmes souffrent de très graves complications après la pose de bandelettes sous-urétrales contre les fuites urinaires. Une femme, Carine, a mis fin à ses jours en juin 2026 après avoir porté plainte. Les deux arrêtés parus en 2025 pour sécuriser la pratique ne sont pas toujours respectés."
-  },
-  {
-    "id": "173fcdfbc304b8a5570e950a489ab582",
-    "source": "Mediapart",
-    "title": "Rohingyas: après le jugement de la CIJ, le retour à la réalité birmane",
-    "link": "https://www.mediapart.fr/journal/international/291126/rohingyas-apres-le-jugement-de-la-cij-le-retour-la-realite-birmane",
-    "date": "Sun, 29 Nov 2026 14:31:48 +0100",
-    "summary": "La reconnaissance du génocide contre les Rohingyas ne leur garantit ni retour ni droits civiques ni réparations financières. Celles et ceux qui sont restés sur leur terre témoignent d’une cohabitation tendue entre communautés, dans un territoire dévasté par les bombes de la junte militaire.\"\""
-  },
-  {
-    "id": "eb724d2c9b3c3ca267bd134f72a2fdce",
-    "source": "Mediapart",
-    "title": "Des camps de Cox’s Bazar au tribunal de La Haye, le long chemin des témoins rohingyas",
-    "link": "https://www.mediapart.fr/journal/international/291126/des-camps-de-cox-s-bazar-au-tribunal-de-la-haye-le-long-chemin-des-temoins-rohingyas",
-    "date": "Sun, 29 Nov 2026 14:31:45 +0100",
-    "summary": "La Cour internationale de justice, qui vient de reconnaître la Birmanie coupable de génocide contre les Rohingyas, ne juge que des États. Trois survivants s’y sont pourtant fait entendre, un fait extrêmement rare, et leur parole a pesé sur sa décision."
-  },
-  {
-    "id": "7b76c26b29e8398020d792822bc6d243",
-    "source": "Mediapart",
-    "title": "Violences urbaines contre paniques morales: dérouler les mécaniques",
-    "link": "https://www.mediapart.fr/journal/culture-et-idees/291126/violences-urbaines-contre-paniques-morales-derouler-les-mecaniques",
-    "date": "Sun, 29 Nov 2026 12:27:54 +0100",
-    "summary": "La traduction de «Paniques morales et démons populaires», publié en 1972, déplie les récits des médias anglais sur de «jeunes émeutiers-casseurs-pilleurs» lors de nuits de violences de l’été 1960. Un ouvrage qui arrive à point nommé dans le présent des lycéens et des étudiants."
-  },
-  {
-    "id": "d06b0c579d6a0aab43eea68ac14cc8e8",
-    "source": "Mediapart",
-    "title": "«L’esprit critique» expositions: le chaos, les récoltes et des villes au fond d’un lac",
-    "link": "https://www.mediapart.fr/journal/culture-et-idees/291126/l-esprit-critique-expositions-le-chaos-les-recoltes-et-des-villes-au-fond-d-un-lac",
-    "date": "Sun, 29 Nov 2026 12:27:38 +0100",
-    "summary": "Le podcast culturel de «Mediapart» discute de la rétrospective consacrée à Kurt Schwitters, inventeur du courant Merz, au musée Picasso, des installations monumentales d’Ibrahim Mahama à la Fondation Cartier et de l’œuvre de Simone Fattal, entre peinture et céramique, au musée d’Art moderne de Paris."
-  },
-  {
-    "id": "c1f86fb73c391a82884307a7db686a36",
+    "id": "729f20addf4344a588a1c912de8dac53",
     "source": "Le Monde",
-    "title": "EN DIRECT, élections en Espagne : après la défaite de Pedro Sanchez et la victoire des conservateurs, suivez les dernières informations et réactions",
-    "link": "https://www.lemonde.fr/international/live/2026/11/30/en-direct-elections-en-espagne-apres-la-defaite-de-pedro-sanchez-et-la-victoire-des-conservateurs-suivez-les-dernieres-informations-et-reactions_6816331_3210.html",
-    "date": "Mon, 30 Nov 2026 10:58:17 +0100",
-    "summary": "Le Parti populaire pourrait compter sur 132 députés et l’extrême droite de Vox sur 52, dépassant ainsi les 176 sièges nécessaires pour atteindre la majorité absolue. Le Parti socialiste ouvrier espagnol obtiendrait quant à lui 116 sièges."
+    "title": "Ce que contient l’arrêt du procès en appel de l’affaire libyenne : « Nicolas Sarkozy a joué un rôle déterminant dans la constitution de l’association de malfaiteurs »",
+    "link": "https://www.lemonde.fr/societe/article/2026/11/30/ce-que-contient-l-arret-du-proces-en-appel-de-l-affaire-libyenne-nicolas-sarkozy-a-joue-un-role-determinant-dans-la-constitution-de-l-association-de-malfaiteurs_6816691_3224.html",
+    "date": "Mon, 30 Nov 2026 22:17:46 +0100",
+    "summary": "La cour d’appel de Paris, dans un arrêt de 578 pages, a consacré lundi 30 novembre un long développement à « l’association de malfaiteurs », qui a mis en place le pacte de corruption avec la Libye pour permettre le financement de la campagne de Nicolas Sarkozy en 2007. « Le Monde » en propose quelques extraits."
   },
   {
-    "id": "54144b0b0a3cdeb33983ff9b1ed0ab98",
+    "id": "8468ca1b0df1a01aa73417ac3e588a86",
     "source": "Le Monde",
-    "title": "Rima Hassan condamnée à six mois de prison avec sursis, sans peine d’inéligibilité, pour apologie du terrorisme",
-    "link": "https://www.lemonde.fr/societe/article/2026/11/30/rima-hassan-condamnee-a-six-mois-de-prison-avec-sursis-pour-apologie-du-terrorisme_6816616_3224.html",
-    "date": "Mon, 30 Nov 2026 10:57:10 +0100",
-    "summary": "A la fin du mois de mars, sur X, elle avait publié une citation attribuée au Japonais Kozo Okamoto, seul rescapé du commando-suicide d’un attentat meurtrier qui avait tué 26 personnes en 1972 à l’aéroport de Tel-Aviv."
+    "title": "Présidentielle 2027 : Marine Tondelier annonce un « accord de coalition » avec LFI qui sera soumis au vote des adhérents",
+    "link": "https://www.lemonde.fr/politique/article/2026/11/30/presidentielle-2027-marine-tondelier-annonce-un-accord-de-coalition-avec-lfi-qui-sera-soumis-au-vote-des-adherents_6816687_823448.html",
+    "date": "Mon, 30 Nov 2026 21:12:07 +0100",
+    "summary": "La candidate des Ecologistes à la présidentielle a annoncé, lundi soir sur France 2, le succès des négociations entre sa formation et La France insoumise, douze jours après avoir ouvert la porte à un soutien de la candidature de Jean-Luc Mélenchon."
   },
   {
-    "id": "1436b6a030a66cef0488685905a7d031",
+    "id": "bf76fb589957b834ad32728be874f57d",
     "source": "Le Monde",
-    "title": "EN DIRECT, procès en appel de Nicolas Sarkozy : suivez l’arrêt de la cour d’appel de Paris dans l’affaire du financement libyen",
-    "link": "https://www.lemonde.fr/societe/live/2026/11/30/en-direct-proces-en-appel-de-nicolas-sarkozy-suivez-l-arret-de-la-cour-d-appel-de-paris-dans-l-affaire-du-financement-libyen_6816615_3224.html",
-    "date": "Mon, 30 Nov 2026 10:09:29 +0100",
-    "summary": "Le parquet national financier a réclamé une peine de sept ans de prison, 300 000 euros d’amende et cinq ans d’inéligibilité contre l’ancien président. La décision est attendue à 13 h 30 pour Nicolas Sarkozy et ses coprévenus."
+    "title": "L’ex-djihadiste Emilie König condamnée à seize ans de réclusion : « Pour assurer son avenir, il faut complètement assumer son passé »",
+    "link": "https://www.lemonde.fr/societe/article/2026/11/30/l-ex-djihadiste-emilie-konig-condamnee-a-16-ans-de-reclusion-pour-assurer-son-avenir-il-faut-completement-assumer-son-passe_6816688_3224.html",
+    "date": "Mon, 30 Nov 2026 21:15:08 +0100",
+    "summary": "Le président de la cour d’assises a expliqué, lundi 30 novembre, que cette peine visait à la fois à « sanctionner la gravité » des faits reprochés à l’accusée, tout en tenant compte de sa « personnalité » et de son « évolution » positive en détention."
   },
   {
-    "id": "e4f64a0ffc6594d266d64fe8380b45b1",
+    "id": "48924bddb326cd070f757bd7c3cc15dd",
     "source": "Le Monde",
-    "title": "Présidentielle 2027 : le ministère du travail dénonce la réforme des retraites du RN, chiffres et scénario à l’appui",
-    "link": "https://www.lemonde.fr/politique/article/2026/11/30/presidentielle-2027-le-ministere-du-travail-denonce-la-reforme-des-retraites-du-rn-chiffres-et-scenario-a-l-appui_6816605_823448.html",
-    "date": "Mon, 30 Nov 2026 08:47:41 +0100",
-    "summary": "Une note de 14 pages, que « Le Monde » a pu consulter, a été produite par l’entourage de Jean-Pierre Farandou pour cerner les conséquences des propositions de Marine Le Pen, la candidate du Rassemblement national. La réforme aboutirait à un déficit de 18,5 milliards d’euros net en 2032 et pénaliserait les plus précaires, aux carrières hachées."
+    "title": "Mobilisation sociale du 1ᵉʳ décembre : revendications, ampleur à prévoir et conséquence dans les transports… Ce qu’il faut savoir de cette nouvelle journée de manifestations",
+    "link": "https://www.lemonde.fr/politique/article/2026/11/30/mobilisation-sociale-du-1-decembre-revendications-ampleur-a-prevoir-et-consequence-sur-les-transports-ce-qu-il-faut-savoir-de-cette-nouvelle-journee-de-manifestations_6816671_823448.html",
+    "date": "Mon, 30 Nov 2026 18:37:09 +0100",
+    "summary": "Cette nouvelle journée de mobilisation des fonctionnaires et salariés pour de meilleurs salaires n’aura a priori « pas d’impact » sur le trafic SNCF et RATP, ont assuré dimanche les deux transporteurs."
   },
   {
-    "id": "f7a9407339c03a10a8ae48bb2df1b779",
+    "id": "03f2de9261a87735822610684825f70c",
     "source": "Le Monde",
-    "title": "Aux Philippines, les proches de victimes de la « guerre contre la drogue » face au procès Duterte : « Quand on est pauvres, c’est comme si on n’avait pas de droits »",
-    "link": "https://www.lemonde.fr/international/article/2026/11/29/aux-philippines-les-proches-de-victimes-de-la-guerre-contre-la-drogue-face-au-proces-duterte-quand-on-est-pauvres-c-est-comme-si-on-n-avait-pas-de-droits_6816372_3210.html",
-    "date": "Sun, 29 Nov 2026 18:00:07 +0100",
-    "summary": "Alors que débute devant la Cour pénale internationale, lundi 30 novembre, le procès historique de l’ancien président Rodrigo Duterte, les familles des victimes de son impitoyable lutte contre la drogue, vulnérables et marginalisées, espèrent enfin un début de justice."
+    "title": "En Espagne, Pedro Sanchez, l’éternel combattant, se retire de la vie politique",
+    "link": "https://www.lemonde.fr/international/article/2026/11/30/en-espagne-pedro-sanchez-l-eternel-combattant-se-retire-de-la-vie-politique_6816670_3210.html",
+    "date": "Mon, 30 Nov 2026 18:36:58 +0100",
+    "summary": "Au lendemain de sa défaite aux législatives du 29 novembre, le premier ministre socialiste sortant a annoncé qu’il quittait la direction du PSOE et la présidence de l’Internationale socialiste, et qu’il renonçait aussi à son mandat de député. Les conservateurs du Parti populaire et l’extrême droite de Vox entretiennent le flou sur les contours de leur future alliance gouvernementale."
   },
   {
-    "id": "af8806cff817b2ee038ad0b499d5df0e",
+    "id": "200dd1093ba86da6c92a2054f522a831",
     "source": "Le Monde",
-    "title": "Beata Umubyeyi Mairesse, romancière : « Act Up a été pour moi un foyer de la marginalité heureuse »",
-    "link": "https://www.lemonde.fr/idees/article/2026/11/30/beata-umubyeyi-mairesse-romanciere-act-up-a-ete-pour-moi-un-foyer-de-la-marginalite-heureuse_6816600_3232.html",
-    "date": "Mon, 30 Nov 2026 06:30:12 +0100",
-    "summary": "Engagée pendant plusieurs années dans la lutte contre le VIH, l’écrivaine et poétesse franco-rwandaise rend, dans un entretien au « Monde », un hommage appuyé aux activistes du Nord et du Sud qui ont permis l’accès aux traitements pour tous et l’ont aidée à combattre la honte."
+    "title": "A Lille, le monopole d’UGC sur le cinéma menace la diversité culturelle",
+    "link": "https://www.lemonde.fr/culture/article/2026/11/30/a-lille-le-monopole-d-ugc-sur-le-cinema-menace-la-diversite-culturelle_6816653_3246.html",
+    "date": "Mon, 30 Nov 2026 17:00:12 +0100",
+    "summary": "La mainmise du groupe audiovisuel sur les cinémas indépendants lillois et la diffusion limitée des films art et essai dans leurs salles suscite des questions sur l’homogénéité de l’offre cinématographique de la métropole."
   },
   {
-    "id": "c9083ad60b623d373d97d09d23dd5716",
+    "id": "18518f21b0744cfb1b29be36a0193015",
     "source": "Le Monde",
-    "title": "EN DIRECT, guerre en Ukraine : sous les bombardements russes la population subit coupures d’électricité et températures négatives",
-    "link": "https://www.lemonde.fr/international/live/2026/11/30/en-direct-guerre-en-ukraine-sous-les-bombardements-russes-la-population-subit-coupures-d-electricite-et-temperatures-negatives_6816226_3210.html",
-    "date": "Mon, 30 Nov 2026 11:28:14 +0100",
-    "summary": "Dans la nuit de dimanche à lundi, 22 sites ont été touchés par les drones russes qui ont échappé à la défense aérienne ukrainienne. Selon la compagnie d’énergie Ukrenergo, ces bombardements sont à l’origine de pannes électriques dans neuf régions d’Ukraine."
+    "title": "EN DIRECT, guerre en Ukraine : l’Estonie ferme sa frontière avec la Russie",
+    "link": "https://www.lemonde.fr/international/live/2026/12/01/en-direct-guerre-en-ukraine-l-estonie-ferme-sa-frontiere-avec-la-russie_6816226_3210.html",
+    "date": "Tue, 01 Dec 2026 00:09:34 +0100",
+    "summary": "Entrée en vigueur lundi à 19 heures, la fermeture de cette frontière durera six mois. L’Estonie a annoncé sa décision il y a deux semaines, après une attaque de sabotage présumé contre une entreprise de défense estonienne que Tallinn impute à Moscou."
   },
   {
-    "id": "662ff627ba9691613d57a5d78d7cf786",
+    "id": "99a3538fad7cebe8393f94fb0a35bd83",
     "source": "Le Monde",
-    "title": "Présidentielle 2027 : Jordan Bardella en visite aux Antilles, où le vote RN progresse malgré la faiblesse des structures locales du parti",
-    "link": "https://www.lemonde.fr/politique/article/2026/11/30/visite-de-jordan-bardella-aux-antilles-un-vote-rn-qui-progresse-malgre-la-faiblesse-des-structures-locales-du-parti_6816587_823448.html",
-    "date": "Mon, 30 Nov 2026 05:30:02 +0100",
-    "summary": "Le président du Rassemblement national commence une visite de cinq jours, du 30 novembre au 4 décembre, à la Martinique puis à la Guadeloupe, afin d’y faire campagne pour Marine Le Pen. Si localement le tabou du vote RN est levé, les sympathies pour le parti d’extrême droite sont encore difficilement avouables en public."
+    "title": "Procès de l’explosion de la rue de Trévise : le ministère public requiert des peines contre la Ville de Paris et le syndic de copropriété",
+    "link": "https://www.lemonde.fr/societe/article/2026/11/30/proces-de-l-explosion-de-la-rue-de-trevise-le-ministere-public-requiert-des-peines-contre-la-ville-de-paris-et-le-syndic-de-copropriete_6816683_3224.html",
+    "date": "Mon, 30 Nov 2026 20:30:04 +0100",
+    "summary": "Dans son réquisitoire, le procureur adjoint Christian de Rocquigny s’est dit « convaincu » des responsabilités des deux organismes, jugés pour « homicides involontaires », « blessures involontaires » et « destruction par l’effet d’une explosion ou d’un incendie »."
   },
   {
-    "id": "6a543494fe89808cd03c3c2e74a51275",
+    "id": "b3c9f42de26e5ae26142896d0d8f16b2",
     "source": "Le Monde",
-    "title": "Mobilisation lycéenne : comment le droit de vote à 16 ans dès 2027 est devenu la revendication phare des jeunes mobilisés",
-    "link": "https://www.lemonde.fr/societe/article/2026/11/30/mouvement-lyceen-comment-le-droit-de-vote-a-16-ans-est-devenu-la-revendication-phare-des-jeunes-mobilises_6816589_3224.html",
-    "date": "Mon, 30 Nov 2026 05:30:02 +0100",
-    "summary": "Pour les organisations lycéennes, cette mesure serait de nature à montrer la force de leur mouvement et à changer la donne pour la jeunesse, en permettant d’ouvrir une autre voie pour sortir de l’impasse d’une crise qui dure depuis mi-septembre."
+    "title": "Un rapport remis à la Commission prône une accélération de l’usage de l’IA dans l’industrie ou l’agriculture",
+    "link": "https://www.lemonde.fr/economie/article/2026/11/30/un-rapport-remis-a-la-commission-prone-une-acceleration-de-l-usage-de-l-ia-dans-l-industrie-ou-l-agriculture_6816678_3234.html",
+    "date": "Mon, 30 Nov 2026 19:45:03 +0100",
+    "summary": "Jim Hagemann Snabe, président du conseil de surveillance de Siemens et rapporteur spécial de la Commission européenne pour le développement de l’intelligence artificielle dans l’industrie, a rendu son rapport lundi 30 novembre. Pour lui, il faut aller vite et accepter des révolutions, y compris la fin de l’industrie automobile."
   },
   {
-    "id": "d4acdc07fd352481678cd9e27863d0ae",
+    "id": "3b979603fe5b8429921612e5ee344534",
     "source": "Le Monde",
-    "title": "Canon français : Mathilde Panot, cheffe de file des députés LFI, prône l’interdiction de ces banquets, où ont lieu « des agressions » et « des insultes homophobes et racistes »",
-    "link": "https://www.lemonde.fr/societe/article/2026/11/29/canon-francais-mathilde-panot-cheffe-de-file-des-deputes-lfi-prone-l-interdiction-de-ces-banquets_6816379_3224.html",
-    "date": "Sun, 29 Nov 2026 19:57:19 +0100",
-    "summary": "Interrogée par LCI sur ces banquets après des heurts à Biarritz, la députée « insoumise » a affirmé qu’à Caen, « mais dans d’autres villes aussi », des participants auraient, selon elle, commis « des agressions de passants » et proféré « des insultes homophobes et racistes »."
+    "title": "Los Angeles se prépare à une violente tempête, inondations attendues",
+    "link": "https://www.lemonde.fr/planete/article/2026/11/30/los-angeles-se-prepare-a-une-violente-tempete-inondations-attendues_6816693_3244.html",
+    "date": "Mon, 30 Nov 2026 23:27:18 +0100",
+    "summary": "« Ne prêtez pas attention aux réseaux sociaux qui minimisent l’importance de cette tempête. Il s’agit d’une tempête très grave » dont les « répercussions seront nombreuses », alerte le service météorologique national."
   },
   {
-    "id": "85e2c8fa4ab723e605211eeb7737e0a4",
+    "id": "9cb73829145c3ff38d25e3988e0d3c40",
     "source": "Le Monde",
-    "title": "Les négociations commerciales sur les prix alimentaires s’ouvrent en pleines crises du pouvoir d’achat et du monde agricole",
-    "link": "https://www.lemonde.fr/economie/article/2026/11/30/les-negociations-commerciales-sur-les-prix-alimentaires-s-ouvrent-en-pleines-crises-du-pouvoir-d-achat-et-du-monde-agricole_6816588_3234.html",
-    "date": "Mon, 30 Nov 2026 05:30:02 +0100",
-    "summary": "Les négociations annuelles entre les industriels de l’agroalimentaire et les distributeurs, qui démarrent mardi pour s’achever fin février 2027, s’annoncent une nouvelle fois tendues. Elles vont se traduire par une hausse des prix à partir du 1ᵉʳ mars 2027."
+    "title": "Affaire Marion Wagon : des fouilles en cours dans le Lot-et-Garonne, trente ans après la disparition de la fillette",
+    "link": "https://www.lemonde.fr/societe/article/2026/11/30/disparition-de-marion-wagon-des-fouilles-en-cours-dans-le-lot-et-garonne_6816667_3224.html",
+    "date": "Mon, 30 Nov 2026 18:08:22 +0100",
+    "summary": "La gendarmerie a dépêché une trentaine de militaires, dont des enquêteurs subaquatiques, à Sérignac-sur-Garonne, dans le cadre de l’enquête sur la disparition, en 1996, de la fillette de 10 ans."
   },
   {
-    "id": "3eaf374edf79866190f61f901ff2308c",
+    "id": "02943b30a14dc260c66b7e4cde0b14c2",
     "source": "Le Monde",
-    "title": "Adrien Guihal et six autres djihadistes français condamnés à la perpétuité en Irak",
-    "link": "https://www.lemonde.fr/international/article/2026/11/30/adrien-guihal-et-six-autres-djihadistes-francais-condamnes-a-la-perpetuite-en-irak-dans-le-cadre-du-proces-de-47-islamistes-radicaux_6816609_3210.html",
-    "date": "Mon, 30 Nov 2026 09:38:32 +0100",
-    "summary": "La justice irakienne a fait ces condamnation, lundi, dans le cadre du procès de 47 islamistes radicaux français transférés de Syrie, l’an dernier."
+    "title": "L’historien Michel Winock claque la porte du journal « Sud Ouest »",
+    "link": "https://www.lemonde.fr/economie/article/2026/11/30/l-historien-michel-winock-claque-la-porte-du-journal-sud-ouest_6816689_3234.html",
+    "date": "Mon, 30 Nov 2026 21:30:09 +0100",
+    "summary": "Ce spécialiste des mouvements intellectuels et politiques a mis fin à sa longue collaboration avec le quotidien régional après avoir vu l’une de ses chroniques refusée. La Société civile des journalistes du titre a réclamé des explications à la direction, qui réfute toute velléité de censure."
   },
   {
-    "id": "dcb0a1a4c8ef956b9ccd2f58e5da7538",
+    "id": "1b3a4e05175b1801fb9d8307d412e592",
     "source": "Le Monde",
-    "title": "En Chine, le meurtre de Wu Kai, blogueur qui dénonçait des groupes mafieux chinois",
-    "link": "https://www.lemonde.fr/international/article/2026/11/30/en-chine-le-meurtre-du-blogueur-qui-denoncait-les-exactions-mafieuses_6816485_3210.html",
-    "date": "Mon, 30 Nov 2026 03:30:05 +0100",
-    "summary": "Ses amis avaient perdu tout contact avec l’activiste, connu pour ses investigations sur des centres d’arnaque en ligne de groupes mafieux. C’est par un article de presse qu’ils ont appris les conditions de son exécution, ainsi que la condamnation de ses ravisseurs."
+    "title": "Pourquoi Rima Hassan a été condamnée à six mois de prison avec sursis pour apologie de terrorisme",
+    "link": "https://www.lemonde.fr/societe/article/2026/11/30/pourquoi-rima-hassan-a-ete-condamnee-a-six-mois-de-prison-avec-sursis-pour-apologie-de-terrorisme_6816654_3224.html",
+    "date": "Mon, 30 Nov 2026 17:30:02 +0100",
+    "summary": "Ce jugement fait suite à un tweet posté en mars où l’eurodéputé LFI relayait une phrase du terroriste japonais Kozo Okamoto. Elle « conteste catégoriquement avoir commis la moindre apologie du terrorisme » et « récuse une qualification pénale qu’elle estime infondée », selon un communiqué de son avocat. C’est la première parlementaire et personnalité « insoumise » condamnée depuis le 7 octobre 2023."
   },
   {
-    "id": "8bcde455353dc4eb1afa31da6e8b1b5d",
+    "id": "2fe9a65a8c5f32bad44df368444cedb4",
     "source": "Le Monde",
-    "title": "Présidentielle 2027 : les candidats interpellés sur 12 mesures pour une « alimentation saine, durable et choisie »",
-    "link": "https://www.lemonde.fr/planete/article/2026/11/30/presidentielle-2027-les-candidats-interpelles-sur-12-mesures-pour-une-alimentation-saine-durable-et-choisie_6816583_3244.html",
-    "date": "Mon, 30 Nov 2026 05:00:09 +0100",
-    "summary": "Cent quarante associations de solidarité, de santé, de défense des consommateurs, de l’environnement et de l’agriculture, épaulées par plus de 300 chercheurs et experts, publient, lundi 30 novembre, un manifeste portant des propositions axées autour de la santé, de la justice sociale et de la protection de l’environnement."
+    "title": "Présidentielle 2027 : le groupe des députés Libertés, indépendants, outre-mer et territoires rattrapé par ses divisions à cinq mois du scrutin",
+    "link": "https://www.lemonde.fr/politique/article/2026/11/30/presidentielle-2027-le-groupe-libertes-independants-outre-mer-et-territoires-rattrape-par-ses-divisions-a-cinq-mois-du-scrutin_6816659_823448.html",
+    "date": "Mon, 30 Nov 2026 17:47:55 +0100",
+    "summary": "Après le soutien d’Olivier Serva à Teddy Rinner, celui de Christophe Naegelen à David Lisnard a suscité de vives tensions au sein des parlementaires de ce groupe hétéroclite qui, à l’approche du scrutin, avancent en ordre dispersé."
   },
   {
-    "id": "b67934b66be345184239515ea92b73ba",
+    "id": "db6b7a2320062933d9d2ddf0eb642eab",
     "source": "Le Monde",
-    "title": "Bande de Gaza : Israël approuve un « déploiement pilote » de la Force internationale chargée de sécuriser le territoire palestinien",
-    "link": "https://www.lemonde.fr/international/article/2026/11/29/bande-de-gaza-israel-approuve-un-deploiement-pilote-de-la-force-internationale-chargee-de-securiser-sur-le-territoire-palestinien_6816389_3210.html",
-    "date": "Sun, 29 Nov 2026 22:23:03 +0100",
-    "summary": "Prévue par le plan du président américain, cette force doit notamment contribuer à la démilitarisation du territoire palestinien, ravagé par la guerre destructrice menée par Israël depuis le 7 octobre 2023. Il n’était pas clair dans l’immédiat quand ce déploiement pilote aurait lieu."
+    "title": "Au Royaume-Uni, les abonnés aux plateformes de streaming pourraient devoir payer la redevance pour financer la BBC",
+    "link": "https://www.lemonde.fr/economie/article/2026/11/30/au-royaume-uni-les-abonnes-aux-plateformes-de-streaming-pourraient-devoir-payer-la-redevance-pour-financer-la-bbc_6816684_3234.html",
+    "date": "Mon, 30 Nov 2026 20:46:36 +0100",
+    "summary": "Selon la presse britannique, le gouvernement travailliste envisage de faire payer la redevance audiovisuelle publique aux utilisateurs de services de streaming, comme Netflix et Amazon Prime, en plus de leurs abonnements."
   },
   {
-    "id": "63616ab04899eec2f2415a3a3d50a7c0",
+    "id": "9885e3e2925b3adbee0e03e9e39983dc",
     "source": "Libération",
-    "title": "EN DIRECT – Victoire de la droite et l’extrême droite en Espagne : Pedro Sanchez quitte son poste à la tête du Parti socialiste",
-    "link": "https://www.liberation.fr/international/europe/en-direct-legislatives-en-espagne-suivez-les-resultats-de-ces-elections-importantes-pour-leurope-selon-le-premier-ministre-pedro-sanchez-20261129_PLVY5QDAZJAMRMH7TV2LF5IQ3A/",
-    "date": "Mon, 30 Nov 2026 10:42:38 +0000",
-    "summary": "Le Parti populaire et son allié Vox auraient remporté plus des 176 sièges nécessaires lors des législatives de dimanche, mettant un terme à huit ans de gauche au pouvoir dans le pays."
+    "title": "Une blogueuse iranienne condamnée à mort pour avoir partagé une photo du site d’impact d’un missile",
+    "link": "https://www.liberation.fr/international/moyen-orient/une-blogueuse-iranienne-condamnee-a-mort-pour-avoir-partage-une-photo-du-site-dimpact-dun-missile-20261130_ARXLBK4HAZHUPND735TNJDKSGE/",
+    "date": "Mon, 30 Nov 2026 21:41:01 +0000",
+    "summary": "La jeune femme est accusée d’avoir envoyé cette image à des médias iraniens basés à l’étranger. La Cour suprême a confirmé sa condamnation à mort, rendant le risque d’exécution imminent."
   },
   {
-    "id": "4849ee868ab07c9d1026061433705fbf",
+    "id": "8f5ccb1540cea5a0ab725e1699c5f0a6",
     "source": "Libération",
-    "title": "Procès d’Emilie König : dix-sept ans de prison requis contre «l’égérie» de l’Etat islamique",
-    "link": "https://www.liberation.fr/societe/police-justice/proces-demilie-konig-dix-sept-ans-de-prison-requis-contre-legerie-de-letat-islamique-20261130_FRB4W7Z42JBFDIH67QLLQ6HNAE/",
-    "date": "Mon, 30 Nov 2026 10:31:50 +0000",
-    "summary": "Le verdict est attendu dans la journée dans l’affaire de la Bretonne radicalisée de 41 ans, qui a multiplié ses excuses face à la cour d’assises spéciale de Paris depuis jeudi."
+    "title": "Présidentielle 2027 : l’accord Ecologistes-LFI salué par Mélenchon mais étrillé par Jadot et Glucksmann",
+    "link": "https://www.liberation.fr/politique/elections/presidentielle-2027-laccord-ecologistes-lfi-salue-par-melenchon-mais-etrille-par-jadot-et-glucksmann-20261130_4YSFIADAFJDAFPIRRJV747QLE4/",
+    "date": "Mon, 30 Nov 2026 21:22:37 +0000",
+    "summary": "L’annonce de l’accord entre écologistes et insoumis par Marine Tondelier en soutien de Jean-Luc Mélenchon, lundi soir sur France 2, s’est attiré les vivats de la gauche de rupture et les lazzis du camp social-démocrate."
+  },
+  {
+    "id": "78044d6050250a1919fa537b150fdb5c",
+    "source": "Libération",
+    "title": "L’Arcom met en demeure Meta, Telegram et X de bloquer les comptes de médias russes sous sanctions européennes",
+    "link": "https://www.liberation.fr/economie/medias/larcom-met-en-demeure-meta-telegram-et-x-de-bloquer-les-comptes-de-medias-russes-sous-sanctions-europeennes-20261130_PRHGL7HCUJEULHYNQKGDHJBUQE/",
+    "date": "Mon, 30 Nov 2026 20:42:06 +0000",
+    "summary": "Les comptes visés sont liés aux médias RT et Sputnik. Depuis le début du conflit en Ukraine, l’Arcom a mis fin à la diffusion de 6 chaînes russes et demandé le déréférencement et le blocage de 54 sites officiels de médias russes."
+  },
+  {
+    "id": "54cbb5f986e84243e1530c6727d03ff7",
+    "source": "Libération",
+    "title": "Présidentielle : écologistes et insoumis tombent d’accord sur une coalition",
+    "link": "https://www.liberation.fr/politique/elections/presidentielle-ecolos-et-insoumis-tombent-daccord-sur-une-coalition-20261130_BBV6AHYNXFGQ7IB2HA7BBCTM2A/",
+    "date": "Mon, 30 Nov 2026 20:39:19 +0000",
+    "summary": "Après plus d’une semaine de tractations, la direction des écolos propose à ses militants, ce lundi 30 novembre, l’option d’une «coalition» autour de Jean-Luc Mélenchon. Les adhérents se prononceront lors d’un vote interne organisé du 10 au 13 décembre."
   },
   {
     "id": "6279f6ce95360d8517eedef7a1674f68",
     "source": "Libération",
-    "title": "EN DIRECT – Soupçons de financement libyen : Nicolas Sarkozy saura ce lundi s’il retourne en prison",
+    "title": "Procès du financement libyen : Nicolas Sarkozy écope d’une peine de prison de 5 ans ferme sans incarcération immédiate",
     "link": "https://www.liberation.fr/societe/police-justice/en-direct-soupcons-de-financement-libyen-nicolas-sarkozy-saura-ce-lundi-sil-retourne-en-prison-20261130_KDHONKVQVVAGVBWACZAJCXP32U/",
-    "date": "Mon, 30 Nov 2026 10:24:28 +0000",
-    "summary": "La cour d’appel de Paris rend sa décision dans l’affaire libyenne en début d’après-midi. L’ancien président avait été condamné à cinq ans de prison en première instance."
+    "date": "Mon, 30 Nov 2026 20:24:57 +0000",
+    "summary": "La cour d’appel de Paris a également condamné ce lundi 30 novembre l’ancien président dans l’affaire libyenne à une amende de 100 000 euros. Nicolas Sarkozy, qui a décidé de se pourvoir en cassation, n’ira donc pas en prison aujourd’hui."
   },
   {
-    "id": "269533eb77623553a101c6cf6bbea0a2",
+    "id": "4849ee868ab07c9d1026061433705fbf",
     "source": "Libération",
-    "title": "La droite française y va franco sur les élections en Espagne",
-    "link": "https://www.liberation.fr/politique/la-droite-francaise-y-va-franco-sur-les-elections-en-espagne-20261130_2NTW4WYDYFHYBAPABONNXWGT6A/",
-    "date": "Mon, 30 Nov 2026 10:23:27 +0000",
-    "summary": "Indiscrétions piquantes, maladresses vaches ou douces confessions : chaque jour, retrouvez les brèves qui auscultent le monde politique."
+    "title": "Emilie König condamnée à 16 ans de réclusion criminelle",
+    "link": "https://www.liberation.fr/societe/police-justice/proces-demilie-konig-dix-sept-ans-de-prison-requis-contre-legerie-de-letat-islamique-20261130_FRB4W7Z42JBFDIH67QLLQ6HNAE/",
+    "date": "Mon, 30 Nov 2026 19:43:50 +0000",
+    "summary": "La cour d’assises spéciale de Paris a condamné la médiatique jihadiste à seize ans de prison, ce 30 novembre. Une peine concordant avec les réquisitions du ministère public."
   },
   {
-    "id": "4a9e47f5fdd63bc92f84e7ed6bad12f8",
+    "id": "9ef3a9fd7c79966e6320a08f89fc25e0",
     "source": "Libération",
-    "title": "Présidentielle : pourquoi LFI veut augmenter le plafond des dépenses des candidats",
-    "link": "https://www.liberation.fr/politique/presidentielle-pourquoi-lfi-veut-augmenter-le-plafond-des-depenses-des-candidats-20261130_MUJBERBUFBBMROTGOPFCRUOMDI/",
-    "date": "Mon, 30 Nov 2026 10:20:17 +0000",
-    "summary": "Face à l’inflation, les près de 17 millions d’euros qu’un candidat peut dépenser pour la campagne du premier tour, somme qui n’a pas été revalorisé depuis 2012, ne suffisent plus, selon les insoumis."
+    "title": "Suède : le Premier ministre défait aux élections reconduit à la tête d’un nouveau gouvernement",
+    "link": "https://www.liberation.fr/international/europe/suede-le-premier-ministre-defait-aux-elections-reconduit-a-la-tete-dun-nouveau-gouvernement-20261130_TL6JCTH7XFGB3PNSMIBERPZKDM/",
+    "date": "Mon, 30 Nov 2026 19:38:21 +0000",
+    "summary": "Les négociations menées par la gauche, en tête des législatives de septembre, pour former un nouveau gouvernement, étaient jusqu’à présent dans l’impasse. Le gouvernement de droite reste néanmoins minoritaire, et devra compter sur l’indulgence de l’extrême droite."
   },
   {
-    "id": "d4fc5494b5e88dd9d66aafde24c6c8c0",
+    "id": "824df5d9516629c6544e0f14b223db67",
     "source": "Libération",
-    "title": "Pourquoi et comment Raphaël Glucksmann s’est retrouvé à faire de la figuration sur OSS 117",
-    "link": "https://www.liberation.fr/politique/pourquoi-et-comment-raphael-glucksmann-sest-retrouve-a-faire-de-la-figuration-sur-oss-117-20261130_IXP6XCA26VEONIAHOMTCBWIIHI/",
-    "date": "Mon, 30 Nov 2026 10:08:54 +0000",
-    "summary": "Dans une interview publiée ce dimanche 29 novembre, l’actrice Bérénice Bejo révèle que le candidat à la présidentielle apparaît dans l’une des scènes de la célèbre comédie de Michel Hazanavicius."
+    "title": "Présidentielle : à la recherche de l’oiseau rare, par Serge July",
+    "link": "https://www.liberation.fr/politique/presidentielle-a-la-recherche-de-loiseau-rare-par-serge-july-20261130_RXGILR4GHBAVZGTMKQM4V7DQSM/",
+    "date": "Mon, 30 Nov 2026 19:33:42 +0000",
+    "summary": "Alors que Le Pen et Mélenchon continuent de dominer dans les sondages, le scénario de l’émergence d’un troisième candidat existe."
   },
   {
-    "id": "367d0069a33bb35c795ecff3c64a06ac",
+    "id": "2f92d87f4348708a3d809c47ee9e05a7",
     "source": "Libération",
-    "title": "Cette archive anti-Vichy par laquelle Jean-Noël Barrot en appelle aux «esprits de résistance» avant la présidentielle",
-    "link": "https://www.liberation.fr/politique/cette-archive-anti-vichy-par-laquelle-jean-noel-barrot-en-appelle-aux-esprits-de-resistance-avant-la-presidentielle-20261130_WMPTJTPGHJEPTB6HGRHTVK7E64/",
-    "date": "Mon, 30 Nov 2026 10:07:53 +0000",
-    "summary": "Le ministre des Affaires étrangères a exhumé et diffusé la lettre de démission d’un haut fonctionnaire dénonçant en 1941 la collaboration. Un geste qui ne vise peut-être pas seulement qui vous pensez."
+    "title": "Nicolas Sarkozy : une condamnation qui écorne la fonction présidentielle et l’image de la politique",
+    "link": "https://www.liberation.fr/idees-et-debats/editorial/nicolas-sarkozy-une-condamnation-qui-ecorne-la-fonction-presidentielle-et-limage-de-la-politique-20261130_IIGSWSV4OJANZO22GPU5MUVDNQ/",
+    "date": "Mon, 30 Nov 2026 19:24:43 +0000",
+    "summary": "L’ex-chef de l’Etat a été désigné lundi 30 novembre par la cour d’appel comme responsable du pacte corruptif conclu avec les autorités libyennes pour le financement de sa campagne de 2007."
   },
   {
-    "id": "3c6ca17dd200fd9667e21faf874bc919",
+    "id": "459823b669081a20b00836d6bbfc1bdf",
     "source": "Libération",
-    "title": "Apologie du terrorisme : l’eurodéputée LFI Rima Hassan condamnée à six mois de prison avec sursis",
-    "link": "https://www.liberation.fr/societe/police-justice/apologie-du-terrorisme-leurodeputee-lfi-rima-hassan-condamnee-a-six-mois-de-prison-avec-sursis-20261130_LE5R2J6ZNBHRRJ3GD7OTGBJ6GI/",
-    "date": "Mon, 30 Nov 2026 09:55:07 +0000",
-    "summary": "L’eurodéputée insoumise a été condamnée ce lundi 30 novembre, par la 10e chambre correctionnelle du tribunal judiciaire pour avoir retweeté une citation du terroriste japonais Kozo Okamoto."
+    "title": "Aux mains de la droite et de l’extrême droite, l’Espagne se prépare à un grand retour en arrière",
+    "link": "https://www.liberation.fr/international/europe/legislatives-en-espagne-entre-la-droite-et-lextreme-droite-les-negociations-apres-les-celebrations-20261130_DKQJSX2FIVFQVKRAKZZA636DYA/",
+    "date": "Mon, 30 Nov 2026 19:12:29 +0000",
+    "summary": "Après les législatives de dimanche, le leader du PP, Alberto Núñez Feijóo, pourrait décrocher le poste de Premier ministre en s’alliant avec Vox. Les deux partis s’entendent sur l’essentiel, en particulier le détricotage des politiques de la gauche sur la diversité, les femmes ou l’accueil des étrangers."
   },
   {
-    "id": "5369dbb6a26f5f8167bd8ce5e9583de6",
+    "id": "13d178087076c146e6cf7e52a3e768b3",
     "source": "Libération",
-    "title": "Après un puissant séisme de magnitude 7,4 au large de l’Alaska, l’alerte au tsunami levée",
-    "link": "https://www.liberation.fr/international/amerique/apres-un-puissant-seisme-de-magnitude-74-au-large-de-lalaska-lalerte-au-tsunami-levee-20261130_IW7LKBF5MVE6PD5DPQ2BIED7NE/",
-    "date": "Mon, 30 Nov 2026 09:37:03 +0000",
-    "summary": "Dans la foulée du tremblement de terre, le centre américain de surveillance a émis un avertissement pour toutes les îles Aléoutiennes, un archipel situé en mer de Béring, qui comptent quelque 7 000 habitants."
+    "title": "Nicolas Sarkozy condamné : dans le dossier libyen, la cour d’appel reste ferme",
+    "link": "https://www.liberation.fr/societe/police-justice/nicolas-sarkozy-condamne-dans-le-dossier-libyen-la-cour-dappel-reste-ferme-20261130_ON2OUKP3WJDWFMA6FIO23DH2BQ/",
+    "date": "Mon, 30 Nov 2026 19:08:10 +0000",
+    "summary": "La cour d’appel de Paris a condamné l’ancien chef de l’Etat à cinq ans de prison ferme ce lundi 30 novembre. Reconnu coupable d’«association de malfaiteurs» mais échappant à la condamnation pour «corruption» grâce à son immunité présidentielle, il s’est pourvu en cassation et échappe pour l’heure à la prison."
   },
   {
-    "id": "471bf666256ad7c603223d1ec6cec8bf",
+    "id": "d3361e68c5bde36d81c8903c9242b6f3",
     "source": "Libération",
-    "title": "Retraite par capitalisation : derrière les promesses présidentielles, des rendements pas garantis et un problème de financement",
-    "link": "https://www.liberation.fr/economie/social/retraite-par-capitalisation-derriere-les-promesses-presidentielles-des-rendements-pas-garantis-et-un-probleme-de-financement-20261128_SUG54RR4VRCZFPITIPR7HD3THU/",
-    "date": "Mon, 30 Nov 2026 09:33:57 +0000",
-    "summary": "Promue notamment par Marine Le Pen, l’idée d’instaurer une part obligatoire de capitalisation dans le système de retraites français se heurte à des obstacles qui atténuent grandement les ambitions affichées."
+    "title": "«Quand on est catégorie C, on est obligé de se priver» : le gros ras-le-bol des «petites mains» de la fonction publique",
+    "link": "https://www.liberation.fr/economie/social/quand-on-est-categorie-c-on-est-oblige-de-se-priver-le-gros-ras-le-bol-des-petites-mains-de-la-fonction-publique-20261130_PVZWUJ46VZALVNPY6GEZARZ4LA/",
+    "date": "Mon, 30 Nov 2026 19:01:43 +0000",
+    "summary": "Malgré l’inflation, le salaire des fonctionnaires de catégorie C stagne. Une partie d’entre eux se retrouvera avec des salaires de base sous le smic dès le 1er décembre, journée de mobilisation intersyndicale pour la revalorisation du point d’indice."
   },
   {
-    "id": "66426266f17898b5e556ecd65216bff9",
+    "id": "b8c5ace37cc1170c252600faf49bdeb0",
     "source": "Libération",
-    "title": "Une sécheresse «sans précédent» : dans les Antilles françaises, pénuries et coupures d’eau à répétition",
-    "link": "https://www.liberation.fr/environnement/biodiversite/une-secheresse-sans-precedent-dans-les-antilles-francaises-penuries-et-coupures-deau-a-repetition-20261130_F7NXZ6W7TVFAHFWL2DBR34YDI4/",
-    "date": "Mon, 30 Nov 2026 09:31:59 +0000",
-    "summary": "Le 19 novembre, les autorités ont notamment placé l’île de la Martinique au niveau 3 «alerte renforcée», sur une échelle de 4. Une décision impliquant un durcissement des restrictions d’usage de l’eau avec des coupures organisées par roulement."
+    "title": "Défense : la Cour des comptes alerte sur la «surchauffe budgétaire»",
+    "link": "https://www.liberation.fr/economie/defense-la-cour-des-comptes-alerte-sur-la-surchauffe-budgetaire-20261130_CXXHHLAVPBEW7OWB4YRIZI467Q/",
+    "date": "Mon, 30 Nov 2026 19:00:00 +0000",
+    "summary": "Face aux difficultés du ministère des Armées à honorer ses factures, les magistrats financiers pointent les limites du «modèle d’armée complet» et réclament un «livre blanc de la défense»."
   },
   {
-    "id": "24b944cff1c457500e7d272ba9d97ddb",
+    "id": "39953a03a7eb2e6b3241ed9623ceb8e9",
     "source": "Libération",
-    "title": "Dans la Creuse, un château au cœur d’une escroquerie présumée à 40 millions d’euros",
-    "link": "https://www.liberation.fr/societe/police-justice/dans-la-creuse-un-chateau-au-coeur-dune-escroquerie-presumee-a-40-millions-deuros-20261130_OLHCZP2LGRCUTK3F6TVKALEQWQ/",
-    "date": "Mon, 30 Nov 2026 09:26:50 +0000",
-    "summary": "Promis à devenir un complexe hôtelier de luxe, le domaine de la Cazine à Noth n’est plus qu’un chantier abandonné, au centre d’une vaste enquête financière. Des centaines d’investisseurs, essentiellement étrangers ont été escroqués."
+    "title": "Un ancien haut gradé syrien du régime Assad arrêté au Liban à la demande de la France",
+    "link": "https://www.liberation.fr/international/moyen-orient/un-ancien-haut-grade-syrien-du-regime-assad-arrete-au-liban-a-la-demande-de-la-france-20261130_T63J3EYINNCRPHN37SMDGU74TA/",
+    "date": "Mon, 30 Nov 2026 18:41:50 +0000",
+    "summary": "Bassam al-Hassan est visé par un mandat international émis par la France pour son implication présumée dans de meurtrières attaques chimiques sous Assad."
   },
   {
-    "id": "7cfdbede80ab0d69c51cac8983ad68ea",
+    "id": "498ad906d9f870ef371414b7397f2f46",
     "source": "Libération",
-    "title": "Après six mois, la Saison Méditerranée se conclut dans la concorde",
-    "link": "https://www.liberation.fr/culture/apres-six-mois-la-saison-mediterranee-se-conclut-dans-la-concorde-20261130_L4QLYIFSJNC75ECSBCIDQMXMOE/",
-    "date": "Mon, 30 Nov 2026 09:03:52 +0000",
-    "summary": "Déployé dans plus de 60 villes de France, l’événement diplomatico-culturel a mis à l’honneur comme jamais l’influence contemporaine des cultures du Maghreb et du Moyen-Orient. Malgré une gestation complexe et le soutien timide de certaines collectivités, il aura échappé aux attaques et polémiques."
+    "title": "Marylise Léon, secrétaire générale de la CFDT : «La situation des fonctionnaires est une honte absolue»",
+    "link": "https://www.liberation.fr/economie/social/marylise-leon-secretaire-generale-de-la-cfdt-la-situation-des-fonctionnaires-est-une-honte-absolue-20261130_6ZG64DY3AVBPZODOOJHZQVMTSQ/",
+    "date": "Mon, 30 Nov 2026 18:21:19 +0000",
+    "summary": "Pour la troisième fois depuis la rentrée, la numéro 1 du syndicat appelle, avec l’intersyndicale des agents de la fonction publique, à se mobiliser ce mardi 1er décembre, jour de la hausse du smic. Les salariés du privé sont également invités à rejoindre le mouvement."
   },
   {
-    "id": "74a003af7db2f6003187896820db0f50",
-    "source": "Libération",
-    "title": "«T’as perdu, on se serre la main et à bientôt» : les Bleus contre-attaquent après les critiques de Sud-Africains",
-    "link": "https://www.liberation.fr/sports/tas-perdu-on-se-serre-la-main-et-a-bientot-les-bleus-contre-attaquent-apres-les-critiques-de-sud-africains-20261130_V6JR4K7S6ZE6FFMONJPUUFKLKY/",
-    "date": "Mon, 30 Nov 2026 08:49:19 +0000",
-    "summary": "Antoine Dupont et Thomas Ramos ont été accusés d’avoir eu des comportements «puérils» lors de la victoire du XV de France dimanche soir. Les reproches viennent d’Eben Etzebeth, lui-même pas le joueur le plus fair-play."
+    "id": "f003433566260e1f399339ea0e5013b5",
+    "source": "Reporterre",
+    "title": "« Au Pays basque, on n'a pas la mémoire courte » : 2 300 personnes font barrage à un banquet de l'extrême droite",
+    "link": "https://reporterre.net/Au-Pays-basque-on-n-a-pas-la-memoire-courte-2-300-personnes-font-barrage-a-un-banquet-de",
+    "date": "2026-11-30T17:37:41Z",
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/28112026_nmn_7676_blocage_canonfrancais_biarritz__c_nnoman_resized-103df.jpg?1796060264\" width=\"700\" />\n<p>Samedi 28 novembre, à l'appel de plus de trente organisations, 2 300 manifestants ont tenté de bloquer l'accès au banquet du Canon français organisé à Biarritz et financé notamment par Pierre-Édouard Stérin. <br class=\"autobr\" /> Depuis des mois, ils avaient annoncé une mobilisation massive. Le Herri harresia, littéralement «<small class=\"fine d-inline\"> </small>rempart populaire<small class=\"fine d-inline\"> </small>» en basque, a bien eu lieu : quelque 2 300 manifestants ont tenté de faire barrage au banquet du Canon français, organisé à Biarritz (Pays basque), samedi 28 novembre. (…)</p>\n\n            <a href=\"https://reporterre.net/Au-Pays-basque-on-n-a-pas-la-memoire-courte-2-300-personnes-font-barrage-a-un-banquet-de?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Autres-infos\" rel=\"directory\">Info</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Luttes\" rel=\"tag\">Luttes</a>"
   },
   {
-    "id": "10589c61366d643d7bf7993d2df12a95",
-    "source": "Libération",
-    "title": "Irak : sept nouveaux jihadistes français condamnés à la perpétuité, dont Adrien Guihal",
-    "link": "https://www.liberation.fr/international/moyen-orient/irak-sept-nouveaux-jihadistes-francais-condamnes-a-la-perpetuite-dont-adrien-guihal-20261130_ZZLSV7HNTNEN5MCHJW7G2PAFZQ/",
-    "date": "Mon, 30 Nov 2026 08:35:43 +0000",
-    "summary": "Ces nouveaux jugements portent à 45 le nombre de Français condamnés par la justice irakienne depuis le mois de septembre. Trois ont notamment été condamnés à quinze ans d’emprisonnement."
+    "id": "7065aac28162a23ad519a705b61eb3e1",
+    "source": "Reporterre",
+    "title": "Deux jours de garde à vue pour une chasuble géante : les 3 militants enfin libérés",
+    "link": "https://reporterre.net/Deux-jours-de-garde-a-vue-pour-une-chasuble-geante-les-3-militants-enfin-liberes",
+    "date": "2026-11-30T17:32:02Z",
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/chasublage-e44f7.jpg?1796060031\" width=\"700\" />\n<p>Trois militantes et militants d'Extinction Rebellion sont sortis de garde à vue lundi 30 novembre en fin d'après-midi, environ deux jours après leur interpellation, samedi 28 novembre, après avoir revêtu la statue place de la République de Paris d'une chasuble à l'occasion de la manifestation annuelle contre les violences faites aux femmes organisée par Nous Toutes. <br class=\"autobr\" />\nLes militants ont été inculpés pour dégradation en réunion d'un bien inscrit ou classé. Leur avocate, Lily Coisman réfute ce (…)</p>\n\n            <a href=\"https://reporterre.net/Deux-jours-de-garde-a-vue-pour-une-chasuble-geante-les-3-militants-enfin-liberes?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Breves-20\" rel=\"directory\">En bref</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Luttes\" rel=\"tag\">Luttes</a>"
+  },
+  {
+    "id": "2743a13ee3122dd3008491b5584cdfac",
+    "source": "Reporterre",
+    "title": "« Des arguments coloniaux » : des députés dénoncent le revirement du gouvernement sur les essais nucléaires",
+    "link": "https://reporterre.net/Des-arguments-coloniaux-des-deputes-denoncent-le-revirement-du-gouvernement-sur-les",
+    "date": "2026-11-30T16:54:15Z",
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/boum-2-8166b.jpg?1796057656\" width=\"700\" />\n<p>«<small class=\"fine d-inline\"> </small>On fait donc un pas de seize ans en arrière.<small class=\"fine d-inline\"> </small>» Le choc et la consternation transparaissaient dans la voix de Mereana Reid Arbelot, députée de Polynésie française et corapporteuse de la proposition de loi visant à améliorer l'indemnisation des victimes des essais nucléaires français, lundi 30 novembre. Et pour cause : l'exécutif entend affaiblir en profondeur ce texte pourtant adopté à l'unanimité par les députés le 29 janvier, puis par les sénateurs le 28 mai. <br class=\"autobr\" />\nLa proposition de loi, (…)</p>\n\n            <a href=\"https://reporterre.net/Des-arguments-coloniaux-des-deputes-denoncent-le-revirement-du-gouvernement-sur-les?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Breves-20\" rel=\"directory\">En bref</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Armee\" rel=\"tag\">Guerres et Armées</a>\n            , \n                <a href=\"https://reporterre.net/Nucleaire\" rel=\"tag\">Nucléaire</a>"
+  },
+  {
+    "id": "bec1f63b2d0d2298ea8707762f25e4da",
+    "source": "Reporterre",
+    "title": "12 propositions concrètes pour une alimentation plus saine et plus écologique",
+    "link": "https://reporterre.net/12-propositions-concretes-pour-une-alimentation-plus-saine-et-plus-ecologique",
+    "date": "2026-11-30T16:12:15Z",
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/afp__20250909__hl_qtop_2871680__v1__highres__francerepressionfraudvegetablemarket_1_-45424.jpg?1796055139\" width=\"700\" />\n<p>Reconnaître un droit à l'alimentation, réduire les pesticides, soutenir la production et la consommation d'aliments végétaux, interdire les pires pratiques d'élevage et la pêche mégaindustrielle… À l'approche de l'élection présidentielle de 2027, 141 associations et plus de 300 scientifiques — dont certains grands noms de l'écologie, comme l'entomologiste et écologue Philippe Grandcolas — et professionnels de santé signent un manifeste de douze propositions concrètes pour une «<small class=\"fine d-inline\"> </small>alimentation (…)</p>\n\n            <a href=\"https://reporterre.net/12-propositions-concretes-pour-une-alimentation-plus-saine-et-plus-ecologique?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Breves-20\" rel=\"directory\">En bref</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Agriculture\" rel=\"tag\">Agriculture</a>\n            , \n                <a href=\"https://reporterre.net/Alimentation\" rel=\"tag\">Alimentation</a>"
+  },
+  {
+    "id": "b58ac8941b2bda0975c8501b4e6fe349",
+    "source": "Reporterre",
+    "title": "Vortex polaire : une perturbation inédite qui pourrait rendre l'hiver glacial",
+    "link": "https://reporterre.net/Vortex-polaire-une-perturbation-inedite-qui-pourrait-rendre-l-hiver-glacial",
+    "date": "2026-11-30T14:00:00Z",
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/levortexdupolenordbientotcheznousenfinpeutetre-637c8.jpg?1796047202\" width=\"700\" />\n<p>Le vortex polaire, un tourbillon de vents froids au-dessus de l'Arctique, a connu une perturbation majeure début novembre. Un phénomène jamais vu dans le climat récent, qui pourrait entraîner des vagues glaciales sur l'Europe de l'Ouest. <br class=\"autobr\" /> Début novembre, des météorologues ont relevé un affaiblissement et une inversion des vents du vortex polaire stratosphérique en Arctique, avec une précocité inédite, alimentant les interrogations sur l'hiver qui se profile en France et en Europe. On fait (…)</p>\n\n            <a href=\"https://reporterre.net/Vortex-polaire-une-perturbation-inedite-qui-pourrait-rendre-l-hiver-glacial?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Autres-infos\" rel=\"directory\">Info</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Climat-18\" rel=\"tag\">Climat </a>"
+  },
+  {
+    "id": "57eecb3bcb24136149bbd414ddf1340d",
+    "source": "Reporterre",
+    "title": "À Sainte-Soline, la menace de remplissage de la mégabassine remobilise les opposants",
+    "link": "https://reporterre.net/C-est-de-la-provocation-la-megabassine-de-Sainte-Soline-pourrait-etre-remplie-cet-hiver",
+    "date": "2026-11-30T11:47:34Z",
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261129__d8yt7ay__v5__highres__franceenvironmentpoliticswateragriculturedemo_1_-a5ebc.jpg?1796039259\" width=\"700\" />\n<p>Une centaine d'activistes ont cheminé jusqu'à la réserve d'eau de Sainte-Soline, qui pourrait reprendre du service cet automne. Une façon de rappeler à la préfecture que le mouvement reste prêt à se remobiliser. <br class=\"autobr\" />\nSainte-Soline (Deux-Sèvres), reportage <br class=\"autobr\" />\n«<small class=\"fine d-inline\"> </small>C'est dommage qu'ils aient cassé les anciens moulins, on pourrait stocker plein d'eau ici<small class=\"fine d-inline\"> </small>!<small class=\"fine d-inline\"> </small>» Ce dimanche 29 novembre sur les berges de la Sèvre niortaise verdies par les premières pluies d'automne, Nico, paysan installé dans le (…)</p>\n\n            <a href=\"https://reporterre.net/C-est-de-la-provocation-la-megabassine-de-Sainte-Soline-pourrait-etre-remplie-cet-hiver?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Reportage\" rel=\"directory\">Reportage</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Luttes\" rel=\"tag\">Luttes</a>\n            , \n                <a href=\"https://reporterre.net/Eau-rivieres-oceans\" rel=\"tag\">Eau</a>\n            , \n                <a href=\"https://reporterre.net/Megabassines\" rel=\"tag\">Mégabassines</a>"
   },
   {
     "id": "3f7ad34e4a184ed3c3d9fd6729ede0ad",
@@ -330,7 +378,7 @@
   {
     "id": "691c1051a17d30b22def42d7897d48d2",
     "source": "Reporterre",
-    "title": "« La nouveauté inquiétante, c'est la banalisation des armes nucléaires dans le discours politique »",
+    "title": "« Combien de temps avons-nous avant une catastrophe nucléaire militaire ? »",
     "link": "https://reporterre.net/La-nouveaute-inquietante-c-est-la-banalisation-des-armes-nucleaires-dans-le-discours",
     "date": "2026-11-30T08:22:02Z",
     "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/afp__20170913__sd87n__v1__highres__germanynuclearprotest_1_-85bb2.jpg?1796026923\" width=\"700\" />\n<p>La première conférence d'examen du Traité sur l'interdiction des armes nucléaires s'ouvre le 30 novembre avec l'objectif d'éliminer ces armes et d'aider les victimes. Il faut accélérer, certifie Jean-Marie Collin, le directeur d'Ican France, tant les tensions s'accentuent entre les pays. <br class=\"autobr\" /> Un nouveau coup de pression pour un monde sans bombes atomiques<small class=\"fine d-inline\"> </small>? Le 30 novembre s'ouvre à New York la première conférence d'examen du Traité sur l'interdiction des armes nucléaires (Tian). Adopté le 7 (…)</p>\n\n            <a href=\"https://reporterre.net/La-nouveaute-inquietante-c-est-la-banalisation-des-armes-nucleaires-dans-le-discours?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Entretien-19\" rel=\"directory\">Entretien</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Politique\" rel=\"tag\">Politique</a>\n            , \n                <a href=\"https://reporterre.net/Nucleaire\" rel=\"tag\">Nucléaire</a>"
@@ -360,12 +408,12 @@
     "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/hippocampes-5a5ba.jpg?1795935601\" width=\"700\" />\n<p>Des plongeurs amateurs scrutent les profondeurs du bassin d'Arcachon pour aider la recherche scientifique sur les hippocampes. Leur déclin semble suivre celui de leur habitat, menacé par le réchauffement climatique. <br class=\"autobr\" />\nCap Ferret (Gironde), reportage <br class=\"autobr\" />\n«<small class=\"fine d-inline\"> </small>Et n'oubliez pas le protocole : si vous voyez un hippocampe, prenez-le en photo, vous noterez toutes les infos une fois sortis. Mais surtout, amusez-vous<small class=\"fine d-inline\"> </small>!<small class=\"fine d-inline\"> </small>» Comme avant chaque plongée, Christophe Heurtaux fait un dernier rappel à (…)</p>\n\n            <a href=\"https://reporterre.net/J-en-ai-vu-un-ces-plongeurs-amateurs-pistent-les-discrets-hippocampes?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Reportage\" rel=\"directory\">Reportage</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Climat-18\" rel=\"tag\">Climat </a>\n            , \n                <a href=\"https://reporterre.net/Animaux\" rel=\"tag\">Animaux</a>\n            , \n                <a href=\"https://reporterre.net/Mers-et-oceans\" rel=\"tag\">Océans</a>"
   },
   {
-    "id": "7d310fde33f92ab46b76b2ce7e8697cc",
+    "id": "de714b7b445aa793182adb115a4b4ded",
     "source": "Reporterre",
     "title": "« C'est pas récupérable » : le sapin de Noël français va-t-il disparaître ?",
-    "link": "https://reporterre.net/Le-sapin-de-Noel-francais-va-t-il-disparaitre",
+    "link": "https://reporterre.net/C-est-pas-recuperable-le-sapin-de-Noel-francais-va-t-il-disparaitre",
     "date": "2026-11-28T08:46:08Z",
-    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/img_5630-16112.jpg?1795855587\" width=\"700\" />\n<p>Les sécheresses ont fait un carnage parmi les jeunes sapins destinés aux prochains Noëls. Dans le Morvan, une exploitation bio expérimente de nouvelles espèces, dates de plantation et méthodes face à la nouvelle donne climatique. <br class=\"autobr\" />\nQuarré-les-Tombes (Yonne), reportage <br class=\"autobr\" />\nEn cet après-midi de fin novembre, Bertand Dumay, 64 ans, nous fait signe de le suivre au milieu des rangées de conifères parfaitement alignés. Un casque antibruit sur les oreilles, son fils, Ronan Dumay, 34 ans, s'empare (…)</p>\n\n            <a href=\"https://reporterre.net/Le-sapin-de-Noel-francais-va-t-il-disparaitre?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Reportage\" rel=\"directory\">Reportage</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Nature\" rel=\"tag\">Nature</a>\n            , \n                <a href=\"https://reporterre.net/Quotidien\" rel=\"tag\">Quotidien</a>\n            , \n                <a href=\"https://reporterre.net/Forets\" rel=\"tag\">Forêts</a>\n            , \n                <a href=\"https://reporterre.net/Noel\" rel=\"tag\">Noël</a>"
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/img_5630-16112.jpg?1795855587\" width=\"700\" />\n<p>Les sécheresses ont fait un carnage parmi les jeunes sapins destinés aux prochains Noëls. Dans le Morvan, une exploitation bio expérimente de nouvelles espèces, dates de plantation et méthodes face à la nouvelle donne climatique. <br class=\"autobr\" />\nQuarré-les-Tombes (Yonne), reportage <br class=\"autobr\" />\nEn cet après-midi de fin novembre, Bertand Dumay, 64 ans, nous fait signe de le suivre au milieu des rangées de conifères parfaitement alignés. Un casque antibruit sur les oreilles, son fils, Ronan Dumay, 34 ans, s'empare (…)</p>\n\n            <a href=\"https://reporterre.net/C-est-pas-recuperable-le-sapin-de-Noel-francais-va-t-il-disparaitre?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Reportage\" rel=\"directory\">Reportage</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Nature\" rel=\"tag\">Nature</a>\n            , \n                <a href=\"https://reporterre.net/Quotidien\" rel=\"tag\">Quotidien</a>\n            , \n                <a href=\"https://reporterre.net/Forets\" rel=\"tag\">Forêts</a>\n            , \n                <a href=\"https://reporterre.net/Noel\" rel=\"tag\">Noël</a>"
   },
   {
     "id": "81433cdea19b1690103b6ff1ba5c1ea5",
@@ -392,171 +440,123 @@
     "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/contentesdevousrevoir-5212c.jpg?1795842002\" width=\"700\" />\n<p>Propagande ou résistance<small class=\"fine d-inline\"> </small>? Reporterre a sélectionné trois livres qui parlent des mots et de leur usage, certains émancipateurs, d'autres manipulateurs. <br class=\"autobr\" /> Êtes-vous de ceux qui redoutent aujourd'hui «<small class=\"fine d-inline\"> </small>la fin des haricots<small class=\"fine d-inline\"> </small>» (la pire des situations) ou de ceux qui «<small class=\"fine d-inline\"> </small>font leurs choux gras<small class=\"fine d-inline\"> </small>» (de bonnes affaires, même de façon peu catholique)<small class=\"fine d-inline\"> </small>? Ou encore de ceux qui «<small class=\"fine d-inline\"> </small>s'en battent l'œil (ou le cul)<small class=\"fine d-inline\"> </small>»<small class=\"fine d-inline\"> </small>? <br class=\"autobr\" />\nLes dictons, expressions populaires continuent d'exhaler, parfois bien longtemps après leur (…)</p>\n\n            <a href=\"https://reporterre.net/Fais-pas-ton-Total-et-si-on-inventait-les-dictons-du-XXIe-siecle?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/A-decouvrir\" rel=\"directory\">À découvrir</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Selection-culturelle\" rel=\"tag\">Sélection culturelle</a>"
   },
   {
-    "id": "ae96a9747d285b09ab49cceb24d1688f",
-    "source": "Reporterre",
-    "title": "De la moisissure pour dépolluer nos sols ? La piste prometteuse des champignons",
-    "link": "https://reporterre.net/De-la-moisissure-pour-depolluer-nos-sols-La-piste-prometteuse-des-champignons",
-    "date": "2026-11-27T16:56:22Z",
-    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/micromycete_-_lubem_1_-b9e32.jpg?1795799009\" width=\"700\" />\n<p>Ils sont infiniment petits mais leur action pourrait être immense : les microchampignons peuvent dégrader des molécules polluantes, comme le pétrole ou le glyphosate. Des chercheurs y travaillent. <br class=\"autobr\" />\nBrest (Finistère), reportage <br class=\"autobr\" />\nUne plage, de l'eau, du sable… et des petites boulettes de fioul. Au beau milieu des installations du port de Brest, la petite plage artificielle du Centre de documentation, de recherche et d'expérimentations sur les pollutions accidentelles des eaux (Cedre) n'a (…)</p>\n\n            <a href=\"https://reporterre.net/De-la-moisissure-pour-depolluer-nos-sols-La-piste-prometteuse-des-champignons?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Reportage\" rel=\"directory\">Reportage</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Pollutions\" rel=\"tag\">Pollutions</a>\n            , \n                <a href=\"https://reporterre.net/Sciences\" rel=\"tag\">Sciences</a>"
-  },
-  {
-    "id": "d23dd189314d4ee2cf143d77fb407990",
-    "source": "Reporterre",
-    "title": "« Inspection citoyenne » chez Syngenta : 4 pesticides interdits retrouvés",
-    "link": "https://reporterre.net/Inspection-citoyenne-chez-Syngenta-4-pesticides-interdits-retrouves",
-    "date": "2026-11-27T15:02:43Z",
-    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/23112026_nmn_7265_action_faucheursogm__c_nnoman-2-4aba4.jpg?1795791826\" width=\"700\" />\n<p>Unix 75 <span class=\"caps\">WG</span>, Dividend, Ridonil Vino, Orondis Ultra : ces noms de pesticides ne vous disent peut-être rien. Ils sont interdits d'usage en France… et pourtant présents sur le territoire. Lundi 23 novembre, une trentaine de Faucheurs et faucheuses volontaires d'<span class=\"caps\">OGM</span> les ont découverts lorsqu'ils se sont introduits dans un site de production du géant de l'agrochimie Syngenta, afin de réaliser une «<small class=\"fine d-inline\"> </small>inspection citoyenne<small class=\"fine d-inline\"> </small>» des pesticides présents dans l'usine. <br class=\"autobr\" />\nLes photos d'étiquettes des fûts et (…)</p>\n\n            <a href=\"https://reporterre.net/Inspection-citoyenne-chez-Syngenta-4-pesticides-interdits-retrouves?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Breves-20\" rel=\"directory\">En bref</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Pesticides\" rel=\"tag\">Pesticides</a>\n            , \n                <a href=\"https://reporterre.net/Luttes\" rel=\"tag\">Luttes</a>"
-  },
-  {
-    "id": "9c53a798f1ec1f4118a9b964223fb6ab",
-    "source": "Reporterre",
-    "title": "Rien pour l'agro-écologie, tout pour l'agro-industrie : la future PAC s'annonce désastreuse",
-    "link": "https://reporterre.net/Les-paysans-se-battent-pour-l-argent-de-la-PAC-mais-celui-ci-risque-de-servir-l",
-    "date": "2026-11-27T14:00:00Z",
-    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/farmxbrux-d63d1.jpg?1795788001\" width=\"700\" />\n<p>État et syndicats agricoles français se battent pour le maintien du budget national pour les prochaines années de la Politique agricole commune. L'orientation de ces milliards d'euros vers des pratiques agricoles durables est toutefois de moins en moins garantie. <br class=\"autobr\" /> «<small class=\"fine d-inline\"> </small>L'agriculture est proche du point de rupture. Entendez l'alarme<small class=\"fine d-inline\"> </small>». La fédération des syndicats agricoles européens, la Copa-Cogeca, n'a pas mâché ses mots, ces dernières semaines, pour appeler à manifester le 26 novembre à (…)</p>\n\n            <a href=\"https://reporterre.net/Les-paysans-se-battent-pour-l-argent-de-la-PAC-mais-celui-ci-risque-de-servir-l?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Autres-infos\" rel=\"directory\">Info</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Europe\" rel=\"tag\">Europe</a>\n            , \n                <a href=\"https://reporterre.net/Agriculture\" rel=\"tag\">Agriculture</a>"
-  },
-  {
-    "id": "5ec70df006d588c0814e532dec636ed2",
-    "source": "Reporterre",
-    "title": "« Pour nettoyer les corps, je n'ai rien à part du sopalin et du détachant multiusages » : l'indigne business de la mort des animaux de compagnie",
-    "link": "https://reporterre.net/Cadavres-qui-debordent-cendres-douteuses-les-coulisses-du-specialiste-de-la-cremation-d",
-    "date": "2026-11-27T08:16:32Z",
-    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/oh_mu-2026_11_cre_mation-97205.jpg?1795767409\" width=\"700\" />\n<p>Des milliers de personnes endeuillées confient leur animal mort à Seleste, spécialiste de la crémation d'animaux dans les Yvelines. Or les dysfonctionnements s'accumulent, au point que certaines familles se retrouvent parfois avec des cendres d'un animal qui n'est pas le leur. <br class=\"autobr\" /> Leur mobilisation est née dans la douleur et la colère. Le 15 novembre, un collectif de propriétaires d'animaux endeuillés a vu le jour. En une semaine, une centaine de personnes l'a rejoint sur les réseaux sociaux. (…)</p>\n\n            <a href=\"https://reporterre.net/Cadavres-qui-debordent-cendres-douteuses-les-coulisses-du-specialiste-de-la-cremation-d?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Enquete\" rel=\"directory\">Enquête</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Animaux\" rel=\"tag\">Animaux</a>"
-  },
-  {
-    "id": "7ea32035431368df9d5a0d2ad894af9e",
-    "source": "Reporterre",
-    "title": "Un pesticide interdit risque de revenir en catimini... pour le plus grand bonheur des betteraviers",
-    "link": "https://reporterre.net/La-guerre-des-betteraves-le-gouvernement-parviendra-t-il-a-reintroduire-un-pesticide",
-    "date": "2026-11-27T06:30:00Z",
-    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261030__d4we7gh__v1__highres__franceagricultureindustry-4d7cb.jpg?1795761001\" width=\"700\" />\n<p>Rien ne semble gravé dans le marbre lorsqu'il s'agit de pesticides. La loi d'urgence agricole avait laissé la porte ouverte à la réintroduction de l'insecticide flupyradifurone. Malgré l'absence d'avis de l'Anses — qui vaut refus — une dérogation est toujours possible. <br class=\"autobr\" /> Quelques mois après la loi d'urgence agricole, les betteraviers vont-ils pouvoir réutiliser un insecticide classé comme proche des néonicotinoïdes<small class=\"fine d-inline\"> </small>? Officiellement, non. Saisie par le gouvernement le 24 septembre, l'agence (…)</p>\n\n            <a href=\"https://reporterre.net/La-guerre-des-betteraves-le-gouvernement-parviendra-t-il-a-reintroduire-un-pesticide?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Autres-infos\" rel=\"directory\">Info</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Pesticides\" rel=\"tag\">Pesticides</a>"
-  },
-  {
-    "id": "2bb6109b9537b337403030f380ac04c3",
-    "source": "Reporterre",
-    "title": "L'IA détruira-t-elle l'humanité ? Un fantasme catastrophiste qui masque les vrais problèmes",
-    "link": "https://reporterre.net/IApocalypse-un-fantasme-qui-masque-les-dangers-reels-derriere-l-intelligence-artificielle",
-    "date": "2026-11-27T05:30:00Z",
-    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/brasmontresgeant-3dca9.jpg?1795757401\" width=\"700\" />\n<p>Cyberattaques en hausse, potentielle perte de contrôle... L'<span class=\"caps\">IA</span> risque-t-elle de condamner l'humanité<small class=\"fine d-inline\"> </small>? Pour les chercheurs interrogés, la puissance grandissante des entreprises du secteur et leurs dégâts environnementaux sont bien plus préoccupants. <br class=\"autobr\" /> «<small class=\"fine d-inline\"> </small>On est sur un niveau de menace particulièrement grave et inédit.<small class=\"fine d-inline\"> </small>» Le 19 novembre, à l'issue d'une réunion interministérielle consacrée à la cybersécurité, le Premier ministre Sébastien Lecornu a tiré la sonnette d'alarme lors d'une (…)</p>\n\n            <a href=\"https://reporterre.net/IApocalypse-un-fantasme-qui-masque-les-dangers-reels-derriere-l-intelligence-artificielle?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Autres-infos\" rel=\"directory\">Info</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Numerique\" rel=\"tag\">Numérique</a>"
-  },
-  {
-    "id": "c34f005d1f887fcb4ee1cb64110dbdb1",
+    "id": "6743fa924dd4b38de6b817d9c34b18f4",
     "source": "BFMTV",
-    "title": "INFO BFMTV. \"Je n’attends pas seulement un verdict\": avant la décision dans le procès de Robert Ménard, la \"fiancée de Béziers\" revient sur l'affaire",
-    "link": "https://www.bfmtv.com/police-justice/proces/info-bfmtv-je-n-attends-pas-seulement-un-verdict-avant-la-decision-dans-le-proces-de-robert-menard-la-fiancee-de-beziers-revient-sur-l-affaire_AN-202611300391.html",
-    "date": "Mon, 30 Nov 2026 10:44:19 GMT",
-    "summary": "Le maire de Béziers, Robert Ménard est poursuivi pour avoir refusé de célébrer le mariage d'un ressortissant algérien, visé par une obligation de quitter le territoire français (OQTF), avec une citoyenne française. Alors que le tribunal judiciaire de Montpellier doit rendre sa décision ce mardi, Eva Marty, surnommée \"la fiancée de Béziers\", revient auprès de BFMTV sur cette affaire.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/gMR136OG3qaHa472YOdRB_IfBAo=/4x102:1076x705/800x0/images/Eva-et-Mustapha-se-sont-dit-oui-en-Algerie-le-14-juillet-2026-trois-ans-apres-le-refus-de-les-unir-de-Robert-Menard-2353184.jpg\" />"
+    "title": "Primaire : \"Les divergences demeurent\" (Larcher) - 30/11",
+    "link": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-primaire-les-divergences-demeurent-larcher-30-11_VN-202611300925.html",
+    "date": "Mon, 30 Nov 2026 23:09:51 GMT",
+    "summary": "Chaque soir, Maxime Switek vous accompagne de 21h à 00h dans BFM Grand Soir.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/ePn6qCgqz8Bt6HbJ3lQoZ_tDFu8=/0x0:1280x720/800x0/images/Primaire-Les-divergences-demeurent-Larcher-30-11-2393449.jpg\" />"
   },
   {
-    "id": "4287af8d2d38d7b8458edb3a173b0050",
+    "id": "8ed00e4a12ef6063fb423df57a574851",
     "source": "BFMTV",
-    "title": "Son taux pourrait passer de 1,7% à 2,5% au 1er février: délaissé par les Français, le Livret A va-t-il redevenir intéressant en 2027?",
-    "link": "https://www.bfmtv.com/economie/patrimoine/placements-epargne/son-taux-pourrait-passer-de-1-7-a-2-5-au-1er-fevrier-delaisse-par-les-francais-le-livret-a-va-t-il-redevenir-interessant-en-2027_AV-202611300387.html",
-    "date": "Mon, 30 Nov 2026 10:41:33 GMT",
-    "summary": "Actuellement à 1,7%, le taux du Livret devrait significativement augmenter au 1er février pour tenir compte du rebond de l'inflation.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/2aTKgqvy_rAoXisqWoJvxHFzI5c=/0x1:2048x1153/800x0/images/Livret-A-2214685.jpg\" />"
+    "title": "Primaire de la droite et du centre: pour Gérard Larcher, \"les divergences demeurent\"",
+    "link": "https://www.bfmtv.com/politique/elections/presidentielle/video-primaire-de-la-droite-et-du-centre-pour-gerard-larcher-les-divergences-demeurent_VN-202611300920.html",
+    "date": "Mon, 30 Nov 2026 23:07:39 GMT",
+    "summary": "La réunion autour de Gérard Larcher, réunissant les quatre prétendants à l'Élysée du centre et de la droite Gabriel Attal, David Lisnard, Édouard Philippe et Bruno Retailleau, s'est déroulée \"dans une ambiance d'échanges francs\", écrit sur X le président du Sénat.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/eT0Neq43OG1WOlARAWRZXLznuAo=/0x0:1280x720/800x0/images/Primaire-de-la-droite-et-du-centre-pour-Gerard-Larcher-les-divergences-demeurent-2393446.jpg\" />"
   },
   {
-    "id": "7fda86150f8817cdcaa491e6f0f9e62d",
+    "id": "07f79b5cc03b918af3098e2ff350b010",
     "source": "BFMTV",
-    "title": "Le réseau de satellites Starlink aurait été utilisé par l'Iran pour mener des attaques contre l'armée américaine: SpaceX dit n'avoir \"aucune preuve\", le Pentagone dément, mais pas Donald Trump",
-    "link": "https://www.bfmtv.com/tech/actualites/telecoms/le-reseau-de-satellites-starlink-aurait-ete-utilise-par-l-iran-pour-mener-des-attaques-contre-l-armee-americaine-space-x-dit-n-avoir-aucune-preuve-le-pentagone-dement-mais-pas-donald-trump_AD-202611300384.html",
-    "date": "Mon, 30 Nov 2026 10:40:30 GMT",
-    "summary": "Selon le Washington Post, l'Iran a utilisé Starlink pour mener des attaques contre les États-Unis quelques jours après le début de la guerre au Moyen-Orient. Des informations qu'Elon Musk et son entreprise SpaceX, ainsi que le Pentagone, ont démenties.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/Lu8qPnkgUsIDH6eNY6A-96l5McI=/0x105:2048x1257/800x0/images/Starlink-2263324.jpg\" />"
+    "title": "Primaire de la droite et du centre: Gérard Larcher rapporte que \"les divergences demeurent\" entre les candidats",
+    "link": "https://www.bfmtv.com/politique/video-primaire-de-la-droite-et-du-centre-gerard-larcher-rapporte-que-les-divergences-demeurent-entre-les-candidats_VN-202611300921.html",
+    "date": "Mon, 30 Nov 2026 23:06:47 GMT",
+    "summary": "Le président du Sénat Gérard Larcher a réuni ce lundi soir les quatre prétendants à l'Élysée du centre et de la droite Gabriel Attal, David Lisnard, Édouard Philippe et Bruno Retailleau pour tenter de trouver une solution qui permettrait de présenter une candidature unique. À gauche, l'écologiste Marine Tondelier a annoncé un \"accord de coalition\" avec La France insoumise, qui devra être soumis aux votes des adhérents.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/Jtx92topkyPESzJTASpHsfZRzVw=/0x0:1280x720/800x0/images/Primaire-de-la-droite-et-du-centre-Gerard-Larcher-rapporte-que-les-divergences-demeurent-entre-les-candidats-2393448.jpg\" />"
   },
   {
-    "id": "2078f04df8b808489655e0151d8290a0",
+    "id": "f3ec1c252bbe3f6c697b2e44c8fb0acf",
     "source": "BFMTV",
-    "title": "Le coffre-fort : Angélique de Lencquesaing - Hospices de Beaune, le bilan de l'édition 2026 - 30/11",
-    "link": "https://www.bfmtv.com/economie/replay-emissions/bfm-patrimoine/video-le-coffre-fort-angelique-de-lencquesaing-hospices-de-beaune-le-bilan-de-l-edition-2026-30-11_VN-202611300389.html",
-    "date": "Mon, 30 Nov 2026 10:40:02 GMT",
-    "summary": "Ce lundi 30 novembre, Antoine Larigaudrie vous présente le coffre-fort dans son émission Tout pour investir sur BFM Business. Retrouvez l'émission du lundi au vendredi et réécoutez la en podcast.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/S_Sh1RCwfD1wkmrDRISc6r3BwOo=/0x0:1280x720/800x0/images/Le-coffre-fort-Angelique-de-Lencquesaing-Hospices-de-Beaune-le-bilan-de-l-edition-2026-30-11-2393100.jpg\" />"
+    "title": "Dîner entre Lisnard, Philippe, Retailleau et Attal: \"À ce stade, les divergences demeurent\", explique Gérard Larcher",
+    "link": "https://www.bfmtv.com/politique/elections/presidentielle/video-diner-entre-lisnard-philippe-retailleau-et-attal-a-ce-stade-les-divergences-demeurent-explique-gerard-larcher_VN-202611300916.html",
+    "date": "Mon, 30 Nov 2026 22:59:54 GMT",
+    "summary": "La réunion autour de Gérard Larcher, réunissant les quatre prétendants à l'Élysée du centre et de la droite Gabriel Attal, David Lisnard, Édouard Philippe et Bruno Retailleau, s'est déroulée \"dans une ambiance d'échanges francs\", écrit sur X le président du Sénat.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/Molfr9ro4NzkBXPTGs-zlBYKYm0=/0x0:1280x720/800x0/images/Diner-entre-Lisnard-Philippe-Retailleau-et-Attal-A-ce-stade-les-divergences-demeurent-explique-Gerard-Larcher-2393445.jpg\" />"
   },
   {
-    "id": "ddffdb3793491b5a9786ed802bd585d9",
+    "id": "8b00ec71ed58270858c56cc33d802270",
     "source": "BFMTV",
-    "title": "\"Touchant et authentique\", \"pas un documentaire royal classique\": la presse britannique émue par le documentaire sur le cancer de la princesse Kate",
-    "link": "https://www.bfmtv.com/people/tetes-couronnees/pas-un-documentaire-royal-classique-la-presse-britannique-emue-par-le-documentaire-sur-le-cancer-de-la-princesse-kate_AV-202611300380.html",
-    "date": "Mon, 30 Nov 2026 10:29:00 GMT",
-    "summary": "Le documentaire \"Heal\", sur le combat de la princesse de Galles contre le cancer, a été diffusé dimanche 29 novembre au Royaume-Uni. La presse britannique salue l'exercice. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/DtVP_644tqmYhnv2PKG1Yx8N_bo=/23x2:1143x632/800x0/images/La-princesse-Kate-2393057.jpg\" />"
+    "title": "Glucksmann : \"Créons nos couscous de la République !\" - 30/11",
+    "link": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-glucksmann-creons-nos-couscous-de-la-republique-30-11_VN-202611300915.html",
+    "date": "Mon, 30 Nov 2026 22:59:01 GMT",
+    "summary": "Chaque soir, Maxime Switek vous accompagne de 21h à 00h dans BFM Grand Soir.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/954_WMaQGaispUBPsPGgKjRgKQ4=/0x0:1280x720/800x0/images/Glucksmann-Creons-nos-couscous-de-la-Republique-30-11-2393444.jpg\" />"
   },
   {
-    "id": "83f7ff0d26313767816b39bc4aa739d7",
+    "id": "f098c2b60118f38bcd5e222df7d64eaf",
     "source": "BFMTV",
-    "title": "Le placement à suivre : Benjamin Prod'homme - Diversification, investir dans les forêts - 30/11",
-    "link": "https://www.bfmtv.com/economie/replay-emissions/bfm-patrimoine/video-le-placement-a-suivre-benjamin-prod-homme-diversification-investir-dans-les-forets-30-11_VN-202611300381.html",
-    "date": "Mon, 30 Nov 2026 10:27:53 GMT",
-    "summary": "Ce lundi 30 novembre, Antoine Larigaudrie vous présente le placement à suivre dans l'émission Tout pour investir sur BFM Business. Retrouvez l'émission du lundi au vendredi et réécoutez la en podcast.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/uTmjhRuFAiyH050g2wQI1AsoyL0=/0x0:1280x720/800x0/images/Le-placement-a-suivre-Benjamin-Prod-homme-Diversification-investir-dans-les-forets-30-11-2393098.jpg\" />"
+    "title": "\"Les divergences entre les participants demeurent\": Gérard Larcher s'exprime après la réunion des candidats de la droite et du centre",
+    "link": "https://www.bfmtv.com/politique/elections/presidentielle/les-divergences-entre-les-participants-demeurent-gerard-larcher-s-exprime-apres-la-reunion-des-candidats-de-la-droite-et-du-centre_AN-202611300913.html",
+    "date": "Mon, 30 Nov 2026 22:52:08 GMT",
+    "summary": "Le président du Sénat Gérard Larcher a réuni ce lundi 30 novembre au soir les quatre prétendants à l'Élysée du centre et de la droite Gabriel Attal, David Lisnard, Édouard Philippe et Bruno Retailleau pour tenter de trouver une solution qui permettrait de présenter une candidature unique.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/aq6Hx83a7qFyBIdzN7qsoxlhUlg=/0x0:1920x1080/800x0/images/Gabriel-Attal-Edouard-Philippe-David-Lisnard-et-Bruno-Retailleau-2378624.jpg\" />"
   },
   {
-    "id": "022bb4fd594c50c359cb3ee21acfa0f9",
+    "id": "b4f207a7901e7b2f5b92551d3903acad",
     "source": "BFMTV",
-    "title": "La boîte à outils : François-Xavier Soeur - France, de nouveau un pays d'héritiers - 30/11",
-    "link": "https://www.bfmtv.com/economie/replay-emissions/bfm-patrimoine/video-la-boite-a-outils-francois-xavier-soeur-france-de-nouveau-un-pays-d-heritiers-30-11_VN-202611300374.html",
-    "date": "Mon, 30 Nov 2026 10:16:52 GMT",
-    "summary": "Ce lundi 30 novembre, Antoine Larigaudrie vous présente la boîte à outils dans son émission Tout pour investir sur BFM Business. Retrouvez l'émission du lundi au vendredi et réécoutez la en podcast.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/iGLZ_rkMbHoheGcUPaz_w2rA4zk=/0x0:1280x720/800x0/images/La-boite-a-outils-Francois-Xavier-Soeur-France-de-nouveau-un-pays-d-heritiers-30-11-2393092.jpg\" />"
-  },
-  {
-    "id": "b03fecd9830915531b1584d8edb92531",
-    "source": "BFMTV",
-    "title": "DIRECT. Procès d'Émilie König: l'avocate générale demande une peine de 17 ans de réclusion criminelle",
-    "link": "https://www.bfmtv.com/police-justice/direct-proces-d-emilie-konig-les-requisitions-et-les-plaidoiries-attendues-au-dernier-jour-d-audience_LN-202611300310.html",
-    "date": "Mon, 30 Nov 2026 08:32:55 GMT",
-    "summary": "Depuis jeudi 26 novembre, Émilie König est jugée devant la cour d'assises spéciale de Paris pour \"association de malfaiteurs terroriste criminelle\", soupçonnée d'avoir, par une propagande très active, participé au recrutement de femmes pour l'organisation terroriste État islamique. Elle encourt une peine de 30 ans de réclusion criminelle.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/lMf4MH67WFTdC1mS4pv2Jw8QRks=/0x7:768x439/800x0/images/La-jihadiste-francaise-Emilie-Koenig-c-lors-de-son-proces-devant-une-cour-d-assises-speciale-au-palais-de-justice-de-Paris-le-26-novembre-2026-2392079.jpg\" />"
-  },
-  {
-    "id": "eb7bf81c05dcfd6f1a156a1bf8a92cab",
-    "source": "BFMTV",
-    "title": "Affaire Marion Wagon: des fouilles menées dans le secteur d'Agen",
-    "link": "https://www.bfmtv.com/police-justice/video-affaire-marion-wagon-des-fouilles-menees-dans-le-secteur-d-agen_VN-202611300368.html",
-    "date": "Mon, 30 Nov 2026 10:05:14 GMT",
-    "summary": "Des fouilles sont actuellement menées par les gendarmes dans le secteur d'Agen, notamment la commune de Sérignac-sur-Garonne, a appris BFMTV d'une source proche du dossier, confirmant une information de Sud Ouest.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/f5MtCjQmZdKu_npp_8KbXklfmWE=/0x0:1280x720/800x0/images/Affaire-Marion-Wagon-des-fouilles-menees-dans-le-secteur-d-Agen-2393083.jpg\" />"
+    "title": "Banquet du canon français: \"Créons nos banquets festifs, nos couscous de la République ou nos apéros de la solidarité !\", déclare sur X, Raphaël Glucksmann, candidat PS à la présidentielle",
+    "link": "https://www.bfmtv.com/politique/elections/presidentielle/video-banquet-du-canon-francais-creons-nos-banquets-festifs-nos-couscous-de-la-republique-ou-nos-aperos-de-la-solidarite-declare-sur-x-raphael-glucksmann-candidat-ps-a-la-presidentielle_VN-202611300911.html",
+    "date": "Mon, 30 Nov 2026 22:49:35 GMT",
+    "summary": "Après les violences au banquet du canon français, Raphaël Glucksmann, candidat PS à la présidentielle a déclaré sur X: \"Créons nos banquets festifs, nos couscous de la République ou nos apéros de la solidarité !\"<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/Ji4ji9uTD0TztUMLyJ5a1919Rbo=/0x0:1280x720/800x0/images/Banquet-du-canon-francais-Creons-nos-banquets-festifs-nos-couscous-de-la-Republique-ou-nos-aperos-de-la-solidarite-declare-sur-X-Raphael-Glucksmann-candidat-PS-a-la-presidentielle-2393442.jpg\" />"
   },
   {
     "id": "f3dc57c922a28be5f6d7ebdcb8141e42",
     "source": "BFMTV",
-    "title": "DIRECT. L'eurodéputée insoumise Rima Hassan condamnée à six mois de prison avec sursis pour apologie du terrorisme",
+    "title": "Présidentielle: Gérard Larcher rapporte que \"les divergences demeurent\" après la réunion des candidats de la droite et du centre",
     "link": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-gerard-larcher-reunit-ce-lundi-soir-les-candidats-de-la-droite-et-du-centre-pour-trancher-sur-le-mode-de-departage_LN-202611300146.html",
     "date": "Mon, 30 Nov 2026 06:17:28 GMT",
-    "summary": "Le président du Sénat veut trouver urgemment un mode de départage entre les quatre concurrents du bloc central et de la droite pour éviter la dispersion des voix: Édouard Philippe, Gabriel Attal, Bruno Retailleau et David Lisnard. Ce lundi 30 novembre, à l’heure du dîner, Gérard Larcher tente le tout pour le tout au palais du Luxembourg.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/1ZRVsat3aa8GEWM4aMwq9ZWTiRk=/0x106:2048x1258/800x0/images/La-candidate-LFI-aux-europeennes-Rima-Hassan-a-Villepinte-le-16-mars-2024-1847925.jpg\" />"
+    "summary": "Le président du Sénat Gérard Larcher a réuni ce lundi soir les quatre prétendants à l'Élysée du centre et de la droite Gabriel Attal, David Lisnard, Édouard Philippe et Bruno Retailleau pour tenter de trouver une solution qui permettrait de présenter une candidature unique. À gauche, l'écologiste Marine Tondelier a annoncé un \"accord de coalition\" avec La France insoumise, qui devra être soumis aux votes des adhérents.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/aq6Hx83a7qFyBIdzN7qsoxlhUlg=/0x0:1920x1080/800x0/images/Gabriel-Attal-Edouard-Philippe-David-Lisnard-et-Bruno-Retailleau-2378624.jpg\" />"
   },
   {
-    "id": "5a2c943e93f9d1e5abf1c33e4e6939eb",
+    "id": "be7aea3e184120f8d4b3bce9649a8243",
     "source": "BFMTV",
-    "title": "Affaire Marion Wagon: des fouilles menées dans le secteur d'Agen, 30 ans après la disparition de la jeune fille",
-    "link": "https://www.bfmtv.com/police-justice/affaire-marion-wagon-des-fouilles-menees-dans-le-secteur-d-agen-30-ans-apres-la-disparition-de-la-jeune-fille_AV-202611300360.html",
-    "date": "Mon, 30 Nov 2026 09:58:59 GMT",
-    "summary": "Le 14 novembre 1996, alors qu'elle rentrait à pied de son école, Marion Wagon, 10 ans, disparaissait subitement à Agen. Près de 30 ans plus tard, la petite fille reste introuvable, mais l'espoir revient. L'enquête, chapeautée par le pôle \"cold case\" de Nanterre, connaît dernièrement de nouvelles avancées.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/ZJUiun2Xr3i2Dsf-HNWOsotZIgE=/0x180:1808x1197/800x0/images/Marion-Wagon-disparue-le-14-novembre-1996-a-Agen-1419306.jpg\" />"
+    "title": "Primaire droite/centre : fin du dîner au Sénat - 30/11",
+    "link": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-primaire-droite-centre-fin-du-diner-au-senat-30-11_VN-202611300910.html",
+    "date": "Mon, 30 Nov 2026 22:40:04 GMT",
+    "summary": "Chaque soir, Maxime Switek vous accompagne de 21h à 00h dans BFM Grand Soir.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/Jn9cwoVmmw1dPHzhzJBlIrnY18I=/0x0:1280x720/800x0/images/Primaire-droite-centre-fin-du-diner-au-Senat-30-11-2393441.jpg\" />"
   },
   {
-    "id": "3bf9b94ec8be5364ed5ef50ca88b185f",
+    "id": "2c36f9af3284f337f82958dd489457d1",
     "source": "BFMTV",
-    "title": "Jean-Pierre Farandou: \"Ce budget doit nous permettre de montrer aux Français que nous savons être efficaces avec l'argent des contribuables\"",
-    "link": "https://www.bfmtv.com/politique/gouvernement/video-jean-pierre-farandou-ce-budget-doit-nous-permettre-de-montrer-aux-francais-que-nous-savons-etre-efficaces-avec-l-argent-des-contribuables_VN-202611300362.html",
-    "date": "Mon, 30 Nov 2026 09:57:51 GMT",
-    "summary": "Le ministre du Travail et des Solidarités, Jean-Pierre Farandou, s'exprime lors du débat au Sénat sur le projet de budget 2027 et les crédits de la mission travail, emploi et administration des ministères sociaux lundi 30 novembre.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/9gIT-jpS73SMLjhyAPpQrp-q4dI=/0x0:1280x720/800x0/images/Jean-Pierre-Farandou-Ce-budget-doit-nous-permettre-de-montrer-aux-Francais-que-nous-savons-etre-efficaces-avec-l-argent-des-contribuables-2393078.jpg\" />"
+    "title": "Duel RN/LFI : quel candidat pour faire barrage ? - 30/11",
+    "link": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-duel-rn-lfi-quel-candidat-pour-faire-barrage-30-11_VN-202611300909.html",
+    "date": "Mon, 30 Nov 2026 22:38:21 GMT",
+    "summary": "Chaque soir, Maxime Switek vous accompagne de 21h à 00h dans BFM Grand Soir.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/m-tB2xZnB51r2KIxkP_guMD4hG0=/0x0:1280x720/800x0/images/Duel-RN-LFI-quel-candidat-pour-faire-barrage-30-11-2393440.jpg\" />"
   },
   {
-    "id": "14d6ed6e01b51726fba358917eb6d227",
+    "id": "0f19e07e6db69bc6092c5d2983c8eb44",
     "source": "BFMTV",
-    "title": "Noël : les producteurs de sapins ont lancé leur vente.",
-    "link": "https://www.bfmtv.com/grand-littoral/replay-emissions/bonjour-littoral/video-noel-les-producteurs-de-sapins-ont-lance-leur-vente_VN-202611300359.html",
-    "date": "Mon, 30 Nov 2026 09:55:34 GMT",
-    "summary": "Votre sapin de Noël est-il déjà installé à la maison ? Dans le Nord, vous pouvez l'acheter directement chez le producteur. Reportage dans le douaisis.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/paqsIG3xLOvSA--L-p2-2dywxnE=/0x0:1280x720/800x0/images/Noel-les-producteurs-de-sapins-ont-lance-leur-vente-2393074.jpg\" />"
+    "title": "Stade Rennais : Borges, Regragui, Motta... Qui serait le meilleur candidat pour remplacer Haise ?",
+    "link": "https://rmcsport.bfmtv.com/replay-emissions/after-foot/video-stade-rennais-borges-regragui-motta-qui-serait-le-meilleur-candidat-pour-remplacer-haise_VN-202611300906.html",
+    "date": "Mon, 30 Nov 2026 22:37:39 GMT",
+    "summary": "Après le limogeage de Franck Haise il y a quelques jours, le Stade Rennais est toujours à la recherche de son nouveau coach pour poursuivre la saison. À ce jour, plusieurs pistes sont évoquées : Rui Borges, Walid Regragui ou encore Thiago Motta... Qui serait le meilleur candidat pour le poste ? C'est le débat de l'After Foot sur RMC. Pour l'heure, l'intérim est toujours assuré par Sébastien Tambouret, coach de l'équipe réserve.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/n3kBrNhHDedlTyMNnSb1afqi-NA=/0x0:1280x720/800x0/images/Stade-Rennais-Borges-Regragui-Motta-Qui-serait-le-meilleur-candidat-pour-remplacer-Haise-2393437.jpg\" />"
   },
   {
-    "id": "318a8b731fa469954884f220564b32a4",
+    "id": "12a1d5d236f1b7d6e5a4681987d902cd",
     "source": "BFMTV",
-    "title": "L'Estonie ferme sa frontière avec la Russie, le Kremlin dénonce une \"politique inamicale\"",
-    "link": "https://www.bfmtv.com/international/asie/russie/video-l-estonie-ferme-sa-frontiere-avec-la-russie-le-kremlin-denonce-une-politique-inamicale_VN-202611300355.html",
-    "date": "Mon, 30 Nov 2026 09:49:57 GMT",
-    "summary": "L'Estonie laisse passer lundi les derniers voyageurs vers la Russie avant la fermeture de sa frontière orientale, décidée après le démantèlement d'une tentative présumée de sabotage imputé à Moscou. Le Kremlin a dénoncé la \"politique inamicale\" de son voisin.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/CfsUqGx7SYpym16ZhVVIPXeMQNA=/0x0:1280x720/800x0/images/L-Estonie-ferme-sa-frontiere-avec-la-Russie-le-Kremlin-denonce-une-politique-inamicale-2393066.jpg\" />"
+    "title": "Résultats EuroDreams: le tirage du lundi 30 novembre 2026",
+    "link": "https://www.bfmtv.com/loto/resultats-euro-dreams-le-tirage-du-lundi-30-novembre-2026_AN-202611300897.html",
+    "date": "Mon, 30 Nov 2026 22:21:23 GMT",
+    "summary": "Découvrez les numéros qui ont été tirés au sort lors du tirage de l'EuroDreams de ce lundi 30 novembre 2026.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/3IV20cR-7yLLxq_VvzMzXgYRR4Q=/4x6:868x492/800x0/images/EuroDreams-la-nouveau-jeu-qui-permet-de-gagner-20-000-euros-par-mois-pendant-30-ans-1731027.jpg\" />"
   },
   {
-    "id": "2a0b3fcf0bac5b73b34f0dd23faedf7a",
+    "id": "280eecd5f592fd76e27d0516903af454",
     "source": "BFMTV",
-    "title": "Métro lillois : de nouveaux essais sur la ligne 1",
-    "link": "https://www.bfmtv.com/grand-littoral/replay-emissions/bonjour-littoral/video-metro-lillois-de-nouveaux-essais-sur-la-ligne-1_VN-202611300351.html",
-    "date": "Mon, 30 Nov 2026 09:42:20 GMT",
-    "summary": "Métro lillois : de nouveaux essais sont effectués sur la ligne 1 pour fiabiliser le pilote automatique après de nombreuses pannes. Le trafic a été interrompu hier soir et le sera les 6 et 13 décembre.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/txAudLc9iDqK7H63q3k210-B4cs=/0x0:1280x720/800x0/images/Metro-lillois-de-nouveaux-essais-sur-la-ligne-1-2393063.jpg\" />"
+    "title": "Canon français : sept policiers et cinq participants blessés - 30/11",
+    "link": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-canon-francais-sept-policiers-et-cinq-participants-blesses-30-11_VN-202611300895.html",
+    "date": "Mon, 30 Nov 2026 22:08:52 GMT",
+    "summary": "Chaque soir, Maxime Switek vous accompagne de 21h à 00h dans BFM Grand Soir.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/q_dHi8vgZTsi9VnZ8nF5oj7t4Ms=/0x0:1280x720/800x0/images/Canon-francais-sept-policiers-et-cinq-participants-blesses-30-11-2393432.jpg\" />"
+  },
+  {
+    "id": "ce88932427a9250f2cb9f790bb5cd783",
+    "source": "BFMTV",
+    "title": "Banquet du Canon français: \"Ce qui me pose problème, c'est ce projet séparatiste\", assure Lamia El Araje, première adjointe PS au maire de Paris, soutien de Raphaël Glucksmann",
+    "link": "https://www.bfmtv.com/societe/video-banquet-du-canon-francais-ce-qui-me-pose-probleme-c-est-ce-projet-separatiste-assure-lamia-el-araje-premiere-adjointe-ps-au-maire-de-paris-soutien-de-raphael-glucksmann_VN-202611300863.html",
+    "date": "Mon, 30 Nov 2026 21:54:06 GMT",
+    "summary": "Lamia El Araje, première adjointe PS au maire de Paris, soutien de Raphaël Glucksmann, était invitée sur le plateau de BFMTV, ce lundi 30 novembre.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/dTIjDkce94nDAFUeNn7-hsXpHZo=/0x0:1280x720/800x0/images/Banquet-du-Canon-francais-Ce-qui-me-pose-probleme-c-est-ce-projet-separatiste-assure-Lamia-El-Araje-premiere-adjointe-PS-au-maire-de-Paris-soutien-de-Raphael-Glucksmann-2393405.jpg\" />"
+  },
+  {
+    "id": "e2c1a5355c0d1ca9eb9278efb4ddec17",
+    "source": "BFMTV",
+    "title": "Présidentielle: \"Ce sera le relèvement, le sursaut ou le chaos\", estime Bruno Retailleau, candidat \"Les Républicains\" à l'élection présidentielle",
+    "link": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-ce-sera-le-relevement-le-sursaut-ou-le-chaos-estime-bruno-retailleau-candidat-les-republicains-a-l-election-presidentielle_VN-202611300862.html",
+    "date": "Mon, 30 Nov 2026 21:52:51 GMT",
+    "summary": "Le président du Sénat veut trouver urgemment un mode de départage entre les quatre concurrents du bloc central et de la droite pour éviter la dispersion des voix: Édouard Philippe, Gabriel Attal, Bruno Retailleau et David Lisnard. Ce lundi 30 novembre, à l’heure du dîner, Gérard Larcher tente le tout pour le tout au palais du Luxembourg.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/f_W3I_8MjZeE_COvhGU9Zr7lMHM=/0x0:1280x720/800x0/images/Presidentielle-Ce-sera-le-relevement-le-sursaut-ou-le-chaos-estime-Bruno-Retailleau-candidat-Les-Republicains-a-l-election-presidentielle-2393404.jpg\" />"
   }
 ]
