@@ -1,5 +1,21 @@
 [
   {
+    "id": "1a12d2e2891883c1a393b6bac40aef51",
+    "source": "Mediapart",
+    "title": "En Espagne, la nette progression de l’extrême droite éjecte le socialiste Sánchez du pouvoir",
+    "link": "https://www.mediapart.fr/journal/international/301126/en-espagne-la-nette-progression-de-l-extreme-droite-ejecte-le-socialiste-sanchez-du-pouvoir",
+    "date": "Mon, 30 Nov 2026 07:51:35 +0100",
+    "summary": "Droite et extrême droite ont remporté dimanche la majorité absolue au Congrès, mettant un terme à huit ans de pouvoir socialiste en Espagne. Alberto Núñez Feijóo devrait diriger le prochain gouvernement. Il reste à voir si Vox décidera d’envoyer des ministres."
+  },
+  {
+    "id": "679a2a68bffa25eab7a0884d8d8fe2d6",
+    "source": "Mediapart",
+    "title": "Perpignan: deux femmes victimes d’agressions racistes en quinze jours, le maire RN dans le déni",
+    "link": "https://www.mediapart.fr/journal/france/301126/perpignan-deux-femmes-victimes-d-agressions-racistes-en-quinze-jours-le-maire-rn-dans-le-deni",
+    "date": "Mon, 30 Nov 2026 07:29:10 +0100",
+    "summary": "Insultes racistes, menaces de mort, gestes évoquant le salut nazi… À Perpignan, deux femmes ont été agressées en raison de leurs origines, réelles ou supposées, en l’espace de quinze jours. Dans le même temps, des locaux de partis de gauche ont été tagués. Interrogé, le maire RN, Louis Aliot, minimise."
+  },
+  {
     "id": "55a4b95b55786fc81ae32dd29d2e6dc9",
     "source": "Mediapart",
     "title": "Les chaînes d’info ont zappé le procès Sarkozy-Kadhafi en appel: la preuve par les chiffres",
@@ -64,260 +80,268 @@
     "summary": "Le podcast culturel de «Mediapart» discute de la rétrospective consacrée à Kurt Schwitters, inventeur du courant Merz, au musée Picasso, des installations monumentales d’Ibrahim Mahama à la Fondation Cartier et de l’œuvre de Simone Fattal, entre peinture et céramique, au musée d’Art moderne de Paris."
   },
   {
-    "id": "f4cb0343c946d56ba9fbf3a8f109c994",
-    "source": "Mediapart",
-    "title": "Au Sahara, «la toxicité coloniale continue à vivre et contaminer les territoires»",
-    "link": "https://www.mediapart.fr/journal/ecologie/291126/au-sahara-la-toxicite-coloniale-continue-vivre-et-contaminer-les-territoires",
-    "date": "Sun, 29 Nov 2026 12:27:28 +0100",
-    "summary": "Dans le désert algérien subsistent les ruines et les traces des explosions nucléaires déclenchées par la France entre 1960 et 1966. À Paris, une exposition en reconstitue le paysage radioactif. Le 1er décembre, l’Assemblée examinera une proposition de loi sur l’indemnisation des victimes."
-  },
-  {
-    "id": "5b3242a57fc689f06f442a09faaffef9",
-    "source": "Mediapart",
-    "title": "Pour la première fois, le festival néonazi «Rock antiwokisme» n’a pas eu lieu",
-    "link": "https://www.mediapart.fr/journal/france/291126/pour-la-premiere-fois-le-festival-neonazi-rock-antiwokisme-n-pas-eu-lieu",
-    "date": "Sun, 29 Nov 2026 10:55:41 +0100",
-    "summary": "Après les révélations de «Mediapart», les préfectures de l’Isère et du Rhône ont interdit le concert clandestin prévu samedi 28 novembre près de Lyon. Débouté par la justice, son organisateur, Renaud Mannheim, ancien cadre du réseau néonazi Blood and Honour, a dû renoncer. Une première en cinq éditions."
-  },
-  {
-    "id": "15523477af75e4c3fc4d65c706084d1d",
+    "id": "c1f86fb73c391a82884307a7db686a36",
     "source": "Le Monde",
-    "title": "EN DIRECT, élections en Espagne : la droite remporte les législatives, devançant le Parti socialiste de Pedro Sanchez, et pourrait gouverner avec le soutien de l’extrême droite",
-    "link": "https://www.lemonde.fr/international/live/2026/11/29/en-direct-elections-en-espagne-la-droite-en-tete-en-passe-d-obtenir-la-majorite-absolue-avec-l-extreme-droite-selon-des-premiers-resultats-partiels_6816331_3210.html",
-    "date": "Sun, 29 Nov 2026 21:56:43 +0100",
-    "summary": "Le Parti populaire pourrait compter sur 132 députés et l’extrême droite de Vox sur 52, dépassant ainsi les 176 sièges nécessaires pour atteindre la majorité absolue. Le Parti socialiste obtiendrait quant à lui 116 sièges."
+    "title": "EN DIRECT, élections en Espagne : après la défaite de Pedro Sanchez et la victoire des conservateurs, suivez les dernières informations et réactions",
+    "link": "https://www.lemonde.fr/international/live/2026/11/30/en-direct-elections-en-espagne-apres-la-defaite-de-pedro-sanchez-et-la-victoire-des-conservateurs-suivez-les-dernieres-informations-et-reactions_6816331_3210.html",
+    "date": "Mon, 30 Nov 2026 10:58:17 +0100",
+    "summary": "Le Parti populaire pourrait compter sur 132 députés et l’extrême droite de Vox sur 52, dépassant ainsi les 176 sièges nécessaires pour atteindre la majorité absolue. Le Parti socialiste ouvrier espagnol obtiendrait quant à lui 116 sièges."
   },
   {
-    "id": "5e0398cc7ab3c168e532685122c8e482",
+    "id": "54144b0b0a3cdeb33983ff9b1ed0ab98",
     "source": "Le Monde",
-    "title": "Nicolas Sarkozy, après deux procès et vingt jours de prison, sera-t-il de nouveau condamné dans l’affaire libyenne ?",
-    "link": "https://www.lemonde.fr/societe/article/2026/11/29/nicolas-sarkozy-apres-deux-proces-et-vingt-jours-de-prison-sera-t-il-de-nouveau-condamne-dans-l-affaire-libyenne_6816236_3224.html",
-    "date": "Sun, 29 Nov 2026 06:00:26 +0100",
-    "summary": "L’ancien chef de l’Etat, qui avait effectué vingt jours de détention à l’automne 2025, avait interjeté appel de sa condamnation pour « association de malfaiteurs » dans l’affaire du financement de sa campagne présidentielle de 2007 par des fonds libyens. Le second procès, au printemps, a révélé de nouveaux éléments à charge. La cour d’appel doit rendre son arrêt lundi 30 novembre."
+    "title": "Rima Hassan condamnée à six mois de prison avec sursis, sans peine d’inéligibilité, pour apologie du terrorisme",
+    "link": "https://www.lemonde.fr/societe/article/2026/11/30/rima-hassan-condamnee-a-six-mois-de-prison-avec-sursis-pour-apologie-du-terrorisme_6816616_3224.html",
+    "date": "Mon, 30 Nov 2026 10:57:10 +0100",
+    "summary": "A la fin du mois de mars, sur X, elle avait publié une citation attribuée au Japonais Kozo Okamoto, seul rescapé du commando-suicide d’un attentat meurtrier qui avait tué 26 personnes en 1972 à l’aéroport de Tel-Aviv."
   },
   {
-    "id": "97d0eba3929a9a4cdcabc4b1ef42a5f7",
+    "id": "1436b6a030a66cef0488685905a7d031",
     "source": "Le Monde",
-    "title": "Grâce à un « essai de survivants », le XV de France terrasse l’Afrique du Sud en finale du Championnat des nations",
-    "link": "https://www.lemonde.fr/sport/article/2026/11/29/grace-a-un-essai-de-survivants-le-xv-de-france-terrasse-l-afrique-du-sud-en-finale-du-championnat-des-nations_6816418_3242.html",
-    "date": "Sun, 29 Nov 2026 23:53:22 +0100",
-    "summary": "Les joueurs de Fabien Galthié se sont imposés dans un match haletant, en marquant un essai après la sirène, dimanche 29 novembre, dans le stade de Twickenham, face aux doubles champions du monde springboks. Un message fort envoyé à la concurrence à dix mois du Mondial en Australie."
+    "title": "EN DIRECT, procès en appel de Nicolas Sarkozy : suivez l’arrêt de la cour d’appel de Paris dans l’affaire du financement libyen",
+    "link": "https://www.lemonde.fr/societe/live/2026/11/30/en-direct-proces-en-appel-de-nicolas-sarkozy-suivez-l-arret-de-la-cour-d-appel-de-paris-dans-l-affaire-du-financement-libyen_6816615_3224.html",
+    "date": "Mon, 30 Nov 2026 10:09:29 +0100",
+    "summary": "Le parquet national financier a réclamé une peine de sept ans de prison, 300 000 euros d’amende et cinq ans d’inéligibilité contre l’ancien président. La décision est attendue à 13 h 30 pour Nicolas Sarkozy et ses coprévenus."
   },
   {
-    "id": "0e2d254214a19fc5984d755bf89dc69a",
+    "id": "e4f64a0ffc6594d266d64fe8380b45b1",
     "source": "Le Monde",
-    "title": "L’OPEP+, en proie à des divisions internes, reporte sa décision sur les quotas de production de pétrole",
-    "link": "https://www.lemonde.fr/economie/article/2026/11/29/l-opep-en-proie-a-des-divisions-internes-reporte-sa-decision-sur-les-quotas-de-production-de-petrole_6816382_3234.html",
-    "date": "Sun, 29 Nov 2026 20:11:09 +0100",
-    "summary": "Réunis dimanche à Vienne, l’Arabie saoudite et ses partenaires de l’alliance pétrolière ont échoué, dimanche, à trancher un débat épineux sur les capacités d’extraction de chacun des pays membres."
+    "title": "Présidentielle 2027 : le ministère du travail dénonce la réforme des retraites du RN, chiffres et scénario à l’appui",
+    "link": "https://www.lemonde.fr/politique/article/2026/11/30/presidentielle-2027-le-ministere-du-travail-denonce-la-reforme-des-retraites-du-rn-chiffres-et-scenario-a-l-appui_6816605_823448.html",
+    "date": "Mon, 30 Nov 2026 08:47:41 +0100",
+    "summary": "Une note de 14 pages, que « Le Monde » a pu consulter, a été produite par l’entourage de Jean-Pierre Farandou pour cerner les conséquences des propositions de Marine Le Pen, la candidate du Rassemblement national. La réforme aboutirait à un déficit de 18,5 milliards d’euros net en 2032 et pénaliserait les plus précaires, aux carrières hachées."
   },
   {
-    "id": "5e4f19a8b7777c3c6b37135e7fd97945",
+    "id": "f7a9407339c03a10a8ae48bb2df1b779",
     "source": "Le Monde",
-    "title": "En Israël, une enquête sur l’utilisation par l’armée de Palestiniens comme boucliers humains suscite des réactions hostiles",
-    "link": "https://www.lemonde.fr/international/article/2026/11/29/en-israel-une-enquete-sur-l-utilisation-de-palestiniens-comme-boucliers-humains-suscite-des-reactions-hostiles_6816377_3210.html",
-    "date": "Sun, 29 Nov 2026 19:30:00 +0100",
-    "summary": "Diffusé sur la télévision publique israélienne malgré les tentatives de censure, un documentaire révèle l’ampleur du « protocole moustique » au sein de l’armée. Des Palestiniens soumis à cette pratique consistant à être utilisés comme boucliers humains ont témoigné auprès du « Monde »."
+    "title": "Aux Philippines, les proches de victimes de la « guerre contre la drogue » face au procès Duterte : « Quand on est pauvres, c’est comme si on n’avait pas de droits »",
+    "link": "https://www.lemonde.fr/international/article/2026/11/29/aux-philippines-les-proches-de-victimes-de-la-guerre-contre-la-drogue-face-au-proces-duterte-quand-on-est-pauvres-c-est-comme-si-on-n-avait-pas-de-droits_6816372_3210.html",
+    "date": "Sun, 29 Nov 2026 18:00:07 +0100",
+    "summary": "Alors que débute devant la Cour pénale internationale, lundi 30 novembre, le procès historique de l’ancien président Rodrigo Duterte, les familles des victimes de son impitoyable lutte contre la drogue, vulnérables et marginalisées, espèrent enfin un début de justice."
   },
   {
-    "id": "18eca29ca7fe5f1d2080d69564a0216e",
+    "id": "af8806cff817b2ee038ad0b499d5df0e",
     "source": "Le Monde",
-    "title": "Affaire Saint-Genès : le procès d’un enseignant d’une prestigieuse école privée catholique pour une série de viols et d’agressions sexuelles sur mineurs s’ouvre à Bordeaux",
-    "link": "https://www.lemonde.fr/societe/article/2026/11/29/affaire-saint-genes-le-proces-d-un-enseignant-d-une-prestigieuse-ecole-privee-catholique-pour-une-serie-de-viols-et-d-agressions-sexuelles-sur-mineurs-s-ouvre-a-bordeaux_6816375_3224.html",
-    "date": "Sun, 29 Nov 2026 19:00:09 +0100",
-    "summary": "Gilles Delignac, ancien professeur des écoles au sein de l’établissement bordelais renommé, comparaît à partir de lundi devant la cour criminelle de la Gironde pour, notamment, dix-huit viols sur mineurs et six agressions sexuelles sur des élèves, commis entre 2008 et 2023. Trente-six victimes, toutes des filles, ont été identifiées dans ce dossier de pédocriminalité, l’un des plus importants en milieu scolaire des deux dernières décennies."
+    "title": "Beata Umubyeyi Mairesse, romancière : « Act Up a été pour moi un foyer de la marginalité heureuse »",
+    "link": "https://www.lemonde.fr/idees/article/2026/11/30/beata-umubyeyi-mairesse-romanciere-act-up-a-ete-pour-moi-un-foyer-de-la-marginalite-heureuse_6816600_3232.html",
+    "date": "Mon, 30 Nov 2026 06:30:12 +0100",
+    "summary": "Engagée pendant plusieurs années dans la lutte contre le VIH, l’écrivaine et poétesse franco-rwandaise rend, dans un entretien au « Monde », un hommage appuyé aux activistes du Nord et du Sud qui ont permis l’accès aux traitements pour tous et l’ont aidée à combattre la honte."
   },
   {
-    "id": "8c859f320adb8002fb6d06e66f95782b",
+    "id": "c9083ad60b623d373d97d09d23dd5716",
     "source": "Le Monde",
-    "title": "Ce qu’il faut retenir de l’actualité du week-end des 28 et 29 novembre",
-    "link": "https://www.lemonde.fr/les-decodeurs/article/2026/11/29/ce-qu-il-faut-retenir-de-l-actualite-du-week-end-des-28-et-29-novembre_6816368_4355770.html",
-    "date": "Sun, 29 Nov 2026 17:56:56 +0100",
-    "summary": "Vous n’avez pas suivi l’actualité ces derniers jours ? Voici ce qu’il s’est passé pendant ces dernières quarante-huit heures."
+    "title": "EN DIRECT, guerre en Ukraine : sous les bombardements russes la population subit coupures d’électricité et températures négatives",
+    "link": "https://www.lemonde.fr/international/live/2026/11/30/en-direct-guerre-en-ukraine-sous-les-bombardements-russes-la-population-subit-coupures-d-electricite-et-temperatures-negatives_6816226_3210.html",
+    "date": "Mon, 30 Nov 2026 11:28:14 +0100",
+    "summary": "Dans la nuit de dimanche à lundi, 22 sites ont été touchés par les drones russes qui ont échappé à la défense aérienne ukrainienne. Selon la compagnie d’énergie Ukrenergo, ces bombardements sont à l’origine de pannes électriques dans neuf régions d’Ukraine."
   },
   {
-    "id": "b738251e3d9016b13fd8b9182b7cb2d1",
+    "id": "662ff627ba9691613d57a5d78d7cf786",
     "source": "Le Monde",
-    "title": "Royaume-Uni : la future reine, en rémission de cancer, expose ses fragilités comme rarement chez les « Royals »",
-    "link": "https://www.lemonde.fr/international/article/2026/11/29/royaume-uni-la-future-reine-en-remission-de-cancer-expose-ses-fragilites-comme-rarement-chez-les-royals_6816360_3210.html",
-    "date": "Sun, 29 Nov 2026 17:00:03 +0100",
-    "summary": "Katherine, princesse de Galles, se livre sur son combat contre la maladie dans un documentaire, diffusé sur la BBC à partir de dimanche 29 novembre. Un rare exercice de franchise, pour une future reine très populaire auprès des Britanniques."
+    "title": "Présidentielle 2027 : Jordan Bardella en visite aux Antilles, où le vote RN progresse malgré la faiblesse des structures locales du parti",
+    "link": "https://www.lemonde.fr/politique/article/2026/11/30/visite-de-jordan-bardella-aux-antilles-un-vote-rn-qui-progresse-malgre-la-faiblesse-des-structures-locales-du-parti_6816587_823448.html",
+    "date": "Mon, 30 Nov 2026 05:30:02 +0100",
+    "summary": "Le président du Rassemblement national commence une visite de cinq jours, du 30 novembre au 4 décembre, à la Martinique puis à la Guadeloupe, afin d’y faire campagne pour Marine Le Pen. Si localement le tabou du vote RN est levé, les sympathies pour le parti d’extrême droite sont encore difficilement avouables en public."
+  },
+  {
+    "id": "6a543494fe89808cd03c3c2e74a51275",
+    "source": "Le Monde",
+    "title": "Mobilisation lycéenne : comment le droit de vote à 16 ans dès 2027 est devenu la revendication phare des jeunes mobilisés",
+    "link": "https://www.lemonde.fr/societe/article/2026/11/30/mouvement-lyceen-comment-le-droit-de-vote-a-16-ans-est-devenu-la-revendication-phare-des-jeunes-mobilises_6816589_3224.html",
+    "date": "Mon, 30 Nov 2026 05:30:02 +0100",
+    "summary": "Pour les organisations lycéennes, cette mesure serait de nature à montrer la force de leur mouvement et à changer la donne pour la jeunesse, en permettant d’ouvrir une autre voie pour sortir de l’impasse d’une crise qui dure depuis mi-septembre."
   },
   {
     "id": "d4acdc07fd352481678cd9e27863d0ae",
     "source": "Le Monde",
-    "title": "Canon français : Mathilde Panot, cheffe de file des députés LFI, prône l’interdiction de ces banquets, où se pratique selon elle « une valorisation du nazisme »",
+    "title": "Canon français : Mathilde Panot, cheffe de file des députés LFI, prône l’interdiction de ces banquets, où ont lieu « des agressions » et « des insultes homophobes et racistes »",
     "link": "https://www.lemonde.fr/societe/article/2026/11/29/canon-francais-mathilde-panot-cheffe-de-file-des-deputes-lfi-prone-l-interdiction-de-ces-banquets_6816379_3224.html",
     "date": "Sun, 29 Nov 2026 19:57:19 +0100",
-    "summary": "A Biarritz, samedi, environ 2 000 manifestants ont tenté d’empêcher les 1 500 convives de rejoindre un de ces banquets, cofinancé par le milliardaire ultraconservateur Pierre-Edouard Stérin."
+    "summary": "Interrogée par LCI sur ces banquets après des heurts à Biarritz, la députée « insoumise » a affirmé qu’à Caen, « mais dans d’autres villes aussi », des participants auraient, selon elle, commis « des agressions de passants » et proféré « des insultes homophobes et racistes »."
   },
   {
-    "id": "5750ac88d1217be7075aff49a972ccb4",
+    "id": "85e2c8fa4ab723e605211eeb7737e0a4",
     "source": "Le Monde",
-    "title": "Teddy Riner entend « aller au bout » de sa candidature à la présidentielle : « Je n’ai jamais commencé un combat pour ne pas le finir »",
-    "link": "https://www.lemonde.fr/politique/article/2026/11/29/teddy-riner-entend-aller-au-bout-de-sa-candidature-a-la-presidentielle-je-n-ai-jamais-commence-un-combat-pour-ne-pas-le-finir_6816388_823448.html",
-    "date": "Sun, 29 Nov 2026 21:47:17 +0100",
-    "summary": "Le judoka a traversé sa première polémique majeure d’homme politique la semaine dernière, quand il a suggéré de couper l’aide financière à l’Ukraine."
+    "title": "Les négociations commerciales sur les prix alimentaires s’ouvrent en pleines crises du pouvoir d’achat et du monde agricole",
+    "link": "https://www.lemonde.fr/economie/article/2026/11/30/les-negociations-commerciales-sur-les-prix-alimentaires-s-ouvrent-en-pleines-crises-du-pouvoir-d-achat-et-du-monde-agricole_6816588_3234.html",
+    "date": "Mon, 30 Nov 2026 05:30:02 +0100",
+    "summary": "Les négociations annuelles entre les industriels de l’agroalimentaire et les distributeurs, qui démarrent mardi pour s’achever fin février 2027, s’annoncent une nouvelle fois tendues. Elles vont se traduire par une hausse des prix à partir du 1ᵉʳ mars 2027."
+  },
+  {
+    "id": "3eaf374edf79866190f61f901ff2308c",
+    "source": "Le Monde",
+    "title": "Adrien Guihal et six autres djihadistes français condamnés à la perpétuité en Irak",
+    "link": "https://www.lemonde.fr/international/article/2026/11/30/adrien-guihal-et-six-autres-djihadistes-francais-condamnes-a-la-perpetuite-en-irak-dans-le-cadre-du-proces-de-47-islamistes-radicaux_6816609_3210.html",
+    "date": "Mon, 30 Nov 2026 09:38:32 +0100",
+    "summary": "La justice irakienne a fait ces condamnation, lundi, dans le cadre du procès de 47 islamistes radicaux français transférés de Syrie, l’an dernier."
+  },
+  {
+    "id": "dcb0a1a4c8ef956b9ccd2f58e5da7538",
+    "source": "Le Monde",
+    "title": "En Chine, le meurtre de Wu Kai, blogueur qui dénonçait des groupes mafieux chinois",
+    "link": "https://www.lemonde.fr/international/article/2026/11/30/en-chine-le-meurtre-du-blogueur-qui-denoncait-les-exactions-mafieuses_6816485_3210.html",
+    "date": "Mon, 30 Nov 2026 03:30:05 +0100",
+    "summary": "Ses amis avaient perdu tout contact avec l’activiste, connu pour ses investigations sur des centres d’arnaque en ligne de groupes mafieux. C’est par un article de presse qu’ils ont appris les conditions de son exécution, ainsi que la condamnation de ses ravisseurs."
+  },
+  {
+    "id": "8bcde455353dc4eb1afa31da6e8b1b5d",
+    "source": "Le Monde",
+    "title": "Présidentielle 2027 : les candidats interpellés sur 12 mesures pour une « alimentation saine, durable et choisie »",
+    "link": "https://www.lemonde.fr/planete/article/2026/11/30/presidentielle-2027-les-candidats-interpelles-sur-12-mesures-pour-une-alimentation-saine-durable-et-choisie_6816583_3244.html",
+    "date": "Mon, 30 Nov 2026 05:00:09 +0100",
+    "summary": "Cent quarante associations de solidarité, de santé, de défense des consommateurs, de l’environnement et de l’agriculture, épaulées par plus de 300 chercheurs et experts, publient, lundi 30 novembre, un manifeste portant des propositions axées autour de la santé, de la justice sociale et de la protection de l’environnement."
   },
   {
     "id": "b67934b66be345184239515ea92b73ba",
     "source": "Le Monde",
-    "title": "Bande de Gaza : Israël approuve un « déploiement pilote » de la Force internationale chargée de sécuriser sur le territoire palestinien",
+    "title": "Bande de Gaza : Israël approuve un « déploiement pilote » de la Force internationale chargée de sécuriser le territoire palestinien",
     "link": "https://www.lemonde.fr/international/article/2026/11/29/bande-de-gaza-israel-approuve-un-deploiement-pilote-de-la-force-internationale-chargee-de-securiser-sur-le-territoire-palestinien_6816389_3210.html",
     "date": "Sun, 29 Nov 2026 22:23:03 +0100",
     "summary": "Prévue par le plan du président américain, cette force doit notamment contribuer à la démilitarisation du territoire palestinien, ravagé par la guerre destructrice menée par Israël depuis le 7 octobre 2023. Il n’était pas clair dans l’immédiat quand ce déploiement pilote aurait lieu."
   },
   {
-    "id": "b59e75f60c04a7875b13c652110e533e",
-    "source": "Le Monde",
-    "title": "Le Hamas condamne les propos du chef d’un parti arabe israélien l’ayant implicitement qualifié de « terroriste »",
-    "link": "https://www.lemonde.fr/international/article/2026/11/29/le-hamas-condamne-les-propos-du-chef-d-un-parti-arabe-israelien-l-ayant-implicitement-qualifie-de-terroriste_6816387_3210.html",
-    "date": "Sun, 29 Nov 2026 21:33:46 +0100",
-    "summary": "Les propos de Mansour Abbas, qui dirige le parti islamiste modéré RAAM pourraient lever un obstacle à la participation de son parti à une coalition gouvernementale menée par le centriste Gadi Eisenkot, rival du premier ministre sortant, Benyamin Nétanyahou."
-  },
-  {
-    "id": "8e6d8618d2e2af13a3cea46d5dcc88be",
-    "source": "Le Monde",
-    "title": "EN DIRECT, guerre en Ukraine : les dernières informations",
-    "link": "https://www.lemonde.fr/international/live/2026/11/29/en-direct-guerre-en-ukraine-les-dernieres-informations_6816226_3210.html",
-    "date": "Sun, 29 Nov 2026 17:05:33 +0100",
-    "summary": "L’état-major de l’armée ukrainienne a rapporté avoir frappé trois camions-citernes transportant du carburant vers le front, dans l’oblast de Briansk, ainsi que des entrepôts de matériel dans les oblasts de Donetsk et Louhansk."
-  },
-  {
-    "id": "24e73d88883876226d2a7966faef4de8",
-    "source": "Le Monde",
-    "title": "Au Yémen, la coalition antihouthiste dirigée par Riyad confirme avoir frappé le port de Ras Isa",
-    "link": "https://www.lemonde.fr/international/article/2026/11/29/au-yemen-la-coalition-antihouthiste-dirigee-par-riyad-confirme-avoir-frappe-le-port-de-ras-isa_6816386_3210.html",
-    "date": "Sun, 29 Nov 2026 21:24:35 +0100",
-    "summary": "La coalition a annoncé avoir intercepté trois missiles de croisière et un drone du mouvement pro-iranien visant l’ouest du royaume, ciblé régulièrement depuis la reprise du conflit au Yémen cet été."
-  },
-  {
-    "id": "7038d29345380a226acd924c66b71216",
-    "source": "Le Monde",
-    "title": "Chili : quatorze sportifs français arrêtés pour la profanation d’un site archéologique vieux de plus de 600 ans situé dans le désert d’Atacama",
-    "link": "https://www.lemonde.fr/international/article/2026/11/29/chili-quatorze-sportifs-francais-arretes-pour-la-profanation-d-un-site-archeologique_6816369_3210.html",
-    "date": "Sun, 29 Nov 2026 17:58:12 +0100",
-    "summary": "Les personnes arrêtées participaient à une course dans le désert chilien et ont pénétré illégalement sur la colline sacrée du Géant de Tarapaca, lundi 23 novembre, selon la police."
-  },
-  {
     "id": "63616ab04899eec2f2415a3a3d50a7c0",
     "source": "Libération",
-    "title": "EN DIRECT – Législatives en Espagne : droite et extrême droite en mesure de tourner la page des années Sanchez après le dépouillement de deux tiers des bulletins",
+    "title": "EN DIRECT – Victoire de la droite et l’extrême droite en Espagne : Pedro Sanchez quitte son poste à la tête du Parti socialiste",
     "link": "https://www.liberation.fr/international/europe/en-direct-legislatives-en-espagne-suivez-les-resultats-de-ces-elections-importantes-pour-leurope-selon-le-premier-ministre-pedro-sanchez-20261129_PLVY5QDAZJAMRMH7TV2LF5IQ3A/",
-    "date": "Sun, 29 Nov 2026 21:37:17 +0000",
-    "summary": "39 millions d’électeurs étaient appelés aux urnes pour des législatives anticipées. Selon les résultats à 22 h 30 dimanche 29 novembre, le Parti populaire et la formation d’extrême droite Vox disposaient de la majorité absolue."
+    "date": "Mon, 30 Nov 2026 10:42:38 +0000",
+    "summary": "Le Parti populaire et son allié Vox auraient remporté plus des 176 sièges nécessaires lors des législatives de dimanche, mettant un terme à huit ans de gauche au pouvoir dans le pays."
   },
   {
-    "id": "15fd75f4b2d1e2c8a68b19044ba0d1b9",
+    "id": "4849ee868ab07c9d1026061433705fbf",
     "source": "Libération",
-    "title": "«Je n’ai jamais commencé un combat pour ne pas le finir» : après un début de campagne poussif, Teddy Riner tente de rectifier le tir",
-    "link": "https://www.liberation.fr/politique/elections/je-nai-jamais-commence-un-combat-pour-ne-pas-le-finir-apres-un-debut-de-campagne-poussif-teddy-riner-tente-de-rectifier-le-tir-20261129_OO6HCJDQJFFEFJ6E4FQNZS3CFU/",
-    "date": "Sun, 29 Nov 2026 21:25:51 +0000",
-    "summary": "Vingt jours après son entrée en lice surprise dans la course à l’Elysée, le judoka a accordé sa première interview télé au JT de France 2, ce dimanche 29 novembre. Il a de nouveau interrogé la pertinence de l’aide française à l’Ukraine et compte bien maintenir sa candidature."
+    "title": "Procès d’Emilie König : dix-sept ans de prison requis contre «l’égérie» de l’Etat islamique",
+    "link": "https://www.liberation.fr/societe/police-justice/proces-demilie-konig-dix-sept-ans-de-prison-requis-contre-legerie-de-letat-islamique-20261130_FRB4W7Z42JBFDIH67QLLQ6HNAE/",
+    "date": "Mon, 30 Nov 2026 10:31:50 +0000",
+    "summary": "Le verdict est attendu dans la journée dans l’affaire de la Bretonne radicalisée de 41 ans, qui a multiplié ses excuses face à la cour d’assises spéciale de Paris depuis jeudi."
   },
   {
-    "id": "007d2d8db2bc6f503120e670c5ce347c",
+    "id": "6279f6ce95360d8517eedef7a1674f68",
     "source": "Libération",
-    "title": "Apologie du terrorisme : l’eurodéputée LFI Rima Hassan attend son jugement ce lundi",
-    "link": "https://www.liberation.fr/societe/police-justice/apologie-du-terrorisme-leurodeputee-lfi-rima-hassan-attend-son-jugement-ce-lundi-20261130_LFWYVSOWCRDEHNJKYNZSWJSBTU/",
-    "date": "Sun, 29 Nov 2026 21:09:37 +0000",
-    "summary": "La 10e chambre correctionnelle du tribunal judiciaire de Paris doit rendre son délibéré lundi 30 novembre après le retweet d’une citation de Kozo Okamoto, terroriste japonais, par l’élue insoumise. Le parquet avait requis une peine de dix mois de prison avec sursis et deux ans d’inéligibilité."
+    "title": "EN DIRECT – Soupçons de financement libyen : Nicolas Sarkozy saura ce lundi s’il retourne en prison",
+    "link": "https://www.liberation.fr/societe/police-justice/en-direct-soupcons-de-financement-libyen-nicolas-sarkozy-saura-ce-lundi-sil-retourne-en-prison-20261130_KDHONKVQVVAGVBWACZAJCXP32U/",
+    "date": "Mon, 30 Nov 2026 10:24:28 +0000",
+    "summary": "La cour d’appel de Paris rend sa décision dans l’affaire libyenne en début d’après-midi. L’ancien président avait été condamné à cinq ans de prison en première instance."
   },
   {
-    "id": "821eaf93e517de472566e71e954e1b51",
+    "id": "269533eb77623553a101c6cf6bbea0a2",
     "source": "Libération",
-    "title": "En Espagne, un scrutin serré ouvre la porte du pouvoir à la droite et l’extrême droite",
-    "link": "https://www.liberation.fr/international/europe/en-espagne-un-scrutin-serre-ouvre-la-porte-du-pouvoir-a-la-droite-et-lextreme-droite-20261129_4AU2UUEFGVANVG74ONJEABM3IA/",
-    "date": "Sun, 29 Nov 2026 21:08:26 +0000",
-    "summary": "Les premières estimations à l’issue des législatives du dimanche 29 novembre donnent la majorité absolue à l’alliance entre le PP de droite et les ultras de Vox. Le Parti socialiste du Premier ministre sortant, Pedro Sánchez, recommande la prudence en raison de la très forte participation."
+    "title": "La droite française y va franco sur les élections en Espagne",
+    "link": "https://www.liberation.fr/politique/la-droite-francaise-y-va-franco-sur-les-elections-en-espagne-20261130_2NTW4WYDYFHYBAPABONNXWGT6A/",
+    "date": "Mon, 30 Nov 2026 10:23:27 +0000",
+    "summary": "Indiscrétions piquantes, maladresses vaches ou douces confessions : chaque jour, retrouvez les brèves qui auscultent le monde politique."
   },
   {
-    "id": "1b4de1ab5dc384f0ebd717370f047314",
+    "id": "4a9e47f5fdd63bc92f84e7ed6bad12f8",
     "source": "Libération",
-    "title": "Championnat des nations : les Bleus mettent KO les Boks",
-    "link": "https://www.liberation.fr/sports/rugby/championnat-des-nations-les-bleus-mettent-ko-les-boks-20261129_57J2FDR6XRHA7AL6FEH6WNDLFI/",
-    "date": "Sun, 29 Nov 2026 20:18:32 +0000",
-    "summary": "A un an de la Coupe du monde en Australie, les partenaires d’Antoine Dupont ont conquis à Twickenham le titre honorifique de meilleure équipe du monde ce dimanche 29 novembre, en battant les Springboks (40-34) au terme d’un match dingue."
+    "title": "Présidentielle : pourquoi LFI veut augmenter le plafond des dépenses des candidats",
+    "link": "https://www.liberation.fr/politique/presidentielle-pourquoi-lfi-veut-augmenter-le-plafond-des-depenses-des-candidats-20261130_MUJBERBUFBBMROTGOPFCRUOMDI/",
+    "date": "Mon, 30 Nov 2026 10:20:17 +0000",
+    "summary": "Face à l’inflation, les près de 17 millions d’euros qu’un candidat peut dépenser pour la campagne du premier tour, somme qui n’a pas été revalorisé depuis 2012, ne suffisent plus, selon les insoumis."
   },
   {
-    "id": "c827d4bdaaa9ae672784cfec5a7bc32e",
+    "id": "d4fc5494b5e88dd9d66aafde24c6c8c0",
     "source": "Libération",
-    "title": "«Il fait le pronostic que Le Pen va gagner» : Nicolas Sarkozy, celui qui veut pousser la droite dans les bras du RN",
-    "link": "https://www.liberation.fr/politique/il-fait-le-pronostic-que-le-pen-va-gagner-nicolas-sarkozy-celui-qui-veut-pousser-la-droite-dans-les-bras-du-rn-20261129_ZCXJPZWWNBAEVPEPW3J35PU43Q/",
-    "date": "Sun, 29 Nov 2026 19:18:50 +0000",
-    "summary": "L’ex-chef de l’Etat, qui attend ce lundi la décision du procès en appel dans le dossier libyen, croit, sans la souhaiter, la victoire du RN à la présidentielle inévitable. Et estime que sa famille politique aurait un coup à jouer en accompagnant Marine Le Pen si elle arrivait au pouvoir."
+    "title": "Pourquoi et comment Raphaël Glucksmann s’est retrouvé à faire de la figuration sur OSS 117",
+    "link": "https://www.liberation.fr/politique/pourquoi-et-comment-raphael-glucksmann-sest-retrouve-a-faire-de-la-figuration-sur-oss-117-20261130_IXP6XCA26VEONIAHOMTCBWIIHI/",
+    "date": "Mon, 30 Nov 2026 10:08:54 +0000",
+    "summary": "Dans une interview publiée ce dimanche 29 novembre, l’actrice Bérénice Bejo révèle que le candidat à la présidentielle apparaît dans l’une des scènes de la célèbre comédie de Michel Hazanavicius."
   },
   {
-    "id": "b61aadf2c89d4bc554882fa45c0594b8",
+    "id": "367d0069a33bb35c795ecff3c64a06ac",
     "source": "Libération",
-    "title": "Nicolas Sarkozy ou la tentation de l’extrême droite",
-    "link": "https://www.liberation.fr/idees-et-debats/editorial/nicolas-sarkozy-ou-la-tentation-de-lextreme-droite-20261129_Y7H2W7FSGFCRLOBBDZTJOKRTGI/",
-    "date": "Sun, 29 Nov 2026 19:17:57 +0000",
-    "summary": "Dans la perspective d’une victoire de Marine Le Pen à la présidentielle, l’ex-chef de l’Etat, qui saura ce lundi s’il est condamné en appel dans le dossier libyen, pousse la droite à un rapprochement avec le RN."
+    "title": "Cette archive anti-Vichy par laquelle Jean-Noël Barrot en appelle aux «esprits de résistance» avant la présidentielle",
+    "link": "https://www.liberation.fr/politique/cette-archive-anti-vichy-par-laquelle-jean-noel-barrot-en-appelle-aux-esprits-de-resistance-avant-la-presidentielle-20261130_WMPTJTPGHJEPTB6HGRHTVK7E64/",
+    "date": "Mon, 30 Nov 2026 10:07:53 +0000",
+    "summary": "Le ministre des Affaires étrangères a exhumé et diffusé la lettre de démission d’un haut fonctionnaire dénonçant en 1941 la collaboration. Un geste qui ne vise peut-être pas seulement qui vous pensez."
   },
   {
-    "id": "4b5b46035c2bc148519728cafbecce56",
+    "id": "3c6ca17dd200fd9667e21faf874bc919",
     "source": "Libération",
-    "title": "Au lendemain des incidents à Biarritz, polémiques sur les banquets du Canon français",
-    "link": "https://www.liberation.fr/politique/au-lendemain-des-incidents-a-biarritz-polemiques-sur-les-banquets-du-canon-francais-20261129_Y2SYJJ4CHNFENIAB36FIQWKRXQ/",
-    "date": "Sun, 29 Nov 2026 19:10:57 +0000",
-    "summary": "Interrogée sur LCI ce 29 novembre, la cheffe de file des députés insoumis a dénoncé la «valorisation du nazisme» et les insultes «homophobes et racistes» proférées lors de ces événements identitaires, cofinancés par le milliardaire d’extrême droite Pierre-Edouard Stérin."
+    "title": "Apologie du terrorisme : l’eurodéputée LFI Rima Hassan condamnée à six mois de prison avec sursis",
+    "link": "https://www.liberation.fr/societe/police-justice/apologie-du-terrorisme-leurodeputee-lfi-rima-hassan-condamnee-a-six-mois-de-prison-avec-sursis-20261130_LE5R2J6ZNBHRRJ3GD7OTGBJ6GI/",
+    "date": "Mon, 30 Nov 2026 09:55:07 +0000",
+    "summary": "L’eurodéputée insoumise a été condamnée ce lundi 30 novembre, par la 10e chambre correctionnelle du tribunal judiciaire pour avoir retweeté une citation du terroriste japonais Kozo Okamoto."
   },
   {
-    "id": "4340bffe93b197e50dea575c06d76e36",
+    "id": "5369dbb6a26f5f8167bd8ce5e9583de6",
     "source": "Libération",
-    "title": "Canon français à Biarritz, XV de France, mort de Mike Love... L’actu de ce week-end des 28 et 29 novembre",
-    "link": "https://www.liberation.fr/international/europe/canon-francais-a-biarritz-xv-de-france-mort-de-mike-love-lactu-de-ce-week-end-des-28-et-29-novembre-20261129_3SOUCFTIDFHR7PHZF3CJCNDN5I/",
-    "date": "Sun, 29 Nov 2026 18:57:29 +0000",
-    "summary": "La rédaction de «Libération» récapitule les principales actualités du week-end."
+    "title": "Après un puissant séisme de magnitude 7,4 au large de l’Alaska, l’alerte au tsunami levée",
+    "link": "https://www.liberation.fr/international/amerique/apres-un-puissant-seisme-de-magnitude-74-au-large-de-lalaska-lalerte-au-tsunami-levee-20261130_IW7LKBF5MVE6PD5DPQ2BIED7NE/",
+    "date": "Mon, 30 Nov 2026 09:37:03 +0000",
+    "summary": "Dans la foulée du tremblement de terre, le centre américain de surveillance a émis un avertissement pour toutes les îles Aléoutiennes, un archipel situé en mer de Béring, qui comptent quelque 7 000 habitants."
   },
   {
-    "id": "013cbb190946d74fc0558b8c83e1fa01",
+    "id": "471bf666256ad7c603223d1ec6cec8bf",
     "source": "Libération",
-    "title": "Budget : premier feu vert au Sénat, à l’aube d’une semaine de négociations",
-    "link": "https://www.liberation.fr/politique/budget-premier-feu-vert-au-senat-a-laube-dune-semaine-de-negociations-20261129_CFLQ7WWTCZEYLO3H7YC2KNSOOQ/",
-    "date": "Sun, 29 Nov 2026 18:43:33 +0000",
-    "summary": "La chambre haute a adopté ce dimanche 29 novembre la partie recettes du projet de loi de finances pour 2027, sur fond de récession. Le Premier ministre recevra la semaine prochaine les représentants des groupes parlementaires pour parler compromis."
+    "title": "Retraite par capitalisation : derrière les promesses présidentielles, des rendements pas garantis et un problème de financement",
+    "link": "https://www.liberation.fr/economie/social/retraite-par-capitalisation-derriere-les-promesses-presidentielles-des-rendements-pas-garantis-et-un-probleme-de-financement-20261128_SUG54RR4VRCZFPITIPR7HD3THU/",
+    "date": "Mon, 30 Nov 2026 09:33:57 +0000",
+    "summary": "Promue notamment par Marine Le Pen, l’idée d’instaurer une part obligatoire de capitalisation dans le système de retraites français se heurte à des obstacles qui atténuent grandement les ambitions affichées."
   },
   {
-    "id": "574a03c52bcd51faa68659aebe91bc67",
+    "id": "66426266f17898b5e556ecd65216bff9",
     "source": "Libération",
-    "title": "Quatorze sportifs français arrêtés pour la profanation d’un site archéologique au Chili",
-    "link": "https://www.liberation.fr/international/amerique/quatorze-sportifs-francais-arretes-pour-la-profanation-dun-site-archeologique-au-chili-20261129_HZ3V7N7KWBDU5KELOCVJC4OD5M/",
-    "date": "Sun, 29 Nov 2026 17:04:44 +0000",
-    "summary": "Ils sont accusés d’avoir pénétré illégalement sur la colline sacrée du Géant de Tarapacá. C’est la vidéo publiée par leur équipementier sur les réseaux qui a alerté les autorités chiliennes."
+    "title": "Une sécheresse «sans précédent» : dans les Antilles françaises, pénuries et coupures d’eau à répétition",
+    "link": "https://www.liberation.fr/environnement/biodiversite/une-secheresse-sans-precedent-dans-les-antilles-francaises-penuries-et-coupures-deau-a-repetition-20261130_F7NXZ6W7TVFAHFWL2DBR34YDI4/",
+    "date": "Mon, 30 Nov 2026 09:31:59 +0000",
+    "summary": "Le 19 novembre, les autorités ont notamment placé l’île de la Martinique au niveau 3 «alerte renforcée», sur une échelle de 4. Une décision impliquant un durcissement des restrictions d’usage de l’eau avec des coupures organisées par roulement."
   },
   {
-    "id": "f54623b0eb263f7e73ff427c082c3714",
+    "id": "24b944cff1c457500e7d272ba9d97ddb",
     "source": "Libération",
-    "title": "Budget : Sébastien Chenu brandit «l’esprit de responsabilité» des députés RN si une censure se présentait",
-    "link": "https://www.liberation.fr/politique/budget-sebastien-chenu-brandit-lesprit-de-responsabilite-des-deputes-rn-si-une-censure-se-presentait-20261129_W64WJ5QUSJDXVKW2CZTWB5EMBY/",
-    "date": "Sun, 29 Nov 2026 16:49:49 +0000",
-    "summary": "L’élu a toutefois prévenu, dimanche 29 novembre sur BFM TV, que le groupe qu’il préside à l’Assemblée nationale «ne s’interdit rien» et exclut de voter le projet de loi de finances."
+    "title": "Dans la Creuse, un château au cœur d’une escroquerie présumée à 40 millions d’euros",
+    "link": "https://www.liberation.fr/societe/police-justice/dans-la-creuse-un-chateau-au-coeur-dune-escroquerie-presumee-a-40-millions-deuros-20261130_OLHCZP2LGRCUTK3F6TVKALEQWQ/",
+    "date": "Mon, 30 Nov 2026 09:26:50 +0000",
+    "summary": "Promis à devenir un complexe hôtelier de luxe, le domaine de la Cazine à Noth n’est plus qu’un chantier abandonné, au centre d’une vaste enquête financière. Des centaines d’investisseurs, essentiellement étrangers ont été escroqués."
   },
   {
-    "id": "fff700857a69a302fd1d7a588171a55c",
+    "id": "7cfdbede80ab0d69c51cac8983ad68ea",
     "source": "Libération",
-    "title": "Birmanie : des bombardements sur des lieux mariage et de marché tue une cinquantaine de personnes",
-    "link": "https://www.liberation.fr/international/asie-pacifique/birmanie-une-frappe-aerienne-sur-un-lieu-de-reception-de-mariage-fait-au-moins-20-morts-20261128_JO2BG3HWP5CJ5GBMNZSFGAIGRE/",
-    "date": "Sun, 29 Nov 2026 16:39:10 +0000",
-    "summary": "L’armée contrôle la ville de Moe Bye, l’une de celles ciblées samedi 28 novembre, alors que les forces d’opposition opèrent dans les villages et les zones rurales alentour. La ville de Mrauk-U a aussi été touchée."
+    "title": "Après six mois, la Saison Méditerranée se conclut dans la concorde",
+    "link": "https://www.liberation.fr/culture/apres-six-mois-la-saison-mediterranee-se-conclut-dans-la-concorde-20261130_L4QLYIFSJNC75ECSBCIDQMXMOE/",
+    "date": "Mon, 30 Nov 2026 09:03:52 +0000",
+    "summary": "Déployé dans plus de 60 villes de France, l’événement diplomatico-culturel a mis à l’honneur comme jamais l’influence contemporaine des cultures du Maghreb et du Moyen-Orient. Malgré une gestation complexe et le soutien timide de certaines collectivités, il aura échappé aux attaques et polémiques."
   },
   {
-    "id": "d6b151e30e1dab39411eb1be8b600257",
+    "id": "74a003af7db2f6003187896820db0f50",
     "source": "Libération",
-    "title": "La justice israélienne va demander la peine de mort contre un Palestinien accusé d’avoir tué un colon, une première",
-    "link": "https://www.liberation.fr/international/moyen-orient/la-justice-israelienne-va-demander-la-peine-de-mort-contre-un-palestinien-accuse-davoir-tue-un-colon-une-premiere-20261129_ER7HA6LHQJDNNKTGUXFPYVTBPQ/",
-    "date": "Sun, 29 Nov 2026 16:22:22 +0000",
-    "summary": "Les autorités du pays ont annoncé ce 29 novembre qu’elles allaient déposer le premier acte d’accusation de ce type depuis l’entrée en vigueur d’une loi très décriée. Le texte avait été taillé pour ne s’appliquer qu’aux Palestiniens condamnés pour des attaques anti-israéliennes."
+    "title": "«T’as perdu, on se serre la main et à bientôt» : les Bleus contre-attaquent après les critiques de Sud-Africains",
+    "link": "https://www.liberation.fr/sports/tas-perdu-on-se-serre-la-main-et-a-bientot-les-bleus-contre-attaquent-apres-les-critiques-de-sud-africains-20261130_V6JR4K7S6ZE6FFMONJPUUFKLKY/",
+    "date": "Mon, 30 Nov 2026 08:49:19 +0000",
+    "summary": "Antoine Dupont et Thomas Ramos ont été accusés d’avoir eu des comportements «puérils» lors de la victoire du XV de France dimanche soir. Les reproches viennent d’Eben Etzebeth, lui-même pas le joueur le plus fair-play."
   },
   {
-    "id": "96e42bfac6c84495da8cd1396163720b",
+    "id": "10589c61366d643d7bf7993d2df12a95",
     "source": "Libération",
-    "title": "Procès d’un enseignant accusé de viols à Bordeaux : «Il nous a dit de ne rien dire, que c’était un secret»",
-    "link": "https://www.liberation.fr/societe/education/proces-dun-enseignant-accuse-de-viols-a-bordeaux-il-nous-a-dit-de-ne-rien-dire-que-cetait-un-secret-20261129_G76PH644SBESZDNBM2OBNXRIUQ/",
-    "date": "Sun, 29 Nov 2026 16:19:18 +0000",
-    "summary": "Gilles Delignac, ancien professeur de CM1 dans l’établissement privé catholique Saint-Genès, comparaît à partir de ce lundi 30 novembre pour dix-huit viols et six agressions sexuelles sur d’anciennes élèves. Trente-six victimes se sont déclarées."
+    "title": "Irak : sept nouveaux jihadistes français condamnés à la perpétuité, dont Adrien Guihal",
+    "link": "https://www.liberation.fr/international/moyen-orient/irak-sept-nouveaux-jihadistes-francais-condamnes-a-la-perpetuite-dont-adrien-guihal-20261130_ZZLSV7HNTNEN5MCHJW7G2PAFZQ/",
+    "date": "Mon, 30 Nov 2026 08:35:43 +0000",
+    "summary": "Ces nouveaux jugements portent à 45 le nombre de Français condamnés par la justice irakienne depuis le mois de septembre. Trois ont notamment été condamnés à quinze ans d’emprisonnement."
+  },
+  {
+    "id": "3f7ad34e4a184ed3c3d9fd6729ede0ad",
+    "source": "Reporterre",
+    "title": "« Nous passons du côté obscur de l'histoire » : avec l'extrême droite au pouvoir, l'Espagne dit adieu à la transition écologique",
+    "link": "https://reporterre.net/Nous-passons-du-cote-obscur-de-l-histoire-avec-l-extreme-droite-au-pouvoir-l-Espagne-dit",
+    "date": "2026-11-30T08:55:11Z",
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261129__d8zb3a9__v1__highres__spainelectionpoliticsvote_1_-37edf.jpg?1796028923\" width=\"700\" />\n<p>Après les élections du 29 novembre, le parti d'extrême droite Vox, qui nie activement le péril climatique, entrera certainement au gouvernement. Les écologistes continueront de lutter, certifient-ils. <br class=\"autobr\" />\nSéville (Espagne), correspondance <br class=\"autobr\" />\nL'Espagne bascule de l'autre côté. Elle était l'un des derniers remparts contre le backlash écologique en Europe. Le pays s'apprête à devenir un de ses promoteurs. D'une coalition de gauche qui avançait dans la bonne direction malgré ses insuffisances, il (…)</p>\n\n            <a href=\"https://reporterre.net/Nous-passons-du-cote-obscur-de-l-histoire-avec-l-extreme-droite-au-pouvoir-l-Espagne-dit?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Autres-infos\" rel=\"directory\">Info</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Europe\" rel=\"tag\">Europe</a>\n            , \n                <a href=\"https://reporterre.net/Politique\" rel=\"tag\">Politique</a>"
+  },
+  {
+    "id": "691c1051a17d30b22def42d7897d48d2",
+    "source": "Reporterre",
+    "title": "« La nouveauté inquiétante, c'est la banalisation des armes nucléaires dans le discours politique »",
+    "link": "https://reporterre.net/La-nouveaute-inquietante-c-est-la-banalisation-des-armes-nucleaires-dans-le-discours",
+    "date": "2026-11-30T08:22:02Z",
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/afp__20170913__sd87n__v1__highres__germanynuclearprotest_1_-85bb2.jpg?1796026923\" width=\"700\" />\n<p>La première conférence d'examen du Traité sur l'interdiction des armes nucléaires s'ouvre le 30 novembre avec l'objectif d'éliminer ces armes et d'aider les victimes. Il faut accélérer, certifie Jean-Marie Collin, le directeur d'Ican France, tant les tensions s'accentuent entre les pays. <br class=\"autobr\" /> Un nouveau coup de pression pour un monde sans bombes atomiques<small class=\"fine d-inline\"> </small>? Le 30 novembre s'ouvre à New York la première conférence d'examen du Traité sur l'interdiction des armes nucléaires (Tian). Adopté le 7 (…)</p>\n\n            <a href=\"https://reporterre.net/La-nouveaute-inquietante-c-est-la-banalisation-des-armes-nucleaires-dans-le-discours?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Entretien-19\" rel=\"directory\">Entretien</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Politique\" rel=\"tag\">Politique</a>\n            , \n                <a href=\"https://reporterre.net/Nucleaire\" rel=\"tag\">Nucléaire</a>"
+  },
+  {
+    "id": "4d6da23f89a0aaffd918d1fc37ed1610",
+    "source": "Reporterre",
+    "title": "« Renoncer au vélo, la France ne peut pas se le permettre » : l'alerte de 40 députés et sénateurs",
+    "link": "https://reporterre.net/Renoncer-au-velo-la-France-ne-peut-pas-se-le-permettre-l-alerte-de-40-deputes-et",
+    "date": "2026-11-30T05:00:00Z",
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"466\" src=\"https://reporterre.net/local/cache-vignettes/L700xH466/afp__20260618__hl_aboureau_3201388__v1__highres__francelyonbicyclecyclepath-08149.jpg?1796014801\" width=\"700\" />\n<p>Dans cette tribune, des députés et des sénateurs appellent le gouvernement à stopper les baisses de financement et à réellement investir dans la révolution du vélo. Pour la santé, et pour l'écologie du quotidien. <br class=\"autobr\" /> Olivier Jacquin est sénateur de Meurthe-et-Moselle<small class=\"fine d-inline\"> </small>; Daniel Salmon est sénateur d'Ille-et-Vilaine<small class=\"fine d-inline\"> </small>; Laurence Muller-Bronn est sénatrice du Bas-Rhin<small class=\"fine d-inline\"> </small>; Jacques Fernique est ancien sénateur du Bas-Rhin. Cette tribune est signée par des sénateurs et députés, listés en fin du texte. (…)</p>\n\n            <a href=\"https://reporterre.net/Renoncer-au-velo-la-France-ne-peut-pas-se-le-permettre-l-alerte-de-40-deputes-et?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Tribune-15\" rel=\"directory\">Tribune</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Transports\" rel=\"tag\">Transports</a>"
   },
   {
     "id": "afe25545cfdc029a87076f19d90814a7",
@@ -416,147 +440,123 @@
     "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/brasmontresgeant-3dca9.jpg?1795757401\" width=\"700\" />\n<p>Cyberattaques en hausse, potentielle perte de contrôle... L'<span class=\"caps\">IA</span> risque-t-elle de condamner l'humanité<small class=\"fine d-inline\"> </small>? Pour les chercheurs interrogés, la puissance grandissante des entreprises du secteur et leurs dégâts environnementaux sont bien plus préoccupants. <br class=\"autobr\" /> «<small class=\"fine d-inline\"> </small>On est sur un niveau de menace particulièrement grave et inédit.<small class=\"fine d-inline\"> </small>» Le 19 novembre, à l'issue d'une réunion interministérielle consacrée à la cybersécurité, le Premier ministre Sébastien Lecornu a tiré la sonnette d'alarme lors d'une (…)</p>\n\n            <a href=\"https://reporterre.net/IApocalypse-un-fantasme-qui-masque-les-dangers-reels-derriere-l-intelligence-artificielle?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Autres-infos\" rel=\"directory\">Info</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Numerique\" rel=\"tag\">Numérique</a>"
   },
   {
-    "id": "0bc929cb22f66a54aaabf9f05903b806",
-    "source": "Reporterre",
-    "title": "Six jours consécutifs à +2 °C : nouveau record de température",
-    "link": "https://reporterre.net/Six-jours-consecutifs-a-2-oC-nouveau-record-de-temperature",
-    "date": "2026-11-26T17:32:01Z",
-    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261024__fajri-notitle261023_npdtv__v1__highres__wildfirenearresidentialareain-a678b.jpg?1795714448\" width=\"700\" />\n<p>Toujours plus chaud. La température à la surface de la Terre a atteint le 23 novembre son niveau de température le plus élevé jamais enregistré. Pour la première fois, les températures ont été supérieures de 2 °C aux niveaux préindustriels pendant six jours consécutifs, rapporte le Guardian. «<small class=\"fine d-inline\"> </small>Il s'agit d'une anomalie thermique mondiale exceptionnelle<small class=\"fine d-inline\"> </small>», a déclaré Samantha Burgess, responsable stratégique pour le climat au sein du service Copernicus sur le changement climatique. <br class=\"autobr\" />\nCes pics (…)</p>\n\n            <a href=\"https://reporterre.net/Six-jours-consecutifs-a-2-oC-nouveau-record-de-temperature?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Breves-20\" rel=\"directory\">En bref</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Climat-18\" rel=\"tag\">Climat </a>"
-  },
-  {
-    "id": "d991f2405b0e927fc02ae20f34f0cd43",
-    "source": "Reporterre",
-    "title": "1 million de grévistes : les ouvrières du textile luttent contre leurs salaires misérables",
-    "link": "https://reporterre.net/1-million-de-grevistes-les-ouvrieres-du-textile-luttent-contre-leurs-salaires-miserables",
-    "date": "2026-11-26T16:42:16Z",
-    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261009__rashid-garments261009_npbqc__v1__highres__garmentsworkersprotestrally-661ef.jpg?1795711343\" width=\"700\" />\n<p>Depuis plusieurs semaines, les ouvrières bangladaises se battent pour de meilleurs salaires. Face à elles, une industrie de la mode prête à broyer les corps et les écosystèmes pour toujours plus de vêtements à bas prix. <br class=\"autobr\" /> Au milieu de la chaotique mégapole de Dacca, capitale du Bangladesh, les 26 usines du groupe Ha-Meem, qui emploient environ 70 000 ouvrières textiles , restent fermées. Le nom de ce sous-traitant industriel géant est inconnu du grand public, mais les vêtements qu'il (…)</p>\n\n            <a href=\"https://reporterre.net/1-million-de-grevistes-les-ouvrieres-du-textile-luttent-contre-leurs-salaires-miserables?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Autres-infos\" rel=\"directory\">Info</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/International\" rel=\"tag\">Monde</a>\n            , \n                <a href=\"https://reporterre.net/Quotidien\" rel=\"tag\">Quotidien</a>"
-  },
-  {
-    "id": "bf55414804e7e3f746cafb7f4874ff28",
-    "source": "Reporterre",
-    "title": "« Inexplicable et inexcusable » : les maires manifestent contre les coupes budgétaires dans la rénovation",
-    "link": "https://reporterre.net/Inexplicable-et-inexcusable-les-maires-manifestent-contre-les-coupes-budgetaires-dans-la",
-    "date": "2026-11-26T16:34:39Z",
-    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/26112026_nmn_7556_manifmaires__c_nnoman_resized-33aad.jpg?1795710881\" width=\"700\" />\n<p>Une trentaine de maires et porteurs de certificats d'économies d'énergie se sont rassemblés à Paris, le 26 novembre, pour dénoncer la réduction et la disparition des principaux outils de rénovation thermique des bâtiments publics. <br class=\"autobr\" />\nParis, reportage <br class=\"autobr\" />\n«<small class=\"fine d-inline\"> </small>Passoires, bouilloires, mêmes souffrances<small class=\"fine d-inline\"> </small>», «<small class=\"fine d-inline\"> </small>La chaleur monte, les aides baissent<small class=\"fine d-inline\"> </small>», «<small class=\"fine d-inline\"> </small>Politique de la terre brûlée, canicule garantie<small class=\"fine d-inline\"> </small>»… Porte de Versailles, à Paris, une trentaine de personnes brandissent des pancartes, sous les yeux (…)</p>\n\n            <a href=\"https://reporterre.net/Inexplicable-et-inexcusable-les-maires-manifestent-contre-les-coupes-budgetaires-dans-la?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Reportage\" rel=\"directory\">Reportage</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Luttes\" rel=\"tag\">Luttes</a>\n            , \n                <a href=\"https://reporterre.net/Politique\" rel=\"tag\">Politique</a>"
-  },
-  {
-    "id": "0db7df85471b5847f91d31815e03c809",
+    "id": "c34f005d1f887fcb4ee1cb64110dbdb1",
     "source": "BFMTV",
-    "title": "Espagne: les mots de Pedro Sánchez après la victoire de la droite et l'extrême droite",
-    "link": "https://www.bfmtv.com/international/europe/espagne/video-espagne-les-mots-de-pedro-sanchez-apres-la-victoire-de-la-droite-et-l-extreme-droite_VN-202611290470.html",
-    "date": "Sun, 29 Nov 2026 23:08:31 GMT",
-    "summary": "Les Espagnols étaient convoqués aux urnes ce dimanche 29 novembre lors d'un scrutin anticipé provoqué par le Premier ministre socialiste, Pedro Sánchez, alors que sa place était menacée par le regain conservateur et la poussée de l'extrême droite.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/lLw0_aXDVi8XwCG4_G29EvdY2Xc=/0x0:1280x720/800x0/images/Espagne-les-mots-de-Pedro-Sanchez-apres-la-victoire-de-la-droite-et-l-extreme-droite-2392826.jpg\" />"
+    "title": "INFO BFMTV. \"Je n’attends pas seulement un verdict\": avant la décision dans le procès de Robert Ménard, la \"fiancée de Béziers\" revient sur l'affaire",
+    "link": "https://www.bfmtv.com/police-justice/proces/info-bfmtv-je-n-attends-pas-seulement-un-verdict-avant-la-decision-dans-le-proces-de-robert-menard-la-fiancee-de-beziers-revient-sur-l-affaire_AN-202611300391.html",
+    "date": "Mon, 30 Nov 2026 10:44:19 GMT",
+    "summary": "Le maire de Béziers, Robert Ménard est poursuivi pour avoir refusé de célébrer le mariage d'un ressortissant algérien, visé par une obligation de quitter le territoire français (OQTF), avec une citoyenne française. Alors que le tribunal judiciaire de Montpellier doit rendre sa décision ce mardi, Eva Marty, surnommée \"la fiancée de Béziers\", revient auprès de BFMTV sur cette affaire.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/gMR136OG3qaHa472YOdRB_IfBAo=/4x102:1076x705/800x0/images/Eva-et-Mustapha-se-sont-dit-oui-en-Algerie-le-14-juillet-2026-trois-ans-apres-le-refus-de-les-unir-de-Robert-Menard-2353184.jpg\" />"
   },
   {
-    "id": "d1eda9f686312ea2c7914114e1fa20b3",
+    "id": "4287af8d2d38d7b8458edb3a173b0050",
     "source": "BFMTV",
-    "title": "Toulouse 3-2 Rennes : \"Les joueurs commencent à être marqués\", les Rennais sont en pleine crise",
-    "link": "https://rmcsport.bfmtv.com/replay-emissions/after-foot/video-toulouse-3-2-rennes-les-joueurs-commencent-a-etre-marques-les-rennais-sont-en-pleine-crise_VN-202611290468.html",
-    "date": "Sun, 29 Nov 2026 23:07:05 GMT",
-    "summary": "Défaits à Toulouse sur le score de 3-2, les joueurs rennais vivent des temps compliqués avec le départ récent de Franck Haise. Malgré le retour d'Estéban Lepaul, le club breton n'est pas parvenu à prendre les trois points.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/imoxS2MiZSQ25wJtSPaL6LeTUQk=/0x0:1280x720/800x0/images/Toulouse-3-2-Rennes-Les-joueurs-commencent-a-etre-marques-les-Rennais-sont-en-pleine-crise-2392824.jpg\" />"
+    "title": "Son taux pourrait passer de 1,7% à 2,5% au 1er février: délaissé par les Français, le Livret A va-t-il redevenir intéressant en 2027?",
+    "link": "https://www.bfmtv.com/economie/patrimoine/placements-epargne/son-taux-pourrait-passer-de-1-7-a-2-5-au-1er-fevrier-delaisse-par-les-francais-le-livret-a-va-t-il-redevenir-interessant-en-2027_AV-202611300387.html",
+    "date": "Mon, 30 Nov 2026 10:41:33 GMT",
+    "summary": "Actuellement à 1,7%, le taux du Livret devrait significativement augmenter au 1er février pour tenir compte du rebond de l'inflation.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/2aTKgqvy_rAoXisqWoJvxHFzI5c=/0x1:2048x1153/800x0/images/Livret-A-2214685.jpg\" />"
   },
   {
-    "id": "a8c954f2d13486ff44c531c3bd6b815d",
+    "id": "7fda86150f8817cdcaa491e6f0f9e62d",
     "source": "BFMTV",
-    "title": "Canon français : symbole des fractures françaises ? - 29/11",
-    "link": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-canon-francais-symbole-des-fractures-francaises-29-11_VN-202611290471.html",
-    "date": "Sun, 29 Nov 2026 23:03:51 GMT",
-    "summary": "Chaque week-end, Alice Darfeuille vous accompagne de 21h à 00h dans BFM Grand Soir.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/fk3nNXygLIxWEYiebbOVxC1sdyQ=/0x0:1280x720/800x0/images/Canon-francais-symbole-des-fractures-francaises-29-11-2392827.jpg\" />"
+    "title": "Le réseau de satellites Starlink aurait été utilisé par l'Iran pour mener des attaques contre l'armée américaine: SpaceX dit n'avoir \"aucune preuve\", le Pentagone dément, mais pas Donald Trump",
+    "link": "https://www.bfmtv.com/tech/actualites/telecoms/le-reseau-de-satellites-starlink-aurait-ete-utilise-par-l-iran-pour-mener-des-attaques-contre-l-armee-americaine-space-x-dit-n-avoir-aucune-preuve-le-pentagone-dement-mais-pas-donald-trump_AD-202611300384.html",
+    "date": "Mon, 30 Nov 2026 10:40:30 GMT",
+    "summary": "Selon le Washington Post, l'Iran a utilisé Starlink pour mener des attaques contre les États-Unis quelques jours après le début de la guerre au Moyen-Orient. Des informations qu'Elon Musk et son entreprise SpaceX, ainsi que le Pentagone, ont démenties.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/Lu8qPnkgUsIDH6eNY6A-96l5McI=/0x105:2048x1257/800x0/images/Starlink-2263324.jpg\" />"
   },
   {
-    "id": "ea1ad6c66bff36da97ad3c2424c8cf1e",
+    "id": "2078f04df8b808489655e0151d8290a0",
     "source": "BFMTV",
-    "title": "\"Une triste nuite pour notre pays\": Pedro Sanchez réagi après sa défaite face la droite et à l'extrême droite",
-    "link": "https://www.bfmtv.com/international/europe/espagne/une-triste-nuite-pour-notre-pays-pedro-sanchez-reagi-apres-sa-defaite-face-la-droite-et-a-l-extreme-droite_AD-202611290463.html",
-    "date": "Sun, 29 Nov 2026 22:52:27 GMT",
-    "summary": "Le Parti populaire (droite) a remporté ce dimanche 29 novembre les législatives anticipées en Espagne, devançant le Parti socialiste de Pedro Sanchez, et pourrait même atteindre la majorité absolue au Congrès des députés grâce à l'apport de l'extrême droite, en nette hausse.  <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/cgsBx3_2dPv84aOQC_Eex0lhdpQ=/0x108:2048x1260/800x0/images/x-2266186.jpg\" />"
+    "title": "Le coffre-fort : Angélique de Lencquesaing - Hospices de Beaune, le bilan de l'édition 2026 - 30/11",
+    "link": "https://www.bfmtv.com/economie/replay-emissions/bfm-patrimoine/video-le-coffre-fort-angelique-de-lencquesaing-hospices-de-beaune-le-bilan-de-l-edition-2026-30-11_VN-202611300389.html",
+    "date": "Mon, 30 Nov 2026 10:40:02 GMT",
+    "summary": "Ce lundi 30 novembre, Antoine Larigaudrie vous présente le coffre-fort dans son émission Tout pour investir sur BFM Business. Retrouvez l'émission du lundi au vendredi et réécoutez la en podcast.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/S_Sh1RCwfD1wkmrDRISc6r3BwOo=/0x0:1280x720/800x0/images/Le-coffre-fort-Angelique-de-Lencquesaing-Hospices-de-Beaune-le-bilan-de-l-edition-2026-30-11-2393100.jpg\" />"
   },
   {
-    "id": "fc8e029ca7f073443b08707a9438027e",
+    "id": "ddffdb3793491b5a9786ed802bd585d9",
     "source": "BFMTV",
-    "title": "Sainte-Soline: une centaine de manifestants anti-bassines ont organisé un convoi à vélo contre un possible remplissage",
-    "link": "https://www.bfmtv.com/societe/manifestations/sainte-soline-une-centaine-de-manifestants-anti-bassines-ont-organise-un-convoi-a-velo-contre-un-possible-remplissage_AD-202611290462.html",
-    "date": "Sun, 29 Nov 2026 22:50:53 GMT",
-    "summary": "Des militants à vélo, dont une dizaine d'enfants, ont pris part à une \"manif familiale\" pour protester contre l'arrêté préfectoral susceptible d'autoriser le remplissage de la réserve d'irrigation, dite \"mégabassine\", de Sainte-Soline, théâtre de violents affrontements avec les forces de l'ordre en 2022 et 2023. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/uOCnj314hWdDNE-LeorjudwNAhg=/0x106:2048x1258/800x0/images/Sainte-Soline-2392799.jpg\" />"
+    "title": "\"Touchant et authentique\", \"pas un documentaire royal classique\": la presse britannique émue par le documentaire sur le cancer de la princesse Kate",
+    "link": "https://www.bfmtv.com/people/tetes-couronnees/pas-un-documentaire-royal-classique-la-presse-britannique-emue-par-le-documentaire-sur-le-cancer-de-la-princesse-kate_AV-202611300380.html",
+    "date": "Mon, 30 Nov 2026 10:29:00 GMT",
+    "summary": "Le documentaire \"Heal\", sur le combat de la princesse de Galles contre le cancer, a été diffusé dimanche 29 novembre au Royaume-Uni. La presse britannique salue l'exercice. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/DtVP_644tqmYhnv2PKG1Yx8N_bo=/23x2:1143x632/800x0/images/La-princesse-Kate-2393057.jpg\" />"
   },
   {
-    "id": "44c279907bd621bc48927030d30d5566",
+    "id": "83f7ff0d26313767816b39bc4aa739d7",
     "source": "BFMTV",
-    "title": "Législatives en Espagne: les mots de Pedro Sánchez, Premier ministre",
-    "link": "https://www.bfmtv.com/international/europe/espagne/video-legislatives-en-espagne-les-mots-de-pedro-sanchez-premier-ministre_VN-202611290458.html",
-    "date": "Sun, 29 Nov 2026 22:42:28 GMT",
-    "summary": "La victoire de l'opposition de droite et d'extrême droite en Espagne marque \"une triste nuit pour notre pays\", a déclaré le Premier ministre sortant Pedro Sanchez, dont le parti socialiste a été battu dimanche dans les législatives anticipées<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/C3fYIntoil78644-D7TwRlsrcZY=/0x0:1280x720/800x0/images/Legislatives-en-Espagne-les-mots-de-Pedro-Sanchez-Premier-ministre-2392816.jpg\" />"
+    "title": "Le placement à suivre : Benjamin Prod'homme - Diversification, investir dans les forêts - 30/11",
+    "link": "https://www.bfmtv.com/economie/replay-emissions/bfm-patrimoine/video-le-placement-a-suivre-benjamin-prod-homme-diversification-investir-dans-les-forets-30-11_VN-202611300381.html",
+    "date": "Mon, 30 Nov 2026 10:27:53 GMT",
+    "summary": "Ce lundi 30 novembre, Antoine Larigaudrie vous présente le placement à suivre dans l'émission Tout pour investir sur BFM Business. Retrouvez l'émission du lundi au vendredi et réécoutez la en podcast.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/uTmjhRuFAiyH050g2wQI1AsoyL0=/0x0:1280x720/800x0/images/Le-placement-a-suivre-Benjamin-Prod-homme-Diversification-investir-dans-les-forets-30-11-2393098.jpg\" />"
   },
   {
-    "id": "98cf46e21391cee94ff56463f303b98b",
+    "id": "022bb4fd594c50c359cb3ee21acfa0f9",
     "source": "BFMTV",
-    "title": "Législatives en Espagne : la droite et l’extrême droite en tête - 29/11",
-    "link": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-legislatives-en-espagne-la-droite-et-l-extreme-droite-en-tete-29-11_VN-202611290460.html",
-    "date": "Sun, 29 Nov 2026 22:36:21 GMT",
-    "summary": "Chaque week-end, Alice Darfeuille vous accompagne de 21h à 00h dans BFM Grand Soir.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/nUcUCs0PIimmWEB5im_E7D3EwOw=/0x0:1280x720/800x0/images/Legislatives-en-Espagne-la-droite-et-l-extreme-droite-en-tete-29-11-2392819.jpg\" />"
+    "title": "La boîte à outils : François-Xavier Soeur - France, de nouveau un pays d'héritiers - 30/11",
+    "link": "https://www.bfmtv.com/economie/replay-emissions/bfm-patrimoine/video-la-boite-a-outils-francois-xavier-soeur-france-de-nouveau-un-pays-d-heritiers-30-11_VN-202611300374.html",
+    "date": "Mon, 30 Nov 2026 10:16:52 GMT",
+    "summary": "Ce lundi 30 novembre, Antoine Larigaudrie vous présente la boîte à outils dans son émission Tout pour investir sur BFM Business. Retrouvez l'émission du lundi au vendredi et réécoutez la en podcast.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/iGLZ_rkMbHoheGcUPaz_w2rA4zk=/0x0:1280x720/800x0/images/La-boite-a-outils-Francois-Xavier-Soeur-France-de-nouveau-un-pays-d-heritiers-30-11-2393092.jpg\" />"
   },
   {
-    "id": "2450a652be7c2bad9231418861ab3440",
+    "id": "b03fecd9830915531b1584d8edb92531",
     "source": "BFMTV",
-    "title": "\"Je pensais plus à un ultimatum\": Yannick Cahuzac a été surpris par son éviction du RC Lens",
-    "link": "https://rmcsport.bfmtv.com/football/ligue-1/je-pensais-plus-a-un-ultimatum-yannick-cahuzac-a-ete-surpris-par-son-eviction-du-rc-lens_AV-202611290456.html",
-    "date": "Sun, 29 Nov 2026 22:36:18 GMT",
-    "summary": "Après un enchaînement de défaites, dont une déroute historique contre Côme en Ligue des champions (1-9), Yannick Cahuzac a été limogé par le RC Lens et remplacé par Didier Digard. Une fin d’aventure à laquelle ne s’attendait pas forcément Yannick Cahuzac, qui avait été intronisé deux mois plus tôt à la place de Dino Toppmöller.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/lD1MoaRsm-OSt813miBR3asmWGY=/0x180:1360x945/800x0/images/Yannick-Cahuzac-avec-Lens-lors-du-Trophee-des-champions-le-16-08-2026-2349818.jpg\" />"
+    "title": "DIRECT. Procès d'Émilie König: l'avocate générale demande une peine de 17 ans de réclusion criminelle",
+    "link": "https://www.bfmtv.com/police-justice/direct-proces-d-emilie-konig-les-requisitions-et-les-plaidoiries-attendues-au-dernier-jour-d-audience_LN-202611300310.html",
+    "date": "Mon, 30 Nov 2026 08:32:55 GMT",
+    "summary": "Depuis jeudi 26 novembre, Émilie König est jugée devant la cour d'assises spéciale de Paris pour \"association de malfaiteurs terroriste criminelle\", soupçonnée d'avoir, par une propagande très active, participé au recrutement de femmes pour l'organisation terroriste État islamique. Elle encourt une peine de 30 ans de réclusion criminelle.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/lMf4MH67WFTdC1mS4pv2Jw8QRks=/0x7:768x439/800x0/images/La-jihadiste-francaise-Emilie-Koenig-c-lors-de-son-proces-devant-une-cour-d-assises-speciale-au-palais-de-justice-de-Paris-le-26-novembre-2026-2392079.jpg\" />"
   },
   {
-    "id": "53d098b92dd282dc0c064f2cebf69401",
+    "id": "eb7bf81c05dcfd6f1a156a1bf8a92cab",
     "source": "BFMTV",
-    "title": "Espagne: \"Une triste nuit pour notre pays\", dit Pedro Sánchez après la victoire de la droite et l'extrême droite",
-    "link": "https://www.bfmtv.com/international/europe/espagne/video-espagne-une-triste-nuit-pour-notre-pays-dit-pedro-sanchez-apres-la-victoire-de-la-droite-et-l-extreme-droite_VN-202611290457.html",
-    "date": "Sun, 29 Nov 2026 22:34:52 GMT",
-    "summary": "Les Espagnols étaient convoqués aux urnes ce dimanche 29 novembre lors d'un scrutin anticipé provoqué par le Premier ministre socialiste, Pedro Sánchez, alors que sa place était menacée par le regain conservateur et la poussée de l'extrême droite.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/H49YtcJglddEMGSEoMezlcqX8MQ=/0x0:1280x720/800x0/images/Espagne-Une-triste-nuit-pour-notre-pays-dit-Pedro-Sanchez-apres-la-victoire-de-la-droite-et-l-extreme-droite-2392815.jpg\" />"
+    "title": "Affaire Marion Wagon: des fouilles menées dans le secteur d'Agen",
+    "link": "https://www.bfmtv.com/police-justice/video-affaire-marion-wagon-des-fouilles-menees-dans-le-secteur-d-agen_VN-202611300368.html",
+    "date": "Mon, 30 Nov 2026 10:05:14 GMT",
+    "summary": "Des fouilles sont actuellement menées par les gendarmes dans le secteur d'Agen, notamment la commune de Sérignac-sur-Garonne, a appris BFMTV d'une source proche du dossier, confirmant une information de Sud Ouest.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/f5MtCjQmZdKu_npp_8KbXklfmWE=/0x0:1280x720/800x0/images/Affaire-Marion-Wagon-des-fouilles-menees-dans-le-secteur-d-Agen-2393083.jpg\" />"
   },
   {
-    "id": "efccc51c96e8dd78b8aca99b0ee647e6",
+    "id": "f3dc57c922a28be5f6d7ebdcb8141e42",
     "source": "BFMTV",
-    "title": "Lyon-Monaco: le bon coup de l'ASM qui s'impose et revient à trois points de la deuxième place !",
-    "link": "https://rmcsport.bfmtv.com/football/ligue-1/direct-lyon-monaco-suivez-le-dernier-match-de-la-12e-journee-de-ligue-1-en-live_LS-202611290368.html",
-    "date": "Sun, 29 Nov 2026 18:19:14 GMT",
-    "summary": "La 12e journée de Ligue 1 s'achève par une victoire de Monaco sur la pelouse de Lyon 3-1, ce qui permet à l'ASM de revenir à trois points de la deuxième place détenue par le Paris FC. Coup d'arrêt pour Carlos Vicens qui connaît sa première défaite en championnat.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/bqdKQcDi_KYX4g1as8i0j65_iuc=/0x115:2048x1267/800x0/images/Folarin-Balogun-et-Vanderson-avec-Monaco-face-a-l-OL-29-novembre-2026-2392795.jpg\" />"
+    "title": "DIRECT. L'eurodéputée insoumise Rima Hassan condamnée à six mois de prison avec sursis pour apologie du terrorisme",
+    "link": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-gerard-larcher-reunit-ce-lundi-soir-les-candidats-de-la-droite-et-du-centre-pour-trancher-sur-le-mode-de-departage_LN-202611300146.html",
+    "date": "Mon, 30 Nov 2026 06:17:28 GMT",
+    "summary": "Le président du Sénat veut trouver urgemment un mode de départage entre les quatre concurrents du bloc central et de la droite pour éviter la dispersion des voix: Édouard Philippe, Gabriel Attal, Bruno Retailleau et David Lisnard. Ce lundi 30 novembre, à l’heure du dîner, Gérard Larcher tente le tout pour le tout au palais du Luxembourg.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/1ZRVsat3aa8GEWM4aMwq9ZWTiRk=/0x106:2048x1258/800x0/images/La-candidate-LFI-aux-europeennes-Rima-Hassan-a-Villepinte-le-16-mars-2024-1847925.jpg\" />"
   },
   {
-    "id": "8e4b151528d4be02dd5ad96227401764",
+    "id": "5a2c943e93f9d1e5abf1c33e4e6939eb",
     "source": "BFMTV",
-    "title": "Espagne: Pedro Sánchez, Premier ministre leader du Parti socialiste ouvrier et battu aux législatives, prend la parole",
-    "link": "https://www.bfmtv.com/international/europe/espagne/video-espagne-pedro-sanchez-premier-ministre-leader-du-parti-socialiste-ouvrier-et-battu-aux-legislatives-prend-la-parole_VN-202611290454.html",
-    "date": "Sun, 29 Nov 2026 22:29:40 GMT",
-    "summary": "Les Espagnols étaient convoqués aux urnes ce dimanche 29 novembre lors d'un scrutin anticipé provoqué par le Premier ministre socialiste, Pedro Sánchez, alors que sa place était menacée par le regain conservateur et la poussée de l'extrême droite.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/Jlif7A3PusQGUa8Qo9VsdYsSQhM=/0x0:1280x720/800x0/images/Espagne-Pedro-Sanchez-Premier-ministre-leader-du-Parti-socialiste-ouvrier-et-battu-aux-legislatives-prend-la-parole-2392814.jpg\" />"
+    "title": "Affaire Marion Wagon: des fouilles menées dans le secteur d'Agen, 30 ans après la disparition de la jeune fille",
+    "link": "https://www.bfmtv.com/police-justice/affaire-marion-wagon-des-fouilles-menees-dans-le-secteur-d-agen-30-ans-apres-la-disparition-de-la-jeune-fille_AV-202611300360.html",
+    "date": "Mon, 30 Nov 2026 09:58:59 GMT",
+    "summary": "Le 14 novembre 1996, alors qu'elle rentrait à pied de son école, Marion Wagon, 10 ans, disparaissait subitement à Agen. Près de 30 ans plus tard, la petite fille reste introuvable, mais l'espoir revient. L'enquête, chapeautée par le pôle \"cold case\" de Nanterre, connaît dernièrement de nouvelles avancées.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/ZJUiun2Xr3i2Dsf-HNWOsotZIgE=/0x180:1808x1197/800x0/images/Marion-Wagon-disparue-le-14-novembre-1996-a-Agen-1419306.jpg\" />"
   },
   {
-    "id": "aec1b55b201d9130ff5a80e35493e339",
+    "id": "3bf9b94ec8be5364ed5ef50ca88b185f",
     "source": "BFMTV",
-    "title": "Législatives en Espagne: sur X, Emmanuel Macron \"félicite Alberto Núñez Feijóo pour sa victoire\"",
-    "link": "https://www.bfmtv.com/international/europe/espagne/video-legislatives-en-espagne-sur-x-emmanuel-macron-felicite-alberto-nunez-feijoo-pour-sa-victoire_VN-202611290452.html",
-    "date": "Sun, 29 Nov 2026 22:23:08 GMT",
-    "summary": "Les Espagnols étaient convoqués aux urnes ce dimanche 29 novembre lors d'un scrutin anticipé provoqué par le Premier ministre socialiste, Pedro Sánchez, alors que sa place était menacée par le regain conservateur et la poussée de l'extrême droite.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/Sr4o4eoGY3SFp_5CiEZwIOqUQZk=/0x0:1280x720/800x0/images/Legislatives-en-Espagne-sur-X-Emmanuel-Macron-felicite-Alberto-Nunez-Feijoo-pour-sa-victoire-2392812.jpg\" />"
+    "title": "Jean-Pierre Farandou: \"Ce budget doit nous permettre de montrer aux Français que nous savons être efficaces avec l'argent des contribuables\"",
+    "link": "https://www.bfmtv.com/politique/gouvernement/video-jean-pierre-farandou-ce-budget-doit-nous-permettre-de-montrer-aux-francais-que-nous-savons-etre-efficaces-avec-l-argent-des-contribuables_VN-202611300362.html",
+    "date": "Mon, 30 Nov 2026 09:57:51 GMT",
+    "summary": "Le ministre du Travail et des Solidarités, Jean-Pierre Farandou, s'exprime lors du débat au Sénat sur le projet de budget 2027 et les crédits de la mission travail, emploi et administration des ministères sociaux lundi 30 novembre.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/9gIT-jpS73SMLjhyAPpQrp-q4dI=/0x0:1280x720/800x0/images/Jean-Pierre-Farandou-Ce-budget-doit-nous-permettre-de-montrer-aux-Francais-que-nous-savons-etre-efficaces-avec-l-argent-des-contribuables-2393078.jpg\" />"
   },
   {
-    "id": "49a9526914f423f59cf3396d3f5c5765",
+    "id": "14d6ed6e01b51726fba358917eb6d227",
     "source": "BFMTV",
-    "title": "Espagne : la droite et l'extrême droite en tête - 29/11",
-    "link": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-espagne-la-droite-et-l-extreme-droite-en-tete-29-11_VN-202611290453.html",
-    "date": "Sun, 29 Nov 2026 22:15:31 GMT",
-    "summary": "Chaque week-end, Alice Darfeuille vous accompagne de 21h à 00h dans BFM Grand Soir.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/6ddULe8LUR1t8ChmwSeOfEkzdWg=/0x0:1280x720/800x0/images/Espagne-la-droite-et-l-extreme-droite-en-tete-29-11-2392813.jpg\" />"
+    "title": "Noël : les producteurs de sapins ont lancé leur vente.",
+    "link": "https://www.bfmtv.com/grand-littoral/replay-emissions/bonjour-littoral/video-noel-les-producteurs-de-sapins-ont-lance-leur-vente_VN-202611300359.html",
+    "date": "Mon, 30 Nov 2026 09:55:34 GMT",
+    "summary": "Votre sapin de Noël est-il déjà installé à la maison ? Dans le Nord, vous pouvez l'acheter directement chez le producteur. Reportage dans le douaisis.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/paqsIG3xLOvSA--L-p2-2dywxnE=/0x0:1280x720/800x0/images/Noel-les-producteurs-de-sapins-ont-lance-leur-vente-2393074.jpg\" />"
   },
   {
-    "id": "899c52e93cb7b7b135b996f029b8c410",
+    "id": "318a8b731fa469954884f220564b32a4",
     "source": "BFMTV",
-    "title": "Procès libyen : Sarkozy pourrait retourner en prison – 29/11",
-    "link": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-proces-libyen-sarkozy-pourrait-retourner-en-prison-29-11_VN-202611290445.html",
-    "date": "Sun, 29 Nov 2026 22:14:02 GMT",
-    "summary": "Chaque week-end, Alice Darfeuille vous accompagne de 21h à 00h dans BFM Grand Soir.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/oJ7Qnbus8tCMggq87JszCOifBpI=/0x0:1280x720/800x0/images/Proces-libyen-Sarkozy-pourrait-retourner-en-prison-29-11-2392808.jpg\" />"
+    "title": "L'Estonie ferme sa frontière avec la Russie, le Kremlin dénonce une \"politique inamicale\"",
+    "link": "https://www.bfmtv.com/international/asie/russie/video-l-estonie-ferme-sa-frontiere-avec-la-russie-le-kremlin-denonce-une-politique-inamicale_VN-202611300355.html",
+    "date": "Mon, 30 Nov 2026 09:49:57 GMT",
+    "summary": "L'Estonie laisse passer lundi les derniers voyageurs vers la Russie avant la fermeture de sa frontière orientale, décidée après le démantèlement d'une tentative présumée de sabotage imputé à Moscou. Le Kremlin a dénoncé la \"politique inamicale\" de son voisin.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/CfsUqGx7SYpym16ZhVVIPXeMQNA=/0x0:1280x720/800x0/images/L-Estonie-ferme-sa-frontiere-avec-la-Russie-le-Kremlin-denonce-une-politique-inamicale-2393066.jpg\" />"
   },
   {
-    "id": "f787fc6494bc128b311a4fbaee15ff59",
+    "id": "2a0b3fcf0bac5b73b34f0dd23faedf7a",
     "source": "BFMTV",
-    "title": "Rennes: Thyméo Hanyurwimana Ferreira Cruz, le phénomène de 14 ans, va signer professionnel au Stade Rennais",
-    "link": "https://rmcsport.bfmtv.com/football/transferts/rennes-thymeo-hanyurwimana-ferreira-cruz-le-phenomene-de-14-ans-va-signer-professionnel-au-stade-rennais_AV-202611290443.html",
-    "date": "Sun, 29 Nov 2026 22:12:05 GMT",
-    "summary": "Présenté comme un phénomène à seulement 14 ans, Thyméo Hanyurwimana Ferreira Cruz va bien signer son premier contrat professionnel avec le Stade Rennais. En Espagne, plusieurs clubs dont le FC Barcelone étaient aux aguets pour le récupérer. En interne les dirigeants se félicitent de conserver celui qui est considéré comme le joyau du centre de formation du Stade Rennais.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/bmvKFnoWTy8FdiIf7KbJ9XMGrsI=/0x551:832x1019/800x0/images/Thymeo-Hanyurwimana-Ferreira-Cruz-avec-Rennes-2387020.jpg\" />"
+    "title": "Métro lillois : de nouveaux essais sur la ligne 1",
+    "link": "https://www.bfmtv.com/grand-littoral/replay-emissions/bonjour-littoral/video-metro-lillois-de-nouveaux-essais-sur-la-ligne-1_VN-202611300351.html",
+    "date": "Mon, 30 Nov 2026 09:42:20 GMT",
+    "summary": "Métro lillois : de nouveaux essais sont effectués sur la ligne 1 pour fiabiliser le pilote automatique après de nombreuses pannes. Le trafic a été interrompu hier soir et le sera les 6 et 13 décembre.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/txAudLc9iDqK7H63q3k210-B4cs=/0x0:1280x720/800x0/images/Metro-lillois-de-nouveaux-essais-sur-la-ligne-1-2393063.jpg\" />"
   }
 ]
