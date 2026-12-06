@@ -1,5 +1,37 @@
 [
   {
+    "id": "7eb580f15945473bf9d1fdfe82ae40e4",
+    "source": "Mediapart",
+    "title": "Affaibli, le Hezbollah défie l’État libanais",
+    "link": "https://www.mediapart.fr/journal/international/061226/affaibli-le-hezbollah-defie-l-etat-libanais",
+    "date": "Sun, 06 Dec 2026 14:38:01 +0100",
+    "summary": "Le mouvement chiite a entamé une nouvelle étape dans son bras de fer avec les autorités officielles du Liban. Pour empêcher que celles-ci mettent la main sur ses armes, il revient à la mobilisation de ses partisans dans la rue. Au risque d’entraîner le pays dans «l’escalade», a alerté dimanche le président, Joseph Aoun."
+  },
+  {
+    "id": "e4a50357241c28661524230a6512a30a",
+    "source": "Mediapart",
+    "title": "Invisibles, peu protégées, les mineures exilées en danger",
+    "link": "https://www.mediapart.fr/journal/france/061226/invisibles-peu-protegees-les-mineures-exilees-en-danger",
+    "date": "Sun, 06 Dec 2026 13:44:21 +0100",
+    "summary": "Environ 1 600 jeunes filles exilées, arrivées seules en France, sont actuellement suivies par l’aide sociale à l’enfance. Faute de moyens et d’accompagnement adaptés, elles restent insuffisamment protégées face aux réseaux de traite et de prostitution, qui savent exploiter leur isolement et leur précarité."
+  },
+  {
+    "id": "16bf184f9cd56a061e15cb66640b10df",
+    "source": "Mediapart",
+    "title": "Pour la Coupe du monde de biathlon au Grand-Bornand, la neige arrive en camion",
+    "link": "https://www.mediapart.fr/journal/politique/061226/pour-la-coupe-du-monde-de-biathlon-au-grand-bornand-la-neige-arrive-en-camion",
+    "date": "Sun, 06 Dec 2026 08:12:45 +0100",
+    "summary": "Du 7 au 13 décembre se déroule, dans la commune de Haute-Savoie, une partie des épreuves de la Coupe du monde de biathlon. Mais la neige n’est pas tombée du ciel. Elle est stockée sur place pendant l’été ou acheminée par camion depuis les hauteurs."
+  },
+  {
+    "id": "cd1554555385907fe76a38660e0065ed",
+    "source": "Mediapart",
+    "title": "«L’esprit critique» cinéma: New York, Los Angeles et la route algéricaine",
+    "link": "https://www.mediapart.fr/journal/culture-et-idees/061226/l-esprit-critique-cinema-new-york-los-angeles-et-la-route-algericaine",
+    "date": "Sun, 06 Dec 2026 08:01:38 +0100",
+    "summary": "Le podcast culturel de «Mediapart» débat de «Paper Tiger» de James Gray, «Behemoth!» signé Tony Gilroy et du nouveau film de Rabah Ameur-Zaïmeche, «Route algéricaine»."
+  },
+  {
     "id": "128fe398cb09f210d3e5f78630424d72",
     "source": "Mediapart",
     "title": "À Vannes, le contre-Canon français goûte aux gaz lacrymogènes",
@@ -48,276 +80,252 @@
     "summary": "Alors que la campagne de Raphaël Glucksmann peine à décoller, l’hypothèse du retour de l’ancien président prend de l’épaisseur au sein d’un PS aux abois. Dans l’écosystème macroniste, guère en meilleure forme, certains l’imaginent aussi comme recours potentiel contre «les deux extrêmes»."
   },
   {
-    "id": "8bba3c2486d401d3355a35e7914953e5",
-    "source": "Mediapart",
-    "title": "Fausse conversation Macron-Burnham: Paris et Londres dénoncent la «désinformation» de Moscou",
-    "link": "https://www.mediapart.fr/journal/international/051226/fausse-conversation-macron-burnham-paris-et-londres-denoncent-la-desinformation-de-moscou",
-    "date": "Sat, 05 Dec 2026 11:03:21 +0100",
-    "summary": "Une prétendue conversation entre Emmanuel Macron et le premier ministre britannique Andy Burnham sert de prétexte à Moscou pour contester la présence des dirigeants européens à la table des négociations. La France et le Royaume-Uni dénoncent une «manœuvre»."
-  },
-  {
-    "id": "962873d8262b94c1084b546ac8d6093d",
-    "source": "Mediapart",
-    "title": "À Vitry-sur-Seine, les habitants appelés à voter sur un projet d’incinérateur géant",
-    "link": "https://www.mediapart.fr/journal/ecologie/051226/vitry-sur-seine-les-habitants-appeles-voter-sur-un-projet-d-incinerateur-geant",
-    "date": "Sat, 05 Dec 2026 09:20:08 +0100",
-    "summary": "La municipalité organise dimanche 6 décembre une votation citoyenne sur le projet d’usine d’incinération Thermo-sur-Seine, destinée à alimenter le réseau de chaleur de Paris et des communes voisines. À la veille du scrutin, la mobilisation locale ne faiblit pas."
-  },
-  {
-    "id": "6d11994951db9582221a1d58964c3aee",
-    "source": "Mediapart",
-    "title": "«La guerre nous rend malades»: en Ukraine, les corps à l’épreuve du conflit",
-    "link": "https://www.mediapart.fr/journal/international/051226/la-guerre-nous-rend-malades-en-ukraine-les-corps-l-epreuve-du-conflit",
-    "date": "Sat, 05 Dec 2026 07:56:59 +0100",
-    "summary": "À mesure que la guerre d’agression russe s’éternise et s’intensifie, les troubles physiques et les maladies chroniques se multiplient, comme les retards de diagnostic. Paroles de soignants et de patients, à la fois combattifs et affectés."
-  },
-  {
-    "id": "99fcf6d239cd2fa0a6294e06fcdb2b48",
-    "source": "Mediapart",
-    "title": "Hommage aux victimes de Trappes: une journée entre recueillement et colère",
-    "link": "https://www.mediapart.fr/journal/france/041226/hommage-aux-victimes-de-trappes-une-journee-entre-recueillement-et-colere",
-    "date": "Fri, 04 Dec 2026 19:48:47 +0100",
-    "summary": "Très attendu par certaines familles, l’hommage national aux victimes de l’attentat raciste de Trappes et de La Verrière, vendredi 4 décembre aux Invalides, a montré les contradictions du pouvoir face au racisme, jusqu’à l’invitation du RN. Dans l’après-midi, la colère s’est exprimée dans la rue."
-  },
-  {
-    "id": "e580e6df222125ff8208954d132806bd",
+    "id": "500374f7914b8b8a0316986f5ae6af6e",
     "source": "Le Monde",
-    "title": "Présidentielle 2027 : Au Havre, Jean-Luc Mélenchon s’attaque à l’ultralibéralisme du duo David Lisnard-Marine Le Pen",
-    "link": "https://www.lemonde.fr/politique/article/2026/12/05/presidentielle-2027-au-havre-jean-luc-melenchon-s-attaque-a-l-ultraliberalisme-du-duo-david-lisnard-marine-le-pen_6818596_823448.html",
-    "date": "Sat, 05 Dec 2026 23:41:52 +0100",
-    "summary": "Dans le fief d’Edouard Philippe, affaibli dans les sondages, le leader « insoumis » a concentré ses attaques sur le maire de Cannes. Se posant en défenseur des acquis sociaux contre la « droite Milei », il a appelé, pour la première fois, à élargir sa base électorale."
+    "title": "EN DIRECT, présidentielle 2027 | Raphaël Glucksmann ambitionne de dynamiser sa campagne lors d’un meeting à Paris, Fabien Roussel tient un discours dans le Pas-de-Calais : suivez la campagne",
+    "link": "https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-les-deputes-macronistes-nicolas-metzdorf-et-guillaume-kasbarian-apportent-leur-soutien-a-david-lisnard_6818550_823448.html",
+    "date": "Sun, 06 Dec 2026 11:15:08 +0100",
+    "summary": "Dimanche matin, deux députés macronistes ont apporté leur soutien à David Lisnard, alors que François Bayrou a appelé les forces du centre à se rassembler pour 2027. Marine Le Pen est attendue en Italie aux côtés de Giorgia Meloni."
   },
   {
-    "id": "4ee3bbf8354b18a565c165b3781a49d6",
+    "id": "b0379fb0ffcd31ebf3e24f3065dd6636",
     "source": "Le Monde",
-    "title": "Giorgia Meloni de retour à Atreju, la fête de son parti devenue un rendez-vous de l’internationale réactionnaire",
-    "link": "https://www.lemonde.fr/international/article/2026/12/06/giorgia-meloni-de-retour-a-atreju-la-fete-de-son-parti-devenue-un-rendez-vous-de-l-internationale-reactionnaire_6818767_3210.html",
-    "date": "Sun, 06 Dec 2026 05:30:12 +0100",
-    "summary": "Lancé en 1998 par Giorgia Meloni comme une sorte de festival néofasciste bardé de références à la culture fantastique, Atreju a changé de dimension avec l’accession au pouvoir de sa fondatrice. Marine Le Pen doit s’y rendre, dimanche."
+    "title": "Sébastien Ledoux, historien : « Le déni des violences policières est toujours extrêmement fort, ce qui rend la mémoire de Malik Oussekine criante d’actualité »",
+    "link": "https://www.lemonde.fr/idees/article/2026/12/06/sebastien-ledoux-historien-le-deni-des-violences-policieres-est-toujours-extremement-fort-ce-qui-rend-la-memoire-de-malik-oussekine-criante-d-actualite_6818768_3232.html",
+    "date": "Sun, 06 Dec 2026 05:30:08 +0100",
+    "summary": "Les circonstances de la mort du jeune homme, tué par deux policiers voltigeurs dans la nuit du 5 au 6 décembre 1986, portent un très long héritage national, analyse le spécialiste des questions mémorielles, dans un entretien au « Monde »."
   },
   {
-    "id": "68f5d8fab8ff701bc1df0839f34641ee",
+    "id": "bb181adc938fa126e4a8e8d95ccd3284",
     "source": "Le Monde",
-    "title": "Le soldat Nidal Hasan a été fusillé par un peloton militaire au Texas, une première pour l’armée américaine depuis le précédent désastreux de 1945",
-    "link": "https://www.lemonde.fr/international/article/2026/12/05/le-soldat-nidal-hasan-a-ete-fusille-par-un-peloton-militaire-au-texas-une-premiere-pour-l-armee-americaine-depuis-le-precedent-desastreux-de-1945_6818516_3211.html",
-    "date": "Sat, 05 Dec 2026 20:24:06 +0100",
-    "summary": "L’auteur de l’attaque djihadiste meurtrière de Fort Hood, en 2009, a été exécuté par un peloton militaire, samedi. L’armée n’y avait plus eu recours depuis la mise à mort calamiteuse d’un déserteur en France, à la fin de la seconde guerre mondiale, dont les leçons semblent avoir été oubliées."
+    "title": "Allemagne : les débuts chaotiques de l’extrême droite en Saxe-Anhalt, trois mois après sa victoire",
+    "link": "https://www.lemonde.fr/international/article/2026/12/06/allemagne-les-debuts-chaotiques-de-l-extreme-droite-en-saxe-anhalt-trois-mois-apres-sa-victoire_6818775_3210.html",
+    "date": "Sun, 06 Dec 2026 06:00:15 +0100",
+    "summary": "Le très populaire candidat de l’AfD, Ulrich Siegmund, se présente, mardi 8 décembre, au poste de ministre-président, sorte de chancelier régional, lors d’un scrutin à l’issue incertaine au parlement de ce petit Land situé dans l’ex-Allemagne de l’Est."
   },
   {
-    "id": "6d4d2a2f76e45184f9fcc7c18d4f44f3",
+    "id": "263f4ec56919326b1d086c0fa765dcc7",
     "source": "Le Monde",
-    "title": "Canon français : à Vannes, une journée sous tension mais sans incident grave pour 3 000 convives, un millier de manifestants et 650 policiers",
-    "link": "https://www.lemonde.fr/politique/article/2026/12/06/canon-francais-a-vannes-une-journee-sous-tension-mais-sans-incident-grave-pour-3-000-convives-un-millier-de-manifestants-et-650-policiers_6818770_823448.html",
-    "date": "Sun, 06 Dec 2026 05:31:43 +0100",
-    "summary": "Après les affrontements observés à Biarritz une semaine plus tôt, un important dispositif a été déployé dans la préfecture du Morbihan, samedi, où s’est tenu un banquet accusé d’être un « cheval de Troie » de l’extrême droite par 26 organisations syndicales, politiques et associatives qui avaient appelé à protester."
+    "title": "EN DIRECT, guerre en Ukraine : « L’armée ukrainienne figure désormais sans aucun doute parmi les meilleures du monde », affirme Volodymyr Zelensky",
+    "link": "https://www.lemonde.fr/international/live/2026/12/06/en-direct-guerre-en-ukraine-les-succes-russes-n-existent-que-dans-les-rapports-qui-se-trouvent-sur-le-bureau-de-poutine-declare-volodymyr-zelensky_6818765_3210.html",
+    "date": "Sun, 06 Dec 2026 10:42:46 +0100",
+    "summary": "« Les succès russes n’existent que dans les rapports qui se trouvent sur le bureau de Poutine », a dit le président ukrainien lors de la journée consacrée aux forces armées ukrainiennes, commémorées tous les 6 décembre."
   },
   {
-    "id": "62d3cabcbc89de49e7a613b922c9fd0c",
+    "id": "ce5fb72de64b9c746d42b4540b2518cd",
     "source": "Le Monde",
-    "title": "La Ville de Paris veut débaptiser l’avenue Lamoricière pour la renommer Malik Oussekine",
-    "link": "https://www.lemonde.fr/politique/article/2026/12/05/la-ville-de-paris-veut-debaptiser-l-avenue-lamoriciere-pour-la-renommer-malik-oussekine_6818591_823448.html",
-    "date": "Sat, 05 Dec 2026 21:38:50 +0100",
-    "summary": "Le maire, Emmanuel Grégoire, souhaite poursuivre un « travail de mémoire et de réappropriation de l’espace public » en rendant ainsi hommage au jeune homme tué par deux policiers dans la nuit du 5 au 6 décembre 1986."
+    "title": "A l’assemblée citoyenne de Jean-Marc Jancovici : « C’est une aventure sociale, comme une microsociété »",
+    "link": "https://www.lemonde.fr/planete/article/2026/12/06/a-l-assemblee-citoyenne-de-jean-marc-jancovici-c-est-une-aventure-sociale-comme-une-microsociete_6818800_3244.html",
+    "date": "Sun, 06 Dec 2026 12:00:06 +0100",
+    "summary": "L’initiative lancée par l’ingénieur spécialiste des thématiques climatiques et énergétiques en est à mi-parcours. En février, les 150 citoyens tirés au sort décideront des propositions qu’ils souhaitent mettre en avant sur des sujets environnementaux, sociétaux ou économiques."
   },
   {
-    "id": "c5a28ef5f2be93bc86b1b70b63f1af81",
+    "id": "1ee0416e848dd6fcb427ec6122f97d08",
     "source": "Le Monde",
-    "title": "La sexualité des jeunes aux abonnés absents",
-    "link": "https://www.lemonde.fr/intimites/article/2026/12/06/la-sexualite-des-jeunes-aux-abonnes-absents_6818766_6190330.html",
-    "date": "Sun, 06 Dec 2026 05:30:09 +0100",
-    "summary": "Phénomène dans plusieurs pays occidentaux, le renoncement au sexe n’implique pas les mêmes motivations selon son genre, explique Maïa Mazaurette, chroniqueuse pour La Matinale du Monde."
+    "title": "La face cachée des « Misérables », la comédie musicale jouée au Théâtre du Châtelet, à Paris",
+    "link": "https://www.lemonde.fr/culture/article/2026/12/06/la-face-cachee-des-miserables-la-comedie-musicale-jouee-au-theatre-du-chatelet-a-paris_6818779_3246.html",
+    "date": "Sun, 06 Dec 2026 06:30:05 +0100",
+    "summary": "Dans la salle où se donne la comédie musicale adaptée du roman de Victor Hugo, le public ignore qu’un ballet fou s’agite derrière les rideaux. Plongée dans les coulisses d’un spectacle qui n’existerait pas sans les équipes de la maison."
   },
   {
-    "id": "2359ea0c73f51433d09ae4db0c3a945b",
+    "id": "a4ae33a268eb1e6858bd47a2d0f7f0d9",
     "source": "Le Monde",
-    "title": "Andreas Malm expulsé : la justice rejette la demande de l’universitaire suédois de revenir en France",
-    "link": "https://www.lemonde.fr/societe/article/2026/12/06/andreas-malm-expulse-la-justice-rejette-la-demande-de-l-universitaire-suedois-de-revenir-en-france_6818662_3224.html",
-    "date": "Sun, 06 Dec 2026 00:34:36 +0100",
-    "summary": "Le militant écologiste et propalestinien controversé, notamment pour ses propos sur les attaques du 7-Octobre en Israël, a été expulsé vendredi vers la Suède. Il devait rencontrer ses éditeurs dimanche et participer à une rencontre universitaire lundi."
+    "title": "Mort de Quentin Deranque : le porte-parole du gouvernement appelle le député LFI Raphaël Arnault à démissionner",
+    "link": "https://www.lemonde.fr/politique/article/2026/12/06/mort-de-quentin-deranque-le-porte-parole-du-gouvernement-encourage-le-depute-lfi-raphael-arnault-a-demissionner_6818788_823449.html",
+    "date": "Sun, 06 Dec 2026 12:57:14 +0100",
+    "summary": "L’avocate du député a rappelé que ce dernier n’est « ni impliqué dans ces faits, ni partie à la procédure pénale », après l’enquête du « Figaro » selon laquelle il aurait été rapidement informé du lynchage du militant d’extrême droite radicale à Lyon en février, contrairement à ses affirmations."
   },
   {
-    "id": "dd17e7c84f3550e11309d5976902f785",
+    "id": "2565c36583e31ac03605446cb8cb514f",
     "source": "Le Monde",
-    "title": "La 40ᵉ édition du Téléthon récolte près de 84 millions d’euros de promesses de dons, un montant similaire à l’année précédente",
-    "link": "https://www.lemonde.fr/sante/article/2026/12/06/la-40e-edition-du-telethon-recolte-pres-de-84-millions-d-euros-de-promesses-de-dons-un-montant-similaire-a-l-annee-precedente_6818728_1651302.html",
-    "date": "Sun, 06 Dec 2026 03:44:53 +0100",
-    "summary": "Les donateurs peuvent encore contribuer jusqu’au 11 décembre en appelant le 3637 ou sur le site telethon.fr, pour essayer d’approcher du record établi en 2006 avec 106 millions d’euros récoltés au total."
+    "title": "En RDC, l’OMS alerte sur l’impossibilité de contenir Ebola face à l’intensification des violences armées",
+    "link": "https://www.lemonde.fr/afrique/article/2026/12/06/en-rdc-l-oms-alerte-sur-l-impossibilite-de-contenir-ebola-face-a-l-intensification-des-violences-armees_6818805_3212.html",
+    "date": "Sun, 06 Dec 2026 12:39:48 +0100",
+    "summary": "La recrudescence des affrontements dans l’Est « perturbe grandement la réponse à Ebola en Ituri, au Haut-Uele et au Nord-Kivu », l’épicentre de l’épidémie où plus de 95 % des nouveaux cas sont signalés, a déclaré, dimanche, le chef de l’OMS."
   },
   {
-    "id": "08856c1cf6febbdf709438a0d7eb1053",
+    "id": "56679744455b6d8ad518f2eeb16f45b0",
     "source": "Le Monde",
-    "title": "EN DIRECT, guerre en Ukraine : le Royaume-Uni envisage de soutenir l’appel de la Pologne pour que l’OTAN abatte les missiles et drones russes au-dessus de l’Ukraine",
-    "link": "https://www.lemonde.fr/international/live/2026/12/06/en-direct-guerre-en-ukraine-le-royaume-uni-envisage-de-soutenir-l-appel-de-la-pologne-a-abattre-les-missiles-et-drones-russes-au-dessus-de-l-ukraine_6818765_3210.html",
-    "date": "Sun, 06 Dec 2026 05:15:46 +0100",
-    "summary": "Le ministre de la défense britannique, Wes Streeting, a rappelé, samedi, qu’il considérait comme « extrêmement grave » l’incident survenu en novembre au cours duquel trois missiles russes ont frappé le territoire polonais."
+    "title": "La Monte Young, compositeur américain pionnier du minimalisme, est mort",
+    "link": "https://www.lemonde.fr/disparitions/article/2026/12/06/la-monte-young-compositeur-americain-pionnier-du-minimalisme-est-mort_6818821_3382.html",
+    "date": "Sun, 06 Dec 2026 14:51:37 +0100",
+    "summary": "Ce créateur hors norme, dont l’influence a dépassé le cadre de la musique contemporaine, est mort vendredi, à l’âge de 91 ans."
   },
   {
-    "id": "d9fb2e95e4f56342824fcb4574ecc7f8",
+    "id": "5e01ce0cc38d1a1155624f9c1df514e6",
     "source": "Le Monde",
-    "title": "Le retour en force des discours climatosceptiques fragilise les métiers du développement durable : « Les entreprises qui n’étaient pas gagnées à la cause ont vite retourné leur veste »",
-    "link": "https://www.lemonde.fr/vie-au-travail/article/2026/12/05/le-retour-en-force-des-discours-climatosceptiques-fragilise-les-metiers-du-developpement-durable-les-entreprises-qui-n-etaient-pas-gagnees-a-la-cause-ont-vite-retourne-leur-veste_6818587_6768900.html",
-    "date": "Sat, 05 Dec 2026 19:30:10 +0100",
-    "summary": "Après quelques années de recrutement soutenu, le marché de l’emploi lié à la RSE, la responsabilité sociétale des entreprises, s’est retourné. Pour les professionnels du secteur, la désillusion est à la hauteur des espoirs suscités."
+    "title": "Les enseignants « Kleenex bac + 8 », vacataires à l’université : « On finit par penser qu’il est normal d’être sous le seuil de pauvreté »",
+    "link": "https://www.lemonde.fr/campus/article/2026/12/06/les-enseignants-kleenex-bac-8-vacataires-a-l-universite-on-finit-par-penser-qu-il-est-normal-d-etre-sous-le-seuil-de-pauvrete_6818774_4401467.html",
+    "date": "Sun, 06 Dec 2026 06:00:02 +0100",
+    "summary": "Un collectif, créé en septembre, dénonce la précarité subie par de jeunes chercheurs dans l’enseignement supérieur. La rémunération des vacataires, versée avec des mois de retard, peut être inférieure au smic horaire,  alors qu’ils assurent en moyenne 20 % du nombre d’heures de cours délivrées."
   },
   {
-    "id": "f419632d03239f9ca2fdfcc0de6dc2e6",
+    "id": "d25fe0300ec48e515afb0165c7ace769",
     "source": "Le Monde",
-    "title": "« Quand j’ai vu ma fille boire un pastis, ça m’a fait drôle » : ce que vivent les parents aux premiers verres d’alcool de leurs ados",
-    "link": "https://www.lemonde.fr/intimites/article/2026/12/05/quand-j-ai-vu-ma-fille-boire-un-pastis-ca-m-a-fait-drole-ce-que-vivent-les-parents-aux-premiers-verres-d-alcool-de-leurs-ados_6818582_6190330.html",
-    "date": "Sat, 05 Dec 2026 19:00:06 +0100",
-    "summary": "Six lycéens sur dix boivent au moins ponctuellement, et certains parents tombent des nues quand leur enfant rentre ivre de soirée. Aborder ce sujet inflammable en famille n’est pas simple, se faire entendre non plus, surtout quand on est soi-même adepte de l’apéro…"
+    "title": "Une dernière médaille pour Léon Marchand, en bronze sur le relais 4 x 100 m quatre nages, aux Mondiaux de natation",
+    "link": "https://www.lemonde.fr/sport/article/2026/12/06/une-derniere-medaille-pour-leon-marchand-en-bronze-sur-le-relais-4-x-100-m-quatre-nages-aux-mondiaux-de-natation_6818813_3242.html",
+    "date": "Sun, 06 Dec 2026 13:49:06 +0100",
+    "summary": "Le Français de 24 ans a conclu ses premiers championnats du monde en petit bassin par une troisième place, dimanche, à Pekin, aux côtés de Lysander Osman, Carl Aït Kaci et Maxime Grousset. Les Etats-Unis se sont imposés devant la Russie."
   },
   {
-    "id": "ed9fe72cd769380c4cfd50f71fec8c77",
+    "id": "42787f49ff6d52d9b7c7a689afeabf9f",
     "source": "Le Monde",
-    "title": "« Nous payons des décennies de récession de l’enseignement des maths » : crise de recrutement dans les écoles d’ingénieurs",
-    "link": "https://www.lemonde.fr/campus/article/2026/12/05/nous-payons-des-decennies-de-recession-de-l-enseignement-des-maths-crise-de-recrutement-dans-les-ecoles-d-ingenieurs_6818588_4401467.html",
-    "date": "Sat, 05 Dec 2026 20:00:02 +0100",
-    "summary": "Confrontées à une diminution du recrutement auprès des lycéens moins friands de sciences, les écoles doivent séduire de nouveaux profils."
+    "title": "Biathlon : les Bleues s’imposent tout en maîtrise dans le premier relais de la saison à Hochfilzen",
+    "link": "https://www.lemonde.fr/sport/article/2026/12/06/biathlon-les-bleues-s-imposent-tout-en-maitrise-dans-le-premier-relais-de-la-saison-a-hochfilzen_6818809_3242.html",
+    "date": "Sun, 06 Dec 2026 13:16:08 +0100",
+    "summary": "Camille Bened, Océane Michelon, Justine Braisaz-Bouchet et Julia Simon se sont imposées, dimanche, en Autriche, devant la Norvège et la Suède."
   },
   {
-    "id": "4f517a04d47596898f1dc9aa5aeee1c0",
+    "id": "2a7005c1cc669522326e2ed868901079",
     "source": "Le Monde",
-    "title": "Le Royaume-Uni précise les conditions pour les échanges entre jeunes Européens et Britanniques",
-    "link": "https://www.lemonde.fr/international/article/2026/12/05/le-royaume-uni-precise-les-conditions-pour-les-echanges-entre-jeunes-europeens-et-britanniques_6818534_3210.html",
-    "date": "Sat, 05 Dec 2026 10:00:21 +0100",
-    "summary": "Le programme d’échange, Youth Experience Scheme, doit permettre aux jeunes Européens et Britanniques âgés de 18 à 31 ans de renouer avec une forme de mobilité rendue difficile depuis la mise en place du Brexit, en janvier 2021. La France bénéficie d’un quota de plus de 15 000 places."
+    "title": "FIFA : la justice, l’atout majeur de Philippe Diallo pour détrôner Gianni Infantino",
+    "link": "https://www.lemonde.fr/sport/article/2026/12/06/la-justice-l-atout-majeur-de-philippe-diallo-pour-detroner-gianni-infantino-a-la-tete-de-la-fifa_6818797_3242.html",
+    "date": "Sun, 06 Dec 2026 10:51:00 +0100",
+    "summary": "Mal embarqué dans la campagne pour la présidence de la Fédération internationale de football, le Français, qui présente son projet, dimanche, pourrait compter sur les procédures qui visent l’actuel patron du football mondial pour le renverser lors de l’élection de mars 2027."
   },
   {
-    "id": "94c199c9e5101574d0e8fbbff9bf2405",
+    "id": "747783a564deaa05bf0884fae7e6d07c",
     "source": "Le Monde",
-    "title": "Football : la victoire facile de l’équipe de France féminine face au Maroc ne lève pas toutes les incertitudes",
-    "link": "https://www.lemonde.fr/sport/article/2026/12/06/football-la-victoire-facile-de-l-equipe-de-france-feminine-face-au-maroc-ne-leve-pas-toutes-les-incertitudes_6818629_3242.html",
-    "date": "Sun, 06 Dec 2026 00:06:21 +0100",
-    "summary": "Six jours après avoir battu le Venezuela, les Bleues terminent l’année par un large succès face aux Marocaines (4-0), samedi à Montbéliard (Doubs). Des succès obtenus contre des adversaires de niveau inférieur qui ne suffisent pas pour mesurer la valeur réelle des Tricolores."
+    "title": "L’Australie rend hommage aux victimes de l’attentat antisémite de Bondi, un an après",
+    "link": "https://www.lemonde.fr/international/article/2026/12/06/l-australie-rend-hommage-aux-victimes-de-l-attentat-antisemite-de-bondi-un-an-apres_6818812_3210.html",
+    "date": "Sun, 06 Dec 2026 13:39:36 +0100",
+    "summary": "Le 14 décembre 2025, Naveed Akram et son père Sajid avaient ouvert le feu pendant une dizaine de minutes sur une foule rassemblée sur la plage de Sydney pour célébrer la fête juive de Hanoukka. Dimanche, des milliers de personnes ont rendu hommage aux 16 personnes qui ont été tuées."
   },
   {
-    "id": "44efd33e909a20de5a2f17ff615018a2",
+    "id": "d13805d568e5fe6d70cbde2d6ef5f00f",
     "source": "Le Monde",
-    "title": "Faut-il assurer ses achats de smartphone ou d’électroménager ?",
-    "link": "https://www.lemonde.fr/argent/article/2026/12/05/faut-il-assurer-ses-achats-de-smartphone-ou-d-electromenager_6818507_1657007.html",
-    "date": "Sat, 05 Dec 2026 06:00:25 +0100",
-    "summary": "L’intérêt d’une assurance complémentaire varie selon le bien, son usage ainsi que les protections dont l’acheteur dispose déjà, explique Olivier Moustacakis, cofondateur d’Assurland.com"
+    "title": "En Egypte, les livreuses à scooter, reflet de la précarisation croissante de la société",
+    "link": "https://www.lemonde.fr/afrique/article/2026/12/06/en-egypte-les-livreuses-a-scooter-reflet-de-la-precarisation-croissante-de-la-societe_6818804_3212.html",
+    "date": "Sun, 06 Dec 2026 12:30:08 +0100",
+    "summary": "Exclusivement masculin à l’origine, le métier de livreur à deux-roues commence à se féminiser à cause de la crise économique. Au Caire, des femmes, souvent seules à subvenir aux besoins de leur famille, rejoignent les plateformes de livraison, sans véritable protection sociale ni garantie de revenus."
   },
   {
-    "id": "f1fb3e7925658f8cd0bffd9a2edb2b7c",
+    "id": "5363a2bccd249f49be432f0de24e56f4",
     "source": "Libération",
-    "title": "Euro de hand 2026 : les Bleues soignent leur entrée face aux Polonaises",
-    "link": "https://www.liberation.fr/sports/euro-de-hand-2026-les-bleues-soignent-leur-entree-face-aux-polonaises-20261205_OXNJXSLTLRAARK25UW4J2VJUNY/",
-    "date": "Sat, 05 Dec 2026 20:02:48 +0000",
-    "summary": "Pour leur premier match dans la compétition européenne, les tricolores se sont imposées face à leurs hôtes polonaises ce samedi 5 décembre à Katowice."
+    "title": "A Lyon, la justice saisie pour une banderole xénophobe de Némésis et des slogans contre la police",
+    "link": "https://www.liberation.fr/societe/police-justice/a-lyon-la-justice-saisie-pour-une-banderole-xenophobe-de-nemesis-et-des-slogans-contre-la-police-20261206_3KUCDKWWHRHXRNYT76QSOAIGOA/",
+    "date": "Sun, 06 Dec 2026 13:51:41 +0000",
+    "summary": "Les messages ont été déployés en marge de la Fête des Lumières, samedi 5 décembre. La préfecture du Rhône indique ce dimanche qu’elle «va transmettre» un signalement."
   },
   {
-    "id": "2aa076648cfaa461767bc3134c87ecfa",
+    "id": "6eec5b809204f0e944443dff18655921",
     "source": "Libération",
-    "title": "Avec l’exécution de Nidal Hasan, l’armée américaine renoue avec la peine capitale",
-    "link": "https://www.liberation.fr/international/amerique/etats-unis-nidal-hassan-sera-fusille-samedi-une-premiere-execution-de-ce-type-dans-le-pays-depuis-la-seconde-guerre-mondiale-20261203_GGLVL5FDGJF35HPPFQAMQCQEZE/",
-    "date": "Sat, 05 Dec 2026 19:34:17 +0000",
-    "summary": "L’ancien psychiatre de l’armée de terre a été fusillé samedi à Fort Hood, au Texas. Condamné à mort par un jury militaire, il avait été reconnu coupable d’avoir tué 13 personnes en 2009 sur une base de l’armée pour protester contre les interventions américaines en Afghanistan et en Irak."
+    "title": "«Le plus important pour lui, c’était sa survie politique» : comment Nétanyahou a préféré la poursuite de la guerre à un accord sur les otages",
+    "link": "https://www.liberation.fr/international/moyen-orient/le-plus-important-pour-lui-cetait-sa-survie-politique-comment-netanyahou-a-prefere-la-poursuite-de-la-guerre-a-un-accord-sur-les-otages-20261206_ONMIENFOOFBWHLPXR6IEQXPCWY/",
+    "date": "Sun, 06 Dec 2026 13:31:27 +0000",
+    "summary": "Dans «843 jours», les journalistes israéliens Shlomi Eldar et Ruth Yuval reconstituent les négociations sur la libération des otages du 7 Octobre. Ils racontent à «Libération» pourquoi Benyamin Nétanyahou a, selon eux, laissé passer plusieurs occasions de les ramener."
   },
   {
-    "id": "b190e6f75b4ea0a302eb3393f5ab3135",
+    "id": "a57dcbd762d8c3d2b43f7ec34bea9e30",
     "source": "Libération",
-    "title": "Le loup star de la pub Intermarché revient dans la bergerie avec un louveteau",
-    "link": "https://www.liberation.fr/lifestyle/consommation/le-loup-star-de-la-pub-intermarche-revient-dans-la-bergerie-avec-un-louveteau-20261205_2GEP7EC5B5ABVESOB77MRSSQ6M/",
-    "date": "Sat, 05 Dec 2026 19:31:02 +0000",
-    "summary": "Un an après le carton de son spot publicitaire avec un canidé désormais décliné en produits dérivés, l’enseigne de grande distribution a diffusé un deuxième volet ce samedi soir sur France 2."
+    "title": "Enquête, état de santé, réactions... ce que l’on sait après l’agression de l’élue socialiste Julie Martinez à Clichy",
+    "link": "https://www.liberation.fr/societe/police-justice/clichy-lopposante-ps-julie-martinez-hospitalisee-apres-une-agression-sur-fond-dirregularites-electorales-20261205_F54NSMCQBJAJRG6ZQTHGCCZRMM/",
+    "date": "Sun, 06 Dec 2026 13:31:12 +0000",
+    "summary": "La conseillère municipale de la ville des Hauts-de-Seine a été violentée et menacée de viol mercredi 2 décembre devant son domicile. Enceinte, elle est toujours hospitalisée ce dimanche. Elle avait révélé une affaire de fausses procurations au second tour des dernières municipales, pour laquelle un procès doit avoir lieu."
   },
   {
-    "id": "2ec130859f27d52c321f790b7d9413d5",
+    "id": "8046e608ae7b5b0f12163038a20cfa3a",
     "source": "Libération",
-    "title": "Mobilisation contre le Canon français à Vannes : «On veut pas de fachos dans la culture bretonne»",
-    "link": "https://www.liberation.fr/societe/mobilisation-contre-le-canon-francais-a-vannes-on-est-la-parce-quon-ne-veut-pas-que-ce-genre-de-propos-violents-se-banalisent-20261205_4FNHPRD3WNHC3EQ2ZWDAWHVNHQ/",
-    "date": "Sat, 05 Dec 2026 18:15:16 +0000",
-    "summary": "Lors d’une journée sous haute surveillance, plus de 1000 contrôles de police ont été réalisés auprès des manifestants opposés à la tenue du banquet organisé par une entreprise où a investi le milliardaire d’extrême droite Pierre-Edouard Stérin. Trois personnes ont été placées en garde à vue."
+    "title": "Israël : Gadi Eisenkot s’attend à présenter son gouvernement ce dimanche",
+    "link": "https://www.liberation.fr/international/moyen-orient/israel-gadi-eisenkot-sattend-a-presenter-son-gouvernement-ce-dimanche-20261206_NJIJX4MICVEILGWCLVYYK6AH4E/",
+    "date": "Sun, 06 Dec 2026 12:51:44 +0000",
+    "summary": "Le rival de Benyamin Nétanyahou attend la décision de la direction religieuse d’un parti ultra-orthodoxe, sur fond de débat sur l’exemption de service militaire pour les étudiants de la Torah, dimanche 6 décembre, pour faire son annonce."
   },
   {
-    "id": "492b89d4e80fd8e634c9756c5a3efe1c",
+    "id": "e7ad3db245fe5ee585cc7f1df2759167",
     "source": "Libération",
-    "title": "Présidentielle : au Havre, Jean-Luc Mélenchon dénonce «un alignement entre Marine Le Pen et David Lisnard»",
-    "link": "https://www.liberation.fr/politique/elections/presidentielle-au-havre-jean-luc-melenchon-denonce-un-alignement-entre-marine-le-pen-et-david-lisnard-20261205_XAT7BNYGFZBQ3K5JJOEW5AMCC4/",
-    "date": "Sat, 05 Dec 2026 18:09:28 +0000",
-    "summary": "Alors que son meeting dans la cité portuaire ce samedi 5 décembre avait initialement pour objectif d’étriller son maire Edouard Philippe, le leader insoumis a finalement concentré ses attaques sur l’édile de Cannes."
+    "title": "Mondiaux de natation : le relais français se pare de bronze sur 4x100 quatre nages",
+    "link": "https://www.liberation.fr/sports/mondiaux-de-natation-le-relais-francais-se-pare-de-bronze-sur-4x100-quatre-nages-20261206_ZQ654CCWCNHJPM4CMXKQ7OMYS4/",
+    "date": "Sun, 06 Dec 2026 12:03:33 +0000",
+    "summary": "Emmené par Léon Marchand et Maxime Grousset, le relais tricolore termine à la 3e place de cette ultime épreuve de la compétition, dimanche 6 décembre. Et rapporte par la même occasion une 6e médaille à la France."
   },
   {
-    "id": "37ebb7de4efca88032e221ca7d0b38d8",
+    "id": "092a390ab6f7a1b5c0c022e801169c70",
     "source": "Libération",
-    "title": "Logement social : le gouvernement propose de retirer du projet de loi le droit de veto des maires",
-    "link": "https://www.liberation.fr/societe/logement/logement-social-le-gouvernement-propose-de-retirer-du-projet-de-loi-le-droit-de-veto-des-maires-20261205_ZRZNEQLV2BBIXAWW2BWEEZGNBM/",
-    "date": "Sat, 05 Dec 2026 18:04:15 +0000",
-    "summary": "Après le rejet parlementaire de sa loi mercredi, le ministre du Logement a exprimé, samedi 5 décembre au «Parisien», son souhait de retirer l’article qui donne aux maires un droit de veto dans l’attribution des logements sociaux."
+    "title": "Présidentielle 2027 : David Lisnard reçoit le soutien de l’ex-ministre Kasbarian et du député néo-calédonien Nicolas Metzdorf",
+    "link": "https://www.liberation.fr/politique/elections/presidentielle-2027-david-lisnard-recoit-le-soutien-de-lex-ministre-kasbarian-et-du-depute-neo-caledonien-nicolas-metzdorf-20261206_H72Y2LK23JHMPAUB33NEF74KWY/",
+    "date": "Sun, 06 Dec 2026 11:42:45 +0000",
+    "summary": "Le chantre de la droite libérale et conservatrice a convaincu deux élus macronistes de le rejoindre. L’ancien ministre du Logement sous Emmanuel Macron l’a annoncé dans un entretien au «Figaro», Nicolas Metzdorf auprès du «JDD» ce dimanche 6 décembre."
   },
   {
-    "id": "51c93e67a162ec6024eb90b0649675ab",
+    "id": "8ce03922899b3f41032d2432346a334f",
     "source": "Libération",
-    "title": "Des frappes russes font au moins douze morts en Ukraine",
-    "link": "https://www.liberation.fr/international/europe/des-frappes-russes-font-au-moins-douze-morts-en-ukraine-20261205_7QSI4MPXRNHVDL3YDKXQNWTTF4/",
-    "date": "Sat, 05 Dec 2026 17:41:43 +0000",
-    "summary": "Les attaques ont touché plusieurs régions, notamment Kyiv et la centrale hydroélectrique de Kaniv. A Zaporijia, un drone russe a frappé la foule rassemblée autour du sapin de Noël, faisant cinq blessés."
+    "title": "Aux Trans Musicales 2026, politique partout, musique itou mais avenir incertain",
+    "link": "https://www.liberation.fr/culture/musique/aux-trans-musicales-2026-politique-partout-musique-itou-mais-avenir-incertain-20261206_S25MEARI3ZHIDNXDFMBQO5TJRA/",
+    "date": "Sun, 06 Dec 2026 11:02:00 +0000",
+    "summary": "La 48e édition du festival rennais, qui s’achève ce 6 décembre, a rassemblé du public lors de concerts parfois marqués par des accents militants. Artistes et organisateurs s’interrogent sur leur avenir, à l’aune de la présidentielle de 2027."
   },
   {
-    "id": "aa0f234902e82e77cbdabd09d2d8440d",
+    "id": "1a6446d44757f20cee5dffc1944f46c7",
     "source": "Libération",
-    "title": "Eric Zemmour, chahuté à Amiens, trouve refuge dans la cathédrale",
-    "link": "https://www.liberation.fr/politique/elections/eric-zemmour-chahute-a-amiens-trouve-refuge-dans-la-cathedrale-20261205_BGOYFSQ63RDKFMDP5JFXNP53MY/",
-    "date": "Sat, 05 Dec 2026 17:09:37 +0000",
-    "summary": "Le candidat à la présidentielle d’extrême droite a été pris à partie par plusieurs dizaines de manifestants, ce samedi 5 décembre, à proximité du célèbre édifice religieux."
+    "title": "Présidentielle : 187 parlementaires de la droite et du centre demandent un débat entre Philippe, Attal, Lisnard et Retailleau",
+    "link": "https://www.liberation.fr/politique/elections/presidentielle-187-parlementaires-de-la-droite-et-du-centre-demandent-un-debat-entre-philippe-attal-lisnard-et-retailleau-20261206_H3A6KBVPM5HZ3MRCFBBJQNVNCM/",
+    "date": "Sun, 06 Dec 2026 10:48:02 +0000",
+    "summary": "Dans une tribune mise en ligne samedi 5 décembre sur «la Tribune Dimanche», des députés, sénateurs et eurodéputés demandent aux quatre prétendants de prendre part à «un grand moment d’échange démocratique» pour exposer clairement leurs projets."
   },
   {
-    "id": "b7e6f767776519e561be01d094445492",
+    "id": "ab1668087fa4cf92f6c62e94a985cb48",
     "source": "Libération",
-    "title": "Ligue 1 : les supporteurs de l’OM appellent à un rassemblement contre le racisme avant le match face à Nice",
-    "link": "https://www.liberation.fr/sports/football/ligue-1-les-supporteurs-de-lom-appellent-a-un-rassemblement-contre-le-racisme-avant-le-match-face-a-nice-20261205_GCOXSVX2ARFDFAHCDU6T5VQGB4/",
-    "date": "Sat, 05 Dec 2026 17:01:25 +0000",
-    "summary": "Dix jours après de graves incidents lors de la rencontre entre l’OM et le club bulgare Levski Sofia, six groupes de supporteurs appellent à «montrer la plus belle image que peut offrir Marseille» en amont du match de Ligue 1 face à l’OGC Nice dimanche 6 décembre."
+    "title": "Marine Le Pen, menacée d’inéligibilité, envisage de renoncer à son pourvoi en cassation",
+    "link": "https://www.liberation.fr/politique/elections/marine-le-pen-menacee-dineligibilite-envisage-de-renoncer-a-son-pourvoi-en-cassation-20261206_OIBEH6VA4NHHFAMC73L6GZIUKM/",
+    "date": "Sun, 06 Dec 2026 10:41:05 +0000",
+    "summary": "La candidate du RN soupèse le risque que cette démarche, suite à sa condamnation dans l’affaire des assistants parlementaires européens, ne s’oppose à sa candidature présidentielle."
   },
   {
-    "id": "c31e8226801624b031adfa9fa97ecc8a",
+    "id": "36b50a4978e5edcb0dbe26e1ebc5cb17",
     "source": "Libération",
-    "title": "Mort de Quentin Deranque : Lisnard et Retailleau réclament la démission du député LFI Raphaël Arnault",
-    "link": "https://www.liberation.fr/politique/mort-de-quentin-deranque-lisnard-et-retailleau-reclament-la-demission-du-depute-lfi-raphael-arnault-20261205_45FESZAO6RH6ZG6NCV52D7DPWA/",
-    "date": "Sat, 05 Dec 2026 17:00:37 +0000",
-    "summary": "Les deux candidats à la présidentielle font suite aux informations du «Figaro», selon lesquelles Raphaël Arnault, contrairement à ses affirmations, aurait été rapidement informé de l’affrontement et aurait salué les militants antifas impliqués."
+    "title": "Israël annonce avoir tué, entre autres, Nafaz Sabih, le chef militaire du Hamas",
+    "link": "https://www.liberation.fr/international/moyen-orient/israel-annonce-avoir-tue-nafaz-sabih-le-chef-militaire-du-hamas-20261206_ZVGNTIXDZ5HZHDDIWK4JADLUPY/",
+    "date": "Sun, 06 Dec 2026 10:34:16 +0000",
+    "summary": "Selon Benyamin Nétanyahou et son ministre de la Défense, il s’agit du cinquième chef militaire du Hamas à périr dans des frappes israéliennes depuis l’attaque du 7 Octobre. La frappe, dans la nuit de samedi à dimanche, a fait 5 morts."
   },
   {
-    "id": "4f1214c14903f6e02958544c49da8f67",
+    "id": "a951a26334b32d7b09cd7754a6db2239",
     "source": "Libération",
-    "title": "Le nombre de visas touristiques français octroyés aux Russes bientôt divisé par deux",
-    "link": "https://www.liberation.fr/international/le-nombre-de-visas-touristiques-francais-octroyes-aux-russes-bientot-divise-par-deux-20261205_CKCHGIUSWNDVFOVNS5IOLG5EYA/",
-    "date": "Sat, 05 Dec 2026 15:24:52 +0000",
-    "summary": "La diplomatie française a annoncé la réduction des délivrances de ces titres de séjour en 2027 depuis l’Estonie, où le ministre des Affaires étrangères est en visite ce samedi."
+    "title": "Cadeaux de Noël 2026 : Powell et Pressburger, Cocteau, Renoir… Les coups de cœur de Nathalie Dray",
+    "link": "https://www.liberation.fr/culture/cadeaux-de-noel-2026-powell-et-pressburger-cocteau-renoir-les-coups-de-coeur-de-nathalie-dray-20261206_54HKI3KYU5CEHCJKDEPCPQIEYQ/",
+    "date": "Sun, 06 Dec 2026 10:25:00 +0000",
+    "summary": "Pour échapper à la morosité ambiante, rien de tel qu’une poignée de chefs-d’œuvre du cinéma du XXe siècle restaurés et rassemblés en coffrets pour les fêtes."
   },
   {
-    "id": "f45dd2c6ef33ca825e930fca5b77b351",
+    "id": "202dd63b14fe16323dbf3131aac51893",
     "source": "Libération",
-    "title": "Sécurité numérique et IA : que faut-il retenir des alertes de la NSA ?",
-    "link": "https://www.liberation.fr/checknews/securite-numerique-et-ia-que-faut-il-retenir-des-alertes-de-la-nsa-20261205_Q3DFCIOLS5DPDJYZWGRBY76HVM/",
-    "date": "Sat, 05 Dec 2026 15:07:58 +0000",
-    "summary": "Toute la semaine, les déclarations inquiétantes se sont enchaînées quant à la sécurité des données sensibles. La NSA appelle désormais, à l’instar de l’Anssi en France, à les sécuriser «sans tarder» afin de résister aux assauts des futurs ordinateurs quantiques."
+    "title": "La recette de ballottine de volaille, garniture végétale et sauce espresso-soja de Jean Covillault",
+    "link": "https://www.liberation.fr/lifestyle/gastronomie/la-recette-de-ballottine-de-volaille-garniture-vegetale-et-sauce-espresso-soja-de-jean-covillault-20261206_R6KDWXZWPREE7DR4JAFY475FTM/",
+    "date": "Sun, 06 Dec 2026 10:18:00 +0000",
+    "summary": "Ce dimanche, le chef Jean Covillault, qui a participé au concours culinaire de poulet-frites organisé par «Libé» lors du festival la Grande Bouffe, partage sa recette de la volaille de la réconciliation."
   },
   {
-    "id": "ea525b2ee4d420b19eb9ceae7c4dfed2",
+    "id": "26cd8465caaf8e32074e1ee01ad708ea",
     "source": "Libération",
-    "title": "Agression de Julie Martinez : ce que l’on sait des accusations de fraude électorale à Clichy",
-    "link": "https://www.liberation.fr/politique/agression-de-julie-martinez-ce-que-lon-sait-des-accusations-de-fraude-electorales-a-clichy-20261205_3Q77JSPNPFDQPNFGIKKGTZOY7Y/",
-    "date": "Sat, 05 Dec 2026 14:55:34 +0000",
-    "summary": "Avant d’être agressée, l’élue d’opposition PS de la ville des Hauts-de-Seine avait dénoncé de fausses procurations qui auraient été établies au profit du maire de droite, réélu en 2026. Un suspect a été interpellé et «aucun élément» ne tend vers une agression commanditée, selon le parquet."
+    "title": "«Tous ces gens-là vont nous rendre des comptes» : BFM TV interrompt le discours de Mélenchon après des critiques envers la chaîne",
+    "link": "https://www.liberation.fr/politique/elections/tous-ces-gens-la-vont-nous-rendre-des-comptes-bfm-tv-interrompt-le-discours-de-melenchon-apres-des-critiques-envers-la-chaine-20261206_H7KYKJDWA5F35OKC5CDWLIFC7Q/",
+    "date": "Sun, 06 Dec 2026 10:13:42 +0000",
+    "summary": "La chaîne d’info en continu a cessé de retransmettre la prise de parole du candidat LFI depuis le Havre, samedi 5 décembre Jean-Luc Mélenchon reprochait à BFM et son patron Rodolphe Saadé «d’insulter» son parti à longueur de journée."
   },
   {
-    "id": "8db346774b8b26070ef99b3f196e2c1f",
+    "id": "a78692405314f4cdea442900e1afe543",
     "source": "Libération",
-    "title": "Les groupes de parole de Terreur Graphique : «Bonjour, je m’appelle Leonardo et je suis l’auteur de “On fait caca sur Bardella”…»",
-    "link": "https://www.liberation.fr/culture/bd/les-groupes-de-parole-de-terreur-graphique-bonjour-je-mappelle-leonardo-et-je-suis-lauteur-de-on-fait-caca-sur-bardella-20261205_EYH437FTJRBELN25PVFX55RSO4/",
-    "date": "Sat, 05 Dec 2026 14:25:00 +0000",
-    "summary": "Parce que ça va mieux en le disant, tour d’horizon des groupes de parole."
+    "title": "A quand un conseil de discipline pour le ministre de l’Education ?",
+    "link": "https://www.liberation.fr/idees-et-debats/tribunes/a-quand-un-conseil-de-discipline-pour-le-ministre-de-leducation-20261206_EGOHJXOLINFYTLWMLKHMSO7N4Q/",
+    "date": "Sun, 06 Dec 2026 10:00:03 +0000",
+    "summary": "Il serait temps de juger les vrais coupables d’entrave au droit à l’éducation : que représentent les quelques heures de cours perdues lors de la mobilisation lycéenne face aux violences institutionnelles ordinaires que les jeunes subissent du fait de la trahison par la République de ses idéaux et exigences, s’interroge le professeur de philosophie Bernard Defrance."
   },
   {
-    "id": "a78bcba8465b37a7baf3fe9bbd40fa94",
+    "id": "061d61766b38baeac82c2a9f539de965",
     "source": "Libération",
-    "title": "Ghosting : «Je me sens trahi, méprisé. Il me faut plusieurs mois pour passer à l’acceptation»",
-    "link": "https://www.liberation.fr/lifestyle/intimites/ghosting-je-me-sens-trahi-meprise-il-me-faut-plusieurs-mois-pour-passer-a-lacceptation-20261205_OABQGP6MDNBQLHOVOQQOIQKGNE/",
-    "date": "Sat, 05 Dec 2026 14:05:00 +0000",
-    "summary": "Du jour au lendemain, il ou elle cesse de répondre, sans la moindre explication. Cela arrive en amour, mais aussi en amitié. Dans le sixième épisode de notre série, Nicolas raconte comment son amie Juliette a rompu tout contact avec lui, de manière brutale."
+    "title": "Elon Musk ou les mésaventures d’un milliardaire dans un Texas devenu démocrate",
+    "link": "https://www.liberation.fr/economie/economie-numerique/elon-musk-ou-les-mesaventures-dun-milliardaire-dans-un-texas-devenu-democrate-20261206_IWZUDFKU4ZDQLPDH2LYWR453CM/",
+    "date": "Sun, 06 Dec 2026 09:00:00 +0000",
+    "summary": "Après avoir fui la Californie en 2020 pour échapper à ses politiques progressistes, le patron de Tesla et SpaceX se retrouve coincé dans cet Etat traditionnellement républicain, qui a viré de bord politique aux élections de mi-mandat."
+  },
+  {
+    "id": "32eb67745c1b74a700ba7c3942aa09a6",
+    "source": "Reporterre",
+    "title": "« Mais que veux-tu planter ici ? » : après les incendies, forestiers et habitants débattent de l'avenir des Landes",
+    "link": "https://reporterre.net/Mais-que-veux-tu-planter-ici-apres-les-incendies-forestiers-et-habitants-debattent-de-l",
+    "date": "2026-12-06T06:00:00Z",
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/cover_recad-0cce8.jpg?1796536801\" width=\"700\" />\n<p>Dans un village ravagé par le feu, habitants et sylviculteurs se réunissent en ateliers sur l'avenir de la forêt, sans attendre les pouvoirs publics. S'il n'est pas facile d'accorder les violons, des idées émergent. <br class=\"autobr\" />\nLe Porge (Gironde), reportage <br class=\"autobr\" />\nDans la nuit noire, des silhouettes sous des parapluies se pressent devant une petite salle éclairée par des néons blancs. Il y a quelques mois de cela, alors que leur village était traversé par les flammes, la plupart des habitants du Porge (…)</p>\n\n            <a href=\"https://reporterre.net/Mais-que-veux-tu-planter-ici-apres-les-incendies-forestiers-et-habitants-debattent-de-l?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Reportage\" rel=\"directory\">Reportage</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Forets\" rel=\"tag\">Forêts</a>\n            , \n                <a href=\"https://reporterre.net/Alternatives\" rel=\"tag\">Alternatives</a>"
   },
   {
     "id": "deca9d7ce8d73f708232096c4a9e08d3",
@@ -432,131 +440,123 @@
     "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/climat_2-97082.jpg?1796306818\" width=\"700\" />\n<p>Les températures de novembre 2026 ont dépassé de plus de 2 °C les températures préindustrielles a indiqué le programme européen Copernicus le 2 décembre, relèvent l'<span class=\"caps\">AFP</span> et Le Monde. <br class=\"autobr\" />\nC'est, avec une moyenne à +2,05 °C, le mois de novembre le plus anormalement chaud relevé par rapport à la période 1850-1900, dépassant de 0,55 °C la limite fixée en 2015 par l'accord de Paris sur le climat. Les températures ont notamment été accentuées par un épisode très intense d'El Niño. <br class=\"autobr\" />\nL'envolée des (…)</p>\n\n            <a href=\"https://reporterre.net/2-05-oC-le-monde-a-vecu-son-mois-de-novembre-le-plus-chaud-depuis-l-ere-preindustrielle?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Breves-20\" rel=\"directory\">En bref</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Climat-18\" rel=\"tag\">Climat </a>\n            , \n                <a href=\"https://reporterre.net/International\" rel=\"tag\">Monde</a>"
   },
   {
-    "id": "f2668aa9cf9d7872aab4aa70846963b2",
-    "source": "Reporterre",
-    "title": "L'Assemblée vote pour inscrire le cancer du sein au registre des maladies professionnelles",
-    "link": "https://reporterre.net/L-Assemblee-nationale-reconnait-a-l-unanimite-l-origine-professionnelle-du-cancer-du-sein",
-    "date": "2026-12-03T11:45:00Z",
-    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/canceincer-eb19d.jpg?1796298301\" width=\"700\" />\n<p>Avec 61 214 nouveaux cas et 12 765 décès recensés en 2023, c'est le cancer le plus fréquent chez la femme mais aussi le plus mortel. Pourtant, le cancer du sein ne figure dans aucun tableau de maladie professionnelle. <br class=\"autobr\" />\nCela devrait bientôt changer : jeudi 3 décembre, l'Assemblée nationale a adopté une résolution invitant le gouvernement à «<small class=\"fine d-inline\"> </small>inscrire le cancer du sein dans un ou plusieurs tableaux de maladies professionnelles, sur la base des expositions professionnelles établies par les (…)</p>\n\n            <a href=\"https://reporterre.net/L-Assemblee-nationale-reconnait-a-l-unanimite-l-origine-professionnelle-du-cancer-du-sein?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Breves-20\" rel=\"directory\">En bref</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Sante\" rel=\"tag\">Santé</a>"
+    "id": "47c62306a31f4a385c8ab14b05f31abf",
+    "source": "BFMTV",
+    "title": "DIRECT. Présidentielle: François Bayrou estime que la \"stratégie\" d'Édouard Philippe est \"vouée à l’échec\"",
+    "link": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-raphael-glucksmann-en-meeting-a-paris-marine-le-pen-rencontre-giorgia-meloni-en-italie_LN-202612060083.html",
+    "date": "Sun, 06 Dec 2026 06:02:14 GMT",
+    "summary": "Les meetings se poursuivent ce dimanche 6 décembre, à moins de cinq mois de la présidentielle, avec Raphaël Glucksmann (PS-Place publique) qui doit s'exprimer à Paris, tandis que Fabien Roussel (PCF) sera en meeting dans le Pas-de-Calais. François Bayrou (Modem) sera l'invité de BFM Politique à midi. De son côté, Marine Le Pen (RN) sera à Rome où elle rencontre Giorgia Meloni et doit prononcer un discours.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/juwrDQR7E2V6p7H8xvyoM_glFM0=/0x0:1920x1080/800x0/images/Francois-Bayrou-president-du-Modem-le-6-decembre-2026-sur-le-plateau-de-BFMTV-2396569.jpg\" />"
   },
   {
-    "id": "5f08b66919d0ad17de20f5cbefd73200",
+    "id": "fa1b095a0a21e2f55ec303565ce7940f",
     "source": "BFMTV",
-    "title": "Faut-il abaisser le droit de vote à 16 ans ? - 05/12",
-    "link": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-faut-il-abaisser-le-droit-de-vote-a-16-ans-05-12_VN-202612050486.html",
-    "date": "Sat, 05 Dec 2026 23:20:51 GMT",
-    "summary": "Chaque week-end, Alice Darfeuille vous accompagne de 21h à 00h dans BFM Grand Soir.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/YuN7gh65bQug-bVibwJrGGF-HCQ=/0x0:1280x720/800x0/images/Faut-il-abaisser-le-droit-de-vote-a-16-ans-05-12-2396481.jpg\" />"
+    "title": "Israël annonce avoir tué le chef militaire du Hamas dans une frappe à Gaza",
+    "link": "https://www.bfmtv.com/international/moyen-orient/israel/video-israel-annonce-avoir-tue-le-chef-militaire-du-hamas-dans-une-frappe-a-gaza_VN-202612060257.html",
+    "date": "Sun, 06 Dec 2026 13:58:33 GMT",
+    "summary": "Le gouvernement israélien a annoncé dimanche que son armée avait tué le chef militaire du Hamas lors d'une frappe à Gaza dans la nuit. L'armée \"a frappé la nuit dernière à Gaza (...) Nafaz Sabih, chef de la branche militaire\" du Hamas à Gaza, a indiqué le cabinet du Premier ministre Benjamin Netanyahu. Le communiqué israélien affirme que Nafaz Sabih est \"le cinquième\" dirigeant de la branche militaire du Hamas tué par l'armée depuis l'attaque du 7-Octobre 2023, et qu'il était à l'origine d'attaques contre \"des civils israéliens et des soldats\".<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/3LY0sQAxLcnGYaYY1i659h_QOSs=/0x0:1280x720/800x0/images/Israel-annonce-avoir-tue-le-chef-militaire-du-Hamas-dans-une-frappe-a-Gaza-2396626.jpg\" />"
   },
   {
-    "id": "e78216a0c094542f802c070ec12e1afb",
+    "id": "79e0919a1ad5dfca10c1d2ae9caa1f13",
     "source": "BFMTV",
-    "title": "\"Elle vit un cauchermar\": un collaborateur de Julie Martinez, élue PS violemment agressée à Clichy-la-Garenne, souligne son \"courage extraordinaire\"",
-    "link": "https://www.bfmtv.com/politique/parti-socialiste/elle-vit-un-cauchermar-un-collaborateur-de-julie-martinez-elue-ps-violemment-agressee-a-clichy-la-garenne-reagit-sur-bfmtv_AV-202612050473.html",
-    "date": "Sat, 05 Dec 2026 23:00:58 GMT",
-    "summary": "Pierre Flecheux, directeur de campagne de Julie Martinez lors des municipales de 2026 à Clichy-la-Garenne, réagit sur BFMTV ce samedi après l'agression de l'élue. Elle a été victime de coups devant son domicile mercredi soir et se trouve toujours hospitalisée. Enceinte, la viabilité de sa grossesse n'est pas garantie. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/IqjJ00BoENL6SBI7IegfU_2nBpA=/0x0:1920x1080/800x0/images/Julie-Martinez-2396252.jpg\" />"
+    "title": "Présidentielle: un nouveau sondage place David Lisnard au coude-à-coude avec Jean-Luc Mélenchon au premier tour et à égalité avec Marine Le Pen au second",
+    "link": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-un-nouveau-sondage-place-david-lisnard-au-coude-a-coude-avec-jean-luc-melenchon-au-premier-tour-et-a-egalite-avec-marine-le-pen-au-second_AN-202612060255.html",
+    "date": "Sun, 06 Dec 2026 13:57:16 GMT",
+    "summary": "David Lisnard talonne Jean-Luc Mélenchon pour accéder au second tour, selon un sondage Toluna Harris Interactive publié ce dimanche 6 décembre. Dans l'hypothèse d'un affrontement avec Marine Le Pen au second tour, le candidat Nouvelle Énergie serait à égalité avec celle-ci.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/NcJSj11mvBtVxk1D5mQS8sJPECc=/0x106:2048x1258/800x0/images/Le-candidat-a-la-presidentielle-David-Lisnard-2390087.jpg\" />"
   },
   {
-    "id": "a677aef489f181dfef567d2fdbbed65f",
+    "id": "1bff0329318bb462f03478f943a44b68",
     "source": "BFMTV",
-    "title": "Quentin Deranque : les messages troublants d'un député LFI - 05/12",
-    "link": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-quentin-deranque-les-messages-troublants-d-un-depute-lfi-05-12_VN-202612050474.html",
-    "date": "Sat, 05 Dec 2026 22:57:51 GMT",
-    "summary": "Chaque week-end, Alice Darfeuille vous accompagne de 21h à 00h dans BFM Grand Soir.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/hLPttDozhPyS9bKBGwF933GeOXQ=/0x0:1280x720/800x0/images/Quentin-Deranque-les-messages-troublants-d-un-depute-LFI-05-12-2396476.jpg\" />"
+    "title": "Présidentielle 2027 : \"Pour la première fois, l’extrême droite nous menace de gagner dans les urnes\", déclare Emmanuel Grégoire en amont du meeting de campagne de Raphaël Glucksmann",
+    "link": "https://www.bfmtv.com/politique/video-presidentielle-2027-pour-la-premiere-fois-l-extreme-droite-nous-menace-de-gagner-dans-les-urnes-declare-emmanuel-gregoire-en-amont-du-meeting-de-campagne-de-raphael-glucksmann_VN-202612060250.html",
+    "date": "Sun, 06 Dec 2026 13:48:20 GMT",
+    "summary": "En amont du meeting de campagne de Raphaël Glucksmann, co-président de Place publique et candidat à l'élection présidentielle, Emmanuel Grégoire, maire de Paris, a déclaré qu’il s’agissait de l’élection la plus importante car \"pour la première fois, l’extrême droite nous menace de gagner dans les urnes\"<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/vd4wd8s_grExAztQtNs-LTaf0G0=/0x0:1280x720/800x0/images/Presidentielle-2027-Pour-la-premiere-fois-l-extreme-droite-nous-menace-de-gagner-dans-les-urnes-declare-Emmanuel-Gregoire-en-amont-du-meeting-de-campagne-de-Raphael-Glucksmann-2396620.jpg\" />"
   },
   {
-    "id": "49810a53fbebf29670a9575c6af47ed8",
+    "id": "878942b0933d83af23a9c1565019b040",
     "source": "BFMTV",
-    "title": "Canon français : l'image d'une France divisée ? - 05/12",
-    "link": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-canon-francais-l-image-d-une-france-divisee-05-12_VN-202612050477.html",
-    "date": "Sat, 05 Dec 2026 22:56:42 GMT",
-    "summary": "Chaque week-end, Alice Darfeuille vous accompagne de 21h à 00h dans BFM Grand Soir.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/AWwhgweOyZRlSiQRhVijxZnLv2A=/0x0:1280x720/800x0/images/Canon-francais-l-image-d-une-France-divisee-05-12-2396477.jpg\" />"
+    "title": "Présidentielle 2027: Édouard Philippe, Gabriel Attal et Bruno Retailleau d'accord pour débattre",
+    "link": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-edouard-philippe-gabriel-attal-et-bruno-retailleau-d-accord-pour-debattre_AV-202612060247.html",
+    "date": "Sun, 06 Dec 2026 13:44:54 GMT",
+    "summary": "Les trois candidats ont donné leur accord pour un débat, alors que le projet d'une primaire de la droite et du centre reste pour l'instant lettre morte.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/TgEvYc-ddU0cI8chUvxBPQnLEDo=/398x7:1534x646/800x0/images/Gabriel-Attal-Renaissance-Raphael-Glucksmann-Place-publique-Marine-Le-Pen-RN-Edouard-Philippe-Horizons-et-Bruno-Retailleau-LR-2395512.jpg\" />"
   },
   {
-    "id": "dabf0ebf3e946f3eaedc91af7a65ee82",
+    "id": "1e6e43896bf384f3e53fa7fc0ae81962",
     "source": "BFMTV",
-    "title": "Bronca, série noire et nouvelle claque: Lens en pleine chute libre après son revers face au Havre",
-    "link": "https://rmcsport.bfmtv.com/football/ligue-1/bronca-serie-noire-et-nouvelle-claque-lens-en-pleine-chute-libre-apres-son-revers-face-au-havre_AV-202612050468.html",
-    "date": "Sat, 05 Dec 2026 22:49:27 GMT",
-    "summary": "Le RC Lens poursuit sa période compliquée après une défaite face à la lanterne rouge, Le Havre (0-1), ce samedi 5 décembre. Les signes sont inquiétants pour le club nordiste.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/nUaZb7KX0ekyZ7ElQiX3q6slU1c=/0x182:2048x1334/800x0/images/Florian-Thauvin-apres-la-defaite-face-au-Havre-le-5-decembre-2026-2396466.jpg\" />"
+    "title": "Mort de Robert Boulin : suicide ou assassinat ? - 06/12",
+    "link": "https://www.bfmtv.com/replay-emissions/affaire-suivante/video-mort-de-robert-boulin-suicide-ou-assassinat-06-12_VN-202612060256.html",
+    "date": "Sun, 06 Dec 2026 13:38:53 GMT",
+    "summary": "Chaque week-end, l’émission pilotée par Pauline Revenaz avec à ses côtés Dominique Rizet, consultant police/justice BFMTV, traite d’un événement majeur de la semaine, ainsi que d’autres affaires qui sont revenues sur le devant de la scène.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/Kacjv74Yjw2dVLG5pu-XW_yNhR4=/0x0:1280x720/800x0/images/Mort-de-Robert-Boulin-suicide-ou-assassinat-06-12-2396625.jpg\" />"
   },
   {
-    "id": "e24df99fb71a687180d9d95a7cfefa01",
+    "id": "059ecd10a9f5dc973a4f296d6c29e22e",
     "source": "BFMTV",
-    "title": "Révélations dans l'affaire Quentin Deranque: Raphaël Arnault \"n’a pas été entendu pour des faits relatifs à des violences mortelles\", rappelle son avocate, Chirinne Ardakani",
-    "link": "https://www.bfmtv.com/police-justice/video-revelations-dans-l-affaire-quentin-deranque-raphael-arnault-n-a-pas-ete-entendu-pour-des-faits-relatifs-a-des-violences-mortelles-rappelle-son-avocate-chirinne-ardakani_VN-202612050466.html",
-    "date": "Sat, 05 Dec 2026 22:43:32 GMT",
-    "summary": "Trois heures après l'agression mortelle de Quentin Deranque, en février dernier, le député Raphaël Arnault échangeait des messages avec les protagonistes de la rixe, aujourd'hui accusés d'homicide volontaire. Et quelques mois avant les faits, il s'entraînait au combat avec ses camarades antifascistes, alors que son collectif La Jeune Garde venait d'être dissous.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/il09dMLepr3BC8tU0C5LqgSH_oQ=/0x0:1280x720/800x0/images/Revelations-dans-l-affaire-Quentin-Deranque-Raphael-Arnault-n-a-pas-ete-entendu-pour-des-faits-relatifs-a-des-violences-mortelles-rappelle-son-avocate-Chirinne-Ardakani-2396471.jpg\" />"
+    "title": "Jubillar : la fabrique d'une affaire extraordinaire - 06/12",
+    "link": "https://www.bfmtv.com/replay-emissions/affaire-suivante/video-jubillar-la-fabrique-d-une-affaire-extraordinaire-06-12_VN-202612060249.html",
+    "date": "Sun, 06 Dec 2026 13:36:11 GMT",
+    "summary": "Chaque week-end, l’émission pilotée par Pauline Revenaz avec à ses côtés Dominique Rizet, consultant police/justice BFMTV, traite d’un événement majeur de la semaine, ainsi que d’autres affaires qui sont revenues sur le devant de la scène.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/sig_pXN7H6zxHhXcWU5Xoy_1WcM=/0x0:1280x720/800x0/images/Jubillar-la-fabrique-d-une-affaire-extraordinaire-06-12-2396618.jpg\" />"
   },
   {
-    "id": "d3064d29b7f31ecb13eedc9ae2276ef5",
+    "id": "263fdd8e4c782bf01a7530fc611b69a6",
     "source": "BFMTV",
-    "title": "Canon français: \"Est-ce qu'on doit interdire ce type de banquet ? Bien évidemment que non\", déclare Jean-Charles Orsucci, porte-parole de Gabriel Attal",
-    "link": "https://www.bfmtv.com/politique/video-canon-francais-est-ce-qu-on-doit-interdire-ce-type-de-banquet-bien-evidemment-que-non-declare-jean-charles-orsucci-porte-parole-de-gabriel-attal_VN-202612050463.html",
-    "date": "Sat, 05 Dec 2026 22:34:19 GMT",
-    "summary": "Environ 3.000 convives étaient attendus ce samedi à Vannes pour un banquet du Canon français, après les violences survenues à Biarritz le week-end dernier. Un rassemblement d'opposants était organisé en parallèle pour dénoncer cet événement, au capital duquel figure le milliardaire ultraconservateur Pierre-Édouard Stérin.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/Sw_WxkH7X07UNBX1bIB-w5-ENxI=/0x0:1280x720/800x0/images/Canon-francais-Est-ce-qu-on-doit-interdire-ce-type-de-banquet-Bien-evidemment-que-non-declare-Jean-Charles-Orsucci-porte-parole-de-Gabriel-Attal-2396469.jpg\" />"
+    "title": "\"Ne pas se laisser intoxiquer par la propagande\": Jean-Noël Barrot affirme que l'Europe ne cherche pas à isoler Kaliningrad",
+    "link": "https://www.bfmtv.com/international/asie/russie/ne-pas-se-laisser-intoxiquer-par-la-propagande-jean-noel-barrot-affirme-que-l-europe-ne-cherche-pas-a-isoler-kaliningrad_AD-202612060242.html",
+    "date": "Sun, 06 Dec 2026 13:26:15 GMT",
+    "summary": "En déplacement en Lituanie, le ministre des Affaires étrangères a infirmé, ce dimanche 6 décembre, les rumeurs propagées par la Russie selon lesquelles l'Europe ambitionne d'établir un blocus sur l'exclave russe de Kaliningrad.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/gJZ-2EAIjGgcVloHbgbYxLX8ETM=/0x64:768x496/800x0/images/Le-ministre-francais-des-Affaires-etrangeres-Jean-Noel-Barrot-s-entretient-avec-des-journalistes-lors-d-une-visite-de-la-frontiere-fermee-entre-l-Estonie-et-la-Russie-a-Narva-le-5-decembre-2026-2396337.jpg\" />"
   },
   {
-    "id": "1c9623e0133c4ca8739d72771a9c5cbe",
+    "id": "0cfb78531b36581392c86ba83526304b",
     "source": "BFMTV",
-    "title": "Éric Zemmour chahuté à Amiens: \"Ces choses-là ont toujours existé\", raconte Benjamin Lucas-Lundy, député Écologiste et Social",
-    "link": "https://www.bfmtv.com/politique/video-eric-zemmour-chahute-a-amiens-ces-choses-la-ont-toujours-existe-raconte-benjamin-lucas-lundy-depute-ecologiste-et-social_VN-202612050461.html",
-    "date": "Sat, 05 Dec 2026 22:32:49 GMT",
-    "summary": "En déplacement au marché de Noël d'Amiens samedi, le candidat Reconquête à la présidentielle Éric Zemmour a dû écourter sa visite, ciblé par des slogans hostiles et des jets de projectiles, a constaté un correspondant de l'AFP.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/UhcKzQ-z8Eu99dUwhaUDcYgrp48=/0x0:1280x720/800x0/images/Eric-Zemmour-chahute-a-Amiens-Ces-choses-la-ont-toujours-existe-raconte-Benjamin-Lucas-Lundy-depute-Ecologiste-et-Social-2396467.jpg\" />"
+    "title": "Affaire Marion Wagon : le pôle cold case sur place - 06/12",
+    "link": "https://www.bfmtv.com/replay-emissions/affaire-suivante/video-affaire-marion-wagon-le-pole-cold-case-sur-place-06-12_VN-202612060246.html",
+    "date": "Sun, 06 Dec 2026 13:23:52 GMT",
+    "summary": "Chaque week-end, l’émission pilotée par Pauline Revenaz avec à ses côtés Dominique Rizet, consultant police/justice BFMTV, traite d’un événement majeur de la semaine, ainsi que d’autres affaires qui sont revenues sur le devant de la scène.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/f10wDbVSgfU3PyXOX3ei2MDQxY8=/0x0:1280x720/800x0/images/Affaire-Marion-Wagon-le-pole-cold-case-sur-place-06-12-2396616.jpg\" />"
   },
   {
-    "id": "cc1cdffa43ac03e5e858fd74c2907cdc",
+    "id": "bcf37912a1c49a834c386bd2c4c8352d",
     "source": "BFMTV",
-    "title": "Campagne électorale violente : ça va mal finir ? - 05/12",
-    "link": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-campagne-electorale-violente-ca-va-mal-finir-05-12_VN-202612050464.html",
-    "date": "Sat, 05 Dec 2026 22:32:41 GMT",
-    "summary": "Chaque week-end, Alice Darfeuille vous accompagne de 21h à 00h dans BFM Grand Soir.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/FKISJYJL6xZkieeM-nMkxMkRQuI=/0x0:1280x720/800x0/images/Campagne-electorale-violente-ca-va-mal-finir-05-12-2396470.jpg\" />"
+    "title": "Présidentielle: François Bayrou, ancien Premier ministre, estime que David Lisnard veut \"détruire un certain nombre de piliers qui ont fait notre pays\"",
+    "link": "https://www.bfmtv.com/politique/video-presidentielle-francois-bayrou-ancien-premier-ministre-estime-que-david-lisnard-veut-detruire-un-certain-nombre-de-piliers-qui-ont-fait-notre-pays_VN-202612060240.html",
+    "date": "Sun, 06 Dec 2026 13:10:15 GMT",
+    "summary": "François Bayrou, ancien Premier ministre et président du MoDem, était l’invité de BFM Politique ce dimanche 6 décembre. Il est notamment revenu sur la candidature de David Lisnard à la présidentielle et sa campagne.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/dGWd-d06iXTDI0AwWYyNEJQnHVk=/0x0:1280x720/800x0/images/Presidentielle-Francois-Bayrou-ancien-Premier-ministre-estime-que-David-Lisnard-veut-detruire-un-certain-nombre-de-piliers-qui-ont-fait-notre-pays-2396611.jpg\" />"
   },
   {
-    "id": "16eac44bcb00597f38e96bff9ae129da",
+    "id": "f53a6ec631ddfcf238456bc140c2e01e",
     "source": "BFMTV",
-    "title": "Présidentielle: Marine Le Pen n'a \"pas particulièrement peur de David Lisnard\", en dynamique dans les sondages",
-    "link": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-marine-le-pen-n-a-pas-particulierement-peur-de-david-lisnard-en-dynamique-dans-les-sondages_AN-202612050455.html",
-    "date": "Sat, 05 Dec 2026 22:19:42 GMT",
-    "summary": "La candidate RN à la présidentielle Marine Le Pen a déclaré, sur LCI ce samedi, qu'elle n'avait \"pas particulièrement peur\" du candidat Nouvelle Énergie David Lisnard, donné au second tour face à elle dans un récent sondage. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/0Xd1-ayWGQR8lD0QOQtKI-ylEqM=/0x40:768x472/800x0/images/La-candidate-RN-a-la-presidentielle-Marine-Le-Pen-le-12-octobre-2026-a-Moissac-dans-le-Tarn-et-Garonne-2370419.jpg\" />"
+    "title": "Mort de Quentin Deranque: le porte-parole du gouvernement appelle Raphaël Arnault à démissionner ou LFI à l'exclure de l'Assemblée",
+    "link": "https://www.bfmtv.com/politique/gouvernement/mort-de-quentin-deranque-le-porte-parole-du-gouvernement-appelle-raphael-arnault-a-demissionner-ou-lfi-a-l-exclure-de-l-assemblee_AD-202612060233.html",
+    "date": "Sun, 06 Dec 2026 12:56:57 GMT",
+    "summary": "Invité sur Cnews, Mathieu Lefèvre a réclamé, ce dimanche 6 décembre, la démission du député insoumis dans la tourmente depuis les dernières révélations dévoilant des messages avec des militants antifacistes impliqués dans la mort de Quentin Deranque.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/731IFZBIOWKi_veg9ACYAImA1_k=/0x40:768x472/800x0/images/Le-ministre-delegue-a-la-Transition-ecologique-Mathieu-Lefevre-a-Paris-le-2-decembre-2026-2395877.jpg\" />"
   },
   {
-    "id": "8845a8e0938d5c9e71c741a82dd1639e",
+    "id": "b4b9bcf126fd6f64e6fcb91926c9cb4c",
     "source": "BFMTV",
-    "title": "Éric Zemmour victime de jets de projectiles à Amiens - 05/12",
-    "link": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-eric-zemmour-victime-de-jets-de-projectiles-a-amiens-05-12_VN-202612050458.html",
-    "date": "Sat, 05 Dec 2026 22:18:02 GMT",
-    "summary": "Chaque week-end, Alice Darfeuille vous accompagne de 21h à 00h dans BFM Grand Soir.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/uP_Vix67GIJuZ5-jlGQLzZ_-M-g=/0x0:1280x720/800x0/images/Eric-Zemmour-victime-de-jets-de-projectiles-a-Amiens-05-12-2396465.jpg\" />"
+    "title": "BFM SUR LE TERRAIN - Le reporter de BFMTV Angy Louatah raconte comment il a couvert la crue au Népal en août dernier",
+    "link": "https://www.bfmtv.com/international/video-bfm-sur-le-terrain-le-reporter-de-bfmtv-angy-louatah-raconte-comment-il-a-couvert-la-crue-au-nepal-en-aout-dernier_VN-202612060231.html",
+    "date": "Sun, 06 Dec 2026 12:50:52 GMT",
+    "summary": "BFM SUR LE TERRAIN - Les reporters de la rédaction vous plongent dans les coulisses de leur travail sur le terrain et reviennent sur les conditions de couverture de l'actualité, autour de Pauline Revenaz.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/qTEtKKWDDtz4iWP88UoRpIq3Ef4=/0x0:1280x720/800x0/images/BFM-SUR-LE-TERRAIN-Le-reporter-de-BFMTV-Angy-Louatah-raconte-comment-il-a-couvert-la-crue-au-Nepal-en-aout-dernier-2396601.jpg\" />"
   },
   {
-    "id": "03e1b073530bf297a24613953756a66f",
+    "id": "8face3c79a3c4eef0f77d84a709397fd",
     "source": "BFMTV",
-    "title": "Présidentielle: 187 parlementaires appellent à un débat entre les candidats de la droite et du centre",
-    "link": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-187-parlementaires-appellent-a-un-debat-entre-les-candidats-de-la-droite-et-du-centre_AD-202612050451.html",
-    "date": "Sat, 05 Dec 2026 22:09:18 GMT",
-    "summary": "Après l’échec d’un dîner organisé lundi par le président LR du Sénat Gérard Larcher, de nombreux parlementaires de la droite et du centre appellent à un \"moment d’échange démocratique\" entre David Lisnard, Bruno Retailleau, Gabriel Attal et Édouard Philippe.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/aq6Hx83a7qFyBIdzN7qsoxlhUlg=/0x0:1920x1080/800x0/images/Gabriel-Attal-Edouard-Philippe-David-Lisnard-et-Bruno-Retailleau-2378624.jpg\" />"
+    "title": "OM-Nice: \"La page a déjà été tournée\", Wahi revient à Marseille sans rancoeur ni sentiment de revanche",
+    "link": "https://rmcsport.bfmtv.com/football/clubs/olympique-marseille/om-nice-la-page-a-deja-ete-tournee-wahi-revient-a-marseille-sans-rancoeur-ni-sentiment-de-revanche_AV-202612060230.html",
+    "date": "Sun, 06 Dec 2026 12:46:41 GMT",
+    "summary": "Ancien de l'OM, Elye Wahi revient au Vélodrome ce dimanche soir avec Nice (20h45), huit mois après avoir inscrit une panenka et chambré ses ex-coéquipiers sur les réseaux sociaux. L'attaquant ivoirien s'attend à un accueil houleux de la part des supporters marseillais. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/kLcDcPB_SDsEBljvZtJNsEfTqno=/256x100:1536x820/800x0/images/Elye-Wahi-de-retour-a-Nice-le-24-aout-2026-2336242.jpg\" />"
   },
   {
-    "id": "5df42080234f900c4e7f19c10865257c",
+    "id": "00b6b263e4e9b77247376f06c5a74544",
     "source": "BFMTV",
-    "title": "Élue socialiste agressée à Clichy-la-Garenne: \"C'est dramatique ce qu'elle est en train de vivre\", raconte Pierre Flecheux, directeur de campagne de Julie Martinez",
-    "link": "https://www.bfmtv.com/politique/parti-socialiste/video-elue-socialiste-agressee-a-clichy-la-garenne-c-est-dramatique-ce-qu-elle-est-en-train-de-vivre-raconte-pierre-flecheux-directeur-de-campagne-de-julie-martinez_VN-202612050450.html",
-    "date": "Sat, 05 Dec 2026 22:01:21 GMT",
-    "summary": "Élue d'opposition socialiste de Clichy-la-Garenne, Julie Martinez a été agressée et menacée alors qu'elle rentrait chez elle mercredi 2 décembre. Enceinte, elle a été hospitalisée. Un suspect a été interpellé et interrogé en garde à vue pendant 48 heures. L'entourage de l'élue dit soupçonner une agression politique.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/6MK30xsBWxKWcrNjemR-LZ6XuV4=/0x0:1280x720/800x0/images/Elue-socialiste-agressee-a-Clichy-la-Garenne-C-est-dramatique-ce-qu-elle-est-en-train-de-vivre-raconte-Pierre-Flecheux-directeur-de-campagne-de-Julie-Martinez-2396460.jpg\" />"
+    "title": "On fait de moins en moins de bébés, mais on n'a jamais acheté autant de jouets: pourquoi les ventes ont bondi de 22% et sont au plus haut historique",
+    "link": "https://www.bfmtv.com/economie/consommation/on-fait-de-moins-en-moins-de-bebes-mais-on-n-a-jamais-achete-autant-de-jouets-pourquoi-les-ventes-ont-bondi-de-22-et-sont-au-plus-haut-historique_AV-202612060229.html",
+    "date": "Sun, 06 Dec 2026 12:45:57 GMT",
+    "summary": "Nouvel eldorado du marché du jouet dans un contexte de natalité en berne, les adultes et les adolescents représentent aujourd'hui un tiers des ventes en France.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/y6k7oiz_lMAlwB1FB_wMxwO7U_4=/0x7:2032x1150/800x0/images/Lego-Star-Wars-2395061.jpg\" />"
   },
   {
-    "id": "47e20fc7a2423d297b4347c93e8e76a3",
+    "id": "304781ad3b018dbb9ff7bcb63bdfaf01",
     "source": "BFMTV",
-    "title": "Florent Poirier (Paul Marius) : Paul Marius, maison de maroquinerie créative - 05/12",
-    "link": "https://www.bfmtv.com/economie/replay-emissions/l-hebdo-des-pme/video-florent-poirier-paul-marius-paul-marius-maison-de-maroquinerie-creative-05-12_VN-202612050447.html",
-    "date": "Sat, 05 Dec 2026 21:51:52 GMT",
-    "summary": "BFM BUSINESS PARTENAIRE - Ce samedi 5 décembre, Florent Poirier, PDG et fondateur de Paul Marius, a présenté les collections de la marque, composées de sacs à main, de sacs de voyage en cuir ainsi que d’accessoires de maroquinerie, le tout proposé à des prix accessibles, dans l'émission Paroles d'entreprises présentée par Vincent Touraine. Paroles d'entreprises est à voir ou écouter le samedi sur BFM Business. Cette émission a été réalisée par notre partenaire Médias France.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/xOWy2ovUInz_FZY4okpkzSBLnuk=/0x0:1280x720/800x0/images/Florent-Poirier-Paul-Marius-Paul-Marius-maison-de-maroquinerie-creative-05-12-2396458.jpg\" />"
-  },
-  {
-    "id": "5b8b0eead30b55be281863a70d0e630a",
-    "source": "BFMTV",
-    "title": "Présidentielle: \"Le débat politique, c'est la dispute apaisée\", déclare Jérôme Guedj, député PS et porte-parole de Raphaël Glucksmann",
-    "link": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-le-debat-politique-c-est-la-dispute-apaisee-declare-jerome-guedj-depute-ps-et-porte-parole-de-raphael-glucksmann_VN-202612050435.html",
-    "date": "Sat, 05 Dec 2026 21:23:07 GMT",
-    "summary": "En déplacement au marché de Noël d'Amiens samedi, le candidat Reconquête à la présidentielle Éric Zemmour a dû écourter sa visite, ciblé par des slogans hostiles et des jets de projectiles, a constaté un correspondant de l'AFP.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/xuL_tS0y-bmPcYJnzeqZK9l4wDw=/0x0:1280x720/800x0/images/Presidentielle-Le-debat-politique-c-est-la-dispute-apaisee-declare-Jerome-Guedj-depute-PS-et-porte-parole-de-Raphael-Glucksmann-2396452.jpg\" />"
+    "title": "François Bayrou assure que la stratégie d'Édouard Philippe consistant à se démarquer d'Emmanuel Macron \"est vouée à l'échec\"",
+    "link": "https://www.bfmtv.com/politique/elections/presidentielle/francois-bayrou-assure-que-la-strategie-d-edourd-philippe-consistant-a-se-demarquer-d-emmanuel-macron-est-vouee-a-l-echec_AV-202612060222.html",
+    "date": "Sun, 06 Dec 2026 12:32:26 GMT",
+    "summary": "\"Quand on s'est battu pendant des années aux côtés de quelqu'un, ça devrait créer au moins du respect\", a estimé le président du Modem.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/juwrDQR7E2V6p7H8xvyoM_glFM0=/0x0:1920x1080/800x0/images/Francois-Bayrou-president-du-Modem-le-6-decembre-2026-sur-le-plateau-de-BFMTV-2396569.jpg\" />"
   }
 ]
