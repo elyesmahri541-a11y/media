@@ -1,5 +1,61 @@
 [
   {
+    "id": "82276dfbd27173f75a97c18743497d27",
+    "source": "Mediapart",
+    "title": "Affaire Kamel Daoud: au tribunal de Paris, la bataille des récits",
+    "link": "https://www.mediapart.fr/journal/france/091226/affaire-kamel-daoud-au-tribunal-de-paris-la-bataille-des-recits",
+    "date": "Wed, 09 Dec 2026 22:13:13 +0100",
+    "summary": "Une audience civile s’est tenue mercredi 9 décembre dans l’affaire qui oppose l’écrivain à Saâda Arbane, jeune femme algérienne, rescapée d’un attentat, qui accuse Kamel Daoud d’avoir volé son histoire pour son roman «Houris»\".\""
+  },
+  {
+    "id": "464441b6b2f97b6294d2e2189e93cc1e",
+    "source": "Mediapart",
+    "title": "Les comptes Facebook de Jean-Luc Mélenchon ont partagé des posts antisémites et complotistes",
+    "link": "https://www.mediapart.fr/journal/politique/041226/les-comptes-facebook-de-jean-luc-melenchon-partagent-des-posts-antisemites-et-complotistes-complotisme",
+    "date": "Wed, 09 Dec 2026 19:24:57 +0100",
+    "summary": "Entre juin et septembre, une demi-douzaine de messages problématiques ont été publiés sur les deux comptes Facebook du candidat insoumis, l’un officiel, l’autre personnel. Son équipe, qui a supprimé la plupart des posts, plaide des «erreurs». Malgré les alertes, certains sont toujours en ligne."
+  },
+  {
+    "id": "b50f62c5c088a1226dac994fc9f15d1a",
+    "source": "Mediapart",
+    "title": "Jensen Huang et Nvidia ne sont pas tirés d’affaire",
+    "link": "https://www.mediapart.fr/journal/international/091226/jensen-huang-et-nvidia-ne-sont-pas-tires-d-affaire",
+    "date": "Wed, 09 Dec 2026 19:11:18 +0100",
+    "summary": "Pour Donald Trump, le retour de Jensen Huang était la meilleure solution. Mais le patron de Nvidia est enlisé dans un scandale de compromission de la sécurité nationale impliquant la Chine, et les parlementaires démocrates et républicains lui demandent des comptes."
+  },
+  {
+    "id": "49c4be46f0cb8f251aaa799dbb3609a6",
+    "source": "Mediapart",
+    "title": "En Saxe-Anhalt, le gouvernement AfD recrute dans la mouvance néonazie et… à la CDU",
+    "link": "https://www.mediapart.fr/journal/international/091226/en-saxe-anhalt-le-gouvernement-afd-recrute-dans-la-mouvance-neonazie-et-la-cdu",
+    "date": "Wed, 09 Dec 2026 19:10:05 +0100",
+    "summary": "Le nouveau ministre-président de ce land de l’ex-RDA, Ulrich Siegmund, a confié sa chancellerie à un ancien cadre d’une organisation calquée sur les Jeunesses hitlériennes et n’a nommé aucune femme ministre. Le chancelier Friedrich Merz, lui, prône le maintien de la «normalité»."
+  },
+  {
+    "id": "b7595c968cc4d2fc651d5b7ee5e61ed8",
+    "source": "Mediapart",
+    "title": "Élève avocate sommée de retirer son bandeau pour prêter serment: «Je me suis sentie abandonnée»",
+    "link": "https://www.mediapart.fr/journal/france/091226/eleve-avocate-sommee-de-retirer-son-bandeau-pour-preter-serment-je-me-suis-sentie-abandonnee",
+    "date": "Wed, 09 Dec 2026 16:38:19 +0100",
+    "summary": "Vendredi 4 décembre, Hager Mansouri a été sommée de retirer un bandeau qui couvrait l’avant de ses cheveux lors de sa cérémonie de prestation de serment. Le bâtonnier de Lyon regrette «l’embarras causé», mais maintient qu’il s’agissait d’un «signe distinctif». La jeune avocate témoigne auprès de «Mediapart»."
+  },
+  {
+    "id": "8177163645624aeb3de099a2b023ba6b",
+    "source": "Mediapart",
+    "title": "Hébergement d’urgence: à Strasbourg, La maison des loges entasse des familles et verse des millions de dividendes",
+    "link": "https://www.mediapart.fr/journal/france/091226/hebergement-d-urgence-strasbourg-la-maison-des-loges-entasse-des-familles-et-verse-des-millions-de-dividen",
+    "date": "Wed, 09 Dec 2026 16:37:41 +0100",
+    "summary": "L’homme d’affaires Cédric Giraud propose 1 120 places d’hébergement d’urgence dans l’Eurométropole, par le biais de son entreprise, La maison des loges. Des familles de cinq personnes peuvent y être logées dans un simple T1, facturé 2 550 euros par mois à l’État."
+  },
+  {
+    "id": "052675a7768a2eaefa9ae9b872f2a0db",
+    "source": "Mediapart",
+    "title": "De la rue aux organisations politiques, des jeunes cherchent à pérenniser la mobilisation",
+    "link": "https://www.mediapart.fr/journal/france/091226/de-la-rue-aux-organisations-politiques-des-jeunes-cherchent-perenniser-la-mobilisation",
+    "date": "Wed, 09 Dec 2026 16:36:49 +0100",
+    "summary": "Les manifestations de l’automne 2026 ont politisé nombre de jeunes, qui souhaitent désormais transformer leur indignation en un engagement durable au sein d’organisations syndicales ou politiques. D’autres cherchent et construisent des espaces de discussion pour prolonger la révolte."
+  },
+  {
     "id": "86ef74d9fb6400f4a81e3f4f88bdcc9f",
     "source": "Mediapart",
     "title": "Près de Nantes, une bibliothèque offre la gratuité aux élèves les plus «méritants» et suscite l’indignation",
@@ -24,300 +80,276 @@
     "summary": "Opposées à l’armée régulière soudanaise, les forces paramilitaires d’Hemetti sont en recul. Après qu’elles ont échoué à s’emparer d’El Obeid, cette ville au centre du Soudan est devenue un centre névralgique de la guerre. La population civile en paie le prix fort."
   },
   {
-    "id": "1a7bcded6f873c3cc7bce0cdc1644df1",
-    "source": "Mediapart",
-    "title": "Après le 17 octobre, le «magasin du peuple» Decathlon a devancé les besoins des policiers et des gendarmes",
-    "link": "https://www.mediapart.fr/journal/france/091226/apres-le-17-octobre-le-magasin-du-peuple-decathlon-devance-les-besoins-des-policiers-et-des-gendarmes",
-    "date": "Wed, 09 Dec 2026 07:23:45 +0100",
-    "summary": "En plein mouvement social, Decathlon a décidé de retirer de ses rayons plusieurs équipements permettant aux manifestants de se protéger des gaz lacrymogènes. L’enseigne de sport a d’abord invoqué des consignes préfectorales, avant de reconnaître des initiatives ponctuelles et locales."
-  },
-  {
-    "id": "b07a173db9f3f3b3ad6c9643e923cb2e",
-    "source": "Mediapart",
-    "title": "Affaire Deranque: à l’Assemblée, la pression s’accentue sur Raphaël Arnault",
-    "link": "https://www.mediapart.fr/journal/politique/081226/affaire-deranque-l-assemblee-la-pression-s-accentue-sur-raphael-arnault",
-    "date": "Tue, 08 Dec 2026 20:59:44 +0100",
-    "summary": "La présidente de l’Assemblée nationale, la droite et l’extrême droite parlementaires réclament la démission du député La France insoumise. Le mouvement mélenchoniste, lui, fait corps autour de cet ancien militant antifasciste et lui réitère sa confiance «pleine et entière», en martelant qu’il n’est pas mis en examen."
-  },
-  {
-    "id": "f6e94c875ea467982860460eb0846db7",
-    "source": "Mediapart",
-    "title": "Budget de la Sécu: Lecornu dégaine le 49-3 en misant sur la non-censure du RN",
-    "link": "https://www.mediapart.fr/journal/economie-et-social/081226/budget-de-la-secu-lecornu-degaine-le-49-3-en-misant-sur-la-non-censure-du-rn",
-    "date": "Tue, 08 Dec 2026 20:59:40 +0100",
-    "summary": "Sébastien Lecornu a engagé mardi 8 décembre la responsabilité du gouvernement sur la première partie du budget de la Sécurité sociale. À ce stade, le premier ministre mise sur la non-censure du Rassemblement national, à quelques mois de la présidentielle."
-  },
-  {
-    "id": "7eb60925ef0fb8a0f7a4f32679d7141d",
-    "source": "Mediapart",
-    "title": "Convoqué par la police, le journaliste Daniel Schneidermann dénonce «la répression du soutien à la cause palestinienne»",
-    "link": "https://www.mediapart.fr/journal/france/081226/convoque-par-la-police-le-journaliste-daniel-schneidermann-denonce-la-repression-du-soutien-la-cause-pales",
-    "date": "Tue, 08 Dec 2026 20:59:37 +0100",
-    "summary": "Le fondateur du site «Arrêt sur images» a été entendu dans le cadre d’une enquête préliminaire pour «injure publique en raison de l’origine, l’ethnie, la nation, la race ou la religion». Une procédure liée à un post supprimé, et qu’il estime «absolument infondée et infamante»."
-  },
-  {
-    "id": "5942a6c04ae4af0fd2895b30c58e24b6",
-    "source": "Mediapart",
-    "title": "Lors du procès d’une ex-syndicaliste, Europlasma renvoyé dans les cordes",
-    "link": "https://www.mediapart.fr/journal/economie-et-social/081226/lors-du-proces-d-une-ex-syndicaliste-europlasma-renvoye-dans-les-cordes",
-    "date": "Tue, 08 Dec 2026 19:12:49 +0100",
-    "summary": "Europlasma, qui a envoyé au dépôt de bilan les usines des Forges de Tarbes et de la Fonderie de Bretagne, assignait pour diffamation publique une ex-salariée, lundi 7 décembre, au tribunal de Bordeaux. Un procès que beaucoup ont qualifié de procédure-bâillon, et lors duquel le groupe s’en est très mal sorti."
-  },
-  {
-    "id": "13ebf1280a1405af3a9094ef0eb8576a",
-    "source": "Mediapart",
-    "title": "Bolloré: la résistance s’organise",
-    "link": "https://www.mediapart.fr/journal/france/081226/bollore-la-resistance-s-organise",
-    "date": "Tue, 08 Dec 2026 18:58:19 +0100",
-    "summary": "Le procès du milliardaire Vincent Bolloré s’est ouvert lundi 7 décembre à Paris. Il est notamment jugé pour corruption au Togo. Du cinéma français aux ports africains, en passant par l’édition et les médias, comment faire face aux menaces de cet empire tentaculaire? Réponses avec nos invité·es."
-  },
-  {
-    "id": "53afe010a4a944645bbbfb4d9f0f3112",
-    "source": "Mediapart",
-    "title": "Allemagne: l’extrême droite prend le pouvoir en Saxe-Anhalt",
-    "link": "https://www.mediapart.fr/journal/international/081226/allemagne-l-extreme-droite-prend-le-pouvoir-en-saxe-anhalt",
-    "date": "Tue, 08 Dec 2026 17:36:04 +0100",
-    "summary": "Grâce à l’appui d’élus conservateurs, le chef local de l’Alternative pour l’Allemagne, Ulrich Siegmund, a été élu ministre-président de la région, mardi 8 décembre, à la majorité absolue. Un moment historique qui annonce la fin du cordon sanitaire et affaiblit le chancelier Friedrich Merz."
-  },
-  {
-    "id": "dd66d54d10d01d5275bb5d64ed88eac2",
+    "id": "4afbbca4dca0956331164458200f627b",
     "source": "Le Monde",
-    "title": "Guerre en Ukraine : Volodymyr Zelensky s’émeut de ne pas être invité au G20 de Miami et demande « qui est le patron ? Trump ou Poutine ? »",
-    "link": "https://www.lemonde.fr/international/article/2026/12/09/guerre-en-ukraine-volodymyr-zelensky-s-emeut-de-ne-pas-etre-invite-au-g20-de-miami-et-demande-qui-est-le-patron-trump-ou-poutine_6819733_3210.html",
-    "date": "Wed, 09 Dec 2026 06:00:24 +0100",
-    "summary": "Le dirigeant ukrainien ne mâche pas ses mots contre la complaisance du président américain envers Moscou. Donald Trump tient à montrer qu’il reste maître du jeu, malgré son affaiblissement depuis la défaite de son camp lors des élections de mi-mandat aux Etats-Unis."
+    "title": "En Israël, Gadi Eisenkot s’apprête à tourner la page Nétanyahou avec des ministres de rupture",
+    "link": "https://www.lemonde.fr/international/article/2026/12/10/en-israel-gadi-eisenkot-s-apprete-a-tourner-la-page-netanyahou-avec-des-ministres-de-rupture_6820180_3210.html",
+    "date": "Thu, 10 Dec 2026 05:29:14 +0100",
+    "summary": "L’ancien chef d’état-major va soumettre son gouvernement au vote de confiance de la Knesset, jeudi après-midi. De la défense aux affaires étrangères en passant par les finances ou l’éducation, l’équipe issue de la nouvelle coalition au pouvoir incarne un profond changement."
   },
   {
-    "id": "1bdd05641bd617091ff284d8e2743175",
+    "id": "9af98e4d1ced0dd5e2974709a9862af3",
     "source": "Le Monde",
-    "title": "Election présidentielle : Emmanuel Macron a demandé à Laurent Nuñez de « nouvelles consultations » sur les dates du scrutin",
-    "link": "https://www.lemonde.fr/politique/article/2026/12/09/election-presidentielle-emmanuel-macron-a-demande-a-laurent-nunez-de-nouvelles-consultations-sur-les-dates-du-scrutin_6819780_823448.html",
-    "date": "Wed, 09 Dec 2026 12:38:23 +0100",
-    "summary": "Le premier tour est prévu le 18 avril ; le second tour, le 2 mai. Le président du Sénat et plusieurs candidats à la présidentielle ont appelé à avancer le calendrier d’une semaine."
+    "title": "Après la révélation des propos antisémites de Jordan Bardella, le RN doute de sa défense : « S’il a tort, c’est très grave et il s’est suicidé »",
+    "link": "https://www.lemonde.fr/politique/article/2026/12/09/apres-la-revelation-des-propos-antisemites-de-jordan-bardella-le-rn-doute-de-sa-defense-s-il-a-tort-c-est-tres-grave-et-il-s-est-suicide_6819844_823448.html",
+    "date": "Wed, 09 Dec 2026 21:29:22 +0100",
+    "summary": "Rares sont les élus d’extrême droite à défendre la thèse du complot portée par Jordan Bardella, dont le destin semble désormais à la merci de l’enquête judiciaire ouverte pour « faux ». Au sein de la communauté juive, les révélations de « Mediapart » et du « Monde » semblent porter un contrecoup à la normalisation du RN."
   },
   {
-    "id": "c497aa532d8132b1b32ea98bed089bfb",
+    "id": "f9cba7c30fb1057629c429d30393a120",
     "source": "Le Monde",
-    "title": "Stéphane Séjourné, vice-président de la Commission : « Face aux menaces commerciales, l’Union européenne veut pouvoir parler le langage de la force »",
-    "link": "https://www.lemonde.fr/economie/article/2026/12/09/stephane-sejourne-vice-president-de-la-commission-face-aux-menaces-commerciales-l-union-europeenne-veut-pouvoir-parler-le-langage-de-la-force_6819797_3234.html",
-    "date": "Wed, 09 Dec 2026 14:30:12 +0100",
-    "summary": "Le vice-président de la Commission européenne et le commissaire au commerce, Maros Sefcovic, ont présenté, mercredi, trois textes qui doivent permettre à Bruxelles de contrer plus rapidement les menaces commerciales. Stéphane Séjourné revient, dans un entretien au « Monde », sur cette démarche."
+    "title": "Présidentielle 2027 : sous pression, Emmanuel Macron ouvre la porte à un changement des dates controversées du scrutin",
+    "link": "https://www.lemonde.fr/politique/article/2026/12/09/presidentielle-2027-sous-pression-emmanuel-macron-ouvre-la-porte-a-un-changement-des-dates-controversees-du-scrutin_6819826_823448.html",
+    "date": "Wed, 09 Dec 2026 18:37:16 +0100",
+    "summary": "Le chef de l’Etat a demandé, mercredi 9 décembre, au ministre de l’intérieur, Laurent Nuñez, de « procéder à de nouvelles consultations » sur le calendrier électoral, alors que le choix du 2 mai pour la tenue du second tour du scrutin est vivement contesté depuis plusieurs semaines."
   },
   {
-    "id": "cc42efe369c3a7279937f5f0399389a4",
+    "id": "f8f9d06d70bba1a6c33656404122ce1d",
     "source": "Le Monde",
-    "title": "Palaces volants, grands crus, salons exclusifs… La folle course au haut de gamme du transport aérien",
-    "link": "https://www.lemonde.fr/economie/article/2026/12/09/palaces-volants-grands-crus-salons-exclusifs-la-folle-course-au-haut-de-gamme-du-transport-aerien_6819735_3234.html",
-    "date": "Wed, 09 Dec 2026 06:30:05 +0100",
-    "summary": "D’Air France à Emirates, les compagnies aériennes investissent des milliards d’euros pour séduire les voyageurs les plus fortunés. Si cette tendance augmente la rentabilité des vols long-courriers et les a aidés à surmonter la hausse du coût des carburants en 2026, elle soulève des questions environnementales."
+    "title": "Au procès des viols de l’école Saint-Genès, l’avocate générale dépeint l’accusé en « stratège prédateur »",
+    "link": "https://www.lemonde.fr/societe/article/2026/12/10/au-proces-des-viols-de-l-ecole-saint-genes-l-avocate-generale-depeint-l-accuse-en-stratege-predateur_6820115_3224.html",
+    "date": "Thu, 10 Dec 2026 05:00:19 +0100",
+    "summary": "Vingt ans de réclusion criminelle ont été requis, mercredi 9 décembre, contre Gilles Delignac, un ancien instituteur accusé de violences sexuelles sur trente-huit enfants entre 2008 et 2023 dans l’établissement catholique de Bordeaux."
   },
   {
-    "id": "cda7a75f7738a7b6115d78a0213cae89",
+    "id": "d4ff56de252e31a48e86e2ad0ed39a59",
     "source": "Le Monde",
-    "title": "« Changer l’eau des fleurs » de Jean-Pierre Jeunet : plongée dans les souvenirs d’une femme pour reconstruire le puzzle de sa vie",
-    "link": "https://www.lemonde.fr/culture/article/2026/12/08/changer-l-eau-des-fleurs-de-jean-pierre-jeunet-plongee-dans-les-souvenirs-d-une-femme-pour-reconstruire-le-puzzle-de-sa-vie_6819425_3246.html",
-    "date": "Tue, 08 Dec 2026 06:30:25 +0100",
-    "summary": "Le réalisateur du « Fabuleux destin d’Amélie Poulain » met en scène le roman de Valérie Perrin, vendu à 3 millions d’exemplaires."
+    "title": "Violemment attaqué, le chancelier Friedrich Merz se défend d’avoir contribué à la victoire du dirigeant d’extrême droite en Saxe-Anhalt",
+    "link": "https://www.lemonde.fr/international/article/2026/12/09/violemment-attaque-le-chancelier-friedrich-merz-se-defend-d-avoir-contribue-a-la-victoire-du-dirigeant-d-extreme-droite-en-saxe-anhalt_6819843_3210.html",
+    "date": "Wed, 09 Dec 2026 21:02:21 +0100",
+    "summary": "Alors que l’élection d’Ulrich Siegmund s’est faite avec les voix de cinq élus non issus de l’AfD, les regards se tournent vers le parti chrétien-démocrate du chancelier allemand. Celui-ci se retranche derrière le secret du vote."
   },
   {
-    "id": "d9079d91863c6c5799f0e237f81551bd",
+    "id": "ce1c32befe69f5da569be593d2d2e9ec",
     "source": "Le Monde",
-    "title": "Lecteurs du « Monde » : romans, films, jeux vidéo… votez pour vos œuvres préférées de 2026",
-    "link": "https://www.lemonde.fr/les-decodeurs/article/2026/12/09/lecteurs-du-monde-romans-films-jeux-video-votez-pour-vos-uvres-preferees-de-2026_6819785_4355770.html",
-    "date": "Wed, 09 Dec 2026 13:38:45 +0100",
-    "summary": "Alors que la fin de l’année approche, l’heure est à la fête, mais aussi aux bilans. Nous vous proposons de réaliser un classement des œuvres parues cette année qui vous ont le plus marqué."
+    "title": "A son procès pour atteinte à la vie privée, Kamel Daoud défend le droit de l’écrivain « à puiser dans la réalité »",
+    "link": "https://www.lemonde.fr/societe/article/2026/12/10/a-son-proces-pour-atteinte-a-la-vie-privee-kamel-daoud-defend-le-droit-de-l-ecrivain-a-puiser-dans-la-realite_6820147_3224.html",
+    "date": "Thu, 10 Dec 2026 05:15:13 +0100",
+    "summary": "L’auteur, couronné du prix Goncourt en 2024 pour son roman « Houris », est poursuivi par une jeune femme algérienne, Saâda Arbane, qui s’est reconnue dans le personnage principal et dénonce le pillage de sa vie. Le romancier comparaissait avec son éditeur, mercredi, devant le tribunal de Paris."
   },
   {
-    "id": "8ccd8cc38b195e25f86f85e170922d16",
+    "id": "abcdbab7bd6c6c862cf8e153c8ada156",
     "source": "Le Monde",
-    "title": "La CPI, confrontée aux sanctions promises par les Etats-Unis, veut ouvrir un compte à la Banque centrale européenne",
-    "link": "https://www.lemonde.fr/international/article/2026/12/09/la-cpi-confrontee-aux-sanctions-promises-par-les-etats-unis-veut-ouvrir-un-compte-a-la-banque-centrale-europeenne_6819781_3210.html",
-    "date": "Wed, 09 Dec 2026 13:00:11 +0100",
-    "summary": "La majorité des Etats parties au traité de la Cour pénale internationale veut protéger l’institution des sanctions annoncées par l’administration américaine et attendues en avril. Faute de services bancaires, la Cour pourrait se tourner vers la Banque centrale européenne."
+    "title": "Le groupe TF1 ouvre des négociations exclusives pour racheter M6, quatre ans après une première tentative de rapprochement avortée",
+    "link": "https://www.lemonde.fr/economie/article/2026/12/10/le-groupe-tf1-ouvre-des-negociations-exclusives-pour-racheter-m6-quatre-ans-apres-une-premiere-tentative-de-rapprochement-avortee_6819856_3234.html",
+    "date": "Thu, 10 Dec 2026 00:24:55 +0100",
+    "summary": "Le projet d’acquisition vise à créer un géant français du streaming gratuit d’ici à 2028. « Il n’existe aucune certitude quant à la réalisation d’une opération, ni quant à ses conditions », prévient toutefois le groupe TF1."
   },
   {
-    "id": "a0867757c276e32c8c613bd64959da70",
+    "id": "bc79db437fc29cf2fe338890d284d206",
     "source": "Le Monde",
-    "title": "En Italie, le rapprochement entre Marine Le Pen et Georgia Meloni suscite un malaise au sein de la coalition gouvernementale",
-    "link": "https://www.lemonde.fr/international/article/2026/12/09/en-italie-le-rapprochement-entre-marine-le-pen-et-georgia-meloni-suscite-un-malaise-au-sein-de-la-coalition-gouvernementale_6819760_3210.html",
-    "date": "Wed, 09 Dec 2026 10:00:08 +0100",
-    "summary": "Les convergences entre les deux dirigeantes d’extrême droite autour de la question de l’Union européenne inquiètent Antonio Tajani, chef de file de Forza Italia, qui a pris ses distances."
+    "title": "« Il m’a ruiné et ma famille en a souffert pendant des années » : Michel Bosio revient sur les raisons qui l’ont poussé à gifler Vincent Bolloré",
+    "link": "https://www.lemonde.fr/afrique/article/2026/12/09/il-m-a-ruine-et-ma-famille-en-a-souffert-pendant-des-annees-michel-bosio-revient-sur-les-raisons-qui-l-ont-pousse-a-gifler-vincent-bollore_6819852_3212.html",
+    "date": "Wed, 09 Dec 2026 23:05:41 +0100",
+    "summary": "Interrogé par « Le Monde », l’expert ferroviaire assure que la gifle envoyée au milliardaire breton, qui comparaît devant le tribunal de Paris pour corruption dans l’obtention de concessions portuaires en Afrique, « n’était pas préméditée »."
   },
   {
-    "id": "8b14680e917abcb8e3a6d31cc3e783db",
+    "id": "d07145d9bb31955ab8c3c7683a6909c5",
     "source": "Le Monde",
-    "title": "Mort de Frank Miller : « Daredevil », « Batman », « Sin City »… les 5 comics à lire pour comprendre l’œuvre du dessinateur",
-    "link": "https://www.lemonde.fr/culture/article/2026/12/09/frank-miller-en-cinq-bd-de-daredevil-a-300_6819722_3246.html",
-    "date": "Wed, 09 Dec 2026 05:00:18 +0100",
-    "summary": "Figure majeure de la bande dessinée, l’auteur américain de comics est mort dimanche 6 décembre, à l’âge de 69 ans."
+    "title": "La Fed relève ses taux pour contrer l’inflation, Donald Trump dénonce une volonté de « tuer l’économie » américaine",
+    "link": "https://www.lemonde.fr/economie/article/2026/12/10/la-fed-releve-ses-taux-pour-contrer-l-inflation-donald-trump-denonce-une-volonte-de-tuer-l-economie-americaine_6819857_3234.html",
+    "date": "Thu, 10 Dec 2026 00:36:24 +0100",
+    "summary": "Malgré les pressions du président des Etats-Unis, la Réserve fédérale a augmenté ses taux directeurs d’un quart de point, mercredi, et précisé que d’autres hausses risquaient d’intervenir en 2027 pour enrayer la hausse des prix."
   },
   {
-    "id": "e4f1fc61fa2267e0a16255ed8dd5593f",
+    "id": "ec5504a67e05c385d84b2f62791a4629",
     "source": "Le Monde",
-    "title": "Cinq repas de fête accompagnés au champagne",
-    "link": "https://www.lemonde.fr/m-styles/article/2026/12/09/cinq-repas-de-fete-accompagnes-au-champagne_6819741_4497319.html",
-    "date": "Wed, 09 Dec 2026 07:00:08 +0100",
-    "summary": "Entrée, plat, fromage ou dessert : les journalistes du « Monde des vins » ont concocté leur menu idéal pour un dîner tout en bulles champenoises… mais pas uniquement."
+    "title": "Guerre en Ukraine : Vladimir Poutine fait de « la libération de Donetsk » une priorité, selon le ministère de la défense russe",
+    "link": "https://www.lemonde.fr/international/live/2026/12/10/en-direct-guerre-en-ukraine-vladimir-poutine-tient-jeudi-sa-traditionnelle-grande-conference-de-fin-d-annee_6818765_3210.html",
+    "date": "Thu, 10 Dec 2026 05:33:45 +0100",
+    "summary": "La guerre en Ukraine devrait faire partie des thèmes abordés, à partir de 10 heures (heure de Paris), par le président russe lors de ce marathon médiatique organisé chaque année. D’autre part, la rencontre entre Volodymyr Zelensky et Emmanuel Macron, initialement prévue jeudi à Paris, a été reportée « d’un commun accord », a annoncé l’Elysée."
   },
   {
-    "id": "9dabfc85de694f866d6178ae96d55064",
+    "id": "1710edc7b779288a4bf4f9ad8f4ee027",
     "source": "Le Monde",
-    "title": "Israël arrête de nouveau Khalida Jarrar, universitaire palestinienne connue pour son engagement au sein du Front populaire de libération de la Palestine",
-    "link": "https://www.lemonde.fr/international/article/2026/12/09/israel-arrete-de-nouveau-khalida-jarrar-universitaire-palestinienne-connue-pour-son-engagement-au-sein-du-front-populaire-de-liberation-de-la-palestine_6819798_3210.html",
-    "date": "Wed, 09 Dec 2026 14:36:23 +0100",
-    "summary": "Khalida Jarrar, enseignante à l’université de Birzeit et militante des droits des femmes, a été arrêtée par les forces israéliennes, annoncent sa famille et son université. Après sa dernière détention, elle s’était largement mise en retrait de ses activités politiques."
+    "title": "Aux Etats-Unis, la Cour suprême se penche sur la légalité des expulsions de migrants vers des pays tiers",
+    "link": "https://www.lemonde.fr/international/article/2026/12/09/aux-etats-unis-la-cour-supreme-se-penche-sur-la-legalite-des-expulsions-de-migrants-vers-des-pays-tiers_6819848_3210.html",
+    "date": "Wed, 09 Dec 2026 22:01:46 +0100",
+    "summary": "Sans rendre de décision sur le fond, la plus haute juridiction du pays a examiné le recours massif de l’administration Trump aux expulsions d’immigrés en situation irrégulière vers des pays avec lesquels ils n’ont aucun lien, souvent des Etats autoritaires où les droits humains sont bafoués."
   },
   {
-    "id": "e584c3ae9d923777c5423905b8d50f03",
+    "id": "56bccbcc0f2380635e44bcb2bc979d2f",
     "source": "Le Monde",
-    "title": "Escroquerie aux cryptomonnaies : à Nancy, quatre hommes condamnés à des peines de trois à dix ans de prison",
-    "link": "https://www.lemonde.fr/pixels/article/2026/12/09/escroquerie-aux-cryptomonnaies-a-nancy-quatre-hommes-condamnes-a-des-peines-de-trois-a-dix-ans-de-prison_6819782_4408996.html",
-    "date": "Wed, 09 Dec 2026 13:01:52 +0100",
-    "summary": "Ils ont été condamnés pour escroquerie aux faux placements en cryptomonnaies ou en diamants. Le préjudice total atteint 4 millions d’euros."
+    "title": "Ligue des champions : victorieux, le RC Lens et Lille se relancent pour la suite de la compétition",
+    "link": "https://www.lemonde.fr/sport/article/2026/12/09/ligue-des-champions-les-resumes-des-victoires-du-rc-lens-et-de-lille-qui-se-relancent-pour-la-suite-de-la-competition_6819854_3242.html",
+    "date": "Wed, 09 Dec 2026 23:45:44 +0100",
+    "summary": "Grâce à leurs victoires contre Bodo Glimt (4-0) et Stuttgart (1-0), mercredi, les Lensois et les Lillois ont repris espoir sur la scène européenne. Ils devront réaliser un sans-faute en janvier pour se qualifier pour les barrages."
   },
   {
-    "id": "670bc8a354e8968595ee6a6d26913388",
+    "id": "fabd4dea750439d7729af96427abcbcf",
     "source": "Le Monde",
-    "title": "Mort de Margaux Tinel : l’enquête ne permet pas, à ce stade, de départager la thèse du suicide de celle du féminicide, affirme le parquet",
-    "link": "https://www.lemonde.fr/societe/article/2026/12/09/mort-de-margaux-tinel-l-enquete-ne-permet-pas-a-ce-stade-de-departager-la-these-du-suicide-de-celle-du-feminicide-affirme-le-parquet_6819790_3224.html",
-    "date": "Wed, 09 Dec 2026 14:00:01 +0100",
-    "summary": "Le 21 août, Margaux Tinel, 25 ans, compagne d’un gendarme dans l’Aisne, a perdu la vie dans l’appartement qu’elle partageait avec son conjoint, dont elle était en train de se séparer. Placé lundi en garde à vue pour meurtre sur conjointe, il avait été remis en liberté le lendemain."
+    "title": "Les catastrophes naturelles n’ont jamais autant coûté à la France qu’en 2026",
+    "link": "https://www.lemonde.fr/economie/article/2026/12/09/les-catastrophes-naturelles-n-ont-jamais-autant-coute-a-la-france-qu-en-2026_6819845_3234.html",
+    "date": "Wed, 09 Dec 2026 21:29:38 +0100",
+    "summary": "La détérioration des bâtiments, sous le coup de la sécheresse, représente une facture comprise entre 5,9 à 6,7 milliards d’euros. Le coût des inondations est quant à lui estimé à 1,3 milliard d’euros."
   },
   {
-    "id": "92dfd47497704960730c68c5b5d74da1",
+    "id": "a00555107fe1c08d5778ca1371d6c752",
     "source": "Le Monde",
-    "title": "Médecins sans frontières appelle à élargir « de toute urgence » les voies de migration « sûres et légales »",
-    "link": "https://www.lemonde.fr/international/article/2026/12/09/medecins-sans-frontieres-appelle-a-elargir-de-toute-urgence-les-voies-de-migration-sures-et-legales_6819783_3210.html",
-    "date": "Wed, 09 Dec 2026 13:24:15 +0100",
-    "summary": "L’ONG annonce avoir porté assistance à plus de 12 000 survivants d’embarcations en détresse au Sénégal et en Mauritanie entre le 1ᵉʳ octobre et fin novembre."
+    "title": "En Allemagne, les pudiques Mémoires du discret « monsieur Merkel »",
+    "link": "https://www.lemonde.fr/international/article/2026/12/10/en-allemagne-les-pudiques-memoires-du-discret-monsieur-merkel_6820048_3210.html",
+    "date": "Thu, 10 Dec 2026 03:30:07 +0100",
+    "summary": "Deux ans après la parution des Mémoires d’Angela Merkel, le livre de son époux s’est, lui aussi, hissé en tête des ventes dans un pays qui reste nostalgique de l’ancienne chancelière. Il y dresse un portrait nuancé de sa vie dans l’ex-RDA."
   },
   {
-    "id": "419917c5200a25bf4364888b05c174c6",
+    "id": "4d474518b1ce3cdbed8e4015979dc247",
     "source": "Le Monde",
-    "title": "Dani Alves, ancien footballeur du FC Barcelone, voit l’annulation de sa condamnation pour viol confirmée par la justice espagnole",
-    "link": "https://www.lemonde.fr/international/article/2026/12/09/dani-alves-ancien-footballeur-du-fc-barcelone-voit-l-annulation-de-sa-condamnation-pour-viol-confirmee-par-la-justice-espagnole_6819789_3210.html",
-    "date": "Wed, 09 Dec 2026 13:54:03 +0100",
-    "summary": "Dani Alves était accusé d’avoir violé une jeune femme en 2022 dans la zone VIP d’une discothèque de Barcelone, ce qu’il a toujours démenti, évoquant notamment une relation sexuelle consentie, après avoir toutefois changé plusieurs fois de version."
+    "title": "Un « Penseur » inédit d’Auguste Rodin vendu 7,2 millions d’euros aux enchères en Suisse",
+    "link": "https://www.lemonde.fr/culture/article/2026/12/10/un-penseur-inedit-d-auguste-rodin-vendu-7-2-millions-d-euros-aux-encheres-en-suisse_6820015_3246.html",
+    "date": "Thu, 10 Dec 2026 03:06:35 +0100",
+    "summary": "La vente de cette œuvre haute de 71,6 cm, qui n’avait pas été présentée aux enchères auparavant, est « la meilleure (…) jamais enregistrée » par la maison Piguet, à Genève. Par ailleurs, un éléphant Fabergé de 11,5 kilos a été adjugé à 730 000 euros."
   },
   {
-    "id": "70bec1415ad817047c42f157589f8bd0",
+    "id": "db568fede0c5587b9a21ba231030625a",
     "source": "Libération",
-    "title": "Affaire Deranque : les avocats des mis en cause dénoncent une enquête «inéquitable car parcellaire» qui ignore les violences de l’extrême droite",
-    "link": "https://www.liberation.fr/societe/police-justice/affaire-deranque-les-avocats-des-mis-en-cause-denoncent-une-enquete-inequitable-car-parcellaire-qui-ignore-les-violences-de-lextreme-droite-20261209_3R7DGX23I5HRDH2Y6D62TIGT7M/",
-    "date": "Wed, 09 Dec 2026 13:48:03 +0000",
-    "summary": "Dans un communiqué conjoint publié ce 9 décembre, treize conseils accusent le parquet de Lyon d’avoir «induit la France en erreur en niant l’existence de violences réciproques» le 12 février, lorsque l’activiste acquis aux idées néonazies a été roué de coups par des militants d’ultragauche, avant de mourir de ses blessures deux jours plus tard."
-  },
-  {
-    "id": "f726dc084bdb890eaba5c31715a85d99",
-    "source": "Libération",
-    "title": "Foot : le Danois Christian Eriksen, victime d’un arrêt cardiaque en plein match en 2021, annonce sa retraite",
-    "link": "https://www.liberation.fr/sports/football/foot-le-danois-christian-eriksen-victime-dun-arret-cardiaque-en-plein-match-en-2021-annonce-sa-retraite-20261209_OW4DODJ3NZD73JD5OFDGPQ2YEE/",
-    "date": "Wed, 09 Dec 2026 13:46:52 +0000",
-    "summary": "Le sportif de 34 ans, sujet aux complications cardiaques depuis 2021, s’était à nouveau effondré sur le terrain en juin. Légende de l’équipe du Danemark, il aura disputé 151 matches sous le maillot Rouge et blanc."
-  },
-  {
-    "id": "fb05f80aa9c9191b02334ecac82bdd5f",
-    "source": "Libération",
-    "title": "Négociations salariales : la CFDT épingle les secteurs où le patronat traîne encore trop",
-    "link": "https://www.liberation.fr/economie/social/negociations-salariales-la-cfdt-epingle-les-secteurs-ou-le-patronat-traine-encore-trop-20261209_4YQZXBFAQNG6TMQHNEZZRVB4IQ/",
-    "date": "Wed, 09 Dec 2026 13:32:41 +0000",
-    "summary": "Services à domicile, hospitalisation privée, cafétérias et grands magasins… A une semaine d’un nouveau «comité de suivi des salaires» avec le gouvernement, le syndicat a dressé la liste des 128 branches professionnelles proposant des niveaux rémunérations inférieurs au smic. Et pointé du doigt les plus mauvais élèves."
-  },
-  {
-    "id": "7827d5f314507a32d60725ec0e12dbca",
-    "source": "Libération",
-    "title": "Pour ses 30 ans, le sac bleu Ikea tente sa mue verte",
-    "link": "https://www.liberation.fr/lifestyle/design/pour-ses-30-ans-le-sac-bleu-ikea-tente-sa-mue-verte-20261209_SODSGNBV2JEPZPFR4L7KZHKVBI/",
-    "date": "Wed, 09 Dec 2026 13:20:00 +0000",
-    "summary": "Vendu à plus de 44 millions d’exemplaires chaque année, le cabas en plastique de la marque suédoise est devenu une icône pop mondialisée autant qu’il est un puissant outil marketing et un emblème de la surconsommation."
+    "title": "Russie : 8 morts et 77 blessés dans une lors d’une attaque ukrainienne",
+    "link": "https://www.liberation.fr/international/europe/russie-8-morts-et-77-blesses-dans-une-lors-dune-attaque-ukrainienne-20261209_T42SDIZIENH2HJKL5IRNU2D6E4/",
+    "date": "Wed, 09 Dec 2026 21:45:15 +0000",
+    "summary": "Des missiles et drones envoyés par Kyiv ont visé la ville portuaire de Taganrog, dans le sud du pays, selon les autorités locales. Des immeubles d’habitation et un collège ont été touchés."
   },
   {
     "id": "d8d495fc8be0bd9d3c5e6610e6d1f51b",
     "source": "Libération",
-    "title": "EN DIRECT – Israël : l’accord de coalition d’Eisenkot dévoilé, le vote de confiance prévu jeudi à la Knesset",
+    "title": "Israël : Nétanyahou crie à la «fraude électorale» et affirme qu’il va «se battre» contre Eisenkot",
     "link": "https://www.liberation.fr/international/moyen-orient/en-direct-israel-laccord-de-coalition-deisenkot-devoile-le-vote-de-confiance-prevu-jeudi-a-la-knesset-20261209_YNHW6WSUKJDX7GTGL6QUEAWR2U/",
-    "date": "Wed, 09 Dec 2026 13:01:46 +0000",
-    "summary": "Les médias israéliens ont dévoilé mercredi 9 décembre l’accord signé par les alliés du général à la retraite, qui a rallié les opposants à Benyamin Nétanyahou. Gadi Eisenkot soumettra son gouvernement à la confiance de la Knesset jeudi 10 décembre."
+    "date": "Wed, 09 Dec 2026 21:37:39 +0000",
+    "summary": "Les médias israéliens ont révélé mercredi 9 décembre l’accord signé par les alliés du général à la retraite, qui doit présenter demain son gouvernement au Parlement. Le Premier ministre sortant appelait ce soir ses partisans à manifester face à la Knesset."
   },
   {
-    "id": "283a357375a99036d5a0cd2d6855dffb",
+    "id": "4048b24367facd1b1172b0f812ae3961",
     "source": "Libération",
-    "title": "Le Seuil et Pierre Rosanvallon à l’assaut du «pays réel» avec la Fondation Jean-Jaurès",
-    "link": "https://www.liberation.fr/idees-et-debats/le-seuil-et-pierre-rosanvallon-a-lassaut-du-pays-reel-avec-la-fondation-jean-jaures-20261209_PFY66NOGJVBHTL4JWKN2DVBZ4A/",
-    "date": "Wed, 09 Dec 2026 13:00:00 +0000",
-    "summary": "La maison d’édition s’associe à la fondation pour lancer une initiative destinée à reconnecter le milieu intellectuel à la «vraie vie» des Français. Des livres, un site internet, des rencontres... ça commence le vendredi 11 décembre au soir, à Paris."
+    "title": "Au procès de Kamel Daoud, la question du pillage de l’intime sous brume géopolitique",
+    "link": "https://www.liberation.fr/societe/police-justice/au-proces-de-kamel-daoud-la-question-du-pillage-de-lintime-sous-brume-geopolitique-20261209_OBLUJYXYMBAHBCN75JFUX3EIWE/",
+    "date": "Wed, 09 Dec 2026 21:24:50 +0000",
+    "summary": "Accusé d’avoir volé l’histoire d’une Oranaise rescapée de la «décennie noire» pour écrire son roman «Houris», prix Goncourt 2024, l’écrivain franco-algérien s’est défendu ce mercredi 9 décembre devant la chambre de la presse du tribunal de Paris, aux côtés des éditions Gallimard."
   },
   {
-    "id": "56bab23e56b6bfa6e89c7c89b49c82f3",
+    "id": "722b3f529467b93a27033b0e647e35d7",
     "source": "Libération",
-    "title": "«Il faisait tout dans les règles» : aux Etats-Unis, un homme détenu par l’ICE reçoit le soutien... de membres du camp Trump",
-    "link": "https://www.liberation.fr/international/amerique/il-faisait-tout-dans-les-regles-aux-etats-unis-un-homme-detenu-par-lice-recoit-le-soutien-de-membres-du-camp-trump-20261209_UYFEL3KIDVGZJFH3MREPSEYUJU/",
-    "date": "Wed, 09 Dec 2026 12:08:02 +0000",
-    "summary": "Gerardo Hernandez, originaire du Salavador, avait été arrêté par la police de l’immigration américaine le 30 novembre dernier dans l’Etat d’Arkansas. Il a reçu le soutien des antennes locales du Parti démocrate et... du Parti républicain, formation du président d’extrême droite, ce lundi."
+    "title": "«Nous sommes bien trop nombreuses à subir ce poison» : à Clichy, concorde et questions après l’agression de Julie Martinez",
+    "link": "https://www.liberation.fr/politique/nous-sommes-bien-trop-nombreuses-a-subir-ce-poison-a-clichy-concorde-et-questions-apres-lagression-de-julie-martinez-20261209_OKNGTC72F5BYDHDOD3QHWQ4YM4/",
+    "date": "Wed, 09 Dec 2026 21:22:05 +0000",
+    "summary": "Une semaine après l’attaque dont a été victime l’élue d’opposition, une centaine de personnes se sont réunies dans la ville des Hauts-de-Seine pour lui témoigner leur soutien, à l’appel du Parti socialiste."
   },
   {
-    "id": "018b4040bc65dd7b381e057394d50c61",
+    "id": "c07bf4c5e6000b116a74b5ec3a40ba24",
     "source": "Libération",
-    "title": "Dates de la présidentielle 2027 : Emmanuel Macron a demandé à Laurent Nuñez de «nouvelles consultations»",
-    "link": "https://www.liberation.fr/politique/elections/dates-de-la-presidentielle-2027-emmanuel-macron-a-demande-a-laurent-nunez-de-nouvelles-consultations-20261209_ZR3OIFPUEJAEBJK3XMV4WT4ZUA/",
-    "date": "Wed, 09 Dec 2026 11:53:33 +0000",
-    "summary": "Le porte-parole du gouvernement a refusé ce mercredi 9 décembre de «préjuger» de l’issue de ces concertations, alors que l’Elysée semblait ne pas vouloir modifier les dates de l’élection suprême. Le second tour, à ce jour prévu le lendemain du 1er mai, inquiète une partie de l’échiquier politique."
+    "title": "A La Courneuve, le retrait de l’alcool des colis de Noël aux seniors n’échappe pas à la polémique",
+    "link": "https://www.liberation.fr/politique/a-la-courneuve-le-retrait-de-lalcool-des-colis-de-noel-aux-seniors-nechappe-pas-a-la-polemique-20261209_CHRX5LJX4BCI5NGPNVHJYNFTSA/",
+    "date": "Wed, 09 Dec 2026 21:18:08 +0000",
+    "summary": "Le maire LFI de la commune de Seine-Saint-Denis, Aly Diouara, défend ce mercredi «un choix de santé publique et de bonne utilisation de l’argent public»."
   },
   {
-    "id": "63a49553f5d8c13746f9b570b03e8515",
+    "id": "510ca1a04cdf637ebd7f9e90a06c3704",
     "source": "Libération",
-    "title": "Aéroports de Paris et Air France : un appel à la grève lancé pour le début des vacances de Noël",
-    "link": "https://www.liberation.fr/economie/social/aeroports-de-paris-un-preavis-de-greve-depose-au-debut-des-vacances-de-noel-20261128_Y7IDDYNOXZB25KYUPB2CPNZ6MM/",
-    "date": "Wed, 09 Dec 2026 11:46:27 +0000",
-    "summary": "Des syndicats du groupe aéroportuaire et de la compagnie menacent de faire grève à partir du 17 décembre, pour soutenir des revendications sur l’emploi et les salaires."
+    "title": "Diana surclasse Marilyn : la «robe de la vengeance» bat celle de «Happy birthday, Mr. President» aux enchères",
+    "link": "https://www.liberation.fr/lifestyle/mode/diana-surclasse-marilyn-la-robe-de-la-vengeance-bat-celle-de-happy-birthday-mr-president-aux-encheres-20261209_YVVRWI6CPVHELAVR245T66R3ZI/",
+    "date": "Wed, 09 Dec 2026 20:55:17 +0000",
+    "summary": "Acquise pour 7,2 millions de dollars ce mercredi 9 décembre, la «revenge dress» devient l’étoffe la plus chère de l’histoire, dix ans après le record établi par celle portée pour l’anniversaire de Kennedy."
   },
   {
-    "id": "7bf3273b01b54cf91e31bca740755ec9",
+    "id": "e762fe4bb520a1cad8e47625ff5034ba",
     "source": "Libération",
-    "title": "Rosny-sous-Bois : un incendie en cours à la piscine municipale, les habitations alentour évacuées",
-    "link": "https://www.liberation.fr/societe/police-justice/rosny-sous-bois-un-incendie-en-cours-a-la-piscine-municipale-les-habitations-alentour-evacuees-20261209_5DCW4QHVURAXZIBSJ4WZWRFVKI/",
-    "date": "Wed, 09 Dec 2026 11:38:03 +0000",
-    "summary": "Le centre aquanautique Camille-Muffat a pris feu dans la commune de Seine-Saint-Denis, ce mercredi 9 décembre dans la matinée. Selon les pompiers de Paris, aucun blessé n’est à déplorer."
+    "title": "Agression de Julie Martinez à Clichy : le suspect mis en examen",
+    "link": "https://www.liberation.fr/societe/police-justice/agression-de-julie-martinez-a-clichy-le-suspect-mis-en-examen-20261209_VKQYS7YSFNGBRNV7SJ67OH4UW4/",
+    "date": "Wed, 09 Dec 2026 20:31:43 +0000",
+    "summary": "L’homme qui a violenté l’élue PS enceinte le 2 décembre doit être jugé le 30 mars."
   },
   {
-    "id": "6cd127091b17065b4df03aea9f140e33",
+    "id": "b542523c0d918bf773a3725659a9a681",
     "source": "Libération",
-    "title": "Livret A, Livret d’épargne populaire, LDDS… A quels versements s’attendre le 31 décembre et quelles évolutions en 2027 ?",
-    "link": "https://www.liberation.fr/economie/conso/livret-a-livret-depargne-populaire-ldd-a-quels-versements-sattendre-le-31-decembre-et-quelles-evolutions-en-2027-20261209_PTBQDBIYVNGSVBTT7DTXID2Y3A/",
-    "date": "Wed, 09 Dec 2026 11:32:38 +0000",
-    "summary": "L’inflation pourrait entraîner une hausse des taux des livrets réglementaires à partir du 1er février 2027. Le plafond du livret A devrait également être relevé entre 25 000 et 30 000 euros."
+    "title": "Isaac Bashevis Singer en Israël, vingt lieux peu communs",
+    "link": "https://www.liberation.fr/culture/livres/isaac-bashevis-singer-en-israel-vingt-lieux-peu-communs-20261209_PVPZ3R56FZBNNOEVMTNZPRQL6I/",
+    "date": "Wed, 09 Dec 2026 20:20:00 +0000",
+    "summary": "Des articles de presse inédits en français de l’écrivain américano-polonais écrits lors de son premier voyage, en 1955, vers ce pays «neuf» qui l’étonne."
   },
   {
-    "id": "483fdad4c192f87b32d9f349c0f6e7cd",
+    "id": "5c5fb78b3ebf90ee7d63177d6982d525",
     "source": "Libération",
-    "title": "«GTA 6», «six-seven», canicule… Les recherches les plus populaires sur Google en France pour 2026",
-    "link": "https://www.liberation.fr/economie/economie-numerique/gta-6-six-seven-canicule-les-recherches-les-plus-populaires-sur-google-en-france-pour-2026-20261209_4VXZFFKQ2ZA7VJ63Y3ATKRCKRU/",
-    "date": "Wed, 09 Dec 2026 10:42:46 +0000",
-    "summary": "Entre événements sportifs, inquiétudes climatiques et jeux vidéo, le géant des moteurs de recherche dévoile ce mercredi 9 décembre les tendances qui ont marqué l’année."
+    "title": "Budget de la Sécu : le RN ne votera pas les premières motions de censure de la gauche",
+    "link": "https://www.liberation.fr/politique/budget-de-la-secu-le-rn-ne-votera-pas-les-premieres-motions-de-censure-de-la-gauche-20261209_WQM7I5CBUVATTHCWDI47H4YDLU/",
+    "date": "Wed, 09 Dec 2026 20:16:20 +0000",
+    "summary": "La formation d’extrême droite annonce ce mercredi 9 décembre qu’elle s’abstiendra de renverser le gouvernement ce vendredi, mais laisse planer la menace d’une censure prochaine sur le budget de l’Etat, qualifié de «racket fiscal»."
   },
   {
-    "id": "aa799fa3cfc802f6d9a7e079614b35fd",
+    "id": "2ab7fd792645bde89db3bec5e84c2f3f",
     "source": "Libération",
-    "title": "Censure : Faure rappelle à Glucksmann qu’il doit respecter la position du parti qui finance sa campagne",
-    "link": "https://www.liberation.fr/politique/censure-faure-rappelle-a-glucksmann-quil-doit-respecter-la-position-du-parti-qui-finance-sa-campagne-20261209_OOYBWFWJ6NEUZDAAZKZLJZZIN4/",
-    "date": "Wed, 09 Dec 2026 10:40:12 +0000",
-    "summary": "Indiscrétions piquantes, maladresses vaches ou douces confessions : chaque jour, retrouvez les brèves qui auscultent le monde politique."
+    "title": "Des posts antisémites et complotistes partagés par les comptes Facebook de Jean-Luc Mélenchon, révèle «Mediapart»",
+    "link": "https://www.liberation.fr/politique/des-posts-antisemites-et-complotistes-partages-par-les-comptes-facebook-de-jean-luc-melenchon-revele-mediapart-20261209_S6ZWA3IZBRFWHI73KBUJGVXXUA/",
+    "date": "Wed, 09 Dec 2026 20:07:48 +0000",
+    "summary": "Selon le site d’investigation, plusieurs publications problématiques ont été mises en ligne par le candidat entre juin et septembre, la plupart supprimées par la suite. La France insoumise assure qu’il s’agissait d’«erreurs»."
   },
   {
-    "id": "471e69fcbd0abd1772ce1dfbe3e882cd",
+    "id": "fe494672ebd1bac6818168953f4a42da",
     "source": "Libération",
-    "title": "Cadeaux de Noël 2026 : une exposition de Miró, un livre sur les artistes violentes, une pièce musicale… Les recommandations de Sonya Faure",
-    "link": "https://www.liberation.fr/culture/cadeaux-de-noel-2026-une-exposition-de-miro-un-livre-sur-les-artistes-violentes-une-piece-musicale-les-recommandations-de-sonya-faure-20261209_MPP6HFUK7ZGCXCOR6M3AM33SMQ/",
-    "date": "Wed, 09 Dec 2026 10:30:00 +0000",
-    "summary": "Recommandations plus ou moins engagées pour s’adapter aux sensibilités politiques des convives du réveillon."
+    "title": "Mort de Ginette Kolinka, inlassable mémoire des camps",
+    "link": "https://www.liberation.fr/sciences/histoire/mort-de-ginette-kolinka-inlassable-memoire-des-camps-20261209_7MIYYDGGHNEXRIIBOCU3LYLQWM/",
+    "date": "Wed, 09 Dec 2026 19:37:18 +0000",
+    "summary": "Revenue d’Auschwitz, elle s’est longtemps tue avant de sillonner collèges et lycées pour témoigner des horreurs de la Shoah. Dernière du trio des «copines de déportation» qu’elle formait avec Simone Veil et Marceline Loridan-Ivens, elle est morte ce mercredi 9 décembre à 101 ans."
   },
   {
-    "id": "1c7cfca198408457278b35fa5fda0d43",
+    "id": "404d1675ac808892647447af555e7ad2",
     "source": "Libération",
-    "title": "Aisne : un gendarme remis en liberté après la mort de sa compagne par arme à feu, la famille écarte la piste du suicide",
-    "link": "https://www.liberation.fr/societe/police-justice/aisne-un-gendarme-remis-en-liberte-apres-la-mort-de-sa-compagne-par-arme-a-feu-la-famille-ecarte-la-piste-du-suicide-20261208_IYVXQ527RJAILJTBHMNY3K2ECE/",
-    "date": "Wed, 09 Dec 2026 10:24:59 +0000",
-    "summary": "Margaux Tinel avait été retrouvée dans un appartement de la caserne où exerçait son conjoint, à Soissons le 21 août. Interpellé en début de semaine, il a été libéré mardi 8 décembre, a annoncé le parquet, qui relève «des signes de mal-être» chez la jeune femme."
+    "title": "Présidentielle : Bruno Retailleau droit dans ses bottes gaulliennes",
+    "link": "https://www.liberation.fr/politique/elections/presidentielle-bruno-retailleau-droit-dans-ses-bottes-gaulliennes-20261209_TZ2HGLSRUZGNJMWMP4ESIKEWNA/",
+    "date": "Wed, 09 Dec 2026 19:11:21 +0000",
+    "summary": "Face aux membres de l’Association de la presse diplomatique française, mercredi 9 décembre, le candidat Les Républicains a tenu une ligne dure, que ce soit face à la Russie ou l’Algérie."
+  },
+  {
+    "id": "79e69bd7fa28c50c96a0211bc17652d1",
+    "source": "Libération",
+    "title": "Motion de censure : Marine Le Pen remet la pression sur Matignon",
+    "link": "https://www.liberation.fr/politique/motion-de-censure-marine-le-pen-remet-la-pression-sur-matignon-20261209_HOHW3TMRJZEU3FL543DU4HGS7A/",
+    "date": "Wed, 09 Dec 2026 18:57:13 +0000",
+    "summary": "Alors que le RN semblait se contenter de la réindexation des pensions sur l’inflation pour épargner le gouvernement, sa candidate à la présidentielle veut, à propos du budget, obtenir un recul total sur l’abattement de 10 % sur l’impôt sur le revenu des retraités. Jusqu’à faire tomber Lecornu ?"
+  },
+  {
+    "id": "f884f096d98d11e116cf42abb581366e",
+    "source": "Libération",
+    "title": "«Vous n’êtes pas un monstre, vous êtes un violeur d’enfants» : vingt ans de prison requis au procès d’un enseignant accusé de viols à Bordeaux",
+    "link": "https://www.liberation.fr/societe/police-justice/vous-netes-pas-un-monstre-vous-etes-un-violeur-denfants-vingt-ans-de-prison-requis-au-proces-dun-enseignant-accuse-de-viols-a-bordeaux-20261209_4AN4H5NFZBG5HOYALVZ6EZ4QQI/",
+    "date": "Wed, 09 Dec 2026 18:43:00 +0000",
+    "summary": "Après dix jours d’un procès éprouvant devant la cour criminelle de la Gironde, l’avocate générale a requis vingt ans de réclusion criminelle, assortie d’une période de sûreté des deux tiers à l’encontre de Gilles Delignac, ancien enseignant de CM1 dans l’institution privée et catholique Saint-Genès. Le verdict est attendu jeudi 10 décembre."
+  },
+  {
+    "id": "cf0c28baab6b53b2a882e68b2735b029",
+    "source": "Libération",
+    "title": "Le Sénat plutôt que la Maison Blanche : le choix féministe et courageux d’Alexandria Ocasio-Cortez",
+    "link": "https://www.liberation.fr/international/amerique/le-senat-plutot-que-la-maison-blanche-le-choix-feministe-et-courageux-dalexandria-ocasio-cortez-20261209_ERIMSUL6DZAGXGVPZPHKD6ZC7E/",
+    "date": "Wed, 09 Dec 2026 18:37:14 +0000",
+    "summary": "La décision de l’élue progressiste de briguer un siège à la chambre haute du Congrès en 2028, plutôt que la présidence des Etats-Unis, relève d’une stratégie de s’inscrire sur le temps long plutôt que de se précipiter dans un combat politique dominé par des boomers misogynes."
+  },
+  {
+    "id": "f01d6c11e8725b8abf6851280aa87f0d",
+    "source": "Reporterre",
+    "title": "1/4 des terres agricoles sont dégradées, et cela menace notre alimentation, selon l'ONU",
+    "link": "https://reporterre.net/1-4-des-terres-agricoles-sont-degradees-et-cela-menace-notre-alimentation-selon-l-ONU",
+    "date": "2026-12-10T04:00:00Z",
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"465\" src=\"https://reporterre.net/local/cache-vignettes/L700xH465/agricuture-b447c.jpg?1796875200\" width=\"700\" />\n<p>Près d'un quart des terres agricoles sont dégradées, estime l'<span class=\"caps\">ONU</span> dans sa 3<sup class=\"typo_exposants\">e</sup> évaluation planétaire («<small class=\"fine d-inline\"> </small>Global Land Outlook<small class=\"fine d-inline\"> </small>»), parue le 10 décembre, et le fléau s'étend à la vitesse d'un terrain de football par seconde (100 millions d'hectares par an). Un signal inquiétant non seulement pour l'environnement, mais également de plus en plus pour le système alimentaire mondial. <br class=\"autobr\" />\nÉrosion des sols, vulnérabilité à la sécheresse et aux inondations… Les rendements agricoles sont en effet affectés (…)</p>\n\n            <a href=\"https://reporterre.net/1-4-des-terres-agricoles-sont-degradees-et-cela-menace-notre-alimentation-selon-l-ONU?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Breves-20\" rel=\"directory\">En bref</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Nature\" rel=\"tag\">Nature</a>"
+  },
+  {
+    "id": "af47f6120dc996dc7694131abdf2d19b",
+    "source": "Reporterre",
+    "title": "« C'est presque criminel » : cette réforme acte la fin du grand ministère de la Transition écologique",
+    "link": "https://reporterre.net/C-est-presque-criminel-cette-reforme-acte-la-fin-du-grand-ministere-de-la-Transition",
+    "date": "2026-12-09T16:58:02Z",
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261016__hl_bohier_3340331__v1__highres__francepoliticsbarbutautoshowfairparis_1_-ef006.jpg?1796835548\" width=\"700\" />\n<p>La réorganisation du ministère de la Transition écologique portée par Monique Barbut ne passe pas auprès des syndicats. Ils dénoncent une réforme précipitée, tant pour les salariés que pour l'écologie, qui signe la fin d'un grand ministère. <br class=\"autobr\" /> C'est le souvenir que laissera Monique Barbut de son passage au ministère de la Transition écologique. En un peu plus d'un an, la ministre, qui a perdu tous ses arbitrages — de la loi Duplomb au statut du loup, en passant par la loi d'urgence agricole (…)</p>\n\n            <a href=\"https://reporterre.net/C-est-presque-criminel-cette-reforme-acte-la-fin-du-grand-ministere-de-la-Transition?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Autres-infos\" rel=\"directory\">Info</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Climat-18\" rel=\"tag\">Climat </a>\n            , \n                <a href=\"https://reporterre.net/Politique\" rel=\"tag\">Politique</a>\n            , \n                <a href=\"https://reporterre.net/Social\" rel=\"tag\">Social</a>"
+  },
+  {
+    "id": "be96ed16d028f26fb93447b86de0e8f3",
+    "source": "Reporterre",
+    "title": "MaPrimeRénov' amputée de 1 milliard d'euros : « L'État abandonne la rénovation des maisons individuelles »",
+    "link": "https://reporterre.net/MaPrimeRenov-amputee-de-1-milliard-d-euros-L-Etat-abandonne-la-renovation-des-maisons-individuelles",
+    "date": "2026-12-09T15:18:37Z",
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/afp__20240427__hl_mcohen_2365321__v1__highres__francerenovationhouseworks_1_-17c49.jpg?1796829550\" width=\"700\" />\n<p>Selon les informations obtenues par Reporterre, l'Agence nationale de l'habitat (Anah), qui pilote le plan de rénovation des logements MaPrimeRénov', doit voter le 9 décembre après-midi un budget en forte baisse (2,9 milliards d'enveloppe d'intervention, contre 3,9 milliards en 2026). <br class=\"autobr\" />\nCette chute reflète en partie un changement de périmètre (les primes pour les pompes à chaleur passent sous le régime des Certificats d'économies d'énergie), mais elle entérine également un renoncement sur le (…)</p>\n\n            <a href=\"https://reporterre.net/MaPrimeRenov-amputee-de-1-milliard-d-euros-L-Etat-abandonne-la-renovation-des-maisons-individuelles?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Breves-20\" rel=\"directory\">En bref</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Politique\" rel=\"tag\">Politique</a>\n            , \n                <a href=\"https://reporterre.net/Habitat\" rel=\"tag\">Habitat et urbanisme</a>"
+  },
+  {
+    "id": "1696d04ff80dad6e6f7144734dce05e2",
+    "source": "Reporterre",
+    "title": "De CNews aux Relay, pourquoi des activistes s'en prennent à Bolloré ?",
+    "link": "https://reporterre.net/De-CNews-aux-Relay-pourquoi-des-activistes-s-en-prennent-a-Bollore",
+    "date": "2026-12-09T15:16:53Z",
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/06122026_nnom6031_action_antibollore_ugcleshalles__c_nnoman-e63f0.jpg?1796829450\" width=\"700\" />\n<p>Une campagne d'actions contre la chaîne CNews, les magasins Relay et les cinémas <span class=\"caps\">UGC</span> a été lancée par le collectif Désarmer Bolloré. Le but : dénoncer l'empire médiatique du milliardaire d'extrême droite Vincent Bolloré. <br class=\"autobr\" /> «<small class=\"fine d-inline\"> </small>Les fachos, vous allez perdre<small class=\"fine d-inline\"> </small>!<small class=\"fine d-inline\"> </small>» Vendredi 4 décembre, un groupe de militantes et militants entonne une chanson antifasciste devant le magasin Relay de la gare Saint-Roch à Montpellier. Cette action lance la campagne «<small class=\"fine d-inline\"> </small>Désarmer Bolloré<small class=\"fine d-inline\"> </small>» qui se déroule du 4 au 13 (…)</p>\n\n            <a href=\"https://reporterre.net/De-CNews-aux-Relay-pourquoi-des-activistes-s-en-prennent-a-Bollore?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Autres-infos\" rel=\"directory\">Info</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Luttes\" rel=\"tag\">Luttes</a>"
   },
   {
     "id": "a35c8295a5d722442e50e36452ecef5f",
@@ -328,12 +360,12 @@
     "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/pixnio-6000x4000-3-f3a4b.jpg?1796822633\" width=\"700\" />\n<p>Trois associations de défense de l'environnement dressent un bilan sévère des deux mandats d'Emmanuel Macron sur le front des emballages plastiques à usage unique. <br class=\"autobr\" />\nIls devaient disparaître à l'horizon 2040, en vertu d'une loi votée au Parlement. Ils sont aujourd'hui «<small class=\"fine d-inline\"> </small>beaucoup plus nombreux<small class=\"fine d-inline\"> </small>» qu'en 2018, selon Zero Waste France, No Plastic In My Sea et Surfrider Foundation Europe. <br class=\"autobr\" />\nLe tonnage de plastique dans nos commerces a augmenté de 4<small class=\"fine d-inline\"> </small>% sur la période. Mais, comme les emballages sont (…)</p>\n\n            <a href=\"https://reporterre.net/Les-emballages-plastiques-en-forte-augmentation-malgre-les-promesses?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Breves-20\" rel=\"directory\">En bref</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Pollutions\" rel=\"tag\">Pollutions</a>"
   },
   {
-    "id": "8890bd3578e4fa0854f265dd7d776708",
+    "id": "b62d79743d93ea046f08522c97b32a22",
     "source": "Reporterre",
     "title": "« C'est l'endroit où le nucléaire a tué » : avec ses EPR2, Macron piétine la mémoire du militant Vital Michalon",
-    "link": "https://reporterre.net/C-est-de-la-provocation-Macron-veut-construire-ses-EPR2-la-ou-l-Etat-a-tue-Vital-Michalon",
+    "link": "https://reporterre.net/C-est-l-endroit-ou-le-nucleaire-a-tue-avec-ses-EPR2-Macron-pietine-la-memoire-du-militant",
     "date": "2026-12-09T08:42:41Z",
-    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/nuclear-e40fb.jpg?1796805847\" width=\"700\" />\n<p>Macron a annoncé vouloir construire une nouvelle paire d'<span class=\"caps\">EPR2</span> à Creys-Malville, l'endroit même où le militant écologiste Vital Michalon a été tué en 1977 par les forces de l'État lors d'une manifestation antinucléaire. Un symbole fort qui révolte les opposants. <br class=\"autobr\" /> «<small class=\"fine d-inline\"> </small>Réinstaller un <span class=\"caps\">EPR2</span> à Creys-Malville, c'est de la provocation. Ce nom est le symbole d'un refus, d'un épisode policier absolument insupportable. C'est le premier mort de l'action écologiste moderne.<small class=\"fine d-inline\"> </small>» À l'autre bout du fil, Paul (…)</p>\n\n            <a href=\"https://reporterre.net/C-est-de-la-provocation-Macron-veut-construire-ses-EPR2-la-ou-l-Etat-a-tue-Vital-Michalon?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Autres-infos\" rel=\"directory\">Info</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Luttes\" rel=\"tag\">Luttes</a>\n            , \n                <a href=\"https://reporterre.net/Nucleaire\" rel=\"tag\">Nucléaire</a>"
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/nuclear-e40fb.jpg?1796805847\" width=\"700\" />\n<p>Macron a annoncé vouloir construire une nouvelle paire d'<span class=\"caps\">EPR2</span> à Creys-Malville, l'endroit même où le militant écologiste Vital Michalon a été tué en 1977 par les forces de l'État lors d'une manifestation antinucléaire. Un symbole fort qui révolte les opposants. <br class=\"autobr\" /> «<small class=\"fine d-inline\"> </small>Réinstaller un <span class=\"caps\">EPR2</span> à Creys-Malville, c'est de la provocation. Ce nom est le symbole d'un refus, d'un épisode policier absolument insupportable. C'est le premier mort de l'action écologiste moderne.<small class=\"fine d-inline\"> </small>» À l'autre bout du fil, Paul (…)</p>\n\n            <a href=\"https://reporterre.net/C-est-l-endroit-ou-le-nucleaire-a-tue-avec-ses-EPR2-Macron-pietine-la-memoire-du-militant?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Autres-infos\" rel=\"directory\">Info</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Luttes\" rel=\"tag\">Luttes</a>\n            , \n                <a href=\"https://reporterre.net/Nucleaire\" rel=\"tag\">Nucléaire</a>"
   },
   {
     "id": "e3b53e8d60accad1421ca0046c0b650a",
@@ -408,155 +440,123 @@
     "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261006__hl_jcmilhet_3323741__v1__highres__francehighschoolcollegestudentprote_1_-763a9.jpg?1796726707\" width=\"700\" />\n<p>Monique Barbut a annoncé le 7 décembre un ambitieux plan de 50 milliards d'euros sur cinq ans pour «<small class=\"fine d-inline\"> </small>s'adapter<small class=\"fine d-inline\"> </small>» à une France à +4 °C. Écoles, hôpitaux, logements et transports devront être mieux préparés aux effets du dérèglement climatique. <br class=\"autobr\" />\nSauf que cette somme rondelette, comme il est désormais d'usage au gouvernement, cache un grand vide. Le chiffre de 50 milliards d'euros additionne en réalité un pêle-mêle de mesures déjà en vigueur, d'annonces déjà connues, de prêts «<small class=\"fine d-inline\"> </small>à taux bonifié (…)</p>\n\n            <a href=\"https://reporterre.net/Le-plan-sans-un-sou-du-gouvernement-pour-l-adaptation-au-changement-climatique?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Breves-20\" rel=\"directory\">En bref</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Climat-18\" rel=\"tag\">Climat </a>\n            , \n                <a href=\"https://reporterre.net/Politique\" rel=\"tag\">Politique</a>"
   },
   {
-    "id": "381fb32665319b4156fbabb92c6e402b",
-    "source": "Reporterre",
-    "title": "Ces additifs cachés dans notre assiette menacent le cœur",
-    "link": "https://reporterre.net/Maladies-cardiovasculaires-diabete-hypertension-de-nouvelles-preuves-des-dangers-des",
-    "date": "2026-12-08T09:40:31Z",
-    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261009__hl_rmilani_3331041__v1__highres__franceparissupermarket_resized-3e8ac.jpg?1796722854\" width=\"700\" />\n<p>Colorants, procédés de fabrication, emballages... Deux études pointent les effets de contaminants alimentaires sur la santé, et la nécessité de réévaluer la dangerosité des additifs utilisés dans l'industrie agro-alimentaire. <br class=\"autobr\" /> Que ce soit à cause des colorants ajoutés à leurs recettes, de leurs procédés de fabrication, ou même de leurs emballages, les aliments industriels menacent notre santé. Deux nouvelles études, menées par des chercheuses et chercheurs de l'Inserm, de l'Inrae, des (…)</p>\n\n            <a href=\"https://reporterre.net/Maladies-cardiovasculaires-diabete-hypertension-de-nouvelles-preuves-des-dangers-des?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Autres-infos\" rel=\"directory\">Info</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Pollutions\" rel=\"tag\">Pollutions</a>\n            , \n                <a href=\"https://reporterre.net/Sante\" rel=\"tag\">Santé</a>\n            , \n                <a href=\"https://reporterre.net/Alimentation\" rel=\"tag\">Alimentation</a>"
-  },
-  {
-    "id": "b8cc1a4e2d419bc9ce61f918ec344c47",
-    "source": "Reporterre",
-    "title": "Expulsion d'Andreas Malm : « Une mesure antiterroriste appliquée à un universitaire venu donner une conférence »",
-    "link": "https://reporterre.net/Expulsion-d-Andreas-Malm-Une-mesure-antiterroriste-appliquee-a-un-universitaire-venu",
-    "date": "2026-12-08T08:35:28Z",
-    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/i76a2108_resized-dfa7d.jpg?1796718931\" width=\"700\" />\n<p>Le militant écologiste et propalestinien Andreas Malm est visé par une interdiction administrative de territoire. Une mesure qui s'applique de plus en plus à des militants écologistes étrangers, constate Nathalie Tehio, de la Ligue des droits de l'Homme. <br class=\"autobr\" /> La procédure d'expulsion n'a pris que quelques heures. Interpellé à Paris par une dizaine de policiers dans la soirée du jeudi 3 décembre, l'universitaire suédois Andreas Malm a été placé en centre de rétention administrative (<span class=\"caps\">CRA</span>), puis (…)</p>\n\n            <a href=\"https://reporterre.net/Expulsion-d-Andreas-Malm-Une-mesure-antiterroriste-appliquee-a-un-universitaire-venu?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Entretien-19\" rel=\"directory\">Entretien</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Libertes-46\" rel=\"tag\">Libertés</a>\n            , \n                <a href=\"https://reporterre.net/Luttes\" rel=\"tag\">Luttes</a>"
-  },
-  {
-    "id": "469aba39aae621fac059132c97853a6b",
-    "source": "Reporterre",
-    "title": "Un choix irraisonné : Macron veut créer 8 EPR2 sur des sites déjà vulnérables au chaos climatique",
-    "link": "https://reporterre.net/Un-choix-irraisonne-Macron-veut-creer-8-EPR2-sur-des-sites-deja-vulnerables-au-chaos",
-    "date": "2026-12-08T06:00:00Z",
-    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/afp__20260312__a2z28nq__v1__highres__francepoliticsenergynuclear_1_-730f4.jpg?1796709602\" width=\"700\" />\n<p>Emmanuel Macron va officialiser le 8 décembre la construction de 8 nouveaux réacteurs nucléaires et les sites qui les accueilleront. Ces lieux sont déjà tous soumis à des pressions climatiques, entre sécheresse à répétition, fortes chaleurs ou inondations. <br class=\"autobr\" /> Mise à jour du 8 décembre 2026 à 13 h 37 — À l'issue du Conseil de politique nucléaire, Emmanuel Macron a annoncé que les 8 <span class=\"caps\">EPR2</span> seraient répartis sur 4 sites : Chinon (Indre-et-Loire), Nogent-sur-Seine (Aube), le Blayais (Gironde) et (…)</p>\n\n            <a href=\"https://reporterre.net/Un-choix-irraisonne-Macron-veut-creer-8-EPR2-sur-des-sites-deja-vulnerables-au-chaos?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Autres-infos\" rel=\"directory\">Info</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Politique\" rel=\"tag\">Politique</a>\n            , \n                <a href=\"https://reporterre.net/Nucleaire\" rel=\"tag\">Nucléaire</a>"
-  },
-  {
-    "id": "0bf0180777e12dbca1c8b2b3c7e3cfb9",
-    "source": "Reporterre",
-    "title": "Un Commun accord de Jean-Marc Jancovici : des citoyens motivés... qui craignent d'être ignorés",
-    "link": "https://reporterre.net/Un-Commun-accord-de-Jean-Marc-Jancovici-des-citoyens-motives-qui-craignent-d-etre-ignores",
-    "date": "2026-12-07T16:07:00Z",
-    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/06122026_nnom5927_rencontresuncommunaccord__c_nnoman-8ae63.jpg?1796659623\" width=\"700\" />\n<p>Les participants à Un Commun accord, l'assemblée citoyenne lancée par Jean-Marc Jancovici, décrivent une expérience passionnante mais craignent que leurs travaux ne soient pas pris en compte par les politiques. <br class=\"autobr\" />\nParis (reportage) <br class=\"autobr\" />\nLa configuration rappelle une salle de classe. Il y a celles et ceux qui interviennent régulièrement, d'autres qui prennent des notes mais n'osent pas prendre la parole, et puis un jeune homme qui termine tranquillement sa nuit, la tête posée sur la table. Ce ne (…)</p>\n\n            <a href=\"https://reporterre.net/Un-Commun-accord-de-Jean-Marc-Jancovici-des-citoyens-motives-qui-craignent-d-etre-ignores?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Reportage\" rel=\"directory\">Reportage</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Politique\" rel=\"tag\">Politique</a>\n            , \n                <a href=\"https://reporterre.net/Presidentielle\" rel=\"tag\">Présidentielle</a>"
-  },
-  {
-    "id": "022d893cf1125cef08821114062b152e",
+    "id": "a9dd67e7944cbcbf84f54e287e23ebbf",
     "source": "BFMTV",
-    "title": "DIRECT. OM-Celta: suivez la conférence de presse de Genesio et Weah à J-1 du match de Ligue Europa",
-    "link": "https://rmcsport.bfmtv.com/football/europa-league/direct-om-celta-suivez-la-conference-de-presse-de-genesio-et-weah-a-j-1-du-match-de-ligue-europa_LS-202612090506.html",
-    "date": "Wed, 09 Dec 2026 13:06:56 GMT",
-    "summary": "Après son précieux succès contre Nice (1-0) glané à la dernière minute au Vélodrome ce dimanche en Ligue 1, l'OM veut enchaîner en Ligue Europa. Les Marseillais défient le Celta de Vigo à domicile ce jeudi (18h45). Bruno Genesio et Timothy Weah seront en conférence de presse à partir de 14h15.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/HNg8-G2XFJ56KpPfGkE9Rfj99nc=/131x147:1891x1137/800x0/images/Bruno-Genesio-en-conference-de-presse-le-21-aout-2026-2395558.jpg\" />"
+    "title": "\"Un outil d'aide à la décision\": 42% des Français envisagent d'utiliser l'IA pour choisir leur président, selon une étude",
+    "link": "https://www.bfmtv.com/tech/intelligence-artificielle/un-outil-d-aide-a-la-decision-42-des-francais-envisagent-d-utiliser-l-ia-pour-choisir-leur-president-selon-une-etude_AN-202612100046.html",
+    "date": "Thu, 10 Dec 2026 04:00:00 GMT",
+    "summary": "Alors que 16% des électeurs ont eu recours à l'IA pour choisir leur maire lors des municipales, 42% pourraient le faire pour arrêter leur choix sur un candidat lors de l'élection présidentielle, selon une étude.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/Qkd-fXTtIM8cDwUrzApoTJtLRhE=/0x105:2048x1257/800x0/images/Chatbots-2277027.jpg\" />"
   },
   {
-    "id": "b7e03ec3c4da80a154c3d4e0aba6ff2c",
+    "id": "da86eeb683f3f86b4b034028d4db8f33",
     "source": "BFMTV",
-    "title": "Traitements pour le TDAH ou l'Alzheimer, Smecta, Toplexil... Ces médicaments \"à écarter\" selon la revue Prescrire",
-    "link": "https://www.bfmtv.com/sante/traitements-pour-le-tdah-ou-l-alzheimer-smecta-toplexil-ces-medicaments-a-ecarter-selon-la-revue-prescrire_AN-202612090544.html",
-    "date": "Wed, 09 Dec 2026 13:53:10 GMT",
-    "summary": "La revue Prescrire a publié son bilan annuel des médicaments \"à écarter\" car \"plus dangereux qu'utiles\". Quatre médicaments y ont été ajoutés, et cinq autres retirés, car plus commercialisés en France, en Belgique et en Suisse.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/pMECvMrh0jSAnOoHKX-sNSYD9fI=/5x43:1109x664/800x0/images/-190034.jpg\" />"
+    "title": "Vers un changement de dates de la présidentielle ? - 09/12",
+    "link": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-vers-un-changement-de-dates-de-la-presidentielle-09-12_VN-202612090956.html",
+    "date": "Wed, 09 Dec 2026 23:46:21 GMT",
+    "summary": "Chaque soir, Maxime Switek vous accompagne de 21h à 00h dans BFM Grand Soir.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/Ly1oLY-hPXwtgJXYrHnCJzjqmRI=/0x0:1280x720/800x0/images/Vers-un-changement-de-dates-de-la-presidentielle-09-12-2398927.jpg\" />"
   },
   {
-    "id": "a40a57c465cb1268c74ce4f56aa92bc9",
+    "id": "45016e0041908cc995c210a063c1d32c",
     "source": "BFMTV",
-    "title": "Affaire Émile: on a retrouvé Suzanne, 101 ans, qui a été soumise aux tests ADN des enquêteurs",
-    "link": "https://www.bfmtv.com/police-justice/video-affaire-emile-on-a-retrouve-suzanne-101-ans-qui-a-ete-soumise-aux-tests-adn-des-enqueteurs_VN-202612090542.html",
-    "date": "Wed, 09 Dec 2026 13:46:40 GMT",
-    "summary": "Parmi les dizaines de personnes convoquées pour la nouvelle campagne de prélèvement ADN dans le cadre de l'enquête sur la mort du petit Émile, Suzanne Thézan, la doyenne du Vernet, âgée de 101 ans. Elle prend ce contrôle avec le sourire.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/ZhmLjeIdyqkrk654F7zkmjj_Blc=/0x0:1280x720/800x0/images/Affaire-Emile-on-a-retrouve-Suzanne-101-ans-qui-a-ete-soumise-aux-tests-ADN-des-enqueteurs-2398590.jpg\" />"
+    "title": "Sondage : Lisnard creuse l'écart avec Philippe - 09/12",
+    "link": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-sondage-lisnard-creuse-l-ecart-avec-philippe-09-12_VN-202612090949.html",
+    "date": "Wed, 09 Dec 2026 23:31:41 GMT",
+    "summary": "Chaque soir, Maxime Switek vous accompagne de 21h à 00h dans BFM Grand Soir.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/0maikFH-fcYwlGeZNfD7D9k4zuc=/0x0:1280x720/800x0/images/Sondage-Lisnard-creuse-l-ecart-avec-Philippe-09-12-2398924.jpg\" />"
   },
   {
-    "id": "662b7e60c5d96bb70d6e0b0968dd9bda",
+    "id": "5c336d4415e49e11878720819e383b27",
     "source": "BFMTV",
-    "title": "Les boîtes à histoires : bonne idée cadeau pour Noël ?",
-    "link": "https://rmc.bfmtv.com/conso/video-les-boites-a-histoires-bonne-idee-cadeau-pour-noel_VN-202612090534.html",
-    "date": "Wed, 09 Dec 2026 13:39:58 GMT",
-    "summary": "Les boîtes à histoires : bonne idée cadeau pour Noël ? C'est le carton du moment que nous présente Charlotte Méritan et qui donne ses bons conseils aux parents pour faire le bon choix !\nCe mercredi, Yaël Mellul, Ilan Gabet et Emmanuelle Dancourt sont autour de la table. Au programme : souhaitez-vous une censure du gouvernement, faut-il supprimer les boîtes aux lettres individuelles, doit-on bannir l’alcool pour les cérémonies, et les vœux de mairie, et habiter chez papa-maman : est-ce l’enfer ou le paradis.\nEstelle Midi, c'est le déjeuner convivial qui n’élude aucun sujet entre 12h et 15h. Estelle Denis et Charles Magnien, accompagnés des chroniqueurs, vous donnent rendez-vous pour débattre, témoigner et rire.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/YauPYAQxZZba_7yXKnJ_i52rpWY=/0x0:1280x720/800x0/images/Les-boites-a-histoires-bonne-idee-cadeau-pour-Noel-2398582.jpg\" />"
-  },
-  {
-    "id": "336d069cb0471711ea5d0cf290956ab1",
-    "source": "BFMTV",
-    "title": "Rosny-Sous-Bois: l'incendie du centre aquatique est maîtrisé",
-    "link": "https://www.bfmtv.com/societe/video-rosny-sous-bois-l-incendie-du-centre-aquatique-est-maitrise_VN-202612090531.html",
-    "date": "Wed, 09 Dec 2026 13:36:22 GMT",
-    "summary": "Le centre aquatique Camille-Muffat de Rosny-sous-Bois (Seine-Saint-Denis) a pris feu, mercredi 9 décembre dans la matinée. Une enquête est ouverte pour en déterminer la cause.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/pLpR9bJsPr1MFel6pagy3bvC85E=/0x0:1280x720/800x0/images/Rosny-Sous-Bois-l-incendie-du-centre-aquatique-est-maitrise-2398578.jpg\" />"
-  },
-  {
-    "id": "70f3690b5fb8a0fd98561f97bebf06ca",
-    "source": "BFMTV",
-    "title": "Tech & Co Lyon : Auvergne-Rhône-Alpes, première région de textile en France",
-    "link": "https://www.bfmtv.com/lyon/replay-emissions/lyon-business/video-tech-co-lyon-auvergne-rhone-alpes-premiere-region-de-textile-en-france_VN-202612090540.html",
-    "date": "Wed, 09 Dec 2026 13:31:12 GMT",
-    "summary": "Cette semaine dans Tech & Co Lyon, Frédéric Simottel et ses invités se penchent sur l'industrie textile.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/YcuX9TlsnO4PFcghb_rQoWGD8fA=/0x0:1280x720/800x0/images/Tech-and-Co-Lyon-Auvergne-Rhone-Alpes-premiere-region-de-textile-en-France-2398586.jpg\" />"
-  },
-  {
-    "id": "2017bc163b4d5bad85fc94480824cf0a",
-    "source": "BFMTV",
-    "title": "Christine Lagarde souhaite que la BCE rende ses systèmes \"aussi résistants que possibles aux menaces\" qui pèsent sur le chiffrement",
-    "link": "https://www.bfmtv.com/economie/entreprises/assurance-banque/christine-lagarde-souhaite-que-la-bce-rende-ses-systemes-aussi-resistants-que-possibles-aux-menaces-qui-pesent-sur-le-chiffrement_AD-202612090521.html",
-    "date": "Wed, 09 Dec 2026 13:29:52 GMT",
-    "summary": "Christine Lagarde appelle le secteur financier à anticiper les menaces que font peser l'IA et les ordinateurs quantiques sur le chiffrement des données bancaires. La présidente de la BCE a également confirmé l'objectif d'un lancement de l'euro numérique en 2029, sous réserve d'un accord politique.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/bDtMjYRC53OTsSAB6tj8GVJjLJY=/0x39:768x471/800x0/images/La-presidente-de-la-BCE-Christine-Lagarde-lors-d-un-congres-bancaire-a-l-Opera-de-Francfort-le-20-novembre-2026-2387567.jpg\" />"
+    "title": "Le groupe TF1 annonce un projet d'acquisition de M6, quatre ans après une première tentative avortée de rapprochement",
+    "link": "https://www.bfmtv.com/economie/entreprises/le-groupe-tf1-annonce-un-projet-d-acquisition-de-m6-quatre-ans-apres-une-premiere-tentative-avortee-de-rapprochement_AD-202612090940.html",
+    "date": "Wed, 09 Dec 2026 23:28:20 GMT",
+    "summary": "Un projet de fusion des groupes TF1 et M6 avait tourné court en 2022 car les deux groupes avaient estimé qu'un tel mariage ne présentait \"plus aucune logique industrielle\".<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/Qwlwlm4zzN9aDNI9VEXS7IK5Xi4=/120x3:1928x1020/800x0/images/TF1M6-1568855.jpg\" />"
   },
   {
     "id": "3d314ca68affacfdefc9c59180f7e18a",
     "source": "BFMTV",
-    "title": "DIRECT. Budget: vers une censure du gouvernement? \"Marine Le Pen n’a pas encore pris sa décision\", assure un porte-parole du RN",
+    "title": "Budget: le RN ne déposera pas de motion de censure et ne votera pas celles de la gauche sur le budget de la sécurité sociale (info BFMTV)",
     "link": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-le-gouvernement-sous-pression-apres-le-declenchement-du-49-3-deux-motions-de-censure-deposees_LN-202612090120.html",
     "date": "Wed, 09 Dec 2026 05:56:13 GMT",
-    "summary": "L'exécutif a dégainé l'article 49.3 de la Constitution ce mardi, s'exposant à deux motions de censure déposées par le PS et LFI. Le RN, de son côté, pose un ultimatum et laisse planer la possibilité de voir le gouvernement tomber dès vendredi.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/C8PILfCNNCniDHpDJLUHf2lizgg=/0x0:1920x1080/800x0/images/Le-porte-parole-du-Rassemblement-national-Philippe-Ballard-sur-BFMTV-le-9-decembre-2026-2398565.jpg\" />"
+    "summary": "L'exécutif a dégainé l'article 49.3 de la Constitution ce mardi, s'exposant à deux motions de censure déposées par le PS et LFI. Le RN, de son côté, pose un ultimatum et laisse planer la possibilité de voir le gouvernement tomber dès vendredi.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/SLX6-FU-aOkya_djWOr8mNaPISY=/0x33:2048x1185/800x0/images/Sebastien-Chenu-et-Marine-Le-Pen-a-l-Assemblee-nationale-le-30-janvier-2024-1796690.jpg\" />"
   },
   {
-    "id": "603c37641f735db9c48d3bbb345906c8",
+    "id": "07cbd2997875051e16c377c0af3dfd18",
     "source": "BFMTV",
-    "title": "Ces derniers modèles menacent les bases de la sécurité du net, Anthropic bride désormais son IA pour empêcher la recherche de nouvelles failles dans le chiffrement",
-    "link": "https://www.bfmtv.com/tech/intelligence-artificielle/ces-derniers-modeles-menacent-les-bases-de-la-securite-du-net-anthropic-bride-desormais-son-ia-pour-empecher-la-recherche-de-nouvelles-failles-dans-le-chiffrement_AD-202612090518.html",
-    "date": "Wed, 09 Dec 2026 13:27:53 GMT",
-    "summary": "La start-up américaine Anthropic a annoncé mardi une nouvelle règle, qui interdit l'utilisation de son IA pour \"résoudre les problèmes\" dont dépend la sécurité du chiffrement, domaine dans lequel ses modèles et ceux d'OpenAI ont récemment effectué des avancées majeures.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/RBhppHm-QyRn0z20zgx-ueXYvNQ=/0x106:2048x1258/800x0/images/Anthropic-2350395.jpg\" />"
+    "title": "Taxe sucre : allez-vous payer vos biscuits plus cher ? - 09/12",
+    "link": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-taxe-sucre-allez-vous-payer-vos-biscuits-plus-cher-09-12_VN-202612090933.html",
+    "date": "Wed, 09 Dec 2026 23:16:30 GMT",
+    "summary": "Chaque soir, Maxime Switek vous accompagne de 21h à 00h dans BFM Grand Soir.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/LGJO9ag4uXp5rMCkP5eoqfnjCG0=/0x0:1280x720/800x0/images/Taxe-sucre-allez-vous-payer-vos-biscuits-plus-cher-09-12-2398918.jpg\" />"
   },
   {
-    "id": "f961ab5018a31f430259b7c1c62afcfa",
+    "id": "5ceacfa92eb83abdbd429c45f0606ce0",
     "source": "BFMTV",
-    "title": "Leur mère décède aux urgences, une fratrie de douze enfants porte plainte",
-    "link": "https://www.bfmtv.com/sante/video-leur-mere-decede-aux-urgences-une-fratrie-de-douze-enfants-porte-plainte_VN-202612090522.html",
-    "date": "Wed, 09 Dec 2026 13:24:54 GMT",
-    "summary": "Ils sont douze frères et sœurs, âgés de 36 à 21 ans, ont déposé plainte après le décès de leur mère aux urgences de Gonesse (Val-d'Oise).<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/_ftNxPXNyBdmCDXdUJfMOspdBsQ=/0x0:1280x720/800x0/images/Leur-mere-decede-aux-urgences-une-fratrie-de-douze-enfants-porte-plainte-2398572.jpg\" />"
+    "title": "Gouvernement, RN, PS, LR : la bataille du budget - 09/12",
+    "link": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-gouvernement-rn-ps-lr-la-bataille-du-budget-09-12_VN-202612090951.html",
+    "date": "Wed, 09 Dec 2026 23:14:42 GMT",
+    "summary": "Chaque soir, Maxime Switek vous accompagne de 21h à 00h dans BFM Grand Soir.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/gPIhymA9h2Do2nD1LP08lRXahqk=/0x0:1280x720/800x0/images/Gouvernement-RN-PS-LR-la-bataille-du-budget-09-12-2398925.jpg\" />"
   },
   {
-    "id": "c4ff6d3abbde8334006af1f16e868477",
+    "id": "c3da21cf0a341dfbdd6f91e54e3cf152",
     "source": "BFMTV",
-    "title": "7-Octobre: Gadi Eisenkot annonce une commission d'enquête dès sa prise de fonction",
-    "link": "https://www.bfmtv.com/international/moyen-orient/israel/video-7-octobre-gadi-eisenkot-annonce-une-commission-d-enquete-des-sa-prise-de-fonction_VN-202612090512.html",
-    "date": "Wed, 09 Dec 2026 13:17:12 GMT",
-    "summary": "Gadi Eisenkot a annoncé une commission d'enquête dès sa prise de fonction. Le Parlement israélien vote ce jeudi 10 décembre sur la formation d'un gouvernement par Gadi Eisenkot. Le dirigeant du parti Yashar s'efforce de conclure un accord de coalition avec un parti ultra-orthodoxe.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/kFL6YJWrTNlTEyeTxphE6drjylk=/0x0:1280x720/800x0/images/7-Octobre-Gadi-Eisenkot-annonce-une-commission-d-enquete-des-sa-prise-de-fonction-2398570.jpg\" />"
+    "title": "Dates de la présidentielle : \"Avec Raphaël Glucksmann, on est favorable à l'idée d'avancer l'élection\", explique Arthur Delaporte, porte-parole du groupe \"Parti Socialiste\" à l'Assemblée nationale",
+    "link": "https://www.bfmtv.com/politique/elections/presidentielle/video-dates-de-la-presidentielle-avec-raphael-glucksmann-on-est-favorable-a-l-idee-d-avancer-l-election-explique-arthur-delaporte-porte-parole-du-groupe-parti-socialiste-a-l-assemblee-nationale_VN-202612090927.html",
+    "date": "Wed, 09 Dec 2026 23:02:19 GMT",
+    "summary": "Arthur Delaporte, porte-parole du groupe \"Parti Socialiste\" à l'Assemblée nationale, était invité sur le plateau de BFMTV, ce mercredi 9 décembre.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/oxZFUx6cgi-pvcQOnsoeqkguLAU=/0x0:1280x720/800x0/images/Dates-de-la-presidentielle-Avec-Raphael-Glucksmann-on-est-favorable-a-l-idee-d-avancer-l-election-explique-Arthur-Delaporte-porte-parole-du-groupe-Parti-Socialiste-a-l-Assemblee-nationale-2398911.jpg\" />"
   },
   {
-    "id": "1f27c5a89541678f9f1670bd75dbda3d",
+    "id": "3689b845d82c61abd15c7616014451d2",
     "source": "BFMTV",
-    "title": "Des syndicats appellent à la grève avant les fêtes de Noël dans les aéroports de Paris et au sein de la compagnie Air France",
-    "link": "https://www.bfmtv.com/economie/entreprises/transports/des-syndicats-appellent-a-la-greve-avant-les-fetes-de-noel-dans-les-aeroports-de-paris-et-au-sein-de-la-compagnie-air-france_AD-202612090495.html",
-    "date": "Wed, 09 Dec 2026 12:49:07 GMT",
-    "summary": "Des syndicats de Groupe ADP et d'Air France appellent à la grève entre le 17 et le 26 décembre. Ils dénoncent des désaccords sur les rémunérations, l'emploi et la fiscalité des indemnités de départ à la retraite.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/HvyuauL72kxqCHTUv31WkqLF-W0=/0x160:2048x1312/800x0/images/Air-France-aeroport-Paris-Roissy-2387806.jpg\" />"
+    "title": "\"Cela fait cinq ans que je suis élue et je n'ai jamais pu voter un seul budget\", rappelle Cyrielle Chatelain, présidente du groupe \"Les Écologistes\" à l'Assemblée nationale",
+    "link": "https://www.bfmtv.com/politique/video-cela-fait-cinq-ans-que-je-suis-elue-et-je-n-ai-jamais-pu-voter-un-seul-budget-rappelle-cyrielle-chatelain-presidente-du-groupe-les-ecologistes-a-l-assemblee-nationale_VN-202612090923.html",
+    "date": "Wed, 09 Dec 2026 22:57:28 GMT",
+    "summary": "Cyrielle Chatelain, députée et présidente du groupe \"Les Écologistes\" à l'Assemblée nationale, était invitée sur le plateau de BFMTV, ce mercredi 9 décembre.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/oe5zntSxkDINqMd3foIAA6Gx1dY=/0x0:1280x720/800x0/images/Cela-fait-cinq-ans-que-je-suis-elue-et-je-n-ai-jamais-pu-voter-un-seul-budget-rappelle-Cyrielle-Chatelain-presidente-du-groupe-Les-Ecologistes-a-l-Assemblee-nationale-2398908.jpg\" />"
   },
   {
-    "id": "cc769f8447580614c42dbdddc9251755",
+    "id": "87e59fab6cf428b311c8d30308cef511",
     "source": "BFMTV",
-    "title": "Colère des étudiants: le président de France Universités estime que \"plus rien ne justifie désormais qu'un seul campus soit bloqué\"",
-    "link": "https://www.bfmtv.com/societe/education/colere-des-etudiants-le-president-de-france-universites-estime-que-plus-rien-ne-justifie-desormais-qu-un-seul-campus-soit-bloque_AD-202612090494.html",
-    "date": "Wed, 09 Dec 2026 12:48:56 GMT",
-    "summary": "Lamri Adoui, président de France Universités, qui regroupe 117 directions d'établissements de l'enseignement supérieur public, juge que \"la réponse de l'État\" à la crise étudiante et lycéenne \"est venue\" et que les blocages d'établissements ne sont plus justifiés. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/NrM9hf3arHF2t7jAUU5m6kcLSRE=/0x106:2048x1258/800x0/images/Le-3-novembre-2026-l-entree-de-l-universite-de-Perpignan-Via-Domitia-situee-a-Perpignan-dans-le-departement-des-Pyrenees-Orientales-dans-le-sud-de-la-France-bloquee-par-des-palettes-et-barricadee-par-des-etudiants-2398559.jpg\" />"
+    "title": "Jacobelli : \"Le RN, seul à pouvoir faire plier Lecornu\" - 09/12",
+    "link": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-jacobelli-le-rn-seul-a-pouvoir-faire-plier-lecornu-09-12_VN-202612090926.html",
+    "date": "Wed, 09 Dec 2026 22:55:01 GMT",
+    "summary": "Chaque soir, Maxime Switek vous accompagne de 21h à 00h dans BFM Grand Soir.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/JrS1R5zYI0foN8PKiYJOEiJLgC4=/0x0:1280x720/800x0/images/Jacobelli-Le-RN-seul-a-pouvoir-faire-plier-Lecornu-09-12-2398910.jpg\" />"
   },
   {
-    "id": "2a4ff839972bc4546775e8d48b5583bd",
+    "id": "d0d036db35ebe6844ffff23c6a1ed2e1",
     "source": "BFMTV",
-    "title": "Nouvelle campagne de prélèvement d'ADN dans l'affaire Émile: une centenaire soumise aux tests témoigne au micro de BFMTV",
-    "link": "https://www.bfmtv.com/police-justice/video-nouvelle-campagne-de-prelevement-d-adn-dans-l-affaire-emile-une-centenaire-soumise-aux-tests-temoigne-au-micro-de-bfmtv_VN-202612090492.html",
-    "date": "Wed, 09 Dec 2026 12:40:15 GMT",
-    "summary": "Plusieurs dizaines de personnes sont convoquées pour une nouvelle campagne de prélèvement ADN dans le cadre de l'enquête sur la mort du petit Émile.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/PeHL3ZWw3GPIRupx7dXOXdB3dvE=/0x0:1280x720/800x0/images/Nouvelle-campagne-de-prelevement-d-ADN-dans-l-affaire-Emile-une-centenaire-soumise-aux-tests-temoigne-au-micro-de-BFMTV-2398558.jpg\" />"
+    "title": "Gouvernement, RN, PS, LFI, la bataille du budget - 09/12",
+    "link": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-gouvernement-rn-ps-lfi-la-bataille-du-budget-09-12_VN-202612090930.html",
+    "date": "Wed, 09 Dec 2026 22:51:13 GMT",
+    "summary": "Chaque soir, Maxime Switek vous accompagne de 21h à 00h dans BFM Grand Soir.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/vvKKjbgU6UoWAxKCjr315qE-SJk=/0x0:1280x720/800x0/images/Gouvernement-RN-PS-LFI-la-bataille-du-budget-09-12-2398914.jpg\" />"
   },
   {
-    "id": "a85fbba4dcf9354d642407ea3ff3a6fa",
+    "id": "30ff91f8a743b733c6888cf0ac20bad4",
     "source": "BFMTV",
-    "title": "Coupe du monde, Iran, \"GTA 6\", comment, pourquoi: Google dévoile son top des recherches 2026, l’année où l’IA a tout changé",
-    "link": "https://www.bfmtv.com/tech/google/coupe-du-monde-iran-gta-6-comment-pourquoi-google-devoile-son-top-des-recherches-2026-l-annee-ou-l-ia-a-tout-change_AN-202612090491.html",
-    "date": "Wed, 09 Dec 2026 12:39:44 GMT",
-    "summary": "Comme chaque année, Google dévoile le Top de ses recherches de l’année sur son moteur de recherche. Si les thématiques restent classiques (sport, cinéma, décès, guerre, jeux vidéo…), c’est notre façon de chercher en 2026 qui a changé la donne. Et en premier lieu, l’arrivée des outils IA comme Mode IA et Aperçus IA, avec des requêtes plus longues, plus complexes et enrichies.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/H4CWFQPerm7HSyvh1NVf0NWb9xM=/0x106:2048x1258/800x0/images/Kylian-Mbappe-felicite-par-Desire-Doue-et-les-joueurs-de-l-equipe-de-France-apres-son-but-en-quart-de-finale-de-la-Coupe-du-monde-9-juillet-2026-2318123.jpg\" />"
+    "title": "Ginette Kolinka, survivante d'Auschwitz-Birkenau, est morte à l'âge de 101 ans",
+    "link": "https://www.bfmtv.com/societe/video-ginette-kolinka-survivante-d-auschwitz-birkenau-est-morte-a-l-age-de-101-ans_VN-202612090918.html",
+    "date": "Wed, 09 Dec 2026 22:45:03 GMT",
+    "summary": "Née à Paris le 4 février 1925, Ginette Kolinka était une rescapée du camp de concentration et d'extermination d'Auschwitz-Birkenau où elle faisait partie du convoi 71 parti le 13 avril 1944.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/4QwZ-22iyCgg6_HpNY0VyEvgRbs=/0x0:1280x720/800x0/images/Ginette-Kolinka-survivante-d-Auschwitz-Birkenau-est-morte-a-l-age-de-101-ans-2398904.jpg\" />"
+  },
+  {
+    "id": "b62b13875219635594cdb458731a356c",
+    "source": "BFMTV",
+    "title": "Guerre en Ukraine: \"Il n'y a pas de fin rapide et imminente à cette guerre\", estime Marco Rubio",
+    "link": "https://www.bfmtv.com/international/europe/ukraine/video-guerre-en-ukraine-il-n-y-a-pas-de-fin-rapide-et-imminente-a-cette-guerre-estime-marco-rubio_VN-202612090916.html",
+    "date": "Wed, 09 Dec 2026 22:38:25 GMT",
+    "summary": "Le secrétaire d'État américain Marco Rubio a indiqué, mercredi 9 décembre, qu'il ne prévoyait pas une \"fin rapide et imminente\" de la guerre menée par la Russie en Ukraine, soulignant qu'il fallait partir du principe que le conflit ne prendrait pas fin dans les deux ou trois prochaines semaines.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/S-IeBfm4d49JZwYTJje-ME-qnw4=/0x0:1280x720/800x0/images/Guerre-en-Ukraine-Il-n-y-a-pas-de-fin-rapide-et-imminente-a-cette-guerre-estime-Marco-Rubio-2398903.jpg\" />"
+  },
+  {
+    "id": "8f7c1149e3ebfc2912156a090b5096d2",
+    "source": "BFMTV",
+    "title": "Budget: \"Depuis 2017, la dépense publique a augmenté de 450 milliards\", assure Jean-René Cazeneuve, député \"Ensemble pour la République\" du Gers",
+    "link": "https://www.bfmtv.com/politique/video-budget-depuis-2017-la-depense-publique-a-augmente-de-450-milliards-assure-jean-rene-cazeneuve-depute-ensemble-pour-la-republique-du-gers_VN-202612090914.html",
+    "date": "Wed, 09 Dec 2026 22:26:35 GMT",
+    "summary": "Jean-René Cazeneuve, député \"Ensemble pour la République\" du Gers, était invité sur le plateau de BFMTV, ce mercredi 9 décembre.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/LC0dhCOTjwtP_UQsfUTXHmwSKWk=/0x0:1280x720/800x0/images/Budget-Depuis-2017-la-depense-publique-a-augmente-de-450-milliards-assure-Jean-Rene-Cazeneuve-depute-Ensemble-pour-la-Republique-du-Gers-2398895.jpg\" />"
+  },
+  {
+    "id": "72784aa8dee149681ca44d4f74edb06d",
+    "source": "BFMTV",
+    "title": "Agression de l'élue PS Julie Martinez: le suspect mis en examen",
+    "link": "https://www.bfmtv.com/police-justice/agression-de-l-elue-ps-julie-martinez-le-suspect-mis-en-examen_AD-202612090910.html",
+    "date": "Wed, 09 Dec 2026 22:18:07 GMT",
+    "summary": "Le mis en cause, dont le casier judiciaire est vierge, \"conteste les faits\". Le parquet de Nanterre a indiqué qu'\"aucun élément de l'enquête ne permet(tait) de dire qu'il a pu agir sur demande de quiconque\".<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/BZDMD3ISTh_yLL_ibqAoUpsoOdA=/0x106:2048x1258/800x0/images/Julie-Martinez-elue-a-Clichy-la-Garenne-a-ete-agressee-le-2-decembre-2026-2397148.jpg\" />"
   }
 ]
