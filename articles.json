@@ -80,20 +80,20 @@
     "summary": "Encouragées par des rumeurs à la suite de la déroute républicaine aux élections de mi-mandat états-uniennes, deux caravanes de personnes migrantes ont pris la route en novembre au Mexique. Les autorités du pays misent sur l’usure plutôt que sur la force pour les arrêter."
   },
   {
-    "id": "62d86ebd9bc508ff6526da1ea93784ba",
-    "source": "Le Monde",
-    "title": "Plongée dans les facs occupées, où une jeunesse se politise et s’invente un autre monde : « Je ne savais pas qu’on pouvait s’éduquer comme ça »",
-    "link": "https://www.lemonde.fr/societe/article/2026/12/20/plongee-dans-les-facs-occupees-ou-une-jeunesse-se-politise-et-s-invente-un-autre-monde-je-ne-savais-pas-qu-on-pouvait-s-eduquer-comme-ca_6823770_3224.html",
-    "date": "Sun, 20 Dec 2026 18:00:00 +0100",
-    "summary": "« A l’intérieur des facs occupées » (1/2). Pendant plusieurs semaines, « Le Monde » a pu se rendre sur plusieurs « occupations », lancées sur des campus universitaires, comme Jussieu, Nanterre, Paris 8 ou Paris Cité, où des étudiants ont vécu nuit et jour en autonomie."
-  },
-  {
     "id": "3d4bf74318d7cd0ddad6609fcdb54004",
     "source": "Le Monde",
     "title": "L’exercice du pouvoir, selon Emmanuel Macron : le documentaire du « Monde » dans les coulisses de l’Elysée",
     "link": "https://www.lemonde.fr/politique/video/2026/12/20/l-exercice-du-pouvoir-selon-emmanuel-macron-le-documentaire-du-monde-dans-les-coulisses-de-l-elysee_6823683_823448.html",
     "date": "Sun, 20 Dec 2026 06:00:21 +0100",
     "summary": "Depuis son élection en 2017, le président de la République, qui promettait une ascension de la société civile au pouvoir, a surtout incarné une verticalisation du rapport entre l’Elysée et le reste du pays. Dans ce documentaire inédit, nos journalistes racontent les coulisses de dix ans de macronisme."
+  },
+  {
+    "id": "62d86ebd9bc508ff6526da1ea93784ba",
+    "source": "Le Monde",
+    "title": "Plongée dans les facs occupées, où une jeunesse se politise et s’invente un autre monde : « Je ne savais pas qu’on pouvait s’éduquer comme ça »",
+    "link": "https://www.lemonde.fr/societe/article/2026/12/20/plongee-dans-les-facs-occupees-ou-une-jeunesse-se-politise-et-s-invente-un-autre-monde-je-ne-savais-pas-qu-on-pouvait-s-eduquer-comme-ca_6823770_3224.html",
+    "date": "Sun, 20 Dec 2026 18:00:00 +0100",
+    "summary": "« A l’intérieur des facs occupées » (1/2). Pendant plusieurs semaines, « Le Monde » a pu se rendre sur plusieurs « occupations », lancées sur des campus universitaires, comme Jussieu, Nanterre, Paris 8 ou Paris Cité, où des étudiants ont vécu nuit et jour en autonomie."
   },
   {
     "id": "d356b60a7656fc8cb1f94de609c34792",
@@ -116,8 +116,8 @@
     "source": "Le Monde",
     "title": "Le sacre des « Etouffeuses » : les Françaises à nouveau reines d’Europe du handball",
     "link": "https://www.lemonde.fr/sport/article/2026/12/20/le-sacre-des-etouffeuses-les-francaises-a-nouveau-reines-d-europe-du-handball_6823788_3242.html",
-    "date": "Sun, 20 Dec 2026 22:56:06 +0100",
-    "summary": "Au terme d’une campagne en dents de scie, l’équipe de France féminine de handball a remporté, dimanche à Katowice (Pologne) son deuxième championnat d’Europe, en livrant une leçon de handball face à l’Allemagne (28-18), en finale."
+    "date": "Sun, 20 Dec 2026 22:56:03 +0100",
+    "summary": "Au terme d’une campagne en dents de scie, l’équipe de France féminine de handball a remporté, dimanche à Katowice, en Pologne, son deuxième championnat d’Europe, en livrant une leçon face à l’Allemagne (28-18), en finale."
   },
   {
     "id": "815cd809ee780b14e2908f4f2cbaa45d",
@@ -142,6 +142,14 @@
     "link": "https://www.lemonde.fr/m-perso/article/2026/12/20/chaines-tele-pour-chiens-et-chats-jeux-sur-tablette-nos-animaux-peuvent-ils-devenir-accros-aux-ecrans_6823684_4497916.html",
     "date": "Sun, 20 Dec 2026 06:00:35 +0100",
     "summary": "Utilisés à bon escient, les écrans pourraient stimuler les facultés cognitives des animaux, sans risque de dépendance. Mais ils ne doivent pas remplacer le jeu traditionnel, avec les odeurs et les sensations dont nos compagnons ont (vraiment) besoin."
+  },
+  {
+    "id": "daae6bbb56196d10d0e8636334428607",
+    "source": "Le Monde",
+    "title": "« Nelson Mandela apparaît, tenant la main de son épouse. Apothéose de sanglots » : le jour où Anne a pleuré de joie",
+    "link": "https://www.lemonde.fr/intimites/article/2026/12/20/nelson-mandela-apparait-tenant-la-main-de-son-epouse-apotheose-de-sanglots-le-jour-ou-anne-a-pleure-de-joie_6823771_6190330.html",
+    "date": "Sun, 20 Dec 2026 18:00:00 +0100",
+    "summary": "« Larmes heureuses ». Dans l’enfance ou à l’âge adulte, un petit bonheur du quotidien ou une joie plus profonde les a submergés. Anne Bobin, 57 ans, responsable marketing à Courbevoie (Hauts-de-Seine), revient sur le jour où le militant sud-africain contre l’apartheid a été libéré."
   },
   {
     "id": "6862b92050bc9f4407bc6705c319d02f",
@@ -176,28 +184,20 @@
     "summary": "Les ministres ont conjointement pris la parole après s’être entretenus à Jérusalem, dimanche après-midi, exposant les nouveaux points d’entente de la France et d’Israël, comme leurs désaccords persistants."
   },
   {
-    "id": "c0b6d84d43cb2725f2c8e8a15ae899bc",
+    "id": "4696febeef0e2c973736100fd1c23a52",
     "source": "Le Monde",
-    "title": "En Iran, l’audace d’une jeune fille qui a osé pénétrer sur un terrain de football saluée par la Prix Nobel de la paix Narges Mohammadi",
-    "link": "https://www.lemonde.fr/international/article/2026/12/20/en-iran-l-audace-d-une-jeune-fille-qui-a-ose-penetrer-sur-un-terrain-de-football-saluee-par-la-prix-nobel-de-la-paix-narges-mohammadi_6823780_3210.html",
-    "date": "Sun, 20 Dec 2026 19:34:01 +0100",
-    "summary": "Le geste d’Arefeh Azimi relance le débat sur la place des femmes dans les stades iraniens, six ans après le drame de « Blue Girl », une supportrice arrêtée pour avoir voulu entrer dans un stade et qui s’était immolée."
+    "title": "Dans le Morbihan, les tensions persistent après le placement d’un enfant de la communauté des gens du voyage",
+    "link": "https://www.lemonde.fr/societe/article/2026/12/21/dans-le-morbihan-les-tensions-persistent-apres-le-placement-d-un-enfant-de-la-communaute-des-gens-du-voyage_6823810_3224.html",
+    "date": "Mon, 21 Dec 2026 00:38:20 +0100",
+    "summary": "Le parquet de Lorient affirme avoir ordonné le placement provisoire du mineur, âgé de 9 ans, après des signalements de violences physiques et d’agressions sexuelles intrafamiliales. La famille, citée par un collectif de Voyageurs, conteste ces accusations et réclame son retour."
   },
   {
-    "id": "cffe909a117547286fdb374855d83738",
+    "id": "f3371d041896758f4f9fa2bfe13c0158",
     "source": "Le Monde",
-    "title": "La « chaise gaming » fête ses 20 ans : comment cet objet est passé de la course automobile à Twitch",
-    "link": "https://www.lemonde.fr/pixels/article/2026/12/20/la-chaise-gaming-fete-ses-20-ans-comment-cet-objet-est-passe-de-la-course-automobile-a-twitch_6823726_4408996.html",
-    "date": "Sun, 20 Dec 2026 10:00:14 +0100",
-    "summary": "La première « chaise gaming » a été commercialisée en 2006. Cet accessoire indissociable de l’e-sport et du streaming a été, à l’origine, conçu par un fabricant de fauteuils de voitures de course."
-  },
-  {
-    "id": "97330ee96f9dd4defaf4a77f3181b4b4",
-    "source": "Le Monde",
-    "title": "En images : J. D. Vance, hué lors d’un discours, « comprend la frustration » des trumpistes",
-    "link": "https://www.lemonde.fr/videos/video/2026/12/20/en-images-j-d-vance-hue-lors-d-un-discours-comprend-la-frustration-des-trumpistes_6823767_1669088.html",
-    "date": "Sun, 20 Dec 2026 17:25:44 +0100",
-    "summary": "Le vice-président américain a été interrompu, samedi, lors d’un discours à Phoenix, dans l’Arizona."
+    "title": "« Coyote vs Acme », sur Paramount+ : le triomphe du burlesque sur la cupidité",
+    "link": "https://www.lemonde.fr/culture/article/2026/12/20/coyote-vs-acme-sur-paramount-le-triomphe-du-burlesque-sur-la-cupidite_6823768_3246.html",
+    "date": "Sun, 20 Dec 2026 17:30:10 +0100",
+    "summary": "Après avoir manqué de disparaître pour des raisons comptables, cet hommage à l’âge d’or des cartoons de la Warner arrive enfin sur les écrans."
   },
   {
     "id": "7e23139f8d923993c56075f3a68699f2",
@@ -440,6 +440,70 @@
     "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/saumonsbreve-aceff.jpg?1797519502\" width=\"700\" />\n<p>À l'approche des fêtes de fin d'année, l'<span class=\"caps\">ONG</span> européenne de défense des consommateurs Foodwatch appelle à retirer des rayons des supermarchés le saumon provenant de Norvège. Elle a rendu publiques le 15 décembre des vidéos, affirmant qu'elles ont été filmées dans trois élevages piscicoles norvégiens appartenant au groupe Mowi, le plus grand producteur mondial de saumon. On y voit des poissons entassés, infestés de poux de mer et présentant des plaies ouvertes. D'autres gisent, morts, au (…)</p>\n\n            <a href=\"https://reporterre.net/Entasses-dans-des-cages-et-blesses-une-ONG-reclame-l-interdiction-de-la-vente-de-saumon-norvegien?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Breves-20\" rel=\"directory\">En bref</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Animaux\" rel=\"tag\">Animaux</a>"
   },
   {
+    "id": "00c2fb767cdc50cb1292df79e9cfe2c8",
+    "source": "BFMTV",
+    "title": "Menace russe : Poutine passe à la vitesse supérieure ? - 20/12",
+    "link": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-menace-russe-poutine-passe-a-la-vitesse-superieure-20-12_VN-202612200406.html",
+    "date": "Sun, 20 Dec 2026 23:52:25 GMT",
+    "summary": "Chaque week-end, Thierry Arnaud vous accompagne de 21h à 00h dans BFM.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/wOTvPF71W-YfLHsYtKV8KRL0DzI=/0x0:1280x720/800x0/images/Menace-russe-Poutine-passe-a-la-vitesse-superieure-20-12-2405214.jpg\" />"
+  },
+  {
+    "id": "bdb808e944fed6ef79a7cdcc81b88c22",
+    "source": "BFMTV",
+    "title": "Attentat déjoué : le siège de LFI parmi les cibles - 20/12",
+    "link": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-attentat-dejoue-le-siege-de-lfi-parmi-les-cibles-20-12_VN-202612200394.html",
+    "date": "Sun, 20 Dec 2026 23:00:12 GMT",
+    "summary": "Chaque week-end, Thierry Arnaud vous accompagne de 21h à 00h dans BFM Grand Soir.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/xDatE7XBDMlbwovP6TqoRaRG4Ok=/0x0:1280x720/800x0/images/Attentat-dejoue-le-siege-de-LFI-parmi-les-cibles-20-12-2405209.jpg\" />"
+  },
+  {
+    "id": "a1d268c14b9e06267a91069205d1a010",
+    "source": "BFMTV",
+    "title": "Menace russe : Poutine passe à la vitesse supérieure ? - 20/12",
+    "link": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-menace-russe-poutine-passe-a-la-vitesse-superieure-20-12_VN-202612200396.html",
+    "date": "Sun, 20 Dec 2026 22:52:24 GMT",
+    "summary": "Chaque week-end, Thierry Arnaud vous accompagne de 21h à 00h dans BFM.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/s7L_5W0vT7fl6j3sprJdP40D8Xc=/0x0:1280x720/800x0/images/Menace-russe-Poutine-passe-a-la-vitesse-superieure-20-12-2405210.jpg\" />"
+  },
+  {
+    "id": "abdbc0cb4cbc8391cd94a589c47ef4cc",
+    "source": "BFMTV",
+    "title": "\"Un problème au sol\": SpaceX reporte le lancement de sa mégafusée Starship prévu dimanche",
+    "link": "https://www.bfmtv.com/sciences/un-probleme-au-sol-space-x-reporte-le-lancement-de-sa-megafusee-starship-prevu-dimanche-apres-un-probleme-au-sol_AD-202612200389.html",
+    "date": "Sun, 20 Dec 2026 22:41:35 GMT",
+    "summary": "Le lancement de la mégafusée Starship, prévu dimanche et qui devait permettre de tenter de rattraper les deux étages de l'appareil, est reporté. SpaceX, l'entreprise d'Elon Musk, a évoqué un \"problème au sol\". <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/1wBtCr35iq9sUenz6tlfqcz99yI=/14x222:2046x1365/800x0/images/Le-vol-14-du-Starship-de-SpaceX-decolle-depuis-la-base-Starbase-de-SpaceX-a-Starbase-au-Texas-le-28-septembre-2026-2355664.jpg\" />"
+  },
+  {
+    "id": "2699c3885e5218244723c0adfd7dd1d1",
+    "source": "BFMTV",
+    "title": "Guerre en Ukraine: d'après le Wall Street Journal, les autorités européennes affichent désormais une certaine méfiance envers les États-Unis",
+    "link": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-guerre-en-ukraine-d-apres-le-wall-street-journal-les-autorites-europeennes-affichent-desormais-une-certaine-mefiance-envers-les-etats-unis_VN-202612200387.html",
+    "date": "Sun, 20 Dec 2026 22:31:22 GMT",
+    "summary": "D'après le Wall Street Journal, les services de renseignement européens, méfiants des États-Unis, retiennent des informations cruciales sur les frappes ukrainiennes.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/GBWrpLgoZSFcgODIVZ2HJkdF1hs=/0x0:1280x720/800x0/images/Guerre-en-Ukraine-d-apres-le-Wall-Street-Journal-les-autorites-europeennes-affichent-desormais-une-certaine-mefiance-envers-les-Etats-Unis-2405206.jpg\" />"
+  },
+  {
+    "id": "5c3f8838ad4bc0bcb5d13f485c713aeb",
+    "source": "BFMTV",
+    "title": "Île de Moshchny: une île stratégique pour Vladimir Poutine et la Russie",
+    "link": "https://www.bfmtv.com/international/asie/russie/video-ile-de-moshchny-une-ile-strategique-pour-vladimir-poutine-et-la-russie_VN-202612200386.html",
+    "date": "Sun, 20 Dec 2026 22:24:41 GMT",
+    "summary": "L'île de Moshchny est devenue une zone, un point crucial pour les exportations pétrolières russes. Cette dernière est au cœur des tensions géopolitiques avec des pays membres de l'OTAN tels que la Finlande et l'Estonie.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/trdScycbX2V1ijv5q-CFBySfOo8=/0x0:1280x720/800x0/images/Ile-de-Moshchny-une-ile-strategique-pour-Vladimir-Poutine-et-la-Russie-2405205.jpg\" />"
+  },
+  {
+    "id": "dd9c8e275923a1b53293a85e9b96e943",
+    "source": "BFMTV",
+    "title": "Natacha Polony invitée de BFMTV - 20/12",
+    "link": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-natacha-polony-invitee-de-bfmtv-20-12_VN-202612200385.html",
+    "date": "Sun, 20 Dec 2026 22:16:11 GMT",
+    "summary": "Chaque week-end, Thierry Arnaud vous accompagne de 21h à 00h dans BFM Grand Soir.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/zsT45JuNmpgVkWZ-OliF5pZok24=/0x0:1280x720/800x0/images/Natacha-Polony-invitee-de-BFMTV-20-12-2405203.jpg\" />"
+  },
+  {
+    "id": "1f1437fed29f5ca5d7e0d8705993760b",
+    "source": "BFMTV",
+    "title": "L'interview en intégralité de Natacha Polony, candidate à l'élection présidentielle",
+    "link": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-interview-en-integralite-de-natacha-polony-candidate-a-l-election-presidentielle_VN-202612200383.html",
+    "date": "Sun, 20 Dec 2026 22:06:14 GMT",
+    "summary": "Natacha Polony, candidate à l'élection présidentielle, était l'invitée de BFMTV ce dimanche 20 décembre<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/9vbtzeRQDbrDDKEYTkS_imIirHE=/0x0:1280x720/800x0/images/L-interview-en-integralite-de-Natacha-Polony-candidate-a-l-election-presidentielle-2405201.jpg\" />"
+  },
+  {
     "id": "74a0c21b53abbe755c1184e18407f80f",
     "source": "BFMTV",
     "title": "Natacha Polony, candidate à l'élection présidentielle, assure avoir recueilli \"324 parrainages\"",
@@ -494,69 +558,5 @@
     "link": "https://www.bfmtv.com/politique/video-projet-d-action-violente-dejoue-lfi-parmi-les-cibles-nous-voyons-tous-le-climat-politique-deletere-dans-lequel-nous-sommes-declare-natacha-polony-candidate-a-l-election-presidentielle_VN-202612200375.html",
     "date": "Sun, 20 Dec 2026 22:01:12 GMT",
     "summary": "Deux jeunes hommes ont été mis en examen et placés en détention provisoire après un projet d'attentat déjoué. Une information judiciaire a été ouverte des chefs \"d’association de malfaiteurs terroriste en vue de la préparation d’un ou plusieurs crimes d’atteinte aux personnes visés et de \"violence avec usage ou menace d'une arme sans incapacité en relation avec une entreprise terroriste\".<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/dU8jw2SyAFTdXsAVmNv58tmFqKU=/0x0:1280x720/800x0/images/Projet-d-action-violente-dejoue-LFI-parmi-les-cibles-Nous-voyons-tous-le-climat-politique-deletere-dans-lequel-nous-sommes-declare-Natacha-Polony-candidate-a-l-election-presidentielle-2405195.jpg\" />"
-  },
-  {
-    "id": "76eaff2ab7f973bf13b15c8199cf366c",
-    "source": "BFMTV",
-    "title": "Cinq engins incendiaires lancés sur le tribunal de Saint-Étienne, une enquête ouverte",
-    "link": "https://www.bfmtv.com/saint-etienne/cinq-engins-incendiaires-lances-sur-le-tribunal-de-saint-etienne-une-enquete-ouverte_AN-202612200373.html",
-    "date": "Sun, 20 Dec 2026 21:51:27 GMT",
-    "summary": "Le tribunal de Saint-Étienne (Loire) a été visé par des engins incendiaires et des dégâts sont à déplorer, indique une source policière à BFMTV ce dimanche. Une enquête a été ouverte. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/vNtKij2FaOhzOoHvQj8AHesvSoA=/0x106:2048x1258/800x0/images/Un-officier-de-police-photo-d-illustration-2088070.jpg\" />"
-  },
-  {
-    "id": "7ab807c7502b754ea702f1049b47c553",
-    "source": "BFMTV",
-    "title": "Savoie: un réseau de trafic de drogues fournissant les stations de ski démantelé, 10 personnes interpellées",
-    "link": "https://www.bfmtv.com/police-justice/savoie-un-reseau-de-trafic-de-drogues-fournissant-les-stations-de-ski-demantele-10-personnes-interpellees_AD-202612200371.html",
-    "date": "Sun, 20 Dec 2026 21:32:51 GMT",
-    "summary": "10 personnes ont été interpellées lors d'une opération dans le cadre du démantèlement d'un réseau de stupéfiants en Savoie le 15 décembre. La vente était coordonnée depuis la ville de Moutiers. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/nzTM5Ni5r7AF32JFaykNN81wzcM=/0x105:2048x1257/800x0/images/GENDARMERIE-2199687.jpg\" />"
-  },
-  {
-    "id": "e5d83b83b100524ac76d153101cc1236",
-    "source": "BFMTV",
-    "title": "Le pouvoir d'achat, première priorité des Français - 20/12",
-    "link": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-le-pouvoir-d-achat-premiere-priorite-des-francais-20-12_VN-202612200368.html",
-    "date": "Sun, 20 Dec 2026 21:14:12 GMT",
-    "summary": "Chaque week-end, Thierry Arnaud vous accompagne de 21h à 00h dans BFM Grand Soir.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/RBDeguZ5_bL6-ByRkcrw8pd5oYo=/0x0:1280x720/800x0/images/Le-pouvoir-d-achat-premiere-priorite-des-Francais-20-12-2405193.jpg\" />"
-  },
-  {
-    "id": "cd0b62ced8d0de78be58af516fb6c254",
-    "source": "BFMTV",
-    "title": "Un projet d'acte terroriste visant notamment LFI déjoué - 20/12",
-    "link": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-un-projet-d-acte-terroriste-visant-notamment-lfi-dejoue-20-12_VN-202612200367.html",
-    "date": "Sun, 20 Dec 2026 21:09:31 GMT",
-    "summary": "Chaque week-end, Thierry Arnaud vous accompagne de 21h à 00h dans BFM Grand Soir.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/zUpwodkYckvcVkduJdCHGrvw48s=/0x0:1280x720/800x0/images/Un-projet-d-acte-terroriste-visant-notamment-LFI-dejoue-20-12-2405192.jpg\" />"
-  },
-  {
-    "id": "2ef7c770ffbdb495049637cbd91fab00",
-    "source": "BFMTV",
-    "title": "Tempête Diane: une personne disparue et une autre blessée en Espagne, quelques perturbations en France",
-    "link": "https://www.bfmtv.com/meteo/intemperies/tempete-diane-une-personne-disparue-et-une-autre-blessee-en-espagne-quelques-perturbations-en-france_AD-202612200361.html",
-    "date": "Sun, 20 Dec 2026 20:46:53 GMT",
-    "summary": "Ce week-end a été marqué par la dépression Diane, notamment dans le sud-ouest de la France et dans le nord de l'Espagne. Une personne a disparu à Saint-Sébastien (Espagne) et une autre a été blessée à Barcelone. En France, aucune victime n'a été recensée mais il y a eu quelques perturbations. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/tgzNFAwzM8lJLgHbwM4MP4MY6LE=/0x40:768x472/800x0/images/Des-vagues-s-ecrasent-sur-le-bord-de-mer-a-Saint-Sebastien-dans-le-Pays-basque-espagnol-le-20-decembre-2026-lors-du-passage-de-la-tempete-Diane-2405135.jpg\" />"
-  },
-  {
-    "id": "7b5b10627302ea825061be328f04fa2d",
-    "source": "BFMTV",
-    "title": "Projet d'action violente déjoué, LFI parmi les cibles: \"Ça nous donne un indicateur sur la violence qui monte\", craint Henri Guaino, ancien conseiller spécial de Nicolas Sarkozy",
-    "link": "https://www.bfmtv.com/politique/video-projet-d-action-violente-dejoue-lfi-parmi-les-cibles-ca-nous-donne-un-indicateur-sur-la-violence-qui-monte-craint-henri-guaino-ancien-conseiller-special-de-nicolas-sarkozy_VN-202612200360.html",
-    "date": "Sun, 20 Dec 2026 20:22:02 GMT",
-    "summary": "Deux jeunes hommes ont été mis en examen et placés en détention provisoire après un projet d'attentat déjoué. Une information judiciaire a été ouverte des chefs \"d’association de malfaiteurs terroriste en vue de la préparation d’un ou plusieurs crimes d’atteinte aux personnes visés et de \"violence avec usage ou menace d'une arme sans incapacité en relation avec une entreprise terroriste\".<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/KDl9J1c-SZ7IftnsJo175eU4h-E=/0x0:1280x720/800x0/images/Projet-d-action-violente-dejoue-LFI-parmi-les-cibles-Ca-nous-donne-un-indicateur-sur-la-violence-qui-monte-craint-Henri-Guaino-ancien-conseiller-special-de-Nicolas-Sarkozy-2405184.jpg\" />"
-  },
-  {
-    "id": "c39a45d74efe26f60289bd8ba6d7321d",
-    "source": "BFMTV",
-    "title": "\"La France ne détourne le regard d'aucun conflit\": Emmanuel Macron annonce l'envoi de 700 tonnes d'aide humanitaire au Soudan",
-    "link": "https://www.bfmtv.com/politique/elysee/la-france-ne-detourne-le-regard-d-aucun-conflit-emmanuel-macron-annonce-l-envoi-de-700-tonnes-d-aide-humanitaire-au-soudan_AD-202612200359.html",
-    "date": "Sun, 20 Dec 2026 20:13:41 GMT",
-    "summary": "Le président français a annoncé, ce dimanche, l'envoi de 700 tonnes d'aide humanitaire au Soudan, pour aider la population et notamment les enfants. Le pays fait face à une crise majeure, à cause d'une guerre entre l'armée et des paramilitaires. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/pDpC1M9CVoNa-R6rrZGNM5G7mpk=/0x106:2048x1258/800x0/images/Des-Soudanais-deplaces-qui-ont-fui-El-Facher-apres-la-chute-de-la-ville-aux-mains-des-Forces-de-soutien-rapide-RSF-dans-le-camp-d-Um-Yanqur-dans-la-region-du-Darfour-occidental-le-3-novembre-2025-2166591.jpg\" />"
-  },
-  {
-    "id": "7a8202e672c73e31dcc889fdbf54c7b8",
-    "source": "BFMTV",
-    "title": "Tenir compte du \"préjudice subi par les supporters eux-mêmes\": après l'OM, le recours d'un collectif marseillais concernant les sanctions de l'UEFA",
-    "link": "https://rmcsport.bfmtv.com/football/clubs/olympique-marseille/tenir-compte-du-prejudice-subi-par-les-supporters-eux-memes-apres-l-om-le-recours-d-un-collectif-marseillais-concernant-les-sanctions-de-l-uefa_AV-202612200355.html",
-    "date": "Sun, 20 Dec 2026 19:57:11 GMT",
-    "summary": "Alors que l'OM a annoncé un recours immédiat devant le Tribunal arbitral du sport (TAS), le collectif \"Génération Marseille\" a décidé de déposer un recours au nom des supporters du club. L'Olympique de Marseille a été lourdement sanctionné par l'UEFA concernant les violents incidents contre le Levski Sofia en Ligue Europa.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/PEYYP5pcBvv0z9cuC3UfI4t-S-E=/0x212:2048x1364/800x0/images/De-violents-incidents-en-tribune-lors-du-match-OM-Levski-Sofia-26-novembre-2026-2405179.jpg\" />"
   }
 ]
