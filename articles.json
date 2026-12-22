@@ -1,5 +1,37 @@
 [
   {
+    "id": "dca6ad9bbbbdcd7c72cfaa27b5961964",
+    "source": "Mediapart",
+    "title": "«C’est ça, un pays des droits de l’homme?» Le procès de trois manifestants du 17 octobre se conclut par une relaxe générale",
+    "link": "https://www.mediapart.fr/journal/france/221226/c-est-ca-un-pays-des-droits-de-l-homme-le-proces-de-trois-manifestants-du-17-octobre-se-conclut-par-une-re",
+    "date": "Tue, 22 Dec 2026 21:54:14 +0100",
+    "summary": "Rémi S., Théo S. et Abel S. ont passé un mois en détention provisoire pour de prétendus coups de pied à une moto de la BRAV-M. Au terme d'une procédure particulièrement confuse, le tribunal correctionnel de Paris les a relaxés."
+  },
+  {
+    "id": "1f7d9d33205810f5d6654d1aa86698a8",
+    "source": "Mediapart",
+    "title": "La fuite de données visant les journalistes français confirme la vulnérabilité générale face aux cyberattaques",
+    "link": "https://www.mediapart.fr/journal/france/221226/la-fuite-de-donnees-visant-les-journalistes-francais-confirme-la-vulnerabilite-generale-face-aux-cyberatta",
+    "date": "Tue, 22 Dec 2026 20:22:06 +0100",
+    "summary": "La base de données recensant toutes les informations personnelles des 139 000 personnes ayant obtenu une carte de presse depuis 1945 est dans la nature. Cette attaque intervient alors que d’autres médias rapportent des fuites et que Bercy est rappelé à l’ordre par la Cnil sur le sujet."
+  },
+  {
+    "id": "83683019f65cb952a56459ef7e7c31f6",
+    "source": "Mediapart",
+    "title": "Le gouvernement français a versé une subvention au lobby pro-Israël Elnet",
+    "link": "https://www.mediapart.fr/journal/france/221226/le-gouvernement-francais-verse-une-subvention-au-lobby-pro-israel-elnet",
+    "date": "Tue, 22 Dec 2026 19:46:29 +0100",
+    "summary": "«Mediapart» révèle que le lobby pro-israélien Elnet a touché en 2024 une subvention de la Dilcrah, la délégation interministérielle de lutte contre les discriminations. L’argent devait servir à organiser un voyage de jeunes musulmans en Israël, qui n’a jamais eu lieu."
+  },
+  {
+    "id": "413c1ef12ae77f456fd37e0330675bb2",
+    "source": "Mediapart",
+    "title": "Du Sénat à la présidentielle, le lobby pro-israélien Elnet continue d’influencer la politique française",
+    "link": "https://www.mediapart.fr/journal/politique/221226/du-senat-la-presidentielle-le-lobby-pro-israelien-elnet-continue-d-influencer-la-politique-francaise",
+    "date": "Tue, 22 Dec 2026 19:41:01 +0100",
+    "summary": "Deux ans après l’enquête de «Mediapart» révélant qu’une centaine de députés et de sénateurs français avaient bénéficié de voyages organisés par le lobby pro-israélien, son offensive sur une partie de la classe politique française n’a pas ralenti."
+  },
+  {
     "id": "fa9a9aa6ffe6bc76ed75f16ea2a6ef6a",
     "source": "Mediapart",
     "title": "Rats morts, tumeurs chez les souris: un herbicide massivement utilisé autorisé sur la foi d’études de «qualité limitée»",
@@ -8,12 +40,12 @@
     "summary": "Deuxième herbicide le plus utilisé en France, le prosulfocarbe a été autorisé en 2007 sur la base d’études anciennes et contestées. Il pourrait pourtant bénéficier d’une autorisation illimitée si le paquet législatif omnibus X est adopté en l’état."
   },
   {
-    "id": "c557b9e076757e131a62ca686da3461f",
+    "id": "1ff81ae0c28d2f7d6528260ef506b072",
     "source": "Mediapart",
-    "title": "«Une commande politique»: des mails fragilisent le premier cercle d’Édouard Philippe dans l’affaire de la Cité numérique du Havre",
-    "link": "https://www.mediapart.fr/journal/france/221226/une-commande-politique-des-mails-fragilisent-le-premier-cercle-d-edouard-philippe-dans-l-affaire-de-la-cit",
+    "title": "«Une commande politique»: des mails fragilisent le premier cercle d’Édouard Philippe dans l’affaire du Havre",
+    "link": "https://www.mediapart.fr/journal/france/221226/une-commande-politique-des-mails-fragilisent-le-premier-cercle-d-edouard-philippe-dans-l-affaire-du-havre",
     "date": "Tue, 22 Dec 2026 15:45:58 +0100",
-    "summary": "Des documents internes au cabinet de conseil EY, dont «Mediapart» a pu prendre connaissance, semblent confirmer que la gestion de la Cité numérique du Havre était destinée à une association dirigée par une proche d’Édouard Philippe, avant même le lancement de toute procédure d’attribution."
+    "summary": "Des documents internes au cabinet de conseil EY, dont «Mediapart» a pu prendre connaissance, révèlent les coulisses de la gestion de la Cité numérique du Havre, actuellement au cœur d’une enquête judiciaire."
   },
   {
     "id": "74a9cf7d90e1e9fadd4665cb99f6e16b",
@@ -48,395 +80,363 @@
     "summary": "Des vidéos consultées par «Mediapart» montrent un soldat de l’opération Sentinelle frapper à la tête un homme maintenu au sol, le 15 décembre. L’état-major des armées affirme que celui-ci avait «tenté d’agresser les militaires», sans donner davantage de détails."
   },
   {
-    "id": "e2b55ccfb527138beee97cee8bcb880d",
-    "source": "Mediapart",
-    "title": "À Moissac, les processions catholiques se multiplient avec l’aval du maire RN",
-    "link": "https://www.mediapart.fr/journal/france/221226/moissac-les-processions-catholiques-se-multiplient-avec-l-aval-du-maire-rn",
-    "date": "Tue, 22 Dec 2026 11:05:48 +0100",
-    "summary": "Élu depuis 2020, Romain Lopez favorise la recrudescence de cérémonies catholiques dans sa commune. Organisées par un curé amateur de processions, celles-ci bénéficient du soutien de la mairie Rassemblement national, aux limites de la laïcité."
-  },
-  {
-    "id": "4686e2201fedf5c0fb06a37c75454ab0",
-    "source": "Mediapart",
-    "title": "À la Rocket School, le juteux business de la formation des chômeurs sur fonds publics",
-    "link": "https://www.mediapart.fr/journal/france/221226/la-rocket-school-le-juteux-business-de-la-formation-des-chomeurs-sur-fonds-publics",
-    "date": "Tue, 22 Dec 2026 07:26:47 +0100",
-    "summary": "D’anciens salariés de cette école privée, qui forme des chômeurs au marketing et au commerce, dénoncent un système de fausses signatures pour gonfler les financements de France Travail. Ils pointent une course au chiffre et le maintien d’un intervenant mis en cause pour des comportements inappropriés."
-  },
-  {
-    "id": "1c419391d5c7bf9b3cf5e2e586424c9f",
-    "source": "Mediapart",
-    "title": "Sous les tentes battues par la pluie, les enfants de Gaza cherchent la survie",
-    "link": "https://www.mediapart.fr/journal/international/211226/sous-les-tentes-battues-par-la-pluie-les-enfants-de-gaza-cherchent-la-survie",
-    "date": "Mon, 21 Dec 2026 19:48:42 +0100",
-    "summary": "Loin des caméras filmant le ministre des affaires étrangères français à la frontière de Gaza, les centaines de milliers de déplacés palestiniens éprouvent un hiver infernal, souffrant du froid et de la pluie. Le nombre de maladies respiratoires explose."
-  },
-  {
-    "id": "8086b41a8691f3939454cd23f43b534d",
-    "source": "Mediapart",
-    "title": "Génocide à Gaza: l’insoutenable légèreté de la France",
-    "link": "https://www.mediapart.fr/journal/international/211226/genocide-gaza-l-insoutenable-legerete-de-la-france",
-    "date": "Mon, 21 Dec 2026 18:48:22 +0100",
-    "summary": "Lundi, le ministre des affaires étrangères Jean-Noël Barrot a affirmé qu’il venait «d’entrer» dans la bande de Gaza. Réalisée depuis un checkpoint israélien, la mise en scène illustre la volonté des Occidentaux de renouer au plus vite avec leur allié historique. Et d’effacer encore une fois les Palestinien·nes."
-  },
-  {
-    "id": "e9df84b0176b9d4306f752990e650f6c",
+    "id": "78dfcc242925a83e8344cdf0139c9a4c",
     "source": "Le Monde",
-    "title": "IA : comment l’Europe tente d’exister malgré la domination américaine et chinoise",
-    "link": "https://www.lemonde.fr/economie/article/2026/12/22/ia-comment-l-europe-tente-d-exister-malgre-la-domination-americaine-et-chinoise_6824513_3234.html",
-    "date": "Tue, 22 Dec 2026 15:00:08 +0100",
-    "summary": "« La France sous dépendances » (6/8). La bataille des assistants IA grand public semble déjà gagnée par les Américains et, depuis 2025, le Vieux Continent subit aussi la concurrence des entreprises chinoises. Mais l’Europe espère encore pouvoir pérenniser des acteurs locaux technologiquement crédibles, comme Mistral AI."
+    "title": "Marine Le Pen réfléchit au retrait de son pourvoi en cassation, synonyme de condamnation définitive, pour éviter l’inéligibilité",
+    "link": "https://www.lemonde.fr/politique/article/2026/12/22/marine-le-pen-confrontee-au-risque-d-ineligibilite-reflechit-au-retrait-de-son-pourvoi-synonyme-de-condamnation-definitive_6824560_823448.html",
+    "date": "Tue, 22 Dec 2026 20:03:27 +0100",
+    "summary": "La candidate du RN à l’élection présidentielle attend un signe de la Cour de cassation, qui la rassurerait sur les conséquences d’une cassation de l’arrêt de la cour d’appel qui l’a condamnée dans l’affaire des assistants parlementaires européens du Front national. Elle construit déjà le récit du retrait de son pourvoi, au risque d’un passage devant le juge de l’application des peines avant le premier tour."
   },
   {
-    "id": "b896e502d1805663e967c2d477ffbe6c",
+    "id": "1cf49477c1dff708ab58d920e9152077",
     "source": "Le Monde",
-    "title": "Présidentielle 2027 : Amine Kessaci annonce son soutien à Raphaël Glucksmann et quitte Les Ecologistes",
-    "link": "https://www.lemonde.fr/politique/article/2026/12/22/presidentielle-2027-amine-kessaci-annonce-son-soutien-a-raphael-glucksmann-et-quitte-les-ecologistes_6824485_823449.html",
-    "date": "Tue, 22 Dec 2026 16:06:40 +0100",
-    "summary": "A Marseille mardi, le médiatique militant contre le narcotrafic a justifié sa décision en raison de l’alliance de son parti avec La France insoumise, ajoutant qu’il ne pourrait « jamais » militer pour son candidat, Jean-Luc Mélenchon."
+    "title": "Budget 2027 : les ministres priés de reporter les « engagements structurants » après l’élection présidentielle",
+    "link": "https://www.lemonde.fr/politique/article/2026/12/22/budget-2027-les-ministres-pries-de-reporter-les-engagements-structurants-apres-la-presidentielle_6824536_823448.html",
+    "date": "Tue, 22 Dec 2026 17:23:24 +0100",
+    "summary": "Dans une circulaire publiée mardi, Bercy demande aux ministères de ne pas engager de dépenses majeures avant l’élection présidentielle afin de « garantir au gouvernement issu des élections les marges de manœuvre utiles aux orientations qu’il aura définies »."
   },
   {
-    "id": "00e726d74064c530878eec3e606ec25f",
+    "id": "2fb86294883f1e662d7791debf1bbe00",
     "source": "Le Monde",
-    "title": "Guerre en Ukraine : dans les ateliers où l’armée ukrainienne transforme ses blindés en « hérissons » antidrones",
-    "link": "https://www.lemonde.fr/international/article/2026/12/22/guerre-en-ukraine-dans-les-ateliers-ou-l-armee-ukrainienne-transforme-ses-blindes-en-herissons-antidrones_6824482_3210.html",
-    "date": "Tue, 22 Dec 2026 10:30:11 +0100",
-    "summary": "Face aux nuées de drones kamikazes saturant le front, aucun char d’assaut ne survit sans protection de fortune. C’est la tâche des mécaniciens de la 46ᵉ brigade ukrainienne, qui, dans des ateliers de campagne, soudent à la chaîne des milliers de câbles d’acier effilochés sur leurs véhicules."
+    "title": "A Marseille, Raphaël Glucksmann acte le ralliement d’Amine Kessaci pour lutter contre le narcotrafic",
+    "link": "https://www.lemonde.fr/politique/article/2026/12/22/a-marseille-raphael-glucksmann-acte-le-ralliement-d-amine-kessaci-pour-lutter-contre-le-narcotrafic_6824570_823448.html",
+    "date": "Tue, 22 Dec 2026 22:08:53 +0100",
+    "summary": "Le militant de 23 ans, adjoint au maire de Marseille, a quitté Les Ecologistes pour rejoindre la campagne du candidat social-démocrate. Il devrait superviser un plan de lutte contre le narcotrafic, attendu en janvier."
   },
   {
-    "id": "4c661e655371592b91fb1ef92d49a77c",
+    "id": "2d111b5ffdbef76133dfa9d268a4a71e",
     "source": "Le Monde",
-    "title": "Emmanuel Macron et la politique de l’offre, de la « grande transformation » au sentiment de gâchis",
-    "link": "https://www.lemonde.fr/politique/article/2026/12/22/emmanuel-macron-et-la-politique-de-l-offre-de-la-grande-transformation-au-sentiment-de-gachis_6824409_823448.html",
-    "date": "Tue, 22 Dec 2026 06:00:15 +0100",
-    "summary": "Le chef de l’Etat, arrivé au pouvoir en 2017 sur la promesse d’une politique pro-entreprises, n’est pas parvenu à obtenir les résultats économiques espérés."
+    "title": "L’Office anti-stupéfiants alerte sur un possible « doublement » du marché du narcotrafic en France « d’ici à 2030 »",
+    "link": "https://www.lemonde.fr/societe/article/2026/12/22/l-office-antistupefiants-alerte-sur-un-possible-doublement-du-marche-du-narcotrafic-en-france-d-ici-a-2030_6824546_3224.html",
+    "date": "Tue, 22 Dec 2026 18:05:39 +0100",
+    "summary": "Dans un rapport à diffusion restreinte consulté mardi, l’Ofast s’inquiète de l’explosion du trafic de stupéfiants et de l’« embolie de la chaîne pénale », qui « obère les capacités de riposte » et alimente « la perte de confiance des citoyens envers les institutions »."
   },
   {
-    "id": "d7e86606533919681464c0c3a6a40517",
+    "id": "07dc5d5e8f5b928acbfbe4a9c7df2585",
     "source": "Le Monde",
-    "title": "« The Baltimorons. Noël à Baltimore » : la comédie romantique qui se joue de la rencontre fortuite entre une dentiste et un humoriste dépressif",
-    "link": "https://www.lemonde.fr/culture/article/2026/12/22/the-baltimorons-noel-a-baltimore-la-comedie-romantique-qui-se-joue-de-la-rencontre-fortuite-entre-une-dentiste-et-un-humoriste-depressif_6824529_3246.html",
-    "date": "Tue, 22 Dec 2026 16:36:15 +0100",
-    "summary": "Le septième long-métrage de Jay Duplass enveloppe le spectateur dans une humanité bienvenue et l’entraîne dans une journée de Noël semée d’imprévus et teintée de burlesque."
+    "title": "Cyberattaques dans les médias français : « Le JDD », « Charlie Hebdo » et « L’Humanité » parmi les nombreux titres touchés",
+    "link": "https://www.lemonde.fr/pixels/article/2026/12/22/cyberattaques-dans-les-medias-francais-le-jdd-charlie-hebdo-et-l-humanite-parmi-les-nombreux-titres-touches_6824555_4408996.html",
+    "date": "Tue, 22 Dec 2026 19:12:46 +0100",
+    "summary": "Depuis vendredi, de nombreux sites de presse connaissent des perturbations à la suite d’actions malveillantes. La plupart sont liées à une attaque menée contre un même prestataire mais d’autres intrusions, concernant notamment le « Journal du dimanche » et « Les Jours », semblent avoir des causes différentes."
   },
   {
-    "id": "7e6b62d0fb95624c1e2970503fc05dd1",
+    "id": "dea913b6bd9b3af6abb4ef81d7e0fdbd",
     "source": "Le Monde",
-    "title": "Budget 2027 : « Un timide retour à la raison s’est emparé de la représentation politique quatre mois avant l’élection présidentielle »",
-    "link": "https://www.lemonde.fr/idees/article/2026/12/22/budget-2027-un-timide-retour-a-la-raison-s-est-empare-de-la-representation-politique-quatre-mois-avant-l-election-presidentielle_6824501_3232.html",
-    "date": "Tue, 22 Dec 2026 13:00:03 +0100",
-    "summary": "En ouvrant très tôt les discussions budgétaires et en optant pour un langage de vérité, le gouvernement est parvenu à faire adopter les textes budgétaires pour 2027 dans les temps, ce qui n’était pas arrivé depuis deux ans, explique dans sa chronique Françoise Fressoz, chroniqueuse au « Monde »."
+    "title": "Le retour contrarié de Meghan et Harry en Grande-Bretagne, chronique d’une famille royale divisée",
+    "link": "https://www.lemonde.fr/international/article/2026/12/22/le-retour-contrarie-de-meghan-et-harry-en-grande-bretagne-chronique-d-une-famille-royale-divisee_6824557_3210.html",
+    "date": "Tue, 22 Dec 2026 19:30:09 +0100",
+    "summary": "Six mois après la réinstallation du couple au Royaume-Uni, au retour de six ans passés aux Etats-Unis, la presse britannique relate leurs moindres faits et gestes, soulignant les rancœurs au sein d’une famille royale toujours appréciée par plus de la moitié des Britanniques en dépit des scandales."
   },
   {
-    "id": "e0042ec18be6e3410e364a7add5359c5",
+    "id": "5c2f464e1cc809a01c36aa126c683a56",
     "source": "Le Monde",
-    "title": "Garry Kasparov : « Marine Le Pen et Jean-Luc Mélenchon sont les deux finalistes favoris de Poutine pour la présidentielle, j’en suis convaincu »",
-    "link": "https://www.lemonde.fr/idees/article/2026/12/22/garry-kasparov-marine-le-pen-et-jean-luc-melenchon-sont-les-deux-finalistes-favoris-de-poutine-pour-la-presidentielle-j-en-suis-convaincu_6824406_3232.html",
-    "date": "Tue, 22 Dec 2026 06:00:04 +0100",
-    "summary": "L’analyse des votes et des déclarations du Rassemblement national et de La France insoumise à l’Assemblée nationale et au Parlement européen depuis l’invasion de l’Ukraine ne peut que ravir le chef du Kremlin, observe l’ancien champion du monde d’échecs et opposant russe en exil, dans une tribune au « Monde »."
+    "title": "« Quand les Guns N’Roses finissent “Don’t Cry”, je fonds en larmes » : le jour où Lena a pleuré de joie",
+    "link": "https://www.lemonde.fr/intimites/article/2026/12/22/quand-les-guns-n-roses-finissent-don-t-cry-je-fonds-en-larmes-le-jour-ou-lena-a-pleure-de-joie_6824564_6190330.html",
+    "date": "Tue, 22 Dec 2026 21:00:03 +0100",
+    "summary": "« Larmes heureuses ». Dans l’enfance ou à l’âge adulte, un petit bonheur du quotidien ou une joie plus profonde les a submergés. Lena Brante, 18 ans, étudiante en droit à Montpellier, se souvient d’un concert de rock inoubliable avec sa mère."
   },
   {
-    "id": "8a1d37ec3b03787bca93bc5d91cccb92",
+    "id": "cc7b4094b4f92bc5f468a3047ea6ebe9",
     "source": "Le Monde",
-    "title": "La prolongation des soldes d’hiver par le gouvernement divise les professionnels du commerce",
-    "link": "https://www.lemonde.fr/economie/article/2026/12/22/la-prolongation-des-soldes-d-hiver-par-le-gouvernement-divise-les-professionnels-du-commerce_6824530_3234.html",
-    "date": "Tue, 22 Dec 2026 16:42:30 +0100",
-    "summary": "La mesure prise par le premier ministre, Sébastien Lecornu, lundi, vise à soutenir les commerçants pénalisés ces dernières semaines par les dégradations et les fermetures temporaires en marge des mobilisations sociales."
+    "title": "Les Etats-Unis durcissent le contrôle des exportations des puces électroniques pour freiner la Chine dans la course à l’IA",
+    "link": "https://www.lemonde.fr/economie/article/2026/12/22/les-etats-unis-durcissent-le-controle-des-exportations-des-puces-electroniques-pour-freiner-la-chine-dans-la-course-a-l-intelligence-artificielle_6824549_3234.html",
+    "date": "Tue, 22 Dec 2026 18:38:50 +0100",
+    "summary": "Le Congrès américain a adopté, lundi, un texte visant à renforcer les restrictions d’exportations des puces d’entreprises américaines mais aussi des équipements nécessaires à leur fabrication. Pékin menace de lancer des représailles."
   },
   {
-    "id": "577b728173267aa8ea4bc6053db6a768",
+    "id": "49522db9f16a34e3b5f8761cf026096b",
     "source": "Le Monde",
-    "title": "Comptines et crèches de Noël sèment la discorde dans des communes dirigées par l’extrême droite",
-    "link": "https://www.lemonde.fr/politique/article/2026/12/22/comptines-et-creches-de-noel-sement-la-discorde-dans-des-communes-dirigees-par-l-extreme-droite_6824371_823448.html",
-    "date": "Tue, 22 Dec 2026 05:45:08 +0100",
-    "summary": "Rivesaltes, La Flèche, Castres, Perpignan, Beaucaire… Ces communes dirigées par des maires Rassemblement National sont secouées par des polémiques parfois violentes autour des fêtes de fin d’année. Les élus d’extrême droite veulent mettre en avant des symboles religieux au nom de la tradition de Noël."
+    "title": "EN DIRECT, guerre en Ukraine : six personnes tuées lors de frappes russes sur Zaporijia",
+    "link": "https://www.lemonde.fr/international/live/2026/12/22/en-direct-guerre-en-ukraine-volodymyr-zelensky-estime-que-la-chine-pourrait-arreter-cette-guerre_6823647_3210.html",
+    "date": "Tue, 22 Dec 2026 20:55:38 +0100",
+    "summary": "Selon le Service d’Etat pour les situations d’urgence (DSNS) ukrainien, la ville a subi des frappes russes pendant « près de trois heures » mardi dans la soirée."
   },
   {
-    "id": "e1241e402e6bfe83d09d3cf50c9b4d19",
+    "id": "518afaf29dcbd15797fd2280ea2575c5",
     "source": "Le Monde",
-    "title": "Les vélos anglais Brompton ciblés par les contrefaçons asiatiques",
-    "link": "https://www.lemonde.fr/economie/article/2026/12/22/les-velos-anglais-brompton-cibles-par-les-contrefacons-asiatiques_6824512_3234.html",
-    "date": "Tue, 22 Dec 2026 15:00:09 +0100",
-    "summary": "Les bicyclettes pliables de la marque londonienne sont de plus en plus souvent copiées et mises en vente en ligne. Par le passé, le droit européen a donné raison à la société britannique dans une affaire l’opposant à un fabricant de vélos coréen, sur la base du droit d’auteur."
+    "title": "Ce que l’on sait des trois cas de coronavirus MERS découverts en Chine",
+    "link": "https://www.lemonde.fr/sante/article/2026/12/22/ce-que-l-on-sait-des-trois-cas-de-coronavirus-mers-decouverts-en-chine_6824548_1651302.html",
+    "date": "Tue, 22 Dec 2026 18:37:00 +0100",
+    "summary": "Ce virus originaire du Moyen-Orient, apparu en 2012, est plus létal mais moins contagieux que le virus responsable du syndrome respiratoire aigu sévère (SRAS)."
   },
   {
-    "id": "7e39d7f72041da3b40b3c26b07867070",
+    "id": "579e3d655ed02fc009db2f92f62ee180",
     "source": "Le Monde",
-    "title": "La France privée de l’organisation de la Coupe du monde de fleuret pour avoir refusé la participation des Russes avec leur hymne et leur drapeau",
-    "link": "https://www.lemonde.fr/sport/article/2026/12/22/la-france-privee-de-l-organisation-de-la-coupe-du-monde-de-fleuret-pour-avoir-refuse-la-participation-des-russes-avec-leur-hymne-et-leur-drapeau_6824521_3242.html",
-    "date": "Tue, 22 Dec 2026 16:20:43 +0100",
-    "summary": "Alors que la Fédération internationale d’escrime a validé, en juin, la réintégration pleine et entière des Russes dans ses compétitions, la Commission européenne, dans son train de sanctions adopté le 17 décembre, interdit toute participation dans ces conditions."
+    "title": "Chez Stellantis, l’usine Citroën de Rennes sera encore arrêtée pendant un mois en février 2027",
+    "link": "https://www.lemonde.fr/economie/article/2026/12/22/a-stellantis-l-usine-citroen-de-rennes-sera-encore-arretee-pendant-un-mois-en-fevrier-2027_6824538_3234.html",
+    "date": "Tue, 22 Dec 2026 17:34:09 +0100",
+    "summary": "Le site breton enchaîne les périodes de chômage depuis le mois d’octobre alors que les commandes reculent. Le constructeur automobile négocie en parallèle avec le chinois Dongfeng, qui produira ses voitures à Rennes dès 2028."
   },
   {
-    "id": "ea2eea2ceb880da1a3ac4c624e817c69",
+    "id": "d3ff3123ff9bb415a4e57dfaf2c33989",
     "source": "Le Monde",
-    "title": "En Inde, l’explosion meurtrière d’une mine de charbon ravive la polémique sur la sécurité des exploitations",
-    "link": "https://www.lemonde.fr/international/article/2026/12/22/en-inde-l-explosion-meurtriere-d-une-mine-de-charbon-ravive-la-polemique-sur-la-securite-des-exploitations_6824519_3210.html",
-    "date": "Tue, 22 Dec 2026 16:00:06 +0100",
-    "summary": "L’explosion, survenue le dimanche 13 décembre dans une houillère du Bengale-Occidental, a fait au moins 42 morts. Alors que les secours poursuivent leurs opérations, les circonstances du drame soulèvent des questions sur les conditions d’exploitation et, notamment, le recours à des opérateurs privés."
+    "title": "Après la disparition en Allemagne de Luka, un étudiant français de 21 ans, sa famille tente de mobiliser",
+    "link": "https://www.lemonde.fr/societe/article/2026/12/22/apres-la-disparition-en-allemagne-de-luka-francais-de-21-ans-sa-famille-tente-de-mobiliser_6824535_3224.html",
+    "date": "Tue, 22 Dec 2026 17:01:59 +0100",
+    "summary": "Parallèlement à l’enquête ouverte des deux côtés de la frontière, famille et bénévoles participent aux recherches pour retrouver l’étudiant, disparu le 12 décembre, après avoir été expulsé d’une boîte de nuit de Kehl, près de Strasbourg."
   },
   {
-    "id": "eac4d6f1344ddfe86530ef43ceaacf54",
+    "id": "38d2cf7f66b5ec768c410a042ecb9b58",
     "source": "Le Monde",
-    "title": "La France rouvre son consulat à Benghazi, espérant regagner de l’influence dans l’Est libyen",
-    "link": "https://www.lemonde.fr/afrique/article/2026/12/22/la-france-rouvre-son-consulat-a-benghazi-esperant-regagner-de-l-influence-dans-l-est-libyen_6824495_3212.html",
-    "date": "Tue, 22 Dec 2026 12:23:24 +0100",
-    "summary": "Paris amorce un nouveau rapprochement avec le clan du maréchal Khalifa Haftar, après des relations diplomatiques soutenues entre 2014 et 2019, dans le contexte de la lutte contre les groupes djihadistes. L’entente s’était rompue après une offensive surprise lancée par l’Armée nationale libyenne sur Tripoli."
+    "title": "Grand Paris Express : la mise en service de la ligne 18 désormais espérée au premier trimestre de l’année 2027",
+    "link": "https://www.lemonde.fr/economie/article/2026/12/22/grand-paris-express-la-mise-en-service-de-la-ligne-18-desormais-esperee-au-premier-trimestre-de-l-annee-2027_6824566_3234.html",
+    "date": "Tue, 22 Dec 2026 21:35:59 +0100",
+    "summary": "Après de multiples reports, fin novembre, la présidente de la région Ile-de-France, Valérie Pécresse, avait mis en cause Alstom et son logiciel d’automatisation. L’autorité des transports publics déclare poursuivre les essais, mais vise un démarrage en début d’année 2027, « entre Massy-Palaiseau et Christ-de-Saclay »."
   },
   {
-    "id": "91059dafcafedb7c39c06f739d34c8d1",
+    "id": "3ded659b29c0709e71b46d7cca35c99f",
     "source": "Le Monde",
-    "title": "Le crash industriel de Bolloré dans les bus électriques, « c’est un choc dans l’histoire du groupe »",
-    "link": "https://www.lemonde.fr/economie/article/2026/12/22/le-crash-industriel-de-bollore-dans-les-bus-electriques-c-est-un-choc-dans-l-histoire-du-groupe_6824472_3234.html",
-    "date": "Tue, 22 Dec 2026 08:00:02 +0100",
-    "summary": "L’arrêt de Bluebus et le plan social dans la division des batteries, au cœur du bastion breton des Bolloré, marque un tournant pour l’entreprise. Plus de 3 milliards d’euros ont été investis, à perte, dans ces activités. Les salariés s’interrogent sur leur avenir."
+    "title": "Le « Liberty Corridor », symbole des ambitions minières contrariées de Washington en Afrique",
+    "link": "https://www.lemonde.fr/afrique/article/2026/12/22/le-liberty-corridor-symbole-des-ambitions-minieres-contrariees-de-washington-en-afrique_6824547_3212.html",
+    "date": "Tue, 22 Dec 2026 18:30:02 +0100",
+    "summary": "Malgré l’autorisation de Monrovia, le groupe américain Ivanhoe Atlantic n’est pas encore parvenu à raccorder la ligne ferroviaire libérienne à sa mine de fer de Kon Kweni, en Guinée. Une sévère déconvenue pour le groupe minier et un revers pour la diplomatie américaine."
   },
   {
-    "id": "6557f8d735b0056f954c312a3955f06a",
+    "id": "ee97080409e14cb22d815aac13b713b7",
     "source": "Le Monde",
-    "title": "Les informations personnelles de milliers de journalistes divulguées après une cyberattaque contre la Commission de la carte de presse",
-    "link": "https://www.lemonde.fr/pixels/article/2026/12/22/les-informations-personnelles-de-milliers-de-journalistes-divulguees-apres-une-cyberattaque-contre-la-commission-de-la-carte-de-presse_6824125_4408997.html",
-    "date": "Tue, 22 Dec 2026 14:21:58 +0100",
-    "summary": "Un hackeur a revendiqué lundi le piratage de l’organisme qui délivre chaque année plus de 35 000 cartes de presse. Nom, prénom, numéro de téléphone, mais aussi photographie, adresse postale et pseudonyme utilisé sont concernés. Le parquet de Paris a ouvert une enquête."
+    "title": "En Italie, l’opposition de gauche surmonte ses divisions sur l’Ukraine en vue des élections législatives",
+    "link": "https://www.lemonde.fr/international/article/2026/12/22/en-italie-l-opposition-de-gauche-surmonte-ses-divisions-sur-l-ukraine-en-vue-des-elections-legislatives_6824552_3210.html",
+    "date": "Tue, 22 Dec 2026 19:00:05 +0100",
+    "summary": "Après des mois de négociations, les forces d’opposition au gouvernement dominé par l’extrême droite de Giorgia Meloni se sont entendues, lundi soir, sur un programme commun. Au sujet de l’aide militaire à Kiev, elles se sont arrêtées sur une formulation susceptible de laisser libre cours aux interprétations de leurs diverses sensibilités."
   },
   {
     "id": "26ee2aae0f3d33581f205ed7d6d0f4d6",
     "source": "Libération",
-    "title": "EN DIRECT – Election présidentielle 2027 : Amine Kessaci annonce son ralliement à Raphaël Glucksmann",
+    "title": "Présidentielle 2027 : pour le directeur général de Reporters sans frontières, Jean-Luc Mélenchon a «déclaré la guerre aux médias»",
     "link": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-ce-qui-compte-ce-nest-pas-les-instituts-de-sondage-cest-les-urnes-rappelle-edouard-philippe-20261222_EAZJ6U5NKRDIBA6WJ3EHGUOACI/",
-    "date": "Tue, 22 Dec 2026 16:05:40 +0000",
-    "summary": "Au lendemain de sa rupture avec Les Ecologistes, sur fond de désaccord avec l’alliance conclue avec LFI, le militant anti-narcotrafic reçoit le candidat social-démocrate ce mardi à Marseille. Quant à Edouard Philippe, dont la campagne patine, il est attendu à Haguenau, dans le Bas-Rhin."
+    "date": "Tue, 22 Dec 2026 21:06:17 +0000",
+    "summary": "Dans une tribune publiée sur le site du «Figaro», Thibaut Bruttin s’inquiète de la multiplication des tweets hostiles aux journalistes de l’insoumis. «Plus de 40 en deux mois», a recensé le dirigeant de l’ONG de défense de la liberté de la presse."
   },
   {
-    "id": "fb3f1c1c532baa0b1148a5388e5e97e4",
+    "id": "6d82d20511c7cb1abe81d0942d35c1a7",
     "source": "Libération",
-    "title": "Le cash, un moyen de paiement qui revient à la mode face aux cyberattaques",
-    "link": "https://www.liberation.fr/economie/economie-numerique/le-cash-un-moyen-de-paiement-qui-revient-a-la-mode-face-aux-cyberattaques-20261222_KAWVXR6YBRAUPL6W3IYYI2VM6U/",
-    "date": "Tue, 22 Dec 2026 16:03:13 +0000",
-    "summary": "La multiplication des piratages de banques augmente le risque de ne plus pouvoir un jour utiliser ses cartes bancaires. L’occasion de rappeler que les pièces et les billets, en perte de vitesse, peuvent redevenir indispensables."
+    "title": "Elon Musk salue une «avancée fondamentale» après la récupération des deux étages de sa mégafusée Starship",
+    "link": "https://www.liberation.fr/sciences/espace/elon-musk-salue-une-avancee-fondamentale-apres-la-recuperation-des-deux-etages-de-sa-megafusee-starship-20261222_LFOFWACWWNDQDE3ZNUX65VPJXY/",
+    "date": "Tue, 22 Dec 2026 20:52:54 +0000",
+    "summary": "L’entreprise spatiale a réussi ce mardi 22 décembre pour la première fois à récupérer les deux étages de sa fusée. Une étape cruciale pour cet appareil, que la société du milliardaire américain souhaite rendre entièrement réutilisable."
   },
   {
-    "id": "00ca8cde16d0929b3c0eb35ddc47eb29",
+    "id": "2f0b98e6dbd7b288017e92d8f5620316",
     "source": "Libération",
-    "title": "«I Play Rocky», une réjouissante comédie sur les combats de Stallone avant Balboa",
-    "link": "https://www.liberation.fr/culture/cinema/i-play-rocky-une-rejouissante-comedie-sur-les-combats-de-stallone-avant-balboa-20261222_LHSZUVOPHBGMNIV4UZKHCASRTI/",
-    "date": "Tue, 22 Dec 2026 16:03:04 +0000",
-    "summary": "Retour grisant sur la genèse du film culte, succès commercial de 1976 et oscarisé l’année suivante, que Sylvester Stallone a porté seul, s’imposant en vedette malgré les vents contraires de l’industrie."
+    "title": "A Marseille, Raphaël Glucksmann salue le ralliement d’Amine Kessaci et s’affirme en «garant de la sécurité républicaine»",
+    "link": "https://www.liberation.fr/politique/tu-es-le-visage-du-courage-francais-a-marseille-raphael-glucksmann-salue-le-ralliement-damine-kessaci-et-saffirme-comme-le-garant-de-la-securite-republicaine-20261222_FJ7LGKB4GFE7NFV7CNXSQEIOBY/",
+    "date": "Tue, 22 Dec 2026 20:08:46 +0000",
+    "summary": "En déplacement dans les quartiers Nord de la ville, le candidat du PS-Place publique à la présidentielle a été accueilli par le militant associatif et Samia Lakehal, deux figures écologistes en rupture avec leur parti, sans dire quel rôle ils auraient dans sa campagne."
   },
   {
-    "id": "1cde66ffac79d1624cf73f19718870b0",
+    "id": "b54ed61b39e6a2958ac8d441b6bfca08",
     "source": "Libération",
-    "title": "Jean-Noël Barrot à Gaza : la diplomatie du selfie et une capitulation sans contrepartie",
-    "link": "https://www.liberation.fr/idees-et-debats/jean-noel-barrot-a-gaza-la-diplomatie-du-selfie-et-une-capitulation-sans-contrepartie-20261222_7JBQB5IKJRAANE3VOFRJBR3D7A/",
-    "date": "Tue, 22 Dec 2026 16:00:15 +0000",
-    "summary": "Que restera-t-il de cette visite éclair du ministre français des Affaires étrangères sur le territoire palestinien lundi 21 décembre ? Un fiasco diplomatique déguisé en exploit humanitaire et une occasion ratée d’obtenir des garanties du gouvernement Eisenkot pour améliorer le sort des Palestiniens, déplore Vincent Lemire, historien spécialiste du Moyen-Orient."
-  },
-  {
-    "id": "2b0ae99340500c2daf058228a015ee68",
-    "source": "Libération",
-    "title": "Pour encourager la réinstallation en Outre-mer, le gouvernement débloque une aide allant jusqu’à 3 700 euros par personne",
-    "link": "https://www.liberation.fr/societe/pour-encourager-la-reinstallation-en-outre-mer-le-gouvernement-debloque-une-enveloppe-allant-jusqua-3-700-euros-20261222_HDASJCHEKZEHHH6VR2IALQR3J4/",
-    "date": "Tue, 22 Dec 2026 15:53:00 +0000",
-    "summary": "Un arrêté paru ce mardi 22 décembre doit permettre d’accompagner le retour des Ultramarins, en particulier les jeunes, partis se former en métropole, mais dans l’incapacité de rentrer faute de moyens suffisants."
-  },
-  {
-    "id": "1ceace98dec6882a840f46d1d8f43bb3",
-    "source": "Libération",
-    "title": "Procès de la mort de Maradona : les trois principaux accusés condamnés à dix, neuf et huit ans de prison",
-    "link": "https://www.liberation.fr/societe/police-justice/proces-maradona-la-justice-rend-son-verdict-sur-les-responsabilites-dans-la-mort-de-dieu-20261222_FCGH5IQ72NEJDPZLITZHFGEFKY/",
-    "date": "Tue, 22 Dec 2026 15:41:22 +0000",
-    "summary": "L’équipe médicale qui a assisté le joueur de foot dans ses derniers jours se voyait reprocher une «organisation chaotique» ayant conduit à sa disparition. Sa défense avait de son côté plaidé une dégradation de son état «impossible à prévoir»."
-  },
-  {
-    "id": "b5deb5802e9741100298fc6786521fe6",
-    "source": "Libération",
-    "title": "«Ramassis de gauchistes» : après l’attaque de Marine Le Pen, la Ligue des droits de l’homme reçoit une vague d’adhésions",
-    "link": "https://www.liberation.fr/politique/elections/ramassis-de-gauchistes-apres-lattaque-de-marine-le-pen-la-ligue-des-droits-de-lhomme-recoit-une-vague-dadhesions-20261222_H4TIFKXZKRCCDK4F4B7RTK3LCM/",
-    "date": "Tue, 22 Dec 2026 15:26:37 +0000",
-    "summary": "Visée par la candidate RN lors d’un débat sur LCI le 16 novembre dernier, l’association a vu adhérer 1 400 nouveaux bénévoles ces dernières semaines, contre 135 habituellement."
-  },
-  {
-    "id": "471e32e22ef629279f1a09ec908de584",
-    "source": "Libération",
-    "title": "L’improbable ascension de Stéphane Séjourné, de «Mister nobody» à baron noir de la macronie",
-    "link": "https://www.liberation.fr/politique/limprobable-ascension-de-stephane-sejourne-de-mister-nobody-a-baron-noir-de-la-macronie-20261222_WITIYQZY5NE6LCRWKVW7YYHQZU/",
-    "date": "Tue, 22 Dec 2026 15:19:23 +0000",
-    "summary": "Longtemps fidèle absolu d’Emmanuel Macron, chargé du «plan secret» sur la dissolution, il a pris son envol avec Gabriel Attal, son compagnon, lui laissant les clés du parti présidentiel. Portrait d’un soldat loyal désormais soupçonné de trahison à l’Elysée."
+    "title": "Fausse médaille d’or internationale : Florent Montaclair, ex-professeur à l’université de Besançon, jugé en juin 2027 pour escroquerie et usage de faux",
+    "link": "https://www.liberation.fr/societe/police-justice/fausse-medaille-dor-internationale-florent-montaclair-ex-professeur-a-luniversite-de-besancon-juge-en-juin-2027-pour-escroquerie-et-usage-de-faux-20261222_WQ3P3UY3Y5BXLAVEVGSRF6ISJ4/",
+    "date": "Tue, 22 Dec 2026 19:17:28 +0000",
+    "summary": "L’enseignant en lettres, renvoyé en avril de la faculté Marie-et-Louis Pasteur, est accusé de s’être prévalu d’une «Médaille d’or de philologie» en 2016, et d’un doctorat d’une prétendue fac américaine. Deux distinctions qu’il est soupçonné d’avoir inventées."
   },
   {
     "id": "379b94ea55fc889697059b3f082ae126",
     "source": "Libération",
-    "title": "A Limoges, enquête ouverte après la mort d’un jeune de 19 ans après une chute de dix étages lors d’une interpellation",
+    "title": "A Limoges, enquête ouverte après la chute mortelle d’un jeune homme de 19 ans lors d’une interpellation",
     "link": "https://www.liberation.fr/societe/police-justice/a-limoges-enquete-ouverte-apres-la-mort-dun-jeune-algerien-dans-une-chute-de-dix-etages-lors-dune-dinterpellation-20261222_LMNVHDIJ4BARDGUMZPEQIYBFTE/",
-    "date": "Tue, 22 Dec 2026 15:03:14 +0000",
-    "summary": "La victime est tombée samedi 19 décembre dans la cage d’escalier d’un immeuble où les policiers étaient venus l’interpeller pour des soupçons de vols ou d’escroqueries à la carte bancaire. La piste accidentelle est privilégiée."
+    "date": "Tue, 22 Dec 2026 19:07:48 +0000",
+    "summary": "Samedi 19 décembre, la victime est tombée de dix étages dans la cage d’escalier d’un immeuble où les policiers étaient venus l’interpeller pour des soupçons de vols ou d’escroqueries à la carte bancaire. La piste accidentelle est privilégiée."
   },
   {
-    "id": "b7237a926b2ec328835c0bea4dfcd6ac",
+    "id": "be86cd8a2206497ed432c0fdc5f91c26",
     "source": "Libération",
-    "title": "En Serbie, l’ancien Premier ministre Milos Vucevic et huit autres personnes arrêtées dans une affaire de corruption",
-    "link": "https://www.liberation.fr/international/europe/en-serbie-lancien-premier-ministre-milos-vucevic-et-huit-autres-personnes-arretees-dans-une-affaire-de-corruption-20261221_QLY3XL5W3FB4NFGPGKAPZ3G53I/",
-    "date": "Tue, 22 Dec 2026 14:55:41 +0000",
-    "summary": "Les suspects sont soupçonnés de trafic d’influence, d’abus de fonction, de blanchiment d’argent et de fraude fiscale. Le maire de Belgrade, Aleksandar Sapic, a aussi été placé en garde à vue ce mardi 22 décembre, pour des biens non déclarés."
+    "title": "Le 15, à peine réformé, déjà saturé",
+    "link": "https://www.liberation.fr/idees-et-debats/editorial/le-15-a-peine-reforme-deja-sature-20261222_XWOSRLJFRZHP5KWJJ66YK3PKJE/",
+    "date": "Tue, 22 Dec 2026 19:07:06 +0000",
+    "summary": "Avant même l’arrivée des virus hivernaux, le nombre d’appels au numéro d’orientation médicale explose. Alors qu’une réforme censée soulager les urgences vient à peine d’être généralisée, il en faudrait une nouvelle. Le signe que le système de santé va vraiment mal."
   },
   {
-    "id": "0a5160003aefd1aad65ac0227b5c039b",
+    "id": "a201be07563bfa097dd4b0ffd18aa0ca",
     "source": "Libération",
-    "title": "Lire sur les lèvres, deviner un code PIN… La dernière version de ChatGPT est-elle vraiment capable de telles prouesses ?",
-    "link": "https://www.liberation.fr/checknews/lire-sur-les-levres-deviner-un-code-pin-la-derniere-version-de-chatgpt-est-elle-vraiment-capable-de-telles-prouesses-20261222_GQ67XFO3J5HRXLU46ISCSYK5SM/",
-    "date": "Tue, 22 Dec 2026 14:48:55 +0000",
-    "summary": "Depuis le lancement d’Astra 6.3, le 11 décembre, les démonstrations spectaculaires des capacités du nouveau modèle d’OpenAI se multiplient sur les réseaux sociaux. Mais lorsqu’on soulève le capot, la réalité se révèle un peu plus complexe."
+    "title": "Constituante, Banque de France, rétropantouflage, autonomie de la Corse… Jean-Luc Mélenchon explique son projet institutionnel au «Grand Continent»",
+    "link": "https://www.liberation.fr/politique/constituante-banque-de-france-retropantouflage-autonomie-de-la-corse-jean-luc-melenchon-explique-son-projet-institutionnel-au-grand-continent-20261222_B7OGQJHN55AVNH4HTB57ADFC3I/",
+    "date": "Tue, 22 Dec 2026 19:05:20 +0000",
+    "summary": "Dans un long entretien à la revue européenne de géopolitique ce mardi 22 décembre, le candidat insoumis détaille sa vision des institutions françaises, européennes, et internationales."
   },
   {
-    "id": "487a36fc315623084b894f9c11046330",
+    "id": "c13aec7566cfe6fd7acc93fca94be9af",
     "source": "Libération",
-    "title": "Vers Sarah Knafo ou Bruno Le Maire ? David Lisnard contraint à un grand écart scabreux",
-    "link": "https://www.liberation.fr/politique/vers-sarah-knafo-ou-bruno-le-maire-david-lisnard-contraint-a-un-grand-ecart-scabreux-20261222_66KDZM7EYVDFVE6K4ENKD3YLMY/",
-    "date": "Tue, 22 Dec 2026 14:38:09 +0000",
-    "summary": "L’ex-ministre de l’Economie d’Emmanuel Macron affirme partager «la philosophie globale» du maire de Cannes, tout en l’invitant à «recentrer» son projet. Façon de lui demander de concilier des aspirations trop disparates."
+    "title": "Canal+ : augmentation des tarifs en vue pour les abonnés après le passage de la TVA à 20 %",
+    "link": "https://www.liberation.fr/economie/medias/canal-augmentation-des-tarifs-en-vue-pour-les-abonnes-apres-le-passage-de-la-tva-a-20-20261222_BNQ4WOITCZHGTJBF3IYBQXHZEY/",
+    "date": "Tue, 22 Dec 2026 18:37:59 +0000",
+    "summary": "Les clients du groupe audiovisuel vont voir leur contrat être rehaussé à partir de l’année prochaine, annonce le groupe ce mardi 22 décembre. Une conséquence de la revalorisation de la taxe, entérinée par l’exécutif dans le budget 2027."
   },
   {
-    "id": "3cd85e9c9192c34fe2526fdcf27d58ad",
+    "id": "5661891569ed9b75d0043d43b9e563f2",
     "source": "Libération",
-    "title": "Ita O’Brien, coordinatrice d’intimité : concessions intimes",
-    "link": "https://www.liberation.fr/portraits/ita-obrien-coordinatrice-dintimite-concessions-intimes-20261222_PQATEZQBBFHQZEISZIQP6MPPMY/",
-    "date": "Tue, 22 Dec 2026 14:32:00 +0000",
-    "summary": "La Britannique est une pionnière de la profession qu’elle a exercée notamment pour la série «Sex Education»."
+    "title": "Projet d’attentat déjoué visant notamment LFI : Jean-Luc Mélenchon met Laurent Nuñez sous pression",
+    "link": "https://www.liberation.fr/politique/elections/projet-dattentat-dejoue-visant-notamment-lfi-jean-luc-melenchon-met-laurent-nunez-sous-pression-20261222_AUOTJ6KWYZFV3BSDCZTZMPCFYY/",
+    "date": "Tue, 22 Dec 2026 18:18:19 +0000",
+    "summary": "Après avoir appris dimanche 20 décembre dans «le Monde» que leur siège figurait parmi les cibles envisagées par deux suspects, les insoumis reprochent à Beauvau de ne pas les avoir alertés. Un choix défendu par le ministre de l’Intérieur."
   },
   {
-    "id": "6ecbdd34d55317e65637d0f6dfa39a7c",
+    "id": "afc0157fb8ef12eae47ccd26ca4af2b1",
     "source": "Libération",
-    "title": "Doublement de la TVA de Canal + : Macron et Lecornu accusés de «foutre en l’air» le cinéma français",
-    "link": "https://www.liberation.fr/culture/doublement-de-la-tva-de-canal-macron-et-lecornu-accuses-de-foutre-en-lair-le-cinema-francais-20261222_KS4W4BCFGFFANBFOCJWAD4VLEY/",
-    "date": "Tue, 22 Dec 2026 14:20:06 +0000",
-    "summary": "Le secteur suffoque depuis le 49.3 qui a entériné le passage de la chaîne au taux fiscal de 20 %, déclenchant illico la remise en cause du plan d’investissement d’1 milliard annoncé cet été. Les sénateurs LR, hostiles à cette hausse, ont saisi le Conseil constitutionnel ce lundi."
+    "title": "A Orléans, l’hymne de manif «On fait caca sur Bardella» ambiance la fête de l’école Charles-Pensée mais fait bondir le maire, le RN et le rectorat",
+    "link": "https://www.liberation.fr/politique/a-orleans-lhymne-de-manif-on-fait-caca-sur-bardella-ambiance-une-fete-decole-mais-fait-bondir-le-maire-lextreme-droite-et-le-rectorat-20261222_GJKF2NB4KJGOTEDZVY747RBROU/",
+    "date": "Tue, 22 Dec 2026 17:58:26 +0000",
+    "summary": "La chanson a été diffusée lors d’un goûter de Noël jeudi 17 décembre à la demande des enfants. L’association de parents d’élèves a présenté ses excuses après une polémique nourrie par l’édile, qui a suspendu le prêt de locaux municipaux."
   },
   {
-    "id": "5e2446442a39e6214cb7ac111cdd3bfd",
+    "id": "17acfff9ff3072dd450a0acdc75a4796",
     "source": "Libération",
-    "title": "Etat islamique : procès requis pour Margaux Dubreuil, figure des «revenantes» du jihadisme",
-    "link": "https://www.liberation.fr/societe/police-justice/etat-islamique-proces-requis-pour-margaux-dubreuil-figure-des-revenantes-du-jihadisme-20261222_HSPT5JKK5BATJF4OT73NIDO3YA/",
-    "date": "Tue, 22 Dec 2026 14:18:51 +0000",
-    "summary": "Le Parquet national antiterroriste a demandé mi-décembre son renvoi devant la cour d’assises spéciale. Rapatriée de Syrie en 2023, la Nantaise de 37 ans est accusée d’avoir recruté d’autres femmes et fait exciser l’une de ses filles."
+    "title": "Transition énergétique : après avoir suspendu le Fonds chaleur en novembre, le gouvernement le relance pour janvier",
+    "link": "https://www.liberation.fr/environnement/climat/transition-energetique-apres-avoir-suspendu-le-fonds-vert-en-novembre-le-gouvernement-le-relance-pour-janvier-20261222_Q3D4S4FQAJEJVKVOA7EBSU5ZXA/",
+    "date": "Tue, 22 Dec 2026 17:55:34 +0000",
+    "summary": "Le dispositif, qui aide les entreprises et les collectivités à installer des systèmes de chauffage ou de refroidissement décarbonés, sera de nouveau accessible en 2027, avec des critères plus stricts, a annoncé l’exécutif, ce mardi 22 décembre."
   },
   {
-    "id": "bdb5c467bf55a1ab454a8f35a96e01a7",
-    "source": "BFMTV",
-    "title": "Emmanuel Macron rappelle le \"soutien\" de la France \"à la souveraineté\" du Liban et plaide pour le \"retrait progressif\" des forces armées israéliennes",
-    "link": "https://www.bfmtv.com/international/moyen-orient/israel/video-emmanuel-macron-rappelle-le-soutien-de-la-france-a-la-souverainete-du-liban-et-plaide-pour-le-retrait-progressif-des-forces-armees-israeliennes_VN-202612220504.html",
-    "date": "Tue, 22 Dec 2026 16:11:34 GMT",
-    "summary": "En déplacement au Liban, Emmanuel Macron a rencontré mardi 22 décembre à Beyrouth le président Joseph Aoun, pour aborder notamment les relations avec Israël.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/p0iNWdaDrXOkePlNOwfZCz8x65M=/0x0:1280x720/800x0/images/Emmanuel-Macron-rappelle-le-soutien-de-la-France-a-la-souverainete-du-Liban-et-plaide-pour-le-retrait-progressif-des-forces-armees-israeliennes-2406076.jpg\" />"
+    "id": "0f6fe332799d8b9cfd8985b6683bd7b1",
+    "source": "Libération",
+    "title": "Les médias peinent à représenter la diversité de la France, déplore l’Arcom",
+    "link": "https://www.liberation.fr/societe/les-medias-peinent-a-representer-la-diversite-de-la-france-deplore-larcom-20261222_FRUFBKQES5GELOPJOBP4JRYF6A/",
+    "date": "Tue, 22 Dec 2026 17:53:01 +0000",
+    "summary": "Alors que 79 % des Français jugent importante la représentation de tous les visages du pays, un baromètre publié ce mardi 22 décembre montre que la parole est plus majoritairement donnée aux hommes blancs CSP + de 35 à 49 ans."
   },
   {
-    "id": "9b6ad9b6f6be1fb73f4b706a647241ef",
-    "source": "BFMTV",
-    "title": "Cyberattaques en série: sommes-nous tous vulnérables?",
-    "link": "https://www.bfmtv.com/tech/video-cyberattaques-en-serie-sommes-nous-tous-vulnerables_VN-202612220503.html",
-    "date": "Tue, 22 Dec 2026 16:09:39 GMT",
-    "summary": "Alors que les cyberattaques, notamment contre des banques, se multiplient ces derniers mois, Bruno Le Maire estime possible que les hackers s'en prennent un jour directement aux comptes bancaires de particuliers.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/-wSpzY_cC7DWFavbK0S39Pk6ork=/0x0:1280x720/800x0/images/Cyberattaques-en-serie-sommes-nous-tous-vulnerables-2406074.jpg\" />"
+    "id": "d6e09db7bc7fcaec21e274a1e909e8e7",
+    "source": "Libération",
+    "title": "«The Education of Jane Cumming» : une trouble trahison signée Sophie Heldman",
+    "link": "https://www.liberation.fr/culture/the-education-of-jane-cumming-une-trouble-trahison-signee-sophie-heldman-20261222_IKOWECWLEFAMRMYDAZLYADKYRA/",
+    "date": "Tue, 22 Dec 2026 17:41:00 +0000",
+    "summary": "La cinéaste dissèque avec délicatesse les ressorts des dominations sociales à travers un scandale qui a secoué la haute société écossaise du XIXe siècle."
   },
   {
-    "id": "acad6f1c9f7dc88ab0eb73ea03685080",
-    "source": "BFMTV",
-    "title": "Explosions, menaces de mort et contrat sur la tête d'un chercheur de Google: le groupe cybercriminel \"ShinyHunters\" soupçonné d'avoir commandité deux assassinats",
-    "link": "https://www.bfmtv.com/tech/cybersecurite/explosions-menaces-de-mort-et-contrat-sur-la-tete-d-un-chercheur-de-google-le-groupe-cybercriminel-shiny-hunters-soupconne-d-avoir-commandite-deux-assassinats_AV-202612220501.html",
-    "date": "Tue, 22 Dec 2026 16:05:32 GMT",
-    "summary": "Aux Pays-Bas, un hacker lié au collectif cybercriminel ShinyHunters est accusé d'avoir payé un intermédiaire pour tuer deux personnes, dont Austin Larsen, un ancien chercheur en cybersécurité de Google qui enquêtait sur ses activités. Une affaire qui révèle jusqu'où certains groupes de pirates sont prêts à aller pour intimider ceux qui les traquent. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/wW29pnq6GfZpHSfx5PUFZ2mi94w=/8x0:2040x1143/800x0/images/Hacker-cybercriminels-cybersecurite-2405963.jpg\" />"
+    "id": "b4cb378a0191664eec40c9003f80c3b1",
+    "source": "Libération",
+    "title": "Epidémie de rougeole : 73 personnes en quarantaine en Suisse, des cas contacts en France et Allemagne",
+    "link": "https://www.liberation.fr/societe/sante/epidemie-de-rougeole-73-personnes-en-quarantaine-en-suisse-des-cas-contacts-en-france-et-allemagne-20261222_7ONS3RUX4RDHVGO4QXBWFFZ3DQ/",
+    "date": "Tue, 22 Dec 2026 17:36:36 +0000",
+    "summary": "Après le recensement de trois cas de cette maladie très contagieuse à Bâle, 17 cas contacts ont été répertoriés en France. Aucun nouveau porteur de la rougeole n’a été signalé depuis le 15 décembre, mais la période d’incubation peut atteindre 21 jours."
   },
   {
-    "id": "0f2efe9bbb422d53c4cddfd120dfff61",
-    "source": "BFMTV",
-    "title": "\"On vous a entendu\": face à la colère des fans, Disney va finalement diffuser la scène post-générique de \"Doomsday\" dans toutes les salles",
-    "link": "https://www.bfmtv.com/culture/cinema-series/on-vous-a-entendu-face-a-la-colere-des-fans-disney-va-finalement-diffuser-la-scene-post-generique-de-doomsday-dans-toutes-les-salles_AV-202612220498.html",
-    "date": "Tue, 22 Dec 2026 15:59:24 GMT",
-    "summary": "Initialement limitée aux salles Infinity Vision, la scène post-générique d'\"Avengers: Doomsday\" sera finalement programmée à toutes les séances du Marvel.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/7NMcix68NWAkKoe8_-ZR-tSuG8U=/0x0:1024x576/800x0/images/Doomsday-2402530.jpg\" />"
+    "id": "d435a7bb3b1401a948d1357f93773d35",
+    "source": "Libération",
+    "title": "Dette : la France empruntera 340 milliards d’euros en 2027, un record",
+    "link": "https://www.liberation.fr/economie/dette-la-france-empruntera-340-milliards-deuros-en-2027-un-record-20261222_C33TRDYHM5EZVOSVLDSEPMEG6M/",
+    "date": "Tue, 22 Dec 2026 17:31:15 +0000",
+    "summary": "Sur fond de déficit élevé et de flambée des taux d’intérêt, le pays devra émettre 30 milliards d’euros de dette de plus que l’an dernier pour se financer, d’après le programme de financement de l’Agence France Trésor publié ce mardi 22 décembre."
   },
   {
-    "id": "3a89a721be18d3f5c833a1dda67b7b1e",
+    "id": "1b2aa80437c0cab5a2923f62a875293e",
     "source": "BFMTV",
-    "title": "Atteinte d'un cancer du pancréas et dans l'impossibilité d'accéder à un traitement qui pourrait l'aider, une patiente annonce saisir la Cour de justice de la République",
-    "link": "https://www.bfmtv.com/police-justice/atteinte-d-un-cancer-du-pancreas-et-dans-l-impossibilite-d-acceder-a-un-traitement-qui-pourrait-l-aider-une-patiente-annonce-saisir-la-cour-de-justice-de-la-republique_AD-202612220497.html",
-    "date": "Tue, 22 Dec 2026 15:55:16 GMT",
-    "summary": "Dans cette plainte, Valérie Paecht, atteinte du'un cancer du pancréas métastasé, dénonce l'impossibilité d'accéder à un traitement susceptible de prolonger sa survie, parce qu'il reste indisponible en France bien qu'il soit fourni notamment en Allemagne, en Autriche et en Italie. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/kAXeQr_BfOrEmd4jcQ5rdZVoRD4=/0x106:2048x1258/800x0/images/Medicaments-illustration-1832858.jpg\" />"
+    "title": "Guerre en Ukraine: la Russie attaque Kiev avec des missiles balistiques ce mardi soir",
+    "link": "https://www.bfmtv.com/international/asie/russie/video-guerre-en-ukraine-la-russie-attaque-kiev-avec-des-missiles-balistiques-ce-mardi-soir_VN-202612220684.html",
+    "date": "Tue, 22 Dec 2026 21:35:12 GMT",
+    "summary": "La Russie attaque Kiev avec des missiles balistiques mardi soir, moins de 48 heures avant que les belligérants ne commencent à observer le premier de trois cessez-le-feu prévus pour les fêtes de fin d'année, a annoncé le maire de la capitale ukrainienne.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/qt-xaWFwvzjFabqoztm6SFBvYzM=/0x0:1280x720/800x0/images/Guerre-en-Ukraine-la-Russie-attaque-Kiev-avec-des-missiles-balistiques-ce-mardi-soir-2406217.jpg\" />"
   },
   {
-    "id": "df2d87f90889a91e0b2d6693f93546e3",
+    "id": "283c759d1b2f29f187dadc7f928de414",
     "source": "BFMTV",
-    "title": "Cinq morts dans des frappes israéliennes à Gaza, malgré le cessez-le-feu",
-    "link": "https://www.bfmtv.com/international/moyen-orient/palestine/cinq-morts-dans-des-frappes-israeliennes-a-gaza-malgre-le-cessez-le-feu_AD-202612220494.html",
-    "date": "Tue, 22 Dec 2026 15:50:56 GMT",
-    "summary": "Depuis l'entrée en vigueur, en octobre 2025, d'un cessez-le-feu, les frappes israéliennes ont diminué sans jamais cesser. Plus de 1.766 Palestiniens ont été tués sur la période.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/Ltlt9lXXp2m2JjTaU7JeF6zKnzA=/0x0:2048x1152/800x0/images/Bombardements-Gaza-2348912.jpg\" />"
+    "title": "Disparition de Luka: comment travaillent les enquêteurs allemands?",
+    "link": "https://www.bfmtv.com/police-justice/disparition-de-luka-comment-travaillent-les-enqueteurs-allemands_AV-202612220681.html",
+    "date": "Tue, 22 Dec 2026 21:25:20 GMT",
+    "summary": "En Allemagne, la disparition de Luka Gaugein est également suivie de très près.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/8JGtjv_8fASwK_WestPjcsfBphY=/0x0:1920x1080/800x0/images/Le-jeune-Luka-21-ans-est-porte-disparu-depuis-maintenant-plus-de-10-jours-en-Allemagne-2405778.jpg\" />"
   },
   {
-    "id": "97a40f664759a8497e3c92e7cca107af",
+    "id": "d0c95e4c2f2f142976b05e5d4c842b6e",
     "source": "BFMTV",
-    "title": "\"Ce débat me paraît trop simpliste\": le chancelier allemand Friedrich Merz rejette une initiative sur une éventuelle interdiction de l'AfD",
-    "link": "https://www.bfmtv.com/international/europe/allemagne/ce-debat-me-parait-trop-simpliste-le-chancelier-allemand-friedrich-merz-rejette-une-initiative-sur-une-eventuelle-interdiction-de-l-af-d_AD-202612220493.html",
-    "date": "Tue, 22 Dec 2026 15:50:13 GMT",
-    "summary": "Dans un entretien au podcast Machtwechsel diffusé ce mardi 22 décembre, le dirigeant conservateur a estimé que \"nous ne pouvons tout de même pas mettre fin à un débat politique contestable, qui bénéficie d'un si large soutien dans la population (...), en interdisant des partis politiques qui défendent ces positions\".<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/jbr-SSmca78k57--ImofKIljiPU=/0x116:2048x1268/800x0/images/Le-chancelier-allemand-Friedrich-Merz-lors-d-un-congres-a-Berlin-le-12-mai-2026-2286505.jpg\" />"
+    "title": "Carburants: \"Les prix devraient remonter\", explique Thierry Bros,expert énergie & Professeur à Science Po",
+    "link": "https://www.bfmtv.com/societe/video-carburants-les-prix-devraient-remonter-explique-thierry-bros-expert-energie-professeur-a-science-po_VN-202612220680.html",
+    "date": "Tue, 22 Dec 2026 21:23:19 GMT",
+    "summary": "Le gouvernement cherche à prolonger jusqu'à fin février 2027 la baisse des prix des carburants liée à la libération de stocks stratégiques, alors que le gazole tourne autour de 1,94 €/L en moyenne.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/G92OUdobV8d6_Nd5MWSVsisgm1I=/0x0:1280x720/800x0/images/Carburants-Les-prix-devraient-remonter-explique-Thierry-Bros-expert-energie-and-Professeur-a-Science-Po-2406215.jpg\" />"
   },
   {
-    "id": "18731f9c9d75313a44c4c9643170c216",
+    "id": "27cabaea5e1f793055a40fe07d9a27e7",
     "source": "BFMTV",
-    "title": "Affaire Nvidia: Jensen Huang reconnaît ses \"manquements\" et présente ses excuses à ses salariés, il promet de devenir un \"meilleur dirigeant\" et avertit qu'il \"reste encore beaucoup à faire\"",
-    "link": "https://www.bfmtv.com/tech/affaire-nvidia-jensen-huang-reconnait-ses-manquements-et-presente-ses-excuses-a-ses-salaries-il-promet-de-devenir-un-meilleur-dirigeant-et-avertit-qu-il-reste-encore-beaucoup-a-faire_AV-202612220490.html",
-    "date": "Tue, 22 Dec 2026 15:49:21 GMT",
-    "summary": "Mis en cause par des élus américains pour ses liens personnels avec une femme soupçonnée d'être liée aux services de renseignement chinois et pour sa gestion des exportations de puces vers la Chine, le patron de Nvidia a reconnu en partie ses torts dans un message adressé à ses salariés. Il promet de renforcer les contrôles internes du groupe, tout en réaffirmant ses ambitions dans l'intelligence artificielle.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/fFeAbp0SuvjbWHzE5hK6Mg5kH_Y=/0x0:2048x1152/800x0/images/Jensen-Nvidia-2389636.jpg\" />"
+    "title": "Les vols à l'étalage dans les commerces augmentent pendant la période de Noël",
+    "link": "https://www.bfmtv.com/societe/video-les-vols-a-l-etalage-dans-les-commerces-augmentent-pendant-la-periode-de-noel_VN-202612220679.html",
+    "date": "Tue, 22 Dec 2026 21:22:07 GMT",
+    "summary": "Les vols à l'étalage dans les commerces augmentent pendant la période de Noël. Selon une étude, en 2025, les vols de confiserie et de chocolat ont bondi de 70% lors de la semaine de Noël.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/C3Ne4X234WU6hH__oqe2ZLpxYsM=/0x0:1280x720/800x0/images/Les-vols-a-l-etalage-dans-les-commerces-augmentent-pendant-la-periode-de-Noel-2406214.jpg\" />"
   },
   {
-    "id": "c7603c0ded7005337516908dc32c714f",
+    "id": "312a63133c3aa1d203203844a3b0ced4",
     "source": "BFMTV",
-    "title": "En pleine épidémie de grippe et de Covid, le gouvernement propose un dégel de 160 millions d'euros pour soulager les finances des hopitaux",
-    "link": "https://www.bfmtv.com/economie/economie-social/en-pleine-epidemie-de-grippe-et-de-covid-le-gouvernement-propose-un-degel-de-160-millions-d-euros-pour-soulager-les-finances-des-hopitaux_AD-202612220488.html",
-    "date": "Tue, 22 Dec 2026 15:48:56 GMT",
-    "summary": "Alors que les hôpitaux sont sous tension face à la circulation de la grippe, du Covid-19 et de la bronchiolite, le gouvernement propose de débloquer une partie des crédits gelés dans le budget de l'Assurance maladie. Au total, 160 millions d'euros pourraient être libérés sur les 441 millions mis en réserve cette année. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/U2uDE3pCtlc7IbWGFli9X2QH2ks=/0x106:2048x1258/800x0/images/CHU-de-Bordeaux-pendant-la-canicule-2309837.jpg\" />"
+    "title": "Optivalue : un audit prêt à l'emploi pour vos agents IA - 22/12",
+    "link": "https://www.bfmtv.com/economie/replay-emissions/01-business/video-optivalue-un-audit-pret-a-l-emploi-pour-vos-agents-ia-22-12_VN-202612220678.html",
+    "date": "Tue, 22 Dec 2026 21:18:52 GMT",
+    "summary": "Ce mardi 22 décembre, Olivier Guillo, fondateur et président d'Optivalue.ai, s'est penché sur l'audit prêt à l'emploi d'Optivalue pour les agents IA, dans l'émission Tech & Co Business présentée par Frédéric Simottel. Tech&amp;Co Business est à voir ou écouter le mardi sur BFM Business.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/WkxceT6M2lDyA9PWV1jSIKnjTOk=/0x0:1280x720/800x0/images/Optivalue-un-audit-pret-a-l-emploi-pour-vos-agents-IA-22-12-2406213.jpg\" />"
   },
   {
-    "id": "05abb0ef006a7fe78c08ce5e45dce174",
+    "id": "a51e400fda0a4cbe7c8f082000be8165",
     "source": "BFMTV",
-    "title": "Procès Maradona: jusqu'à 10 ans de prison contre les soignants reconnus coupables de négligences avant la mort du footballeur",
-    "link": "https://www.bfmtv.com/societe/video-proces-maradona-jusqu-a-10-ans-de-prison-contre-les-soignants-reconnus-coupables-de-negligences-avant-la-mort-du-footballeur_VN-202612220496.html",
-    "date": "Tue, 22 Dec 2026 15:48:27 GMT",
-    "summary": "L'audience de lecture du verdict s'est déroulée ce mardi dans un tribunal argentin pour acter les responsabilités de six membres de l'équipe soignante dans la mort de Diego Maradona en 2020. Les trois principaux accusés ont écopé respectivement de dix, neuf et huit ans de prison.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/5OJdW-hbQFyh1-cZlRm6Ne3Y_8Q=/0x0:1280x720/800x0/images/Proces-Maradona-jusqu-a-10-ans-de-prison-contre-les-soignants-reconnus-coupables-de-negligences-avant-la-mort-du-footballeur-2406069.jpg\" />"
+    "title": "Guerre en Ukraine: six morts dans des frappes russes sur Zaporijjia",
+    "link": "https://www.bfmtv.com/international/europe/ukraine/guerre-en-ukraine-six-morts-dans-des-frappes-russes-sur-zaporijjia_AD-202612220656.html",
+    "date": "Tue, 22 Dec 2026 20:35:26 GMT",
+    "summary": "Ce mardi 22 décembre, les secours annoncent la mort de six personnes dans des frappes russes touchant Zaporijjia en Ukraine. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/W5VaqX79DE6eT2GdSBKr0--1HdY=/0x0:1920x1080/800x0/images/Une-attaque-sur-Zaporijjia-ce-mardi-22-decembre-2406191.jpg\" />"
   },
   {
-    "id": "dcbdca978b5006e6d53cd608755a9ec7",
+    "id": "ce5f86ee90fd032cb0763e970f3e7cdc",
     "source": "BFMTV",
-    "title": "Brésil: l'ex-candidat à la présidentielle brésilienne Flávio Bolsonaro visé par une enquête pour blanchiment d'argent",
-    "link": "https://www.bfmtv.com/international/amerique-latine/bresil/bresil-l-ex-candidat-a-la-presidentielle-bresilienne-flavio-bolsonaro-vise-par-une-enquete-pour-blanchiment-d-argent_AD-202612220486.html",
-    "date": "Tue, 22 Dec 2026 15:46:21 GMT",
-    "summary": "L'ex-candidat à la présidentielle brésilienne Flávio Bolsonaro, qui a fui aux États-Unis après sa défaite face à Luiz Inácio Lula da Silva, est visé par une enquête pour blanchiment d'argent.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/7AluyrP4px9zIsChJFbX046UTfg=/0x76:2048x1228/800x0/images/Le-senateur-conservateur-bresilien-Flavio-Bolsonaro-apres-le-second-tour-de-l-election-presidentielle-le-25-octobre-2026-2373605.jpg\" />"
+    "title": "La vérité qui dérange sur le numérique français - 22/12",
+    "link": "https://www.bfmtv.com/economie/replay-emissions/01-business/video-la-verite-qui-derange-sur-le-numerique-francais-22-12_VN-202612220663.html",
+    "date": "Tue, 22 Dec 2026 20:58:45 GMT",
+    "summary": "Ce mardi 22 décembre, Mehdi Houas, président de Numeum, président cofondateur de Talan, s'est penché sur le bilan de la conjoncture et la croissance du marché numérique, ainsi que sur les propositions de Numeum pour les candidats à l'élection présidentielle, dans l'émission Tech&amp;Co Business présentée par Frédéric Simottel. Tech&amp;Co Business est à voir ou écouter le mardi sur BFM Business.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/C-raglNxtoEdCbKI30uGPp8oJQY=/0x0:1280x720/800x0/images/La-verite-qui-derange-sur-le-numerique-francais-22-12-2406199.jpg\" />"
   },
   {
-    "id": "237b6722c427005c9b301409ab3ff56b",
+    "id": "72beeb2c35d1590906a6f8115dad09b6",
     "source": "BFMTV",
-    "title": "Les seuils techniques incontournables sur les marchés et les valeurs - 22/12",
-    "link": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/video-les-seuils-techniques-incontournables-sur-les-marches-et-les-valeurs-22-12_VN-202612220491.html",
-    "date": "Tue, 22 Dec 2026 15:45:32 GMT",
-    "summary": "Ce mardi 22 décembre, retrouvez Alerte Trader en replay sur BFM Business.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/Kh5tFEJ4lEA6_ons2ZSLUhslcsU=/0x0:1280x720/800x0/images/Les-seuils-techniques-incontournables-sur-les-marches-et-les-valeurs-22-12-2406068.jpg\" />"
+    "title": "Rougeole: plus de 70 personnes placées en quarantaine en Suisse, des cas contacts en France",
+    "link": "https://www.bfmtv.com/international/europe/suisse/video-rougeole-plus-de-70-personnes-placees-en-quarantaine-en-suisse-des-cas-contacts-en-france_VN-202612220659.html",
+    "date": "Tue, 22 Dec 2026 20:51:18 GMT",
+    "summary": "Plus de 70 personnes ont été placées en quarantaine après un contact avec des malades de la rougeole en Suisse, des cas contacts ont aussi été identifiés en France et en Allemagne.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/IgyHsiHQrw8C6N7vc-YRqhOwZjM=/0x0:1280x720/800x0/images/Rougeole-plus-de-70-personnes-placees-en-quarantaine-en-Suisse-des-cas-contacts-en-France-2406198.jpg\" />"
   },
   {
-    "id": "4afd15acdf2378619a1393083fc838ef",
+    "id": "c4a629f7524cb4de2d03f8a72b1bf965",
     "source": "BFMTV",
-    "title": "Présidentielle 2027: le militant anti-narcotrafic Amine Kessaci annonce \"rejoindre Raphaël Glucksmann\"",
-    "link": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-le-militant-anti-narcotrafic-amine-kessaci-annonce-rejoindre-raphael-glucksmann_VN-202612220489.html",
-    "date": "Tue, 22 Dec 2026 15:44:59 GMT",
-    "summary": "Quelques heures après avoir officiellement quitté Les Écologistes, Amine Kessaci a annoncé, ce mardi 22 décembre, qu'il se soutenait le candidat PS-Place Publique Raphaël Glucksmann.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/cX9FMiLlS3Zj3rcEpd-tNqW61Cw=/0x0:1280x720/800x0/images/Presidentielle-2027-le-militant-anti-narcotrafic-Amine-Kessaci-annonce-rejoindre-Raphael-Glucksmann-2406067.jpg\" />"
+    "title": "\"Il ne remplissait pas les conditions d'exemplarité requises\": Hamza \"la douane\" n'effectuera pas de stage à l'Élysée",
+    "link": "https://www.bfmtv.com/politique/elysee/il-ne-remplissait-pas-les-conditions-d-exemplarite-requises-hamza-la-douane-n-effectuera-pas-de-stage-a-l-elysee_AN-202612220658.html",
+    "date": "Tue, 22 Dec 2026 20:50:21 GMT",
+    "summary": "La présidence de la République française annonce toutefois que, \"comme cela se fait en de pareils cas, son dossier sera transmis à des structures spécialisées pour son profil et son âge\". <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/22uhfY_qJxAxseHWOD4g1wPX_a0=/0x0:1920x1080/800x0/images/Hamza-2404012.jpg\" />"
   },
   {
-    "id": "eb01297d682c7988fbabccb50308f268",
+    "id": "d26f688b1f764064db92f06ab07a942d",
     "source": "BFMTV",
-    "title": "Ils \"partent se former\" et \"trop peu reviennent\": le gouvernement met en place une aide jusqu'à 3.700 euros pour les ultramarins qui rentrent pour une embauche ou une création d'entreprise",
-    "link": "https://www.bfmtv.com/economie/economie-social/ils-partent-se-former-et-trop-peu-reviennent-le-gouvernement-met-en-place-une-aide-jusqu-a-3-700-euros-pour-les-ultramarins-qui-rentrent-pour-une-embauche-ou-une-creation-d-entreprise_AV-202612220483.html",
-    "date": "Tue, 22 Dec 2026 15:43:08 GMT",
-    "summary": "Un arrêté fixe l'allocation d'installation du passeport pour le retour : un socle de 1.500 euros, complété au besoin par les frais de déménagement, jusqu'à 3.700 euros au total.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/UtmQl9z3tdzmeRsjxFYkEfkoo_4=/0x106:2048x1258/800x0/images/Naima-Moutchou-2176992.jpg\" />"
+    "title": "Parrainages du RN, David Lisnard...Charles Alloncle, porte-parole de la campagne du RN, s'exprime",
+    "link": "https://www.bfmtv.com/politique/video-parrainages-du-rn-david-lisnard-charles-alloncle-porte-parole-de-la-campagne-du-rn-s-exprime_VN-202612220654.html",
+    "date": "Tue, 22 Dec 2026 20:27:20 GMT",
+    "summary": "Charles Alloncle, porte-parole de la campagne de Marine Le Pen, était l’invité de Guillaume Daret ce mardi 22 décembre sur BFMTV et RMC. Il est revenu sur la percée de David Lisnard, les dates de l'élection présidentielle 2027 et sur les attentats déjoués visant le Rassemblement national et La France insoumise.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/K7JiZbm7hEnLqJm3Bp_WX-UA0vI=/0x0:1280x720/800x0/images/Parrainages-du-RN-David-Lisnard-Charles-Alloncle-porte-parole-de-la-campagne-du-RN-s-exprime-2406195.jpg\" />"
   },
   {
-    "id": "14bf6354203a6e0f2aa3917b4eed5504",
+    "id": "cd2280ab9c47e5c9a9dd2208b69249c1",
     "source": "BFMTV",
-    "title": "L'éco du monde : Italie, les prix à la production s'envolent de 15 % sur un an - 22/12",
-    "link": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/video-l-eco-du-monde-italie-les-prix-a-la-production-s-envolent-de-15-sur-un-an-22-12_VN-202612220484.html",
-    "date": "Tue, 22 Dec 2026 15:39:33 GMT",
-    "summary": "Ce mardi 22 décembre, Sylvain Bersinger, économiste chez BSI et Bersingéco, a abordé la nouvelle hausse des prix à la production en Italie, les incertitudes qui entourent les marchés, le rôle de l'IA comme principal moteur de croissance et la cybersécurité comme enjeu majeur pour l'IA en 2027, ainsi que le plus haut niveau du dollar face aux autres devises, dans l'émission BFM Bourse présentée par Guillaume Sommerer. BFM Bourse est à voir ou écouter du lundi au vendredi sur BFM Business.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/rSZxW9scJfQ6vHegZ3aqNpDzax4=/0x0:1280x720/800x0/images/L-eco-du-monde-Italie-les-prix-a-la-production-s-envolent-de-15-sur-un-an-22-12-2406065.jpg\" />"
+    "title": "Léon XIV, le régulateur de l'IA le plus inattendu - 22/12",
+    "link": "https://www.bfmtv.com/economie/replay-emissions/tech-and-co/video-leon-xiv-le-regulateur-de-l-ia-le-plus-inattendu-22-12_VN-202612220653.html",
+    "date": "Tue, 22 Dec 2026 20:24:02 GMT",
+    "summary": "Ce mardi 22 décembre, Frédéric Simottel a reçu Thomas Serval, PDG de Baracoda, Philippe Dewost, strategic advisor chez Jolt Capital, président de Phileos et cofondateur de Wanadoo, Didier Sanz, journaliste, et Cédric Ingrand, directeur général de Heavyweight Studio. Ils se sont penchés sur l'encyclique Magnifica Humanitas du pape Léon XIV sur l'intelligence artificielle, la révolution du développement logiciel grâce à Claude Code, et la restriction par Anthropic de l'usage de Claude sur la recherche en IA, dans l'émission Tech & Co, la quotidienne, sur BFM Business. Retrouvez l'émission du lundi au jeudi et réécoutez la en podcast.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/p6iKNHKPz3LwCretjH0Nta_J-jE=/0x0:1280x720/800x0/images/Leon-XIV-le-regulateur-de-l-IA-le-plus-inattendu-22-12-2406194.jpg\" />"
+  },
+  {
+    "id": "18bda68d185030a7c25b3c5550bde5c1",
+    "source": "BFMTV",
+    "title": "Michel Sardou, Patrick Sébastien, Yanns... \"Je trouve ça assez courageux que quelques artistes s'affichent avec des personnalités de droite\", déclare Charles Alloncle, porte-parole de la campagne de Marine Le Pen",
+    "link": "https://www.bfmtv.com/politique/video-michel-sardou-patrick-sebastien-yanns-je-trouve-ca-assez-courageux-que-quelques-artistes-s-affichent-avec-des-personnalites-de-droite-declare-charles-alloncle-porte-parole-de-la-campagne-de-marine-le-pen_VN-202612220650.html",
+    "date": "Tue, 22 Dec 2026 20:23:46 GMT",
+    "summary": "À l'approche de l'élection présidentielle de 2027, Michel Sardou, Patrick Sébastien et Yanns ont occupé l'actualité des dernières semaines par leurs prises de position ou leur rencontre avec des personnalités politiques.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/AzYvuuBPqLjOtw6OvFc-kPvD_FQ=/0x0:1280x720/800x0/images/Michel-Sardou-Patrick-Sebastien-Yanns-Je-trouve-ca-assez-courageux-que-quelques-artistes-s-affichent-avec-des-personnalites-de-droite-declare-Charles-Alloncle-porte-parole-de-la-campagne-de-Marine-Le-Pen-2406189.jpg\" />"
+  },
+  {
+    "id": "fb5cac21444aa48d6e0cfe6808a6d479",
+    "source": "BFMTV",
+    "title": "Barco, Moreira, Emegha, Enciso... Que deviennent les joueurs de Strasbourg partis l'été dernier après la belle saison 2025-2026?",
+    "link": "https://rmcsport.bfmtv.com/football/clubs/rc-strasbourg/barco-moreira-emegha-enciso-que-deviennent-les-joueurs-de-strasbourg-partis-l-ete-dernier-apres-la-belle-saison-2025-2026_AV-202612220633.html",
+    "date": "Tue, 22 Dec 2026 20:02:29 GMT",
+    "summary": "Alors que le Racing Club de Strasbourg, 15e de Ligue 1, vit un début de saison difficile, RMC Sport fait le point sur les joueurs transférés l'an dernier après avoir atteint la demi-finale de Ligue Conférence. Penders, Doué, Chilwell, Barco, Moreira, Ouattara, Enciso, Emegha: entre réussites et faibles temps de jeu. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/XXSetaKRAyXSAIQty3jHFvQJY9A=/295x68:1847x941/800x0/images/Valentin-Barco-avec-Chelsea-en-septembre-2026-2406170.jpg\" />"
+  },
+  {
+    "id": "24c331d22f2876bc9a23ae5c586a1bcd",
+    "source": "BFMTV",
+    "title": "Programme politique de David Lisnard: \"Aujourd'hui, il n'est pas chiffré\", lance Charles Alloncle, porte-parole de la campagne de Marine Le Pen",
+    "link": "https://www.bfmtv.com/politique/video-programme-politique-de-david-lisnard-aujourd-hui-il-n-est-pas-chiffre-lance-charles-alloncle-porte-parole-de-la-campagne-de-marine-le-pen_VN-202612220631.html",
+    "date": "Tue, 22 Dec 2026 19:59:04 GMT",
+    "summary": "Situé aujourd'hui autour de 20% dans les sondages, David Lisnard s'efforce de recoller les morceaux de cette droite éclatée en suivant l'exemple de Nicolas Sarkozy.  Le maire de Cannes l'a d'ailleurs exprimé clairement la semaine dernière dans Valeurs Actuelles: \"Une personne venant du RN, de la gauche ou d'ailleurs, qui adhérerait sincèrement à mon projet, pourrait naturellement nous rejoindre\", a-t-il déclaré.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/3lt1PjYGB1c6sNRlyP5czeJRkCM=/0x0:1280x720/800x0/images/Programme-politique-de-David-Lisnard-Aujourd-hui-il-n-est-pas-chiffre-lance-Charles-Alloncle-porte-parole-de-la-campagne-de-Marine-Le-Pen-2406169.jpg\" />"
+  },
+  {
+    "id": "277c881103ac0688b2de97c88792e7de",
+    "source": "BFMTV",
+    "title": "Présidentielle: “Il y a un flou manifeste”, réagit Charles Alloncle, porte-parole de la campagne de Marine Le Pen, à propos de la candidature de David Lisnard",
+    "link": "https://www.bfmtv.com/politique/video-presidentielle-il-y-a-un-flou-manifeste-reagit-charles-alloncle-porte-parole-de-la-campagne-de-marine-le-pen-a-propos-de-la-candidature-de-david-lisnard_VN-202612220632.html",
+    "date": "Tue, 22 Dec 2026 19:58:22 GMT",
+    "summary": "Charles Alloncle, porte-parole de la campagne de Marine Le Pen, était l’invité de Guillaume Daret ce mardi 22 décembre 2026.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/SB8JlHLKZ8Q48xUFI1lTqBfqvxs=/0x0:1280x720/800x0/images/Presidentielle-Il-y-a-un-flou-manifeste-reagit-Charles-Alloncle-porte-parole-de-la-campagne-de-Marine-Le-Pen-a-propos-de-la-candidature-de-David-Lisnard-2406171.jpg\" />"
   }
 ]
