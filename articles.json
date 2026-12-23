@@ -1,5 +1,37 @@
 [
   {
+    "id": "b2904c65cc33f750375dabd01524e01b",
+    "source": "Mediapart",
+    "title": "À Lisieux, trois enfants visés par une attaque raciste dans l’indifférence quasi générale",
+    "link": "https://www.mediapart.fr/journal/france/231226/lisieux-trois-enfants-vises-par-une-attaque-raciste-dans-l-indifference-quasi-generale",
+    "date": "Wed, 23 Dec 2026 15:34:26 +0100",
+    "summary": "Le 15 décembre 2026, le conducteur d’une voiture a menacé de renverser trois enfants d’une même famille, visée par des gestes racistes et des menaces de mort. Le suspect, placé en détention provisoire, sera jugé le 15 février. Il est également accusé d’avoir menacé un couple en novembre et d’avoir collé une croix gammée dans l’espace public."
+  },
+  {
+    "id": "ea22cecd1e6477f5a262d5fa21eb50c3",
+    "source": "Mediapart",
+    "title": "Pesticides: la FNSEA plus que jamais hostile à la prévention des pollutions",
+    "link": "https://www.mediapart.fr/journal/ecologie/231226/pesticides-la-fnsea-plus-que-jamais-hostile-la-prevention-des-pollutions",
+    "date": "Wed, 23 Dec 2026 12:25:44 +0100",
+    "summary": "Le syndicat agricole a annoncé son opposition au décret d’application de la loi d’urgence agricole prévoyant des actions de protection des captages d’eau pollués."
+  },
+  {
+    "id": "5cea426be32005429d7a3a8fe755341d",
+    "source": "Mediapart",
+    "title": "«Mediapart» a répondu à vos questions sur son année 2026",
+    "link": "https://www.mediapart.fr/journal/france/231226/mediapart-repondu-vos-questions-sur-son-annee-2026",
+    "date": "Wed, 23 Dec 2026 12:24:27 +0100",
+    "summary": "Lénaïg Bredoux, codirectrice éditoriale du journal, et Christophe Gueugneau, responsable du central d’édition, ont répondu à vos questions dans le cadre d’un chat."
+  },
+  {
+    "id": "2879a63185bc450a39e1b93b2af566bb",
+    "source": "Mediapart",
+    "title": "Présidentielle: le très net clivage gauche-droite sur les retraites",
+    "link": "https://www.mediapart.fr/journal/economie-et-social/231226/presidentielle-le-tres-net-clivage-gauche-droite-sur-les-retraites",
+    "date": "Wed, 23 Dec 2026 12:24:17 +0100",
+    "summary": "Capitalisation, abandon de la réforme Borne, allongement de la durée de cotisation, hausse ou baisse de l’âge légal… Les candidat·es à la présidentielle se positionnent sur les retraites avec une division flagrante entre la gauche d’un côté et la droite et l’extrême droite de l’autre."
+  },
+  {
     "id": "0377020e3dd2efa94e9a15fd8961f2be",
     "source": "Mediapart",
     "title": "Sur TikTok, la rémunération des créateurs de contenu tient de la loterie",
@@ -48,395 +80,363 @@
     "summary": "Deux ans après l’enquête de «Mediapart» révélant qu’une centaine de députés et de sénateurs français avaient bénéficié de voyages organisés par le lobby pro-israélien, son offensive sur une partie de la classe politique française n’a pas ralenti."
   },
   {
-    "id": "fa9a9aa6ffe6bc76ed75f16ea2a6ef6a",
-    "source": "Mediapart",
-    "title": "Rats morts, tumeurs chez les souris: un herbicide massivement utilisé autorisé sur la foi d’études de «qualité limitée»",
-    "link": "https://www.mediapart.fr/journal/ecologie/221226/rats-morts-tumeurs-chez-les-souris-un-herbicide-massivement-utilise-autorise-sur-la-foi-d-etudes-de-qual",
-    "date": "Tue, 22 Dec 2026 17:04:24 +0100",
-    "summary": "Deuxième herbicide le plus utilisé en France, le prosulfocarbe a été autorisé en 2007 sur la base d’études anciennes et contestées. Il pourrait pourtant bénéficier d’une autorisation illimitée si le paquet législatif omnibus X est adopté en l’état."
-  },
-  {
-    "id": "1ff81ae0c28d2f7d6528260ef506b072",
-    "source": "Mediapart",
-    "title": "«Une commande politique»: des mails fragilisent le premier cercle d’Édouard Philippe dans l’affaire du Havre",
-    "link": "https://www.mediapart.fr/journal/france/221226/une-commande-politique-des-mails-fragilisent-le-premier-cercle-d-edouard-philippe-dans-l-affaire-du-havre",
-    "date": "Tue, 22 Dec 2026 15:45:58 +0100",
-    "summary": "Des documents internes au cabinet de conseil EY, dont «Mediapart» a pu prendre connaissance, révèlent les coulisses de la gestion de la Cité numérique du Havre, actuellement au cœur d’une enquête judiciaire."
-  },
-  {
-    "id": "74a9cf7d90e1e9fadd4665cb99f6e16b",
-    "source": "Mediapart",
-    "title": "Abolition de l’esclavage: l’héritage usurpé de David Lisnard",
-    "link": "https://www.mediapart.fr/journal/culture-et-idees/221226/abolition-de-l-esclavage-l-heritage-usurpe-de-david-lisnard",
-    "date": "Tue, 22 Dec 2026 14:02:51 +0100",
-    "summary": "Pour répondre à Jean-Luc Mélenchon, le candidat de Nouvelle Énergie affirme que «la pensée libérale a puissamment contribué au combat pour l’abolition de l’esclavage». Quelques libéraux ont bien défendu cette cause, mais l’histoire est moins flatteuse pour le courant dont il se réclame."
-  },
-  {
-    "id": "a09a3d4246786b98d503999461ab5edc",
-    "source": "Mediapart",
-    "title": "Juste Shani: «Les gens affichent clairement et librement leur racisme»",
-    "link": "https://www.mediapart.fr/journal/culture-et-idees/221226/juste-shani-les-gens-affichent-clairement-et-librement-leur-racisme",
-    "date": "Tue, 22 Dec 2026 11:59:58 +0100",
-    "summary": "La rappeuse, qui affiche complet à La Cigale en avril, revient sur les discriminations qu’elle a subies et sur la nécessité de prendre position face à l’extrême droite, à l’approche de la présidentielle. Elle a choisi de réinterpréter «À chaque jour suffit sa peine», de Nessbeal."
-  },
-  {
-    "id": "afc001b559ee8c5e0b61d342121043f0",
+    "id": "5859fc2e8d63e675edc04605154523ab",
     "source": "Le Monde",
-    "title": "Clint Eastwood, acteur et réalisateur à la carrière hors norme, est mort",
-    "link": "https://www.lemonde.fr/disparitions/article/2026/12/23/clint-eastwood-acteur-et-realisateur-a-la-carriere-hors-norme-est-mort_6824734_3382.html",
-    "date": "Wed, 23 Dec 2026 03:08:32 +0100",
-    "summary": "Le géant du septième art, mort mardi 22 décembre, à l’âge de 96 ans, laisse l’une des œuvres les plus marquantes de l’histoire du cinéma américain. Il fut notamment récompensé pour « Impitoyable » et « Million Dollar Baby », pour lesquels il reçut les Oscars du meilleur réalisateur et du meilleur film."
+    "title": "Présidentielle 2027 : le premier tour de l’élection avancé au 11 avril et le second tour au 25 avril",
+    "link": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/23/presidentielle-2027-le-premier-tour-de-l-election-avance-au-11-avril-et-le-second-tour-au-25-avril_6824886_6205049.html",
+    "date": "Wed, 23 Dec 2026 16:11:07 +0100",
+    "summary": "Ces nouvelles dates chevauchent les vacances scolaires des trois zones qui s’étalent du 3 avril au 2 mai. Mais une grande majorité des partis politiques avaient contesté le choix initial de convocation des électeurs le 18 avril et le 2 mai."
   },
   {
-    "id": "0ff7f17179d9e952940abdead744f8ad",
+    "id": "f479775455bc974d1e341606ef37f958",
     "source": "Le Monde",
-    "title": "Entre Gadi Eisenkot, le chef du gouvernement israélien, et Donald Trump, un premier terrain d’entente",
-    "link": "https://www.lemonde.fr/international/article/2026/12/23/entre-gadi-eisenkot-le-nouveau-premier-ministre-israelien-et-donald-trump-un-premier-terrain-d-entente_6824834_3210.html",
-    "date": "Wed, 23 Dec 2026 05:30:27 +0100",
-    "summary": "Le premier ministre de l’Etat hébreu a été reçu par le président américain, mardi 22 décembre, en Floride, alors que la relation entre les deux pays n’a jamais paru aussi fragilisée. Au menu de leur rencontre, l’Iran, la bande de Gaza et la Syrie, notamment."
+    "title": "EN DIRECT, mort de Clint Eastwood : Donald Trump salue l’« un des rares à Hollywood à avoir eu le courage d’afficher ouvertement ses opinions conservatrices »",
+    "link": "https://www.lemonde.fr/culture/live/2026/12/23/en-direct-mort-de-clint-eastwood-barbra-streisand-salue-une-authenticite-reconnaissable-entre-toutes_6824844_3246.html",
+    "date": "Wed, 23 Dec 2026 14:03:09 +0100",
+    "summary": "L’acteur et cinéaste américain, connu pour ses rôles de cow-boy, de flic brutal ou de vieillard faussement misanthrope, est mort mardi 22 décembre à l’âge de 96 ans. Il comptait plus d’une centaine de films à son actif, dont certains ont remporté les plus grands prix (Oscar du meilleur réalisateur et du meilleur film pour « Impitoyable » en 1993, tout comme pour « Million Dollar Baby » en 2005)."
   },
   {
-    "id": "2fb86294883f1e662d7791debf1bbe00",
+    "id": "c506619970caf5d1884c459e552e120e",
     "source": "Le Monde",
-    "title": "Présidentielle 2027 : à Marseille, Raphaël Glucksmann acte le ralliement d’Amine Kessaci pour lutter contre le narcotrafic",
-    "link": "https://www.lemonde.fr/politique/article/2026/12/22/a-marseille-raphael-glucksmann-acte-le-ralliement-d-amine-kessaci-pour-lutter-contre-le-narcotrafic_6824570_823448.html",
-    "date": "Tue, 22 Dec 2026 22:08:53 +0100",
-    "summary": "Le militant de 23 ans, adjoint au maire de Marseille, a quitté Les Ecologistes pour rejoindre la campagne du candidat social-démocrate. Il devrait superviser un plan de lutte contre le narcotrafic, attendu en janvier 2027."
+    "title": "Emmanuel Macron et les Français, dix ans d’incompréhension réciproque",
+    "link": "https://www.lemonde.fr/politique/article/2026/12/23/emmanuel-macron-et-les-francais-dix-ans-d-incomprehension-reciproque_6824867_823448.html",
+    "date": "Wed, 23 Dec 2026 12:45:02 +0100",
+    "summary": "« Macron, histoire d’une révolution manquée » (4/7). Plébiscité en 2017, le chef de l’Etat, qui prétendait nouer une relation directe avec le peuple, s’en est peu à peu détaché. Sa politique a déçu et son style « jupitérien » lui a valu la détestation des Français."
   },
   {
-    "id": "8ec0f428e35a466ce26bc6a919229059",
+    "id": "fe5ee189749ff8f293a505ff449f048c",
     "source": "Le Monde",
-    "title": "Condamnations pour la mort de Diego Maradona : l’impossible justice pour la mort d’un « Dieu »",
-    "link": "https://www.lemonde.fr/sport/article/2026/12/23/condamnations-pour-la-mort-de-diego-maradona-l-impossible-justice-pour-la-mort-d-un-dieu_6824802_3242.html",
-    "date": "Wed, 23 Dec 2026 05:00:10 +0100",
-    "summary": "La justice argentine a condamné, mardi, les principaux accusés de l’équipe soignante de l’ancienne star du football argentin, mort en 2020, à des peines allant de trois à dix ans de prison. Un verdict salué par un peuple orphelin de son icône."
+    "title": "Dans la défense, l’autonomie historique de la France menacée par les difficultés budgétaires et le basculement vers la guerre connectée",
+    "link": "https://www.lemonde.fr/economie/article/2026/12/23/dans-la-defense-l-autonomie-historique-de-la-france-menacee-par-les-difficultes-budgetaires-et-le-basculement-vers-la-guerre-connectee_6824876_3234.html",
+    "date": "Wed, 23 Dec 2026 14:00:09 +0100",
+    "summary": "« La France sous dépendances » (7/8). Lancée dans les années 1960, la stratégie d’indépendance dans la défense a permis de créer une industrie capable de répondre aux besoins de la dissuasion nucléaire et des armées. Mais l’arrivée de nouvelles technologies, le retour des guerres et l’endettement du pays menacent ce modèle."
   },
   {
-    "id": "cd4c97c77fe051eb332e12f6395f46f9",
+    "id": "0694bd3f8c31255ede2dbd066d6d0062",
     "source": "Le Monde",
-    "title": "« L’IA est une drogue dure qui met en péril les soubassements de nos sociétés »",
-    "link": "https://www.lemonde.fr/idees/article/2026/12/23/l-ia-est-une-drogue-dure-qui-met-en-peril-les-soubassements-de-nos-societes_6824840_3232.html",
-    "date": "Wed, 23 Dec 2026 06:00:10 +0100",
-    "summary": "L’intelligence artificielle crée un phénomène de dépendance chez l’utilisateur et agit sur l’économie de manière prédatrice, estime la philosophe Fanny Lederlin dans une tribune au « Monde »."
+    "title": "« Donald Trump pensait voir sa puissance consacrée au sommet du G20, mais l’heure est venue de son déclin »",
+    "link": "https://www.lemonde.fr/idees/article/2026/12/23/donald-trump-pensait-voir-sa-puissance-consacree-au-sommet-du-g20-mais-l-heure-est-venue-de-son-declin_6824874_3232.html",
+    "date": "Wed, 23 Dec 2026 14:00:02 +0100",
+    "summary": "Depuis la défaite aux élections de mi-mandat et les votes du Congrès pour permettre la publication intégrale des archives de l’affaire Epstein par le département de la justice, le président des Etats-Unis a fait le choix du déni, constate dans sa chronique Gilles Paris, éditorialiste au « Monde »."
   },
   {
-    "id": "1e28963132d5549ed013e489f9ecdb4d",
+    "id": "c84c2c356d8625269e16025602274c79",
     "source": "Le Monde",
-    "title": "Les films à l’affiche : « Roma Elastica », « The Baltimorons. Noël à Baltimore », « I Play Rocky »…",
-    "link": "https://www.lemonde.fr/cinema/article/2026/12/23/les-films-a-l-affiche-roma-elastica-the-baltimorons-noel-a-baltimore-i-play-rocky_6824602_3476.html",
-    "date": "Wed, 23 Dec 2026 00:30:03 +0100",
-    "summary": "Chaque mercredi dans La Matinale, les rédacteurs cinéma du « Monde » livrent leurs critiques des œuvres à voir en salle. Aujourd’hui, notamment, une comédie romantique qui se joue de la rencontre fortuite entre une dentiste et un humoriste dépressif."
+    "title": "Ouigo Train classique, l’arme ultra-low cost de la SNCF pour arracher des clients à la voiture et aux voyages en bus",
+    "link": "https://www.lemonde.fr/economie/article/2026/12/23/ouigo-train-classique-l-arme-ultra-low-cost-de-la-sncf-pour-arracher-des-clients-a-la-voiture-et-aux-voyages-en-bus_6824884_3234.html",
+    "date": "Wed, 23 Dec 2026 16:00:04 +0100",
+    "summary": "Lancée en 2022, neuf ans après les TGV Ouigo, l’offre ferroviaire à très bas prix assurés par des vieux trains Corail permet de commercialiser des billets entre 10 et 59 euros l’aller simple et d’attirer de nouveaux voyageurs."
   },
   {
-    "id": "20981f0c7d5742afec8d34cd8ef900e7",
+    "id": "12139a1bdf23d6622b909b840c589aba",
     "source": "Le Monde",
-    "title": "EN DIRECT, guerre en Ukraine : des bombardements nocturnes russes font au moins dix morts dans le pays, à quelques heures de la trêve de Noël",
-    "link": "https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-un-mort-a-kiev-dans-une-attaque-de-missiles-plus-de-800-drones-ukrainiens-abattus-par-la-russie-avant-la-treve-de-noel_6823647_3210.html",
-    "date": "Wed, 23 Dec 2026 06:45:00 +0100",
-    "summary": "Selon les services d’urgence de Kiev, au moins deux personnes ont été tuées et 18 autres blessées « dans une attaque de missiles massive » sur la capitale ukrainienne."
+    "title": "Le comté de Sligo, vagues géantes et légendes d’Irlande",
+    "link": "https://www.lemonde.fr/m-styles/article/2026/12/23/le-comte-de-sligo-vagues-geantes-et-legendes-d-irlande_6824803_4497319.html",
+    "date": "Wed, 23 Dec 2026 05:00:21 +0100",
+    "summary": "Chaque mercredi et samedi, jusqu’au 2 janvier, découvrez notre sélection de dix voyages, en France et en Europe. Aujourd’hui, le n° 4. A deux heures de route de Dublin, la baie située face aux houles de l’Atlantique Nord attire des surfeurs du monde entier. Mais aussi les amoureux d’anciens récits gaéliques."
   },
   {
-    "id": "dea913b6bd9b3af6abb4ef81d7e0fdbd",
+    "id": "b9f8b445e86c6289d1ab26f4dd5a3c35",
     "source": "Le Monde",
-    "title": "Le retour contrarié de Meghan et Harry en Grande-Bretagne, chronique d’une famille royale divisée",
-    "link": "https://www.lemonde.fr/international/article/2026/12/22/le-retour-contrarie-de-meghan-et-harry-en-grande-bretagne-chronique-d-une-famille-royale-divisee_6824557_3210.html",
-    "date": "Tue, 22 Dec 2026 19:30:07 +0100",
-    "summary": "Six mois après la réinstallation du couple au Royaume-Uni, au retour de six ans passés aux Etats-Unis, la presse britannique relate leurs moindres faits et gestes, soulignant les rancœurs au sein d’une famille royale toujours appréciée par plus de la moitié des Britanniques en dépit des scandales."
+    "title": "La garantie « émeutes », un nouveau dispositif d’indemnisation abondé par les assureurs, entrera en vigueur le 1ᵉʳ janvier 2027",
+    "link": "https://www.lemonde.fr/economie/article/2026/12/23/la-garantie-emeutes-un-nouveau-dispositif-d-indemnisation-abonde-par-les-assureurs-entrera-en-vigueur-le-1-janvier-2027_6824883_3234.html",
+    "date": "Wed, 23 Dec 2026 15:51:29 +0100",
+    "summary": "Le décret d’application, attendu depuis l’adoption du PLF 2026, en février, a été publié mercredi au « Journal officiel ». Il définit les règles de saisine de la commission qui décidera de ces indemnisations, financées par une contribution pouvant atteindre 1,5 % des cotisations d’assurances de dommages."
   },
   {
-    "id": "518afaf29dcbd15797fd2280ea2575c5",
+    "id": "53dc572db913399bdeb031c4ad30692a",
     "source": "Le Monde",
-    "title": "Ce que l’on sait des trois cas de coronavirus MERS découverts en Chine",
-    "link": "https://www.lemonde.fr/sante/article/2026/12/22/ce-que-l-on-sait-des-trois-cas-de-coronavirus-mers-decouverts-en-chine_6824548_1651302.html",
-    "date": "Tue, 22 Dec 2026 18:37:00 +0100",
-    "summary": "Ce virus originaire du Moyen-Orient, apparu en 2012, est plus létal mais moins contagieux que le virus responsable du syndrome respiratoire aigu sévère (SRAS)."
+    "title": "« On l’a changée de lycée à contrecœur, mais les blocus ne finissaient jamais » : ces familles qui font le choix du privé pour leur enfant à la suite du mouvement lycéen",
+    "link": "https://www.lemonde.fr/societe/article/2026/12/23/on-l-a-changee-de-lycee-a-contrec-ur-mais-les-blocus-ne-finissaient-jamais-ces-familles-qui-font-le-choix-du-prive-pour-leur-enfant-a-la-suite-du-mouvement-lyceen_6824836_3224.html",
+    "date": "Wed, 23 Dec 2026 05:45:03 +0100",
+    "summary": "Des parents d’élèves de lycées bloqués ont pris la décision de tenter d’inscrire leur enfant dans un établissement privé pour préserver sa scolarité. Souvent d’accord avec les revendications des élèves, ils disent agir à rebours de leurs idéaux, avec leur « casquette de parents » plus que de « citoyens »."
   },
   {
-    "id": "dac49ee90ade2492307440e5e28d4b85",
+    "id": "9b81dd0d84eb0c3cf585292d66e6298c",
     "source": "Le Monde",
-    "title": "Reçu à l’Élysée, Hamza « la douane » repart sans stage au palais, la présidence invoquant un manque d’exemplarité",
-    "link": "https://www.lemonde.fr/politique/article/2026/12/23/recu-a-l-elysee-hamza-la-douane-repart-sans-stage-au-palais-la-presidence-invoquant-un-manque-d-exemplarite_6824636_823448.html",
-    "date": "Wed, 23 Dec 2026 01:02:02 +0100",
-    "summary": "Le dossier de l’adolescent de 14 ans, qui avait affirmé que le président lui avait proposé une possible immersion dans les cuisines du palais, sera « transmis à des structures spécialisées pour son profil et son âge », a précisé l’Elysée."
+    "title": "EN DIRECT, guerre en Ukraine : à Kiev, les bombardements de la nuit ont fait quatre morts",
+    "link": "https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-le-premier-ministre-ukrainien-denonce-des-attaques-russes-cyniques-et-perfides-contre-les-infrastructures-civiles_6823647_3210.html",
+    "date": "Wed, 23 Dec 2026 11:24:57 +0100",
+    "summary": "Des bombardements nocturnes russes ont fait au moins dix morts dans le pays, à quelques heures de la trêve de Noël. Plusieurs vagues de drones et de missiles ont visé la capitale ukrainienne."
   },
   {
-    "id": "cc15c025bf9edc5181e04604e68def85",
+    "id": "7fb30ac6d3584ef0855144510f0e5a52",
     "source": "Le Monde",
-    "title": "Donald Trump nomme un nouveau directeur de la communication de la Maison Blanche",
-    "link": "https://www.lemonde.fr/international/article/2026/12/22/donald-trump-nomme-un-nouveau-directeur-de-la-communication-de-la-maison-blanche_6824571_3210.html",
-    "date": "Tue, 22 Dec 2026 22:51:59 +0100",
-    "summary": "Jarrod Agen, spécialiste des questions énergétiques, devra imposer sa marque à la communication présidentielle alors que la Maison Blanche renouvelle aussi son porte-parolat début janvier."
+    "title": "Edouard Philippe, rattrapé par un conflit social au Havre, tente de reprendre la main",
+    "link": "https://www.lemonde.fr/politique/article/2026/12/23/edouard-philippe-rattrappe-par-un-conflit-social-au-havre-tente-de-reprendre-la-main_6824851_823448.html",
+    "date": "Wed, 23 Dec 2026 09:25:15 +0100",
+    "summary": "Le candidat Horizons à l’élection présidentielle avait confié à ses équipes la gestion de la grève des fonctionnaires territoriaux, qui réclament une augmentation des salaires depuis plus d’un mois et ont cessé la collecte des ordures pendant dix jours. Il a finalement rencontré les syndicats vendredi et mis une proposition sur la table."
   },
   {
-    "id": "4a0d42f37fe3a41657ebd77b3f4effa6",
+    "id": "a2a03400da496da1f0ac555bcbbcaab3",
     "source": "Le Monde",
-    "title": "La Corée du Nord menace le Japon en raison du renforcement « imprudent » de ses capacités militaires",
-    "link": "https://www.lemonde.fr/international/article/2026/12/23/la-coree-du-nord-menace-le-japon-en-raison-du-renforcement-imprudent-de-ses-capacites-militaires_6824737_3210.html",
-    "date": "Wed, 23 Dec 2026 03:15:16 +0100",
-    "summary": "Tokyo a remanié, vendredi, sa stratégie de sécurité nationale, augmentant notamment fortement son budget de défense, dans un contexte de tensions croissantes avec d’autres Etats de la région."
+    "title": "Les sangliers prolifèrent et ravagent les cultures, semant la discorde entre agriculteurs et chasseurs",
+    "link": "https://www.lemonde.fr/planete/article/2026/12/23/les-sangliers-proliferent-et-ravagent-les-cultures-semant-la-discorde-entre-agriculteurs-et-chasseurs_6824838_3244.html",
+    "date": "Wed, 23 Dec 2026 06:00:00 +0100",
+    "summary": "Au sortir d’un été trop sec et trop chaud pour leurs exploitations, les agriculteurs font face depuis l’automne aux dégâts des sangliers sur leurs parcelles. Les destructions provoquées par cette espèce proliférante sont à la charge de fédérations de chasse dépassées qui peinent à lutter contre ce phénomène."
   },
   {
-    "id": "12155e97d9b02db2e6eb3a05926eefd4",
+    "id": "24a6e67fa59319f625a3ecd12c826480",
     "source": "Le Monde",
-    "title": "Soupçonné de fraude massive à l’Assurance-maladie, le cofondateur d’un réseau d’ophtalmologie a été extradé d’Israël vers la France",
-    "link": "https://www.lemonde.fr/societe/article/2026/12/23/soupconne-de-fraude-massive-a-l-assurance-maladie-le-cofondateur-d-un-reseau-d-ophtalmologie-a-ete-extrade-d-israel-vers-la-france_6824767_3224.html",
-    "date": "Wed, 23 Dec 2026 04:27:54 +0100",
-    "summary": "Le réseau Alliance Vision aurait facturé des actes médicaux jamais réalisés ou aurait laissé des personnes non qualifiées effectuer des actes. L’extradition de Yahir Haddad, soupçonné avec des complices d’une fraude estimée à plus de 21,5 millions d’euros, a été saluée par le parquet de Paris."
+    "title": "Les marchés de Noël, faux temples de la tradition depuis plusieurs siècles",
+    "link": "https://www.lemonde.fr/les-decodeurs/article/2026/12/23/les-marches-de-noel-faux-temples-de-la-tradition-depuis-plusieurs-siecles_6824804_4355770.html",
+    "date": "Wed, 23 Dec 2026 05:00:24 +0100",
+    "summary": "« Cliché de Noël » (1/3). Les foires de décembre sont associées à des us d’antan et régulièrement accusées de perdre leur âme. En réalité, des santons jusqu’à l’aligot halal, elles n’ont jamais cessé d’évoluer."
   },
   {
-    "id": "55919b476081479ecbc5ab6556492272",
+    "id": "fe8c511537e7ffd8314b55e8ea1eb5d3",
     "source": "Le Monde",
-    "title": "Dominique Belpomme, cancérologue qui avait alerté sur les dangers du chlordécone aux Antilles, est mort",
-    "link": "https://www.lemonde.fr/planete/article/2026/12/22/mort-de-dominique-belpomme-cancerologue-qui-avait-alerte-sur-les-dangers-du-chlordecone-aux-antilles_6824541_3244.html",
-    "date": "Tue, 22 Dec 2026 17:57:52 +0100",
-    "summary": "Le cancérologue avait été l’un des premiers à alerter sur le caractère nocif et les conséquences sanitaires de l’insecticide à la Martinique et à la Guadeloupe."
+    "title": "Alain Klarsfeld, chercheur : « Certains hommes sont mis en difficulté aiguë, et les politiques publiques d’égalité doivent cesser de l’ignorer »",
+    "link": "https://www.lemonde.fr/idees/article/2026/12/23/alain-klarsfeld-chercheur-certains-hommes-sont-mis-en-difficulte-aigue-et-les-politiques-publiques-d-egalite-doivent-cesser-de-l-ignorer_6824878_3232.html",
+    "date": "Wed, 23 Dec 2026 15:00:04 +0100",
+    "summary": "Dans les milieux les moins favorisés, les hommes font, eux aussi, face à des obstacles liés à leur genre, en particulier dans l’accès à l’emploi. La Norvège, qui a mis en place des mesures pour combattre ce malaise masculin, montre la voie à suivre, estime le professeur en gestion des ressources humaines, dans une tribune au « Monde »."
   },
   {
-    "id": "7183ac7d1310cbe5696e01047559a0e7",
+    "id": "9c25e3276b643915e26f81da90acadef",
     "source": "Le Monde",
-    "title": "Noël et Nouvel An : anticiper ses virements pour éviter les mauvaises surprises",
-    "link": "https://www.lemonde.fr/argent/article/2026/12/23/noel-et-nouvel-an-anticiper-ses-virements-pour-eviter-les-mauvaises-surprises_6824833_1657007.html",
-    "date": "Wed, 23 Dec 2026 05:30:09 +0100",
-    "summary": "Les virements classiques vont être suspendus durant plusieurs jours pendant les fêtes. Mais d’autres solutions existent pour transférer de l’argent."
+    "title": "Au Guatemala, le difficile retour des migrants expulsés des Etats-Unis",
+    "link": "https://www.lemonde.fr/international/article/2026/12/23/au-guatemala-le-difficile-retour-des-migrants-expulses-des-etats-unis_6824875_3210.html",
+    "date": "Wed, 23 Dec 2026 14:00:01 +0100",
+    "summary": "Plus de 111 000 migrants guatémaltèques ont été renvoyés dans leur pays d’origine depuis le retour au pouvoir de Donald Trump, en janvier 2025. Une fois rentrés, ils font face au manque de travail, à la violence et, pour ceux qui ont dû quitter conjoint et enfants, au désespoir."
+  },
+  {
+    "id": "1edbcdaa5aaadac50b771cd2f37fa846",
+    "source": "Libération",
+    "title": "EN DIRECT – Présidentielle 2027 : l’élection finalement avancée d’une semaine les 11 et 25 avril, annonce l’Elysée",
+    "link": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-agnes-pannier-runacher-se-mefie-de-david-lisnard-et-de-ses-ambiguites-avec-lextreme-droite-20261223_UXMURVOTVZGBFHLTT2ALNXH5ZE/",
+    "date": "Wed, 23 Dec 2026 15:28:16 +0000",
+    "summary": "Le scrutin se déroulera les dimanches 11 et 25 avril, et non plus le 18 avril et le 2 mai. A la demande du président de la République, Laurent Nuñez avait consulté les partis à ce sujet le 15 décembre."
+  },
+  {
+    "id": "e81ed0c6db54983f3994faa8e6f9bbb8",
+    "source": "Libération",
+    "title": "Tweet contre la Marche des fiertés : la justice relance l’enquête visant Nadine Morano",
+    "link": "https://www.liberation.fr/politique/tweet-contre-la-marche-des-fiertes-la-justice-relance-lenquete-visant-nadine-morano-20261223_2YD3ELN5AFH6JFV5WG57YDQ3GI/",
+    "date": "Wed, 23 Dec 2026 15:26:08 +0000",
+    "summary": "Dans un arrêt rendu le 16 décembre, la cour d’appel de Paris a infirmé le non-lieu prononcé en faveur de l’ancienne ministre LR qui avait écrit en juillet 2018 «Pauvre France décadente». La juridiction a estimé que son immunité parlementaire ne s’appliquait pas aux propos qui lui sont reprochés."
+  },
+  {
+    "id": "87ab7c6405253623b2810acfc412cee5",
+    "source": "Libération",
+    "title": "Vladimir Jankélévitch, variations pour piano et pensée",
+    "link": "https://www.liberation.fr/culture/livres/vladimir-jankelevitch-variations-pour-piano-et-pensee-20261223_O5Y7ZYUT5ZGKBOZUNCHJVJSB2Y/",
+    "date": "Wed, 23 Dec 2026 15:15:00 +0000",
+    "summary": "Le philosophe et musicologue a écrit, tout au long de sa carrière, sur les compositeurs et leurs œuvres. Un épais volume réunit ces textes où il mêle analyses techniques, réflexions et poursuite du «mystère» de l’art musical."
+  },
+  {
+    "id": "5048694161d4c5e57bb066e2444efc84",
+    "source": "Libération",
+    "title": "Affaire Adama Traoré : la Cour européenne des droits de l’homme déclare recevable la demande de la famille et va se pencher sur l’enquête",
+    "link": "https://www.liberation.fr/societe/police-justice/affaire-adama-traore-la-cour-europeenne-des-droits-de-lhomme-declare-recevable-la-demande-de-la-famille-et-va-se-pencher-sur-lenquete-20261223_MTHAZFTCXZDHZLWZN6M7UMC3JY/",
+    "date": "Wed, 23 Dec 2026 15:13:16 +0000",
+    "summary": "Si la CEDH établit des manquements, la famille pourra obtenir une indemnisation financière – mais pas une réouverture des investigations. La Cour de cassation a prononcé en février un non-lieu définitif en faveur des gendarmes dans la mort du jeune homme dans le Val-d’Oise le 19 juillet 2016."
   },
   {
     "id": "8200ca5e281daadae289e101a43e2b0b",
     "source": "Libération",
-    "title": "EN DIRECT – Mort de Clint Eastwood : il a «façonné le langage du cinéma»",
+    "title": "EN DIRECT – Mort de Clint Eastwood : Donald Trump rend hommage au cinéaste et à son «courage d’afficher des idées conservatrices»",
     "link": "https://www.liberation.fr/culture/cinema/en-direct-mort-de-clint-eastwood-un-geant-dhollywood-sen-est-alle-20261223_K5K53S3XBZEZVEZGH7GX55KPPQ/",
-    "date": "Wed, 23 Dec 2026 07:52:39 +0000",
-    "summary": "L’acteur et cinéaste aux plus de cent films est mort, mardi 22 décembre, a annoncé le «New York Times». Il avait 96 ans."
+    "date": "Wed, 23 Dec 2026 15:03:07 +0000",
+    "summary": "L’acteur et cinéaste aux plus de cent films est mort mardi 22 décembre. Il avait 96 ans."
   },
   {
-    "id": "fe7fe921b703f7937e334347904d9bdb",
+    "id": "3b2e925066886ed4953ec6e007a891d3",
     "source": "Libération",
-    "title": "Iran, Syrie et Nétanyahou : ce qu’il faut retenir de la rencontre entre Trump et Eisenkot",
-    "link": "https://www.liberation.fr/international/amerique/iran-syrie-et-netanyahou-ce-quil-faut-retenir-de-la-rencontre-entre-trump-et-eisenkot-20261223_ZCZOAJ3HM5AGJHGXPGBUXVCHSA/",
-    "date": "Wed, 23 Dec 2026 07:47:52 +0000",
-    "summary": "Les deux hommes se sont brièvement rencontrés, mardi 22 décembre, à Mar-a-Lago, la résidence secondaire du président américain. Une première depuis l’accession du Premier ministre israélien au pouvoir."
+    "title": "Des chercheurs publient la carte d’un cerveau la plus précise à ce jour, avec des millions de connexions neuronales reconstituées",
+    "link": "https://www.liberation.fr/sciences/biologie/des-chercheurs-publient-la-carte-dun-cerveau-la-plus-precise-a-ce-jour-avec-des-millions-de-connexions-neuronales-reconstituees-20261223_FF5TVEBE5FD73KJF256EOYXN4A/",
+    "date": "Wed, 23 Dec 2026 14:53:42 +0000",
+    "summary": "Un consortium international de laboratoires a mis à disposition des spécialistes une carte du cerveau de souris à l’échelle du neurone. Cette résolution inédite laisse entrevoir une accélération dans la compréhension du fonctionnement de cet organe, et dans le développement de pistes thérapeutiques pour les humains."
   },
   {
-    "id": "791b6ef3ca26d3a9091e37a2a2f9ab30",
+    "id": "ad3fda8db24fd8edf2fa67ca9063b5ff",
     "source": "Libération",
-    "title": "Hongkong : le militant prodémocratie condamné à 20 ans de prison Jimmy Lai hospitalisé, les Etats-Unis demandent sa libération «humanitaire»",
-    "link": "https://www.liberation.fr/international/asie-pacifique/hongkong-jimmy-lai-figure-du-mouvement-prodemocratie-condamne-a-vingt-ans-de-prison-est-hospitalise-20261222_MUS5W3267VDRHI2I5IT5BKJ2MU/",
-    "date": "Wed, 23 Dec 2026 07:39:41 +0000",
-    "summary": "L’ancien magnat des médias, âgé de 79 ans, a été admis à l’hôpital, selon le quotidien local «Ming Pao», ce mardi 22 décembre. Washington exhorte Pékin à lui accorder une remise en liberté conditionnelle."
+    "title": "Robert Caro, le conteur épique des bâtisseurs-démolisseurs de l’Amérique",
+    "link": "https://www.liberation.fr/idees-et-debats/editorial/robert-caro-le-conteur-epique-des-batisseurs-demolisseurs-de-lamerique-20261223_EPDQK2K2IBDNLKO77LPNFJ2SBE/",
+    "date": "Wed, 23 Dec 2026 14:49:49 +0000",
+    "summary": "Alors que paraît enfin en français «The Power Broker», sa monumentale biographie de Robert Moses, qui fut le baron Haussmann du XXe siècle pour New York, retour sur la vie et l’œuvre du journaliste Robert Caro à la puissance narrative digne des «great american novels»."
+  },
+  {
+    "id": "73608ba86d61034b89d80a0a0e17a608",
+    "source": "Libération",
+    "title": "«Pourquoi le monsieur a voulu nous écraser ?» Après une agression raciste contre trois enfants à Lisieux, la famille se confie à «Libération»",
+    "link": "https://www.liberation.fr/societe/pourquoi-le-monsieur-a-voulu-nous-ecraser-apres-une-agression-raciste-contre-trois-enfants-a-lisieux-la-famille-se-confie-a-liberation-20261223_4HFVZ4UUIFELLDVJUKWG3K3G6Q/",
+    "date": "Wed, 23 Dec 2026 14:42:56 +0000",
+    "summary": "Mardi 15 décembre, trois frères âgés de 5, 11 et 16 ans affirment avoir été la cible d’agression et d’insultes par un automobiliste en raison de leur couleur de peau. L’homme, visé dans d’autres affaires et proche des idées d’extrême droite, a été placé en détention provisoire."
   },
   {
     "id": "81e3e7a2387fcf8b82a046e28c59921f",
     "source": "Libération",
-    "title": "Guerre en Ukraine : dix morts dans des bombardements russes à quelques heures de la trêve de Noël",
+    "title": "Guerre en Ukraine : 18 morts dans des bombardements russes à quelques heures de la trêve de Noël",
     "link": "https://www.liberation.fr/international/europe/guerre-en-ukraine-dix-morts-dans-des-bombardements-russes-a-quelques-heures-de-la-treve-de-noel-20261223_CICXWQ745JBRRKDFZISZIFTCVA/",
-    "date": "Wed, 23 Dec 2026 07:19:37 +0000",
-    "summary": "Des attaques de missiles sur Kyiv et dans d’autres régions ont endommagé des infrastructures et fait de nombreuses victimes dans la nuit de mardi 22 à mercredi 23 décembre. Un cessez-le-feu de deux jours doit commencer dans la soirée."
+    "date": "Wed, 23 Dec 2026 14:38:22 +0000",
+    "summary": "Des attaques de missiles sur Kyiv et dans d’autres régions ont endommagé des infrastructures et fait de nombreuses victimes ce mercredi 23 décembre. Un cessez-le-feu de deux jours doit commencer à 22 heures."
   },
   {
-    "id": "350d4b38ef8636591baf2953e6b1148c",
+    "id": "b9514b8059c5a36be90d760e58c3d9dd",
     "source": "Libération",
-    "title": "Le refuge animalier la Tanière visé par une plainte pour «abus de confiance» et «escroquerie»",
-    "link": "https://www.liberation.fr/economie/le-refuge-animalier-la-taniere-vise-par-une-plainte-pour-abus-de-confiance-et-escroquerie-20261223_N4YUM36GQ5GYLHLBJKNEZ7CTCQ/",
-    "date": "Wed, 23 Dec 2026 06:56:00 +0000",
-    "summary": "Déjà poursuivie pour «maltraitance animale» notamment, la structure d’accueil située à proximité de Chartres est maintenant mise en cause pour sa gestion financière et l’utilisation des fonds versés par les donateurs. Le fondateur du refuge, Patrick Violas, dément ces accusations."
+    "title": "Jean-Marc Micas, évêque : prélat où il faut",
+    "link": "https://www.liberation.fr/societe/religions/jean-marc-micas-eveque-prelat-ou-il-faut-20261223_4PSXGD7UERAVXI4MCOGVHQTHIE/",
+    "date": "Wed, 23 Dec 2026 14:35:00 +0000",
+    "summary": "L’évêque de Tarbes et Lourdes raconte le séjour du pape Léon XIV, qu’il a accueilli à demeure lors de son passage en France, en septembre."
   },
   {
-    "id": "3d09b6c42b93076b4d88c29435870af8",
+    "id": "dc8440114b11b052a9eb7756529d8e31",
     "source": "Libération",
-    "title": "Mort de Clint Eastwood, recrudescence des virus, rencontre entre Trump et Eisenkot… L’actu de ce mercredi 23 décembre au matin",
-    "link": "https://www.liberation.fr/international/europe/mort-de-clint-eastwood-recrudescence-des-virus-rencontre-entre-trump-et-eisenkot-lactu-de-ce-mercredi-23-decembre-au-matin-20261223_BH2FJVNMKJFJFLWGGBAQC5FLZQ/",
-    "date": "Wed, 23 Dec 2026 06:46:43 +0000",
-    "summary": "La rédaction de «Libération» compile les principales infos du jour."
+    "title": "Deux morts dans l’incendie d’une chambre de bonne dans le XVIe arrondissement de Paris",
+    "link": "https://www.liberation.fr/societe/police-justice/deux-morts-dans-lincendie-dune-chambre-de-bonne-dans-le-xvie-arrondissement-de-paris-20261223_OAFSJXLRGBHHJFVJSPBDLLDZJM/",
+    "date": "Wed, 23 Dec 2026 13:55:08 +0000",
+    "summary": "L’origine du feu qui s’est déclenché dans la nuit de lundi à mardi au dernier étage de l’immeuble n’est pas encore connue. Une enquête en recherche des causes de la mort a été ouverte."
   },
   {
-    "id": "f17b5b2fd633ec34c542ecd3dd6f31fd",
+    "id": "5ceafd2ce3d54bad14f0a95eef39b27a",
     "source": "Libération",
-    "title": "Mon angoisse de Noël : «A l’apéro, au lieu de discuter, on se retrouve tous en rond à regarder les enfants jouer»",
-    "link": "https://www.liberation.fr/lifestyle/parentalites/mon-angoisse-de-noel-a-lapero-au-lieu-de-discuter-on-se-retrouve-tous-en-rond-a-regarder-les-enfants-jouer-20261223_LAYFOL7YBFCUROXQAELZ5FAV4Y/",
-    "date": "Wed, 23 Dec 2026 06:42:00 +0000",
-    "summary": "La semaine la plus stressante de l’année ? Dans le troisième épisode de notre série, Salomé regrette les incessantes questions sur le fait qu’elle n’ait pas d’enfant et le traitement différencié entre les parents et le reste du monde."
+    "title": "Macho, maso, héros… Clint Eastwood en voyait de toutes les douleurs",
+    "link": "https://www.liberation.fr/culture/cinema/macho-maso-heros-clint-eastwood-en-voyait-de-toutes-les-douleurs-20261223_VL5GCGBZSFHS5IBKNUA5IPBP2I/",
+    "date": "Wed, 23 Dec 2026 13:36:39 +0000",
+    "summary": "L’acteur-cinéaste n’a cessé d’incarner et de filmer des personnages façonnés par la souffrance, la violence et le sacrifice. Un masochisme qui dit aussi quelque chose de l’Amérique et de ses contradictions."
   },
   {
-    "id": "47151ce450b4f0f323135dacc55cfe01",
+    "id": "9e10143c5a3c4805774ef0fb6ebfc399",
     "source": "Libération",
-    "title": "A qui profite le krill ? Comment la pêche de ce crustacé, qui nourrit les saumons d’élevage, menace les baleines et la vie sous-marine",
-    "link": "https://www.liberation.fr/environnement/biodiversite/a-qui-profite-le-krill-comment-la-peche-de-ce-crustace-qui-nourrit-les-saumons-delevage-menace-les-baleines-et-la-vie-sous-marine-20261223_6FLREQ4OT5C6HMJNTFR6W6VFBY/",
-    "date": "Wed, 23 Dec 2026 06:23:00 +0000",
-    "summary": "Maillon essentiel de la chaîne alimentaire, cette espèce très présente en Antarctique est victime de l’appétit grandissant des «navires aspirateurs», notamment chinois et norvégiens. En France, la grande distribution est accusée de ne pas en faire assez pour la protéger."
+    "title": "En Turquie, la justice rouvre l’enquête sur l’assassinat du journaliste Hrant Dink",
+    "link": "https://www.liberation.fr/international/europe/en-turquie-la-justice-rouvre-lenquete-sur-lassassinat-du-journaliste-hrant-dink-20261223_YAJBXMX3HZHNZDH7TFZ3FKXG5A/",
+    "date": "Wed, 23 Dec 2026 13:35:55 +0000",
+    "summary": "Près de vingt ans après le meurtre du journaliste turc d’origine arménienne à Istanbul, deux expertises commandées par ses proches suggèrent que l’homme condamné pour son assassinat pourrait ne pas être l’auteur des tirs mortels."
   },
   {
-    "id": "d97a875b96755e219ecb18549f755e11",
+    "id": "6b526803a353655545927337d15aab6a",
     "source": "Libération",
-    "title": "«Roma Elastica», «I Play Rocky», reprise de «Mysterious Skin»… Nos critiques des sorties cinéma de la semaine",
-    "link": "https://www.liberation.fr/culture/cinema/roma-elastica-i-play-rocky-reprise-de-mysterious-skin-nos-critiques-des-sorties-cinema-de-la-semaine-20261223_N5XKOTWSURB2PKNHH57MHHYZKQ/",
-    "date": "Wed, 23 Dec 2026 06:10:00 +0000",
-    "summary": "«Libé» vous guide dans les sorties cinéma de ce mercredi 23 décembre avec aussi «Jumanji : Bienvenue dans notre monde», «The Education of Jane Cumming» et «The Baltimorons». Bandes-annonces à l’appui."
+    "title": "Vraie-fausse entrée dans la bande de Gaza : Jean-Noël Barrot maintient sa version et se dit victime d’un «torrent de haine»",
+    "link": "https://www.liberation.fr/international/moyen-orient/vraie-fausse-entree-dans-la-bande-de-gaza-jean-noel-barrot-maintient-sa-version-et-se-dit-victime-dun-torrent-de-haine-20261223_FTSXTPH23VC7VLI6LOD6L4BZUA/",
+    "date": "Wed, 23 Dec 2026 13:25:37 +0000",
+    "summary": "Alors que la presse israélienne conteste qu’il soit réellement entré dans le territoire palestinien, comme il l’a affirmé lundi, le ministre des Affaires étrangères a dénoncé ce mercredi une polémique alimentée par «l’extrême droite raciste israélienne» et «l’extrême gauche pro-Hamas»."
   },
   {
-    "id": "c28cc05cb27a68692b18201f9c7689b1",
+    "id": "a69dcc56c18348227c646ebc3a5ca147",
     "source": "Libération",
-    "title": "«Roma elastica» de Bertrand Mandico, plongée dans les gouffres de Cinecittà",
-    "link": "https://www.liberation.fr/culture/roma-elastica-de-bertrand-mandico-plongee-dans-les-gouffres-de-cinecitta-20261223_FZOAZIIQPNCFPCJ74WQADCLIRY/",
-    "date": "Wed, 23 Dec 2026 05:50:00 +0000",
-    "summary": "Le cinéaste nous entraîne dans une Rome funèbre et débridée du début des années 80, où une actrice hantée par sa jeunesse enfuie se perd dans les affres de la cruelle industrie du cinéma italien."
+    "title": "Quel qu’il soit, le futur président ne pourra pas grand-chose pour les Français, par Eric Jozsef",
+    "link": "https://www.liberation.fr/idees-et-debats/opinions/quel-quil-soit-le-futur-president-ne-pourra-pas-grand-chose-pour-les-francais-par-eric-jozsef-20261223_ALY7M5LPORCSBMGRXNTIAG6TXQ/",
+    "date": "Wed, 23 Dec 2026 12:43:00 +0000",
+    "summary": "La peur d’une arrivée au pouvoir de l’extrême droite pourra peut-être encore fonctionner pour 2027. Quoi qu’il en soit, tout président sera confronté à la perte de la souveraineté de la France, qui continue d’exister au niveau européen, malgré son affaiblissement dans le monde, fait valoir notre correspondant à Rome."
   },
   {
-    "id": "89c21e2e97646b90fb48e93c20b8c993",
-    "source": "Libération",
-    "title": "«On voit des filles de 13 ans faire les choufs» : à Nantes, une lutte au quotidien pour empêcher les ados de tomber dans le narcotrafic",
-    "link": "https://www.liberation.fr/societe/on-voit-des-filles-de-13-ans-faire-les-choufs-a-nantes-une-lutte-au-quotidien-pour-empecher-les-ados-de-tomber-dans-le-narcotrafic-20261223_RAPCZPXGCBGYNM23EDM25AIZ3Q/",
-    "date": "Wed, 23 Dec 2026 05:42:00 +0000",
-    "summary": "Le nombre de mineurs mis en cause dans ce type d’affaires a bondi de 55 % en dix ans, selon une note de l’Office antistupéfiants dévoilée par France Info mardi 22 décembre. Dans la préfecture du Loire-Atlantique, l’association de quartier Casse ta routine tente de les détourner de l’argent facile."
-  },
-  {
-    "id": "d9b7b7194a8bf78554f3ec77ce30a411",
-    "source": "Libération",
-    "title": "Mort de Clint Eastwood : bon, brut et géant",
-    "link": "https://www.liberation.fr/culture/cinema/mort-de-clint-eastwood-bon-brut-et-geant-20261223_36FL2O3QMFBPZJJ36JVOVEPODM/",
-    "date": "Wed, 23 Dec 2026 05:33:16 +0000",
-    "summary": "Découvert chez Sergio Leone, acteur incontournable depuis «l’Inspecteur Harry», il était devenu un cinéaste prolifique et encensé, d’«Impitoyable» à «Sur la route de Madison». Figure majeure de Hollywood à la longévité exceptionnelle, il est mort mardi 22 décembre à 96 ans."
-  },
-  {
-    "id": "3ba2f95c2d3e242a94fdb0e8532406b6",
-    "source": "Libération",
-    "title": "Aux Philippines, la chute de Sara Duterte rebat les cartes de la guerre des clans",
-    "link": "https://www.liberation.fr/international/asie-pacifique/aux-philippines-la-chute-de-sara-duterte-rebat-les-cartes-de-la-guerre-des-clans-20261223_CUWTUBCFYJFWTOIIMACRTAMMVU/",
-    "date": "Wed, 23 Dec 2026 05:31:00 +0000",
-    "summary": "La destitution de la vice-présidente, favorite de la présidentielle de 2028, ouvre une bataille de succession dans les deux familles qui dominent la vie politique de l’archipel."
-  },
-  {
-    "id": "57063e2a60e1641dd280403d4121f795",
-    "source": "Libération",
-    "title": "«Mysterious Skin» de Gregg Araki en version restaurée : au temps cassé des souvenirs",
-    "link": "https://www.liberation.fr/culture/mysterious-skin-de-gregg-araki-au-temps-casse-des-souvenirs-20261223_DIX7YUXXMFDJTIOFKERV52WJMY/",
-    "date": "Wed, 23 Dec 2026 05:13:00 +0000",
-    "summary": "De retour au cinéma, le chef-d’œuvre du cinéaste américain raconte la rencontre de deux hommes aux enfances saccagées par la violence et les fictions forgées pour y survivre. Un déferlement d’émotion."
-  },
-  {
-    "id": "b7f3c8506bd786413f8754a5cd3d397c",
-    "source": "Libération",
-    "title": "Grippe, Covid, bronchiolite... A l’approche du pic épidémique, Samu et hôpitaux tentent d’encaisser le choc : «C’est juste un hiver de plus à saturation»",
-    "link": "https://www.liberation.fr/societe/sante/grippe-covid-bronchiolite-a-lapproche-du-pic-epidemique-samu-et-hopitaux-tentent-dencaisser-le-choc-cest-juste-un-hiver-de-plus-a-saturation-20261223_KAUS7FYDONBBBFFI6EZITLPCVE/",
-    "date": "Wed, 23 Dec 2026 05:02:00 +0000",
-    "summary": "Si la situation est comparable à celle de l’an dernier, cette fin d’année est rude pour les urgences face aux épidémies hivernales, notamment en Ile-de-France et dans les Hauts-de-France. Partout, les soignants appellent au respect des gestes barrières."
-  },
-  {
-    "id": "38339b1dbccd02eb6017915179d4ab71",
+    "id": "8fe603c056785c1cca8062c00a99807c",
     "source": "BFMTV",
-    "title": "\"La volonté de la France est d'accompagner le Liban dans sa démarche de souveraineté sur la totalité de son territoire\", déclare Catherine Vautrin, ministre des Armées",
-    "link": "https://www.bfmtv.com/politique/video-la-volonte-de-la-france-est-d-accompagner-le-liban-dans-sa-demarche-de-souverainete-sur-la-totalite-de-son-territoire-declare-catherine-vautrin-ministre-des-armees_VN-202612230210.html",
-    "date": "Wed, 23 Dec 2026 07:56:42 GMT",
-    "summary": "Catherine Vautrin, ministre des Armées et des Anciens combattants, était l’invitée du Face à Face ce mercredi 23 décembre sur BFMTV et RMC.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/sQ5yh4_1T-VJe6FzIKSpOfFv5PQ=/0x0:1280x720/800x0/images/La-volonte-de-la-France-est-d-accompagner-le-Liban-dans-sa-demarche-de-souverainete-sur-la-totalite-de-son-territoire-declare-Catherine-Vautrin-ministre-des-Armees-2406374.jpg\" />"
+    "title": "Argentine: le président Javier Milei se moque de l'opposition au Parlement en mimant des pleurs",
+    "link": "https://www.bfmtv.com/international/video-argentine-le-president-javier-milei-se-moque-de-l-opposition-au-parlement-en-mimant-des-pleurs_VN-202612230472.html",
+    "date": "Wed, 23 Dec 2026 15:33:47 GMT",
+    "summary": "Ce mardi 22 décembre, alors que le Parlement argentin venait de voter le très contesté budget 2027, Javier Milei a fait irruption et s'est moqué de l'opposition de gauche et péroniste. Il a mimé des larmes avant de chanter avec les députés de son camp.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/gftLrr7lwB5CvqjLBURiSeeRlt4=/0x0:1280x720/800x0/images/Argentine-le-president-Javier-Milei-se-moque-de-l-opposition-au-Parlement-en-mimant-des-pleurs-2406575.jpg\" />"
   },
   {
-    "id": "453754e16dc5a00c78abc12820676781",
+    "id": "82ba5911fd12a1262036320ce19dfead",
     "source": "BFMTV",
-    "title": "DIRECT. Clint Eastwood est mort à l'âge de 96 ans, pluie d'hommages au monument d'Hollywood",
-    "link": "https://www.bfmtv.com/culture/cinema-series/direct-clint-eastwood-est-mort-a-l-age-de-96-ans-pluie-d-hommages-au-monument-d-hollywood_LN-202612230041.html",
-    "date": "Wed, 23 Dec 2026 05:00:58 GMT",
-    "summary": "Dans la nuit de mardi à ce mercredi 23 décembre, le monde du cinéma a appris la mort de la légende Clint Eastwood, à l'âge de 96 ans. Les hommages se multiplient pour le cinéaste. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/YXgfQgq3-mKnrZnYaGEBXKrSaxo=/5x98:1301x827/800x0/images/Clint-Eastwood-dans-Une-poignee-de-dollars-de-Sergio-Leone-1900632.jpg\" />"
+    "title": "DIRECT. Présidentielle: le changement de dates acté par l'Élysée \"après nouvelle consultation des forces politiques\"",
+    "link": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-le-changement-de-dates-acte-par-l-elysee-apres-nouvelle-consultation-des-forces-politiques_LN-202612230463.html",
+    "date": "Wed, 23 Dec 2026 15:23:12 GMT",
+    "summary": "L'Élysée a annoncé ce mercredi 23 décembre que l'élection présidentielle se déroulera finalement les 11 et 25 avril, au lieu du 18 avril et du 2 mai. Une partie des candidats souhaitaient avancer ces dates, notamment en raison d'un second tour tombant le lendemain du 1er-Mai.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/yfgyw8mMeWSOGf79aECwOj4XJto=/0x105:2048x1257/800x0/images/Une-personne-depose-un-bulletin-de-vote-lors-des-elections-parlementaires-europeennes-dans-un-bureau-de-vote-de-la-mairie-de-Trappes-le-26-mai-2019-1876937.jpg\" />"
   },
   {
-    "id": "63912e9934cb4546e5c09a7e0a06c789",
+    "id": "e6a195b3cfe708ca361430f8d366aee7",
     "source": "BFMTV",
-    "title": "\"Au moment où nous nous parlons il n'y a pas de sujet de troupes françaises en Ukraine\", réaffirme Catherine Vautrin, ministre des Armées",
-    "link": "https://www.bfmtv.com/politique/video-au-moment-ou-nous-nous-parlons-il-n-y-a-pas-de-sujet-de-troupes-francaises-en-ukraine-reaffirme-catherine-vautrin-ministre-des-armees_VN-202612230205.html",
-    "date": "Wed, 23 Dec 2026 07:54:52 GMT",
-    "summary": "Catherine Vautrin, ministre des Armées, était l'invitée du Face à Face d'Apolline de Malherbe sur BFMTV et RMC.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/JdAOFDkx0qMWcl-9HInnCRR9Du8=/0x0:1280x720/800x0/images/Au-moment-ou-nous-nous-parlons-il-n-y-a-pas-de-sujet-de-troupes-francaises-en-Ukraine-reaffirme-Catherine-Vautrin-ministre-des-Armees-2406371.jpg\" />"
+    "title": "Intérim à la tête de l’ONU: la réaction du secrétaire général António Guterres",
+    "link": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-interim-a-la-tete-de-l-onu-la-reaction-du-secretaire-general-antonio-guterres_VN-202612230470.html",
+    "date": "Wed, 23 Dec 2026 15:29:56 GMT",
+    "summary": "Le secrétaire général de l'ONU, António Guterres, réagit ce mercredi 23 décembre au vote du Conseil de sécurité qui, ne parvenant pas à désigner un nouveau secrétaire général, recommande Catherine Pollard, une haute responsable chargée de la gestion de l'organisation, pour assurer la direction par intérim de celle-ci.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/Nc_P8l3csSbiT5FRqzvSmLS7yCw=/0x0:1280x720/800x0/images/Interim-a-la-tete-de-l-ONU-la-reaction-du-secretaire-general-Antonio-Guterres-2406572.jpg\" />"
   },
   {
-    "id": "42f8c44634641b90f997ac53e17d8986",
+    "id": "9ab211ea99b8cfca9599f61f2fc82edc",
     "source": "BFMTV",
-    "title": "Italie : le budget 2027 adopté avant les élections",
-    "link": "https://www.bfmtv.com/economie/replay-emissions/good-morning-business/video-italie-le-budget-2027-adopte-avant-les-elections_VN-202612230203.html",
-    "date": "Wed, 23 Dec 2026 07:53:52 GMT",
-    "summary": "Le Parlement italien a approuvé le budget 2027, qui prévoit notamment un allègement fiscal pour les ménages en difficulté. Une mesure portée par Giorgia Meloni, à l’approche des prochaines élections.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/ztrtktZVq13Iyg4BzWk1TLoPTLI=/0x0:1280x720/800x0/images/Italie-le-budget-2027-adopte-avant-les-elections-2406370.jpg\" />"
+    "title": "Les points de vos cartes de fidélité commencent à expirer fin décembre: voici les dates pour chaque enseigne",
+    "link": "https://rmc.bfmtv.com/conso/alimentation/grande-distribution/les-points-de-vos-cartes-de-fidelite-commencent-a-expirer-fin-decembre-voici-les-dates-pour-chaque-enseigne_AN-202612230464.html",
+    "date": "Wed, 23 Dec 2026 15:24:43 GMT",
+    "summary": "Dans la plupart des grandes enseignes, l'argent accumulé sur votre carte de fidélité expire à une date fixe. Celle-ci varie selon le magasin, mais intervient toujours en début d'année. Voire le 31 décembre pour Monoprix et Boulanger. Anticipez bien ces dates pour éviter du pouvoir d'achat.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/xFA1g5OpaPlaBFl9ai4aMrE-YsU=/0x106:2048x1258/800x0/images/cartes-fidelite-supermarches-2207793.jpg\" />"
   },
   {
-    "id": "bef65dda01ecba897f42081a9334daca",
+    "id": "6841792a9efa4684c039523a323b40f2",
     "source": "BFMTV",
-    "title": "\"Être en capacité de produire des intercepteurs en Ukraine\": Catherine Vautrin, ministre des Armées, détaille le soutien français promis par Emmanuel Macron",
-    "link": "https://www.bfmtv.com/international/asie/russie/video-etre-en-capacite-de-produire-des-intercepteurs-en-ukraine-catherine-vautrin-ministre-des-armees-detaille-le-soutien-francais-promis-par-emmanuel-macron_VN-202612230200.html",
-    "date": "Wed, 23 Dec 2026 07:51:39 GMT",
-    "summary": "Catherine Vautrin, ministre des Armées et des Anciens combattants, était l’invitée du Face à Face ce mercredi 23 décembre sur BFMTV et RMC.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/z58okSI7zk8IdhD3A6WjkILW7UU=/0x0:1280x720/800x0/images/Etre-en-capacite-de-produire-des-intercepteurs-en-Ukraine-Catherine-Vautrin-ministre-des-Armees-detaille-le-soutien-francais-promis-par-Emmanuel-Macron-2406367.jpg\" />"
+    "title": "Nouvelles dates de l'élection présidentielle: \"Je pense qu'il n'y avait pas d'enjeux à les décaler\", déclare Roubaud Quashie, porte-parole du PCF",
+    "link": "https://www.bfmtv.com/politique/elections/presidentielle/video-nouvelles-dates-de-l-election-presidentielle-je-pense-qu-il-n-y-avait-pas-d-enjeux-a-les-decaler-declare-roubaud-quashie-porte-parole-du-pcf_VN-202612230465.html",
+    "date": "Wed, 23 Dec 2026 15:24:12 GMT",
+    "summary": "Après plusieurs semaines de tractations, les dates de l'élection présidentielle sont officiellement modifiées, annonce le gouvernement. Elles passeront du 18 avril au 11 avril pour le premier tour et du 2 mai au 25 avril pour le second tour.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/GCzIleUk_qOKLQmBbOU4l5E6nHM=/0x0:1280x720/800x0/images/Nouvelles-dates-de-l-election-presidentielle-Je-pense-qu-il-n-y-avait-pas-d-enjeux-a-les-decaler-declare-Roubaud-Quashie-porte-parole-du-PCF-2406568.jpg\" />"
   },
   {
-    "id": "ed83962f976bb09af11bb494260dabec",
+    "id": "11080b9e2cc7658bf84eac42812a1873",
     "source": "BFMTV",
-    "title": "\"Ce n'est pas un sujet\": la ministre des Armées exclut toujours à ce stade l'envoi de troupes françaises en Ukraine",
-    "link": "https://www.bfmtv.com/politique/gouvernement/ce-n-est-pas-un-sujet-la-ministre-des-armees-exclut-toujours-a-ce-stade-l-envoi-de-troupes-francaises-en-ukraine_AN-202612230196.html",
-    "date": "Wed, 23 Dec 2026 07:50:59 GMT",
-    "summary": "La ministre des Armées, Cathérine Vautrin, a exclu une nouvelle fois l'envoi de troupes françaises sur le sol ukrainiens dans le cadre de la guerre avec la Russie. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/yUZuR23g38XAL-T6s3WuMKPPycY=/0x0:1920x1080/800x0/images/La-ministre-des-Armees-Catherine-Vautrin-sur-BFMTV-RMC-le-23-decembre-2026-2406350.jpg\" />"
+    "title": "Eurazeo pénalisé, prévoit un net repli de la valeur de son portefeuille cette année - 23/12",
+    "link": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/video-eurazeo-penalise-prevoit-un-net-repli-de-la-valeur-de-son-portefeuille-cette-annee-23-12_VN-202612230468.html",
+    "date": "Wed, 23 Dec 2026 15:22:32 GMT",
+    "summary": "Ce mercredi 23 décembre, Thibault François, co-fondateur et associé de Fastea Capital, s'est penché sur l'éventualité d'une triple alliance dans l'automobile japonaise, la bérézina du secteur auto européen en 2026, le réveil du CAC 40 en cette fin d'année, ainsi que 2027 en tant qu'année pleine d'incertitudes pour les marchés, dans l'émission BFM Bourse présentée par Guillaume Sommerer. BFM Bourse est à voir ou écouter du lundi au vendredi sur BFM Business.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/o60o8xJcfROzKJwmJ95V3Rssa9k=/0x0:1280x720/800x0/images/Eurazeo-penalise-prevoit-un-net-repli-de-la-valeur-de-son-portefeuille-cette-annee-23-12-2406570.jpg\" />"
   },
   {
-    "id": "d2e1ff624139c3637b6cd5988e3540a4",
+    "id": "570f0914220da38ffe93481471bf0df2",
     "source": "BFMTV",
-    "title": "Théâtre des Célestins : 4 spectacles pour Noël",
-    "link": "https://www.bfmtv.com/lyon/replay-emissions/bonjour-lyon/video-theatre-des-celestins-4-spectacles-pour-noel_VN-202612230195.html",
-    "date": "Wed, 23 Dec 2026 07:46:26 GMT",
-    "summary": "Théâtre des Célestins : 4 spectacles pour Noël<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/QLpi49L_A4DPS8qZyzq4ReDnq1s=/0x0:1280x720/800x0/images/Theatre-des-Celestins-4-spectacles-pour-Noel-2406364.jpg\" />"
+    "title": "Faute d'accord sur les prix, des produits Danone, Magnum, Mondelez et Kronenbourg ne seront bientôt plus disponibles dans les rayons d'Intermarché",
+    "link": "https://www.bfmtv.com/economie/consommation/faute-d-accord-sur-les-prix-des-produits-danone-magnum-mondelez-et-kronenbourg-ne-seront-bientot-plus-disponibles-dans-les-rayons-d-intermarche_AD-202612230460.html",
+    "date": "Wed, 23 Dec 2026 15:22:05 GMT",
+    "summary": "Sont concernés les produits des quatre grandes multinationales avec lesquelles traite la centrale d'achat européenne d'Intermarché et Netto, nommée Everest, qui oeuvre également pour Auchan et Casino.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/10IH4BVVi7wKDWZDqdTC7D_mR7o=/0x121:2048x1273/800x0/images/Thierry-Cotillard-2196487.jpg\" />"
   },
   {
-    "id": "d416542984fbeb40e0be551200a7e29a",
+    "id": "5d40be21ad2ad593a476a8d15f6c7cef",
     "source": "BFMTV",
-    "title": "Menace russe: \"Il faut être extrêmement vigilant\", lance Catherine Vautrin aux entreprises travaillant pour l'industrie militaire",
-    "link": "https://www.bfmtv.com/politique/video-menace-russe-il-faut-etre-extremement-vigilant-lance-catherine-vautrin-aux-entreprises-travaillant-pour-l-industrie-militaire_VN-202612230194.html",
-    "date": "Wed, 23 Dec 2026 07:45:30 GMT",
-    "summary": "Catherine Vautrin, ministre des Armées et des Anciens combattants, était l’invitée du Face à Face ce mercredi 23 décembre sur BFMTV et RMC.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/63yqX6n8wfRs-NLpo1ISfCrSVDA=/0x0:1280x720/800x0/images/Menace-russe-Il-faut-etre-extremement-vigilant-lance-Catherine-Vautrin-aux-entreprises-travaillant-pour-l-industrie-militaire-2406363.jpg\" />"
+    "title": "Présidentielle 2027: les dates de l'élection avancées aux 11 et 25 avril",
+    "link": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-les-dates-de-l-election-avancees-aux-11-et-25-avril_VN-202612230466.html",
+    "date": "Wed, 23 Dec 2026 15:21:35 GMT",
+    "summary": "Les deux tours de l'élection présidentielle étaient fixés depuis cet été au 18 avril et au 2 mai 2027. Mais dans la classe politique beaucoup plaidaient pour un décalage des dates du scrutin afin de ne pas organiser un second tour au lendemain du 1er mai.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/0u_4NuY1PcykYmsVSw_tblWfRCE=/0x0:1280x720/800x0/images/Presidentielle-2027-les-dates-de-l-election-avancees-aux-11-et-25-avril-2406569.jpg\" />"
   },
   {
-    "id": "b08dec14948c48ed4ff751c648be0ed1",
+    "id": "ed72ff28f706d7a78ca158e96b638670",
     "source": "BFMTV",
-    "title": "Gadi Eisenkot, Premier ministre israélien, qualifie Donald Trump de \"meilleur ami d'Israël\"",
-    "link": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-gadi-eisenkot-premier-ministre-israelien-qualifie-donald-trump-de-meilleur-ami-d-israel_VN-202612230193.html",
-    "date": "Wed, 23 Dec 2026 07:45:26 GMT",
-    "summary": "Gadi Eisenkot et Donald Trump ont tenu un point presse après leur première rencontre, en Floride, mardi 22 décembre.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/ATJnTkmWeDAL55izQKBiRY1OnIQ=/0x0:1280x720/800x0/images/Gadi-Eisenkot-Premier-ministre-israelien-qualifie-Donald-Trump-de-meilleur-ami-d-Israel-2406362.jpg\" />"
+    "title": "Après plusieurs semaines de tractations, les dates de l'élection présidentielle sont officiellement avancées aux 11 et 25 avril",
+    "link": "https://www.bfmtv.com/politique/elections/presidentielle/video-apres-plusieurs-semaines-de-tractations-les-dates-de-l-election-presidentielle-sont-officiellement-avancees-aux-11-et-25-avril_VN-202612230461.html",
+    "date": "Wed, 23 Dec 2026 15:20:15 GMT",
+    "summary": "Cette fois, c'est officiel. Les dates de l'élection présidentielle sont modifiées. Après des semaines de tractations, le gouvernement a officialisé la décision ce 23 décembre 2026. Le premier tour est désormais prévu le 11 avril et le second tour le 25 avril. Initialement, le scrutin était organisé les 18 avril et 2 mai.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/BMIEgJ341hrVRTzBUwRUuI85jVU=/0x0:1280x720/800x0/images/Apres-plusieurs-semaines-de-tractations-les-dates-de-l-election-presidentielle-sont-officiellement-avancees-aux-11-et-25-avril-2406567.jpg\" />"
   },
   {
-    "id": "6117cf5847bfb8e3bce2613bec5f48c7",
+    "id": "7b21292172bd18599c0661980a0f2ca0",
     "source": "BFMTV",
-    "title": "Clint Eastwood, 1er prix Lumière, s'est éteint",
-    "link": "https://www.bfmtv.com/lyon/replay-emissions/bonjour-lyon/video-clint-eastwood-1er-prix-lumiere-s-est-eteint_VN-202612230190.html",
-    "date": "Wed, 23 Dec 2026 07:41:59 GMT",
-    "summary": "Clint Eastwood, 1er prix Lumière, s'est éteint<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/aaYKWkscH-yAZ2tAM4l6cJZr_l4=/0x0:1280x720/800x0/images/Clint-Eastwood-1er-prix-Lumiere-s-est-eteint-2406360.jpg\" />"
+    "title": "Donald Trump rend hommage à Clint Eastwood, \"l'un des rares à Hollywood à avoir eu le courage d'afficher des idées conservatrices\"",
+    "link": "https://www.bfmtv.com/people/hommage/donald-trump-rend-hommage-a-clint-eastwood-l-un-des-rares-a-hollywood-a-avoir-eu-le-courage-d-afficher-des-idees-conservatrices_AD-202612230458.html",
+    "date": "Wed, 23 Dec 2026 15:18:52 GMT",
+    "summary": "Le président américain a rendu hommage ce mercredi à l'acteur Clint Eastwood, disparu à l'âge de 96 ans, et rare soutien du camp républicain à Hollywood.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/hOo_6aDntfcQ7EmyXed-WCUM2Jk=/4x3:1252x705/800x0/images/-165386.jpg\" />"
   },
   {
-    "id": "b87eb60e17d586d45f0bf79a605fc7ba",
+    "id": "0705bdc0a43a3046d4453b648dbbc178",
     "source": "BFMTV",
-    "title": "\"Nous savons que les menaces hybrides sont nombreuses, elles concernent différents sujets\", assure Catherine Vautrin, ministre des Armées",
-    "link": "https://www.bfmtv.com/politique/video-nous-savons-que-les-menaces-hybrides-sont-nombreuses-elles-concernent-differents-sujets-assure-catherine-vautrin-ministre-des-armees_VN-202612230189.html",
-    "date": "Wed, 23 Dec 2026 07:40:52 GMT",
-    "summary": "Catherine Vautrin, ministre des Armées, était l'invitée du Face à Face d'Apolline de Malherbe sur BFMTV et RMC.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/UoUXXtABwO9ReF1vAhHETqnRvBw=/0x0:1280x720/800x0/images/Nous-savons-que-les-menaces-hybrides-sont-nombreuses-elles-concernent-differents-sujets-assure-Catherine-Vautrin-ministre-des-Armees-2406359.jpg\" />"
+    "title": "Présidentielle 2027: les dates de l'élection avancées aux 11 et 25 avril",
+    "link": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-les-dates-de-l-election-avancees-aux-11-et-25-avril_VN-202612230459.html",
+    "date": "Wed, 23 Dec 2026 15:17:05 GMT",
+    "summary": "Après plusieurs semaines de tractations, les dates de l'élection présidentielle sont officiellement modifiées, annonce le gouvernement. Elles passeront du 18 avril au 11 avril pour le premier tour et du 2 mai au 25 avril pour le second tour.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/TqbgC4rSPdoTK72Zya6rMX4UD_w=/0x0:1280x720/800x0/images/Presidentielle-2027-les-dates-de-l-election-avancees-aux-11-et-25-avril-2406566.jpg\" />"
   },
   {
-    "id": "8de06b87603a60be32c2f3221476fd7d",
+    "id": "e7f58575ee5e9a24e29f6861298477cd",
     "source": "BFMTV",
-    "title": "Endoume - OL : rdb le 8 janvier, mais pas au vélodrome",
-    "link": "https://www.bfmtv.com/lyon/replay-emissions/bonjour-lyon/video-endoume-ol-rdb-le-8-janvier-mais-pas-au-velodrome_VN-202612230188.html",
-    "date": "Wed, 23 Dec 2026 07:40:26 GMT",
-    "summary": "Endoume - OL : rdb le 8 janvier, mais pas au vélodrome<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/MZLsMwMIyBqJBIq9jfaaAq-25Jc=/0x0:1280x720/800x0/images/Endoume-OL-rdb-le-8-janvier-mais-pas-au-velodrome-2406358.jpg\" />"
+    "title": "Présidentielle 2027: pourquoi les dates du scrutin ont été avancées?",
+    "link": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-pourquoi-les-dates-du-scrutin-ont-ete-avancees_VN-202612230456.html",
+    "date": "Wed, 23 Dec 2026 15:14:01 GMT",
+    "summary": "Cette fois, c'est officiel. Les dates de l'élection présidentielle sont modifiées. Après des semaines de tractations, le gouvernement a officialisé la décision ce 23 décembre 2026. Le premier tour est désormais prévu le 11 avril et le second tour le 25 avril. Initialement, le scrutin était organisé les 18 avril et 2 mai.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/59n0-AsFH8KF6zKKPoEOTY-AoBs=/0x0:1280x720/800x0/images/Presidentielle-2027-pourquoi-les-dates-du-scrutin-ont-ete-avancees-2406565.jpg\" />"
   },
   {
-    "id": "62b1e84bba2864ba1056a864e81d1599",
+    "id": "3665722acc17091b532a63c5d71e0ad9",
     "source": "BFMTV",
-    "title": "Fêtes : gare aux contrôles sur les routes",
-    "link": "https://www.bfmtv.com/lyon/replay-emissions/bonjour-lyon/video-fetes-gare-aux-controles-sur-les-routes_VN-202612230187.html",
-    "date": "Wed, 23 Dec 2026 07:38:50 GMT",
-    "summary": "Fêtes : gare aux contrôles sur les routes<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/bueG5Ks5eY-JMX63cActX1CZ2J4=/0x0:1280x720/800x0/images/Fetes-gare-aux-controles-sur-les-routes-2406357.jpg\" />"
+    "title": "Présidentielle 2027: l'Élysée avance d'une semaine les dates du scrutin aux 11 et 25 avril 2027",
+    "link": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-l-elysee-avance-d-une-semaine-les-dates-du-scrutin-aux-11-et-25-avril-2027_VN-202612230450.html",
+    "date": "Wed, 23 Dec 2026 15:03:49 GMT",
+    "summary": "Les deux tours de l'élection présidentielle étaient fixés depuis cet été au 18 avril et au 2 mai 2027. Mais dans la classe politique beaucoup plaidaient pour un décalage des dates du scrutin afin de ne pas organiser un second tour au lendemain du 1er mai.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/mzht-ulzfd8JdqgboKBFZwVKop4=/0x0:1280x720/800x0/images/Presidentielle-2027-l-Elysee-avance-d-une-semaine-les-dates-du-scrutin-aux-11-et-25-avril-2027-2406558.jpg\" />"
   },
   {
-    "id": "45b31ede40d7b8a61f53044722eeffb5",
+    "id": "194bae6426b03c669ebd23f2f2845552",
     "source": "BFMTV",
-    "title": "Un médicament contre le cancer indisponible en France",
-    "link": "https://www.bfmtv.com/economie/replay-emissions/good-morning-business/video-un-medicament-contre-le-cancer-indisponible-en-france_VN-202612230186.html",
-    "date": "Wed, 23 Dec 2026 07:37:44 GMT",
-    "summary": "Disponible en Europe depuis novembre, le Rasonque n’est toujours pas accessible en France. Une demande d’accès précoce a été déposée en urgence, une position de force pour le labo afin de négocier son prix<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/wS0KOHxXde7oa3EIJP_MJZUH9qU=/0x0:1280x720/800x0/images/Un-medicament-contre-le-cancer-indisponible-en-France-2406356.jpg\" />"
+    "title": "Présidentielle 2027: les dates de l'élection avancées aux 11 et 25 avril",
+    "link": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-les-dates-de-l-election-avancees-aux-11-et-25-avril_AN-202612230446.html",
+    "date": "Wed, 23 Dec 2026 15:00:24 GMT",
+    "summary": "Après plusieurs semaines de tractations, les dates de l'élection présidentielle sont officiellement modifiées, annonce le gouvernement. Elles passeront du 18 avril au 11 avril pour le premier tour et du 2 mai au 25 avril pour le second tour.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/K8Hc8VviiNEBHrfXF0uHd8KXexI=/0x0:2048x1152/800x0/images/Une-personne-deposant-son-bulletin-dans-l-urne-au-Touquet-Pas-de-Calais-lors-du-premier-tour-des-elections-municipales-ce-dimanche-15-mars-2026-2252814.jpg\" />"
   },
   {
-    "id": "150d38bbaf816b909e5665d71e31ef28",
+    "id": "f033c37651d63111efb9b390e2e50b5a",
     "source": "BFMTV",
-    "title": "L'ÉDITO POLITIQUE - Le changement des dates de l'élection présidentielle est la \"piste privilégiée\"",
-    "link": "https://www.bfmtv.com/politique/video-l-edito-politique-le-changement-des-dates-de-l-election-presidentielle-est-la-piste-privilegiee_VN-202612230182.html",
-    "date": "Wed, 23 Dec 2026 07:31:33 GMT",
-    "summary": "Les deux tours de l'élection présidentielle sont fixés depuis cet été au 18 avril et au 2 mai 2027. Mais dans la classe politique beaucoup plaident pour un décalage des dates du scrutin afin de ne pas organiser un second tour au lendemain du 1er mai.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/Ss4QE8qoV1S-AHuLRYMirqzPkHc=/0x0:1280x720/800x0/images/L-EDITO-POLITIQUE-Le-changement-des-dates-de-l-election-presidentielle-est-la-piste-privilegiee-2406351.jpg\" />"
+    "title": "La baisse des prix du carburant ne suffit pas à réduire l'inflation aux États-Unis qui reste proche des 4% sur un an en novembre",
+    "link": "https://www.bfmtv.com/economie/la-baisse-des-prix-du-carburant-ne-suffit-pas-a-reduire-l-inflation-aux-etats-unis-qui-reste-proche-des-4-sur-un-an-en-novembre_AD-202612230445.html",
+    "date": "Wed, 23 Dec 2026 14:59:46 GMT",
+    "summary": "L'indice PCE publié ce mercredi par le département du Commerce indique que les États-Unis affichent une inflation de 3,8% sur un an. Celle-ci a grimpé de 0,1 point en novembre, malgré la chute des prix des carburants.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/e3o25nWYZL3AKA7WzigqnT3DgOk=/0x106:2048x1258/800x0/images/Le-prix-du-diesel-bat-un-nouveau-record-aux-Etats-Unis-2343721.jpg\" />"
   }
 ]
