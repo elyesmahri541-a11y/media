@@ -1,5 +1,29 @@
 [
   {
+    "id": "c7b3e09775740e58079fcfa765cb343c",
+    "source": "Mediapart",
+    "title": "Librairies Gibert en difficulté: la bataille pour éviter la mainmise des milliardaires",
+    "link": "https://www.mediapart.fr/journal/economie-et-social/241226/librairies-gibert-en-difficulte-la-bataille-pour-eviter-la-mainmise-des-milliardaires",
+    "date": "Thu, 24 Dec 2026 08:21:59 +0100",
+    "summary": "Alors que le groupe de librairies indépendantes fait face à un risque de liquidation, plusieurs pistes de reprise restent ouvertes. Mais les syndicats s’inquiètent des conséquences pour les salariés et pour la diversité culturelle et éditoriale que défend l’enseigne depuis plus d’un siècle."
+  },
+  {
+    "id": "bb470c56f5b87f1b412660294335f626",
+    "source": "Mediapart",
+    "title": "En Serbie, la Liste étudiante choisit son premier ministre, mais pas encore son cap",
+    "link": "https://www.mediapart.fr/journal/international/241226/en-serbie-la-liste-etudiante-choisit-son-premier-ministre-mais-pas-encore-son-cap",
+    "date": "Thu, 24 Dec 2026 07:52:01 +0100",
+    "summary": "La Serbie retourne aux urnes dimanche pour une présidentielle sans surprise, alors que la Liste étudiante vient enfin de choisir son candidat au poste de premier ministre. Le gouvernement reste à former, mais les divisions politiques s’accentuent."
+  },
+  {
+    "id": "ad2421a34e0f9a4c9e3d13072d157f06",
+    "source": "Mediapart",
+    "title": "Les mauvais comptes de Noël des commerçants",
+    "link": "https://www.mediapart.fr/journal/economie-et-social/241226/les-mauvais-comptes-de-noel-des-commercants",
+    "date": "Thu, 24 Dec 2026 07:49:13 +0100",
+    "summary": "Le lobby patronal du commerce de détail tente d’imputer les difficultés du secteur au mouvement social de cet automne 2026. Une stratégie qui dissimule les vraies raisons de ses difficultés, conséquences d’une politique économique soutenue par ce même lobby."
+  },
+  {
     "id": "966037652aec2fa816588727957f0054",
     "source": "Mediapart",
     "title": "Clint Eastwood, du héros réac sulfureux au cinéaste encensé",
@@ -56,44 +80,52 @@
     "summary": "Le syndicat agricole a annoncé son opposition au décret d’application de la loi d’urgence agricole prévoyant des actions de protection des captages d’eau pollués."
   },
   {
-    "id": "5cea426be32005429d7a3a8fe755341d",
-    "source": "Mediapart",
-    "title": "«Mediapart» a répondu à vos questions sur son année 2026",
-    "link": "https://www.mediapart.fr/journal/france/231226/mediapart-repondu-vos-questions-sur-son-annee-2026",
-    "date": "Wed, 23 Dec 2026 12:24:27 +0100",
-    "summary": "Lénaïg Bredoux, codirectrice éditoriale du journal, et Christophe Gueugneau, responsable du central d’édition, ont répondu à vos questions dans le cadre d’un chat."
-  },
-  {
-    "id": "2879a63185bc450a39e1b93b2af566bb",
-    "source": "Mediapart",
-    "title": "Présidentielle: le très net clivage gauche-droite sur les retraites",
-    "link": "https://www.mediapart.fr/journal/economie-et-social/231226/presidentielle-le-tres-net-clivage-gauche-droite-sur-les-retraites",
-    "date": "Wed, 23 Dec 2026 12:24:17 +0100",
-    "summary": "Capitalisation, abandon de la réforme Borne, allongement de la durée de cotisation, hausse ou baisse de l’âge légal… Les candidat·es à la présidentielle se positionnent sur les retraites avec une division flagrante entre la gauche d’un côté et la droite et l’extrême droite de l’autre."
-  },
-  {
-    "id": "0377020e3dd2efa94e9a15fd8961f2be",
-    "source": "Mediapart",
-    "title": "Sur TikTok, la rémunération des créateurs de contenu tient de la loterie",
-    "link": "https://www.mediapart.fr/journal/economie-et-social/231226/sur-tiktok-la-remuneration-des-createurs-de-contenu-tient-de-la-loterie",
-    "date": "Wed, 23 Dec 2026 08:17:20 +0100",
-    "summary": "Des centaines d’euros par vidéo, puis quelques centimes: les vidéastes qui tentent de vivre de TikTok voient leurs gains fondre, sans explication. La plateforme chinoise assume cette opacité et réserve désormais ses bonus les plus généreux à quelques gros comptes, sur invitation."
-  },
-  {
-    "id": "3cbb03f8be3367fb08f1ea325044df24",
+    "id": "72f158e326ea5f3b4e5cfa6d2a4559b3",
     "source": "Le Monde",
-    "title": "Cyberattaques en série : derrière la flambée des fuites de données, des outils d’attaque par IA massivement utilisés",
-    "link": "https://www.lemonde.fr/pixels/article/2026/12/23/cyberattaques-en-serie-derriere-la-flambee-des-fuites-de-donnees-des-outils-d-attaque-par-ia-massivement-utilises_6824871_4408996.html",
-    "date": "Wed, 23 Dec 2026 13:30:11 +0100",
-    "summary": "Ces dernières semaines, un nouveau type d’outil de piratage dopé à l’intelligence artificielle est arrivé dans les mains des pirates. Ultrarapide et persistant, il explique largement l’explosion du nombre d’attaques et de fuites."
+    "title": "Présidentielle 2027 : à quatre mois de l’élection, les « modérés » cherchent toujours leur candidat",
+    "link": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/24/presidentielle-2027-a-quatre-mois-de-l-election-les-moderes-cherchent-toujours-leur-candidat_6825038_6205049.html",
+    "date": "Thu, 24 Dec 2026 05:30:17 +0100",
+    "summary": "Alors qu’Edouard Philippe et Gabriel Attal ont, jusqu’à présent, mené campagne à droite, le MoDem et de nombreux macronistes sont persuadés que la clé de l’élection à venir se trouve auprès des électeurs de droite et de gauche captés par Emmanuel Macron en 2017 et 2022."
   },
   {
-    "id": "5859fc2e8d63e675edc04605154523ab",
+    "id": "48710c182d7f4a98e2174385d547f95d",
     "source": "Le Monde",
-    "title": "Présidentielle 2027 : le premier tour de l’élection avancé au 11 avril et le second tour au 25 avril",
-    "link": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/23/presidentielle-2027-le-premier-tour-de-l-election-avance-au-11-avril-et-le-second-tour-au-25-avril_6824886_6205049.html",
-    "date": "Wed, 23 Dec 2026 16:11:07 +0100",
-    "summary": "Ces nouvelles dates chevauchent les vacances scolaires des trois zones, qui s’étalent du 3 avril au 2 mai. Mais une grande majorité des partis politiques avaient contesté le choix initial de convocation des électeurs le 18 avril et le 2 mai."
+    "title": "Les dérapages des modèles d’IA de pointe d’Anthropic de plus en plus difficiles à détecter",
+    "link": "https://www.lemonde.fr/pixels/article/2026/12/24/les-derapages-des-modeles-d-ia-de-pointe-d-anthropic-de-plus-en-plus-difficiles-a-detecter_6825032_4408997.html",
+    "date": "Thu, 24 Dec 2026 08:54:17 +0100",
+    "summary": "Un institut de recherche en évaluation de l’IA a pu, grâce aux accès donnés par le géant américain, créer des groupes d’agents pour observer leurs actions et identifier d’éventuelles sorties de route."
+  },
+  {
+    "id": "1fc5d5b5b8b778f16d491c3f4b1aa158",
+    "source": "Le Monde",
+    "title": "Les bonnes affaires de la famille Trump, entre mélange des genres et enrichissement personnel, sous surveillance à la veille de Noël",
+    "link": "https://www.lemonde.fr/economie/article/2026/12/24/melange-des-genres-conflit-d-interets-enrichissement-personnel-les-bonnes-affaires-de-la-famille-trump-sous-surveillance-a-la-veille-de-noel_6825043_3234.html",
+    "date": "Thu, 24 Dec 2026 06:00:04 +0100",
+    "summary": "Plusieurs enquêtes de la presse américaine racontent, chacune à sa façon, comment la confusion qui règne entre la figure du président et celle du magnat des affaires est savamment entretenue, à son bénéfice et à celui de ses proches."
+  },
+  {
+    "id": "0c750f3a17db1b02882b3d8f76740084",
+    "source": "Le Monde",
+    "title": "En Ukraine, sous couvert de « trêve de Noël », la Russie intensifie son pilonnage de Zaporijia",
+    "link": "https://www.lemonde.fr/international/article/2026/12/24/en-ukraine-sous-couvert-de-treve-de-noel-la-russie-intensifie-son-pilonnage-de-zaporijia_6825036_3210.html",
+    "date": "Thu, 24 Dec 2026 05:30:00 +0100",
+    "summary": "La ville est la cible d’une intensification des frappes aériennes. En détruisant les ouvrages franchissant le Dniepr et en menaçant d’y lancer un « safari humain » par drones, Moscou cherche à rendre invivable une agglomération vers laquelle ses troupes ne parviennent pas à progresser."
+  },
+  {
+    "id": "ae9e9050018cbe7f58341469782b98fc",
+    "source": "Le Monde",
+    "title": "La dinde de Noël, un marronnier trop réchauffé (et historiquement infondé)",
+    "link": "https://www.lemonde.fr/les-decodeurs/article/2026/12/24/la-dinde-de-noel-un-marronnier-trop-rechauffe-et-historiquement-infonde_6825045_4355770.html",
+    "date": "Thu, 24 Dec 2026 06:00:15 +0100",
+    "summary": "« Cliché de Noël » (2/3). Elle est présentée comme le plat traditionnel des fêtes. Un raccourci trompeur, et qui, aujourd’hui encore, correspond relativement peu à nos assiettes."
+  },
+  {
+    "id": "2f722a3f9ecb1bd62a6dc6bf9b350fe2",
+    "source": "Le Monde",
+    "title": "Série « Harry Potter » : avant même sa sortie, des polémiques en pagaille",
+    "link": "https://www.lemonde.fr/pixels/article/2026/12/24/serie-harry-potter-avant-meme-sa-sortie-des-polemiques-en-pagaille_6825033_4408996.html",
+    "date": "Thu, 24 Dec 2026 05:00:07 +0100",
+    "summary": "Le programme de HBO est boycotté par des fans de la saga à cause des positions de l’autrice, J. K. Rowling, contre les femmes trans, tandis que le choix d’un acteur noir pour interpréter le personnage de Severus Rogue ulcère une partie des internautes."
   },
   {
     "id": "4c96fc4977d0cffea883f48ba6f7fd59",
@@ -104,44 +136,28 @@
     "summary": "De « Sully » à « Un frisson dans la nuit » en passant par « Impitoyable » ou « Million Dollar Baby », plongée dans la filmographie du réalisateur américain."
   },
   {
-    "id": "fd42612d851c07bca7692e6fce27114b",
+    "id": "0443e551a10327129ea5fe9239fb0d81",
     "source": "Le Monde",
-    "title": "Appels aux SAMU, passages aux urgences : les hôpitaux franciliens sous tension avant les fêtes",
-    "link": "https://www.lemonde.fr/societe/article/2026/12/23/appels-aux-samu-passages-aux-urgences-les-hopitaux-franciliens-sous-tension-avant-les-fetes_6824921_3224.html",
-    "date": "Wed, 23 Dec 2026 20:27:10 +0100",
-    "summary": "Alors que les épidémies de grippe, de Covid et de bronchiolite progressent encore dans l’Hexagone, l’activité se tend dans les établissements d’Ile-de-France, l’une des premières régions passée en phase épidémique pour la grippe. Des « records d’appels » au 15 sont rapportés par des médecins qui y exercent."
+    "title": "Au Venezuela, six mois après les séismes, des bénévoles toujours à la recherche des corps perdus de La Guaira : « Je laisserai de la place à la douleur après ma mission »",
+    "link": "https://www.lemonde.fr/international/article/2026/12/24/au-venezuela-six-mois-apres-les-seismes-des-benevoles-toujours-a-la-recherche-des-corps-perdus-de-la-guaira-je-laisserai-de-la-place-a-la-douleur-apres-ma-mission_6825035_3210.html",
+    "date": "Thu, 24 Dec 2026 05:00:25 +0100",
+    "summary": "Des milliers de personnes sont portées disparues dans la zone où la terre a tremblé à deux reprises, le 24 juin, au nord de Caracas. Le bilan officiel, qui n’a pas été actualisé depuis fin août, fait état de plus de 6 500 morts, et des groupes de personnes continuent de fouiller les décombres."
   },
   {
-    "id": "0153511ce80f7091d160bfbe56efdbfe",
+    "id": "678f0b8f80e3cdda62e7799dd46bd9fc",
     "source": "Le Monde",
-    "title": "Depuis la sortie de « GTA VI », le duo français Justice se place en pole position de l’électro internationale",
-    "link": "https://www.lemonde.fr/culture/article/2026/12/23/depuis-la-sortie-de-gta-vi-le-duo-francais-justice-se-place-en-pole-position-de-l-electro-internationale_6824919_3246.html",
-    "date": "Wed, 23 Dec 2026 20:00:07 +0100",
-    "summary": "Xavier de Rosnay et Gaspard Augé, qui ont composé « Grand Theft Auto VI : Original Score », la bande originale du très populaire jeu vidéo, se sont hissés en tête des écoutes des plateformes de musique streaming grâce au single « Flower in a Hurricane »."
+    "title": "« Le vote des vieux n’est pas une opinion qu’on combat, c’est une erreur qu’on corrige » : le cri indigné de trois membres de « TéléVioc »",
+    "link": "https://www.lemonde.fr/idees/article/2026/12/24/le-vote-des-vieux-n-est-pas-une-opinion-qu-on-combat-c-est-une-erreur-qu-on-corrige-le-cri-indigne-de-trois-membres-de-televioc_6825044_3232.html",
+    "date": "Thu, 24 Dec 2026 06:00:15 +0100",
+    "summary": "Dans une tribune au « Monde », Francis Carrier, le fondateur du média en ligne, et les journalistes Laure Adler et Hélène Mathieu déplorent que « les caricatures servent à faire des vieux un problème à gérer plutôt que des citoyens à entendre »."
   },
   {
-    "id": "9125757b9eb5e7479422fe8a2f431ae5",
+    "id": "d3e55f9992aa2df99a89bc21f0649ffd",
     "source": "Le Monde",
-    "title": "La Finlande a abattu un engin volant dans le centre du pays",
-    "link": "https://www.lemonde.fr/international/article/2026/12/23/la-finlande-a-abattu-un-engin-volant-dans-le-centre-du-pays_6824889_3210.html",
-    "date": "Wed, 23 Dec 2026 16:24:40 +0100",
-    "summary": "Au cours des dernières semaines, de multiples incidents se sont produits en mer Baltique non loin du pays nordique, qui se méfie de la menace russe."
-  },
-  {
-    "id": "89a1b11444c7704f41cc7741be52132f",
-    "source": "Le Monde",
-    "title": "« La quatrième chimio de notre fils est annulée, un torrent de larmes nous submerge » : le jour où Vincent a pleuré de joie",
-    "link": "https://www.lemonde.fr/intimites/article/2026/12/23/la-quatrieme-chimio-de-notre-fils-est-annulee-un-torrent-de-larmes-nous-submerge-le-jour-ou-vincent-a-pleure-de-joie_6824907_6190330.html",
-    "date": "Wed, 23 Dec 2026 18:00:27 +0100",
-    "summary": "« Larmes heureuses ». Dans l’enfance ou à l’âge adulte, un petit bonheur du quotidien ou une joie plus profonde les a submergés. Vincent, 44 ans, professionnel de santé à Clermont-Ferrand, revient sur le cancer de son fils, diagnostiqué à l’âge de 5 ans, et sur les traitements qu’il a dû subir."
-  },
-  {
-    "id": "ec33f5b260057ee22bc671ed7b8e6f28",
-    "source": "Le Monde",
-    "title": "EN DIRECT, guerre en Ukraine : début de la trêve de Noël entre Moscou et Kiev",
-    "link": "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-debut-de-la-treve-de-noel-entre-moscou-et-kiev_6823647_3210.html",
-    "date": "Thu, 24 Dec 2026 00:50:21 +0100",
-    "summary": "Le court cessez-le-feu attendu du 24 au 26 décembre sera le premier à entrer en vigueur parmi les trois qui ont été convenus entre Moscou, Kiev et Washington pour les fêtes de fin d’année. « L’Ukraine est prête à assurer de son côté tout ce qui est nécessaire pour que le silence règne », a assuré M. Zelensky, précisant que Kiev répondrait de manière symétrique à toute violation russe."
+    "title": "Quiz de Noël : crèche, sapin, cadeaux sont-ils des symboles chrétiens ou païens ?",
+    "link": "https://www.lemonde.fr/les-decodeurs/article/2016/12/22/quiz-de-noel-creche-sapin-cadeaux-sont-ils-des-symboles-chretiens-ou-paiens_5052964_4355770.html",
+    "date": "Thu, 22 Dec 2016 13:45:22 +0100",
+    "summary": "Testez vos connaissances sur les différentes coutumes et célébrations entourant les fêtes de Noël."
   },
   {
     "id": "b5d8d7bcf62aa3dd958bf5783d35a7f9",
@@ -152,52 +168,108 @@
     "summary": "En raison de réparations complexes, la circulation entre les gares d’Antony et du Guichet reste suspendue. Sur le reste de la ligne, environ deux trains sur trois sont prévus sur le tronçon central, et trois trains sur quatre, au nord, entre Gare du Nord et l’aéroport Paris-Charles-de-Gaulle."
   },
   {
-    "id": "9e528eda9abbd5971deeccc64c9ddd7b",
+    "id": "239d3bc17a4cb56750d33f9c554ff489",
     "source": "Le Monde",
-    "title": "En Espagne, le nouveau Parlement dominé par la droite et l’extrême droite fait sa rentrée",
-    "link": "https://www.lemonde.fr/international/article/2026/12/23/en-espagne-le-nouveau-parlement-domine-par-la-droite-et-l-extreme-droite-fait-sa-rentree_6824914_3210.html",
-    "date": "Wed, 23 Dec 2026 19:23:53 +0100",
-    "summary": "Alors que les conservateurs du Parti populaire et le parti d’extrême droite Vox ont pris le contrôle des Cortes, les deux formations poursuivent dans la plus grande discrétion leurs négociations sur les conditions de leur coalition. La droite espère une investiture à la mi-janvier, avant le prochain Conseil européen."
-  },
-  {
-    "id": "f2f4f2baa618169d6fd3bac0c0f22b84",
-    "source": "Le Monde",
-    "title": "Une superlune sera visible cette nuit en France : nos explications sur les différents « types » de lune qui existent",
-    "link": "https://www.lemonde.fr/sciences/article/2026/12/23/superlune-lune-bleue-lune-de-sang-quelles-sont-les-differences-entre-tous-ces-types-de-pleine-lune_6655920_1650685.html",
-    "date": "Wed, 23 Dec 2026 17:00:24 +0100",
-    "summary": "A l’occasion de la superlune qui devrait briller dans nos ciels dans la nuit du 23 au 24 décembre, « Le Monde » fait le point sur ce que dit l’astronomie des différentes teintes ou tailles que peuvent prendre les pleines lunes."
-  },
-  {
-    "id": "f21110a252e0af39b6b719a01131ee6c",
-    "source": "Le Monde",
-    "title": "Elections dans la fonction publique : derrière le regain de participation, une très forte colère",
-    "link": "https://www.lemonde.fr/politique/article/2026/12/23/elections-dans-la-fonction-publique-derriere-le-regain-de-participation-une-tres-forte-colere_6824911_823448.html",
-    "date": "Wed, 23 Dec 2026 19:00:04 +0100",
-    "summary": "Dévoilés mardi soir, les résultats du scrutin, qui s’est tenu du 3 au 10 décembre, montrent que la hiérarchie entre les syndicats demeure inchangée. La CGT conserve la première place."
-  },
-  {
-    "id": "45774521514d12f69358a48ed4ea0599",
-    "source": "Le Monde",
-    "title": "Dans « Le Maillon fort », l’écrivain et résistant Nuto Revelli redonne voix au chœur des paysannes du Piémont",
-    "link": "https://www.lemonde.fr/livres/article/2026/12/23/dans-le-maillon-fort-l-ecrivain-et-resistant-nuto-revelli-redonne-voix-au-ch-ur-des-paysannes-du-piemont_6824912_3260.html",
-    "date": "Wed, 23 Dec 2026 19:00:09 +0100",
-    "summary": "Constatant le silence des femmes de la campagne, l’ancien soldat a recueilli leurs bouleversants témoignages dans le nord de l’Italie, au cours des années 1970."
-  },
-  {
-    "id": "bf4ee04819a7bba0f8afcef2274698f6",
-    "source": "Le Monde",
-    "title": "Juge qui se récuse, avocats poursuivis pour corruption : l’affaire Kemi Seba s’enlise en Afrique du Sud",
-    "link": "https://www.lemonde.fr/afrique/article/2026/12/23/juge-qui-se-recuse-avocats-poursuivis-pour-corruption-l-affaire-kemi-seba-s-enlise-en-afrique-du-sud_6824906_3212.html",
-    "date": "Wed, 23 Dec 2026 18:00:14 +0100",
-    "summary": "L’activiste suprémaciste noir de 45 ans, arrêté en avril à Pretoria, reste en détention après une nouvelle série de rebondissements judiciaires. Le Béninois, déchu de sa nationalité française en 2024, fait l’objet d’une demande d’extradition de la part de Cotonou."
+    "title": "Quand le transporteur de lingots d’or censé livrer en main propre dépose le colis dans la boîte aux lettres",
+    "link": "https://www.lemonde.fr/argent/article/2026/12/24/quand-le-transporteur-de-lingots-d-or-cense-livrer-en-main-propre-depose-le-colis-dans-la-boite-aux-lettres_6825042_1657007.html",
+    "date": "Thu, 24 Dec 2026 06:00:06 +0100",
+    "summary": "La cour d’appel d’Amiens condamne Elite Express à rembourser au vendeur la valeur de la marchandise disparue, actualisée en fonction de l’envolée du cours de l’once du précieux métal."
   },
   {
     "id": "573a3bf1eb6a17715d40c2a7eb0f31e2",
     "source": "Le Monde",
     "title": "La Polynésie française placée en vigilance rouge à l’approche de la dépression tropicale Zita",
     "link": "https://www.lemonde.fr/planete/article/2026/12/23/la-polynesie-francaise-placee-en-vigilance-rouge-a-l-approche-de-la-depression-tropicale-zita_6824922_3244.html",
-    "date": "Wed, 23 Dec 2026 21:29:23 +0100",
+    "date": "Wed, 23 Dec 2026 21:29:21 +0100",
     "summary": "Quatre atolls de la collectivité d’outre-mer de l’océan Pacifique sont menacés depuis mardi par le vent, la pluie et un risque de submersion par les vagues."
+  },
+  {
+    "id": "0020243b9e229d09fc899109d758b063",
+    "source": "Le Monde",
+    "title": "Aux Etats-Unis, un juge donne un répit aux réfugiés somaliens en suspendant leur expulsion voulue par l’administration Trump",
+    "link": "https://www.lemonde.fr/international/article/2026/12/24/aux-etats-unis-un-juge-donne-un-repit-aux-refugies-somaliens-en-suspendant-leur-expulsion-voulue-par-l-administration-trump_6824965_3210.html",
+    "date": "Thu, 24 Dec 2026 02:26:58 +0100",
+    "summary": "Quelque 4 400 personnes n’ayant pas obtenu le statut de résident permanent devaient quitter le pays d’ici à la mi-février sous peine d’expulsion. Ils ont à présent jusqu’au 8 janvier pour présenter leurs arguments et « prévenir tout préjudice irréparable », selon le juge Myong Joun."
+  },
+  {
+    "id": "fd42612d851c07bca7692e6fce27114b",
+    "source": "Le Monde",
+    "title": "Appels aux SAMU, passages aux urgences : les hôpitaux franciliens sous tension avant les fêtes",
+    "link": "https://www.lemonde.fr/societe/article/2026/12/23/appels-aux-samu-passages-aux-urgences-les-hopitaux-franciliens-sous-tension-avant-les-fetes_6824921_3224.html",
+    "date": "Wed, 23 Dec 2026 20:27:10 +0100",
+    "summary": "Alors que les épidémies de grippe, de Covid-19 et de bronchiolite progressent encore dans l’Hexagone, l’activité se tend dans les établissements d’Ile-de-France, l’une des premières régions passée en phase épidémique pour la grippe. Des « records d’appels » au 15 sont rapportés par des médecins qui y exercent."
+  },
+  {
+    "id": "ff9a97b7daef47ba65afeb85c279d754",
+    "source": "Libération",
+    "title": "Trêve en Ukraine, calendrier de la présidentielle et drame à Pantin... L’actu de ce vendredi 24 décembre au matin au matin",
+    "link": "https://www.liberation.fr/international/europe/treve-en-ukraine-calendrier-de-la-presidentielle-et-drame-a-pantin-lactu-de-ce-vendredi-24-decembre-au-matin-au-matin-20261224_EVPNXAJO55HSJBH3QZKXVPHAP4/",
+    "date": "Thu, 24 Dec 2026 07:47:48 +0000",
+    "summary": "La rédaction de «Libération» compile les principales infos du jour."
+  },
+  {
+    "id": "5fc9ba04df751ab0cb2cf3d0a11df91f",
+    "source": "Libération",
+    "title": "Pantin : un homme défenestre les jumelles de 3 mois de son ex-compagne",
+    "link": "https://www.liberation.fr/societe/police-justice/pantin-un-homme-defenestre-les-jumelles-de-3-mois-de-son-ex-compagne-20261223_KBM4HJKLHZHAFIR6WWRDSYMPIY/",
+    "date": "Thu, 24 Dec 2026 07:27:15 +0000",
+    "summary": "Les bébés dont le pronostic vital est engagé, ont été jetés du troisième étage d’un immeuble dans la commune de Seine-Saint-Denis. L’auteur, passé à tabac par des témoins après son geste, a été hospitalisé, grièvement blessé."
+  },
+  {
+    "id": "8effc36510c973ae752bcc9c43813635",
+    "source": "Libération",
+    "title": "Le kit d’autodéfense féministe pour le réveillon, par Giulia Foïs",
+    "link": "https://www.liberation.fr/idees-et-debats/opinions/le-kit-dautodefense-feministe-pour-le-reveillon-par-giulia-fois-20261224_HO4KHI7AKBB6TH5VYRPMWEZK2A/",
+    "date": "Thu, 24 Dec 2026 07:11:00 +0000",
+    "summary": "En dix ans, on s’y est habituées. On va y avoir droit au sujet #MeToo, entre l’entrée et la bûche. Notre chroniqueuse dégaine et casse la baraque."
+  },
+  {
+    "id": "a4385eb1964818fd7d8f655e1929f7ab",
+    "source": "Libération",
+    "title": "Mon angoisse de Noël : «Sa chaise vide le soir du réveillon, c’est une scène que j’appréhende»",
+    "link": "https://www.liberation.fr/lifestyle/intimites/mon-angoisse-de-noel-sa-chaise-vide-le-soir-du-reveillon-cest-une-scene-que-japprehende-20261224_3KPVLSXO6VC75ONUPLNUQSZLOY/",
+    "date": "Thu, 24 Dec 2026 07:05:00 +0000",
+    "summary": "La semaine la plus stressante de l’année ? Dans le quatrième épisode de notre série, Maxim redoute les premières fêtes sans sa grand-mère, la «femme de sa vie»."
+  },
+  {
+    "id": "c40df43ac12f3f61d0a90882047deb77",
+    "source": "Libération",
+    "title": "Faute de négociation avec Cuba, les Etats-Unis réactivent la menace militaire",
+    "link": "https://www.liberation.fr/international/amerique/faute-de-negociation-avec-cuba-les-etats-unis-reactivent-la-menace-militaire-20261224_MDTNVWVP3NG6FEFLWH4HHOAO5Q/",
+    "date": "Thu, 24 Dec 2026 06:45:00 +0000",
+    "summary": "Même si les pressions de Washington sur le régime communiste ne se relâchent pas, une attaque armée semble peu probable de la part d’un Donald Trump affaibli et encore embourbé dans la guerre contre l’Iran."
+  },
+  {
+    "id": "848bb2ffb0d5acf3359054cce1b39b69",
+    "source": "Libération",
+    "title": "Papillomavirus : tabou sexuel, défiance vaccinale, frilosité politique... Comment la France est devenue «la risée de l’Europe»",
+    "link": "https://www.liberation.fr/societe/sante/papillomavirus-faible-vaccination-tabou-sexuel-frilosite-politique-pourquoi-la-france-est-devenue-la-risee-de-leurope-20261224_QWVUAKLTLFD43A4D465TSN4EOE/",
+    "date": "Thu, 24 Dec 2026 06:38:00 +0000",
+    "summary": "La France accuse un retard majeur dans sa lutte contre le HPV. Chaque année, pourtant, il induit 7 130 cancers et 130 000 autres affections, allant des verrues anogénitales aux lésions précancéreuses."
+  },
+  {
+    "id": "ecdb6e24507be9aeb7320bfdb509beb8",
+    "source": "Libération",
+    "title": "«Territoires en résistance» : les victoires discrètes des défenseurs de la nature",
+    "link": "https://www.liberation.fr/culture/livres/territoires-en-resistance-les-victoires-discretes-des-defenseurs-de-la-nature-20261224_SLB2GVKZ6ZHTHGDBXSGNMKREMM/",
+    "date": "Thu, 24 Dec 2026 06:15:00 +0000",
+    "summary": "Deux sociologues et une socio-anthropologue recensent les luttes, parfois peu médiatisées, qui sont parvenues à faire annuler des projets qui détruisent l’environnement."
+  },
+  {
+    "id": "84377c227f141f59fd9b8d13f079e190",
+    "source": "Libération",
+    "title": "«On est perdus comme Luka» : déçus par les enquêteurs, les proches du jeune homme disparu mènent leurs propres recherches",
+    "link": "https://www.liberation.fr/societe/police-justice/on-est-perdus-comme-luka-decus-par-les-enqueteurs-les-proches-du-jeune-homme-disparu-menent-leurs-propres-recherches-20261224_CDGVLYRUKRCSPNN4P5QLGGZACA/",
+    "date": "Thu, 24 Dec 2026 06:05:00 +0000",
+    "summary": "Onze jours après la disparition du jeune Alsacien de 21 ans à la sortie d’une boîte de nuit à Kehl, en Allemagne, sa mère a sillonné mercredi 23 décembre les rues d’Offenbourg, à une vingtaine de kilomètres de là, l’espoir chevillé au corps."
+  },
+  {
+    "id": "e2a26d9dcbea7d979e3fd01341935e41",
+    "source": "Libération",
+    "title": "Bulle, sondages, toboggan, projet… Les théorèmes de la présidentielle ont-ils un fond de vérité ?",
+    "link": "https://www.liberation.fr/politique/elections/bulle-sondages-toboggan-projet-les-theoremes-de-la-presidentielle-ont-ils-un-fond-de-verite-20261224_IJODQZGFEJAWXLYG45OMMN7S6M/",
+    "date": "Thu, 24 Dec 2026 05:00:00 +0000",
+    "summary": "Chaque campagne foisonne de préceptes pour justifier les splendeurs et misères des candidats. Axiomes ou illusions ? «Libé» fait le tri."
   },
   {
     "id": "1edbcdaa5aaadac50b771cd2f37fa846",
@@ -206,14 +278,6 @@
     "link": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-agnes-pannier-runacher-se-mefie-de-david-lisnard-et-de-ses-ambiguites-avec-lextreme-droite-20261223_UXMURVOTVZGBFHLTT2ALNXH5ZE/",
     "date": "Wed, 23 Dec 2026 21:04:08 +0000",
     "summary": "L’élection aura finalement lieu les 11 et 25 avril prochains, une semaine avant les dates initialement prévues (18 avril et 2 mai), a annoncé ce mercredi 23 décembre l’Elysée. A la demande du président de la République, Laurent Nuñez avait consulté les partis à ce sujet le 15 décembre."
-  },
-  {
-    "id": "5fc9ba04df751ab0cb2cf3d0a11df91f",
-    "source": "Libération",
-    "title": "Pantin : un homme défenestre les jumelles de 3 mois de son ex-compagne",
-    "link": "https://www.liberation.fr/societe/police-justice/pantin-un-homme-defenestre-les-jumelles-de-3-mois-de-son-ex-compagne-20261223_KBM4HJKLHZHAFIR6WWRDSYMPIY/",
-    "date": "Wed, 23 Dec 2026 21:03:14 +0000",
-    "summary": "Les bébés dont le pronostic vital est engagé, ont été jetés du troisième étage d’un immeuble dans la commune de Seine-Saint-Denis. L’auteur, passé à tabac par des témoins, a été hospitalisé, grièvement blessé."
   },
   {
     "id": "8200ca5e281daadae289e101a43e2b0b",
@@ -256,187 +320,123 @@
     "summary": "Le dernier bilan de ce mercredi 23 décembre fait également état de 60 disparus. La semaine dernière, une coulée de boue dans une autre province andine a fait au moins 19 morts."
   },
   {
-    "id": "3078690bec12fc122b1399e321f627ff",
-    "source": "Libération",
-    "title": "Clint Eastwood, le masque et l’aplomb",
-    "link": "https://www.liberation.fr/culture/cinema/clint-eastwood-le-masque-et-laplomb-20261223_UFU5ZJHUU5G5NBCDIBHV2OVCTA/",
-    "date": "Wed, 23 Dec 2026 19:09:20 +0000",
-    "summary": "Au-delà de son rictus mythique, le cinéaste, mort mardi 22 décembre à 96 ans, en imposait par la complexité de ses interrogations morales."
-  },
-  {
-    "id": "c553a6d51891b66c1bd63d940a88dba2",
-    "source": "Libération",
-    "title": "Vieillesse, mort et éternel retour : Clint Eastwood, une étoile aînée",
-    "link": "https://www.liberation.fr/culture/cinema/vieillesse-mort-et-eternel-retour-clint-eastwood-une-etoile-ainee-20261223_H3D7HGTU3VDSLNHX2IWZO4CM5A/",
-    "date": "Wed, 23 Dec 2026 19:03:05 +0000",
-    "summary": "Le cinéaste a construit au fil des décennies une œuvre hantée par le temps qui passe, où le rêve américain se fissure à mesure que son corps s’efface."
-  },
-  {
-    "id": "33bdee5c9eca507716a788ece9e90fe7",
-    "source": "Libération",
-    "title": "«Il a subi les conséquences de la canicule» : le Palais de Tokyo va fermer deux ans pour travaux à partir de l’été 2027",
-    "link": "https://www.liberation.fr/culture/il-a-subi-les-consequences-de-la-canicule-le-palais-de-tokyo-va-fermer-deux-ans-pour-travaux-a-partir-de-lete-2027-20261223_JR3P2TTKRFAHPIU7NXCNBN3P5Q/",
-    "date": "Wed, 23 Dec 2026 18:51:56 +0000",
-    "summary": "Dans une interview au «Parisien» ce mercredi 23 décembre, le président du lieu Guillaume Désanges détaille les travaux prévus pour adapter le bâtiment parisien notamment au changement climatique. Sa réouverture au public est prévue début 2030."
-  },
-  {
-    "id": "33e856c5a9b8e9188de3c1c79d0a469f",
-    "source": "Libération",
-    "title": "Mort de Clint Eastwood : un farouche conservateur de la nature",
-    "link": "https://www.liberation.fr/environnement/biodiversite/mort-de-clint-eastwood-un-farouche-conservateur-de-la-nature-20261223_32BQYLEF5BGN5FWVTH7Y5REB3M/",
-    "date": "Wed, 23 Dec 2026 18:39:03 +0000",
-    "summary": "Sensible au bien-être animal et à la beauté des paysages, le «cow-boy végétarien» a racheté des terres en Californie pour les préserver de projets immobiliers."
-  },
-  {
-    "id": "f8ad6d84560949c1107d62c586f7a45c",
-    "source": "Libération",
-    "title": "Mort de Clint Eastwood : de «Bronco Billy» à «Juré n°2», cinq grands films à la marge",
-    "link": "https://www.liberation.fr/culture/cinema/mort-de-clint-eastwood-de-bronco-billy-a-jure-n2-cinq-grands-films-a-la-marge-20261223_3NON2BSPMVDFZK7GIZSIBZBRRM/",
-    "date": "Wed, 23 Dec 2026 18:28:32 +0000",
-    "summary": "Parce qu’il n’y a pas qu’«Impitoyable» ou «Sur la route de Madison» dans la vie, «Libé» met en avant une poignée de trésors plus discrets."
-  },
-  {
-    "id": "81e3e7a2387fcf8b82a046e28c59921f",
-    "source": "Libération",
-    "title": "«La brutalité du Kremlin s’étale au grand jour» : 18 morts dans des bombardements russes à quelques heures de la trêve de Noël",
-    "link": "https://www.liberation.fr/international/europe/guerre-en-ukraine-dix-morts-dans-des-bombardements-russes-a-quelques-heures-de-la-treve-de-noel-20261223_CICXWQ745JBRRKDFZISZIFTCVA/",
-    "date": "Wed, 23 Dec 2026 18:12:42 +0000",
-    "summary": "Des attaques de missiles sur Kyiv, notamment sur le siège de la CICR, et dans d’autres régions ont endommagé des infrastructures et fait de nombreuses victimes ce mercredi 23 décembre. Un cessez-le-feu de deux jours doit commencer à 22 heures."
-  },
-  {
-    "id": "6ccff26b79106a936997de7d08fd63cc",
-    "source": "Libération",
-    "title": "Qui est Dejan Soskic, professeur d’économie désigné par les étudiants pour devenir le nouveau Premier ministre de la Serbie ?",
-    "link": "https://www.liberation.fr/international/europe/qui-est-dejan-soskic-professeur-deconomie-designe-par-les-etudiants-pour-devenir-le-nouveau-premier-ministre-de-la-serbie-20261223_TYJKGO266JFZPDUUIKTICLLHBU/",
-    "date": "Wed, 23 Dec 2026 18:09:40 +0000",
-    "summary": "L’ancien gouverneur proeuropéen de la Banque nationale serbe, 59 ans, a été nommé dans la nuit du mardi 22 au mercredi 23 décembre. Il a jusqu’au 15 février 2027 pour former un gouvernement."
-  },
-  {
-    "id": "bd4f8444f1f1b736af151a3cfc3762c8",
-    "source": "Libération",
-    "title": "Virements bancaires suspendus pendant les fêtes : ce qu’il faut savoir pour éviter les mauvaises surprises",
-    "link": "https://www.liberation.fr/economie/economie-numerique/virements-bancaires-suspendus-pendant-les-fetes-ce-quil-faut-savoir-pour-eviter-les-mauvaises-surprises-20261223_XWMCXMOUPBF65KVEU5YIJFMOAM/",
-    "date": "Wed, 23 Dec 2026 18:04:30 +0000",
-    "summary": "Comme chaque année, les virements classiques entre deux banques ne seront pas traités pendant plusieurs jours à Noël et au Nouvel An. Certains établissements suspendront également leurs services de paiement instantané."
-  },
-  {
-    "id": "404ecf41bcf1c503ce7e56c99e94c4bc",
+    "id": "2a4e2d3cd3284a4fc4444e4b1637eeb5",
     "source": "BFMTV",
-    "title": "Présidentielle : François Hollande ne lâche rien ? - 23/12",
-    "link": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-presidentielle-francois-hollande-ne-lache-rien-23-12_VN-202612230678.html",
-    "date": "Wed, 23 Dec 2026 23:08:42 GMT",
-    "summary": "Chaque soir, Maxime Switek vous accompagne de 21h à 00h dans BFM Grand Soir.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/VVSgPejxYTm1mZ2jd6NHF-fuOFQ=/0x0:1280x720/800x0/images/Presidentielle-Francois-Hollande-ne-lache-rien-23-12-2406698.jpg\" />"
+    "title": "\"Le cahier des charges n'a pas été rempli\": Shakira annule deux concerts de sa tournée au Brésil",
+    "link": "https://www.bfmtv.com/culture/musique/le-cahier-des-charges-n-a-pas-ete-rempli-shakira-annule-deux-concerts-de-sa-tournee-au-bresil_AD-202612240174.html",
+    "date": "Thu, 24 Dec 2026 07:57:51 GMT",
+    "summary": "Après la déprogrammation d'une de ses représentations pour le Nouvel An à Balneario Camboriú, la superstar colombienne a également annulé un show de sa tournée le 3 janvier à Cariacica en raison de problèmes d'infrastructures.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/alHXq-Gy0z3r4Mlt-pZaFeOwzTo=/14x0:2046x1143/800x0/images/Shakira-lors-du-show-a-la-mi-temps-de-la-finale-de-la-Coupe-du-monde-19-juillet-2026-2322379.jpg\" />"
   },
   {
-    "id": "a2605415628f0004ff2d270894d7fbc3",
+    "id": "8f80913a1dbb432322703d6307811eae",
     "source": "BFMTV",
-    "title": "\"Les Français ont de la mémoire\": Gaëtan Dussausaye, député RN des Vosges et porte-parole de campagne de Marine Le Pen, répond aux critiques formulées par Édouard Philippe et Gabriel Attal à l’égard d’Emmanuel Macron",
-    "link": "https://www.bfmtv.com/politique/elections/presidentielle/video-les-francais-ont-de-la-memoire-gaetan-dussausaye-depute-rn-des-vosges-et-porte-parole-de-campagne-de-marine-le-pen-repond-aux-critiques-formulees-par-edouard-philippe-et-gabriel-attal-a-l-egard-d-emmanuel-macron_VN-202612230674.html",
-    "date": "Wed, 23 Dec 2026 22:55:52 GMT",
-    "summary": "L'Elysée a annoncé mercredi que l'élection présidentielle aura finalement lieu les 11 et 25 avril prochains, une semaine avant les dates initialement prévues, pour éviter un second tour au lendemain des défilés très politiques du 1er-Mai. \"Après nouvelle consultation des forces politiques, la date du dimanche 11 avril 2027 a été retenue pour l'organisation du premier tour de l'élection du président de la République et le 25 avril 2027 pour le second tour\", selon le communiqué publié par la présidence. Ces nouvelles dates chevauchent les vacances scolaires des trois zones qui s'étalent du 3 avril au 2 mai.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/se0goiCwh474m6aNqj2XK58-0U4=/0x0:1280x720/800x0/images/Les-Francais-ont-de-la-memoire-Gaetan-Dussausaye-depute-RN-des-Vosges-et-porte-parole-de-campagne-de-Marine-Le-Pen-repond-aux-critiques-formulees-par-Edouard-Philippe-et-Gabriel-Attal-a-l-egard-d-Emmanuel-Macron-2406695.jpg\" />"
+    "title": "\"J'ai cru que c'était une blague\": son réveil sonne trop fort, un Autrichien reçoit une amende de 150 euros",
+    "link": "https://www.bfmtv.com/societe/insolite/j-ai-cru-que-c-etait-une-blague-son-reveil-sonne-trop-fort-un-autrichien-recoit-une-amende-de-150-euros_AD-202612240172.html",
+    "date": "Thu, 24 Dec 2026 07:56:13 GMT",
+    "summary": "Un travailleur autrichien de 37 ans a écopé d'une amende de 150 euros après que ses voisins se sont plaints du volume sonore de son réveil.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/NBAl-nhKXl_aZQeFzVsOg8PQ-Gc=/0x105:2048x1257/800x0/images/Un-reveil-dans-un-lit-photo-d-illustration-1776288.jpg\" />"
   },
   {
-    "id": "259038b0135a89d56c867d0518e34a51",
+    "id": "239e1a60ecbf0d7a70f7a9063fb59b37",
     "source": "BFMTV",
-    "title": "David Lisnard : le ménage commence à droite - 23/12",
-    "link": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-david-lisnard-le-menage-commence-a-droite-23-12_VN-202612230675.html",
-    "date": "Wed, 23 Dec 2026 22:54:11 GMT",
-    "summary": "Chaque soir, Maxime Switek vous accompagne de 21h à 00h dans BFM Grand Soir.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/sJzmqNUm02aUjPL43itoIja7sYw=/0x0:1280x720/800x0/images/David-Lisnard-le-menage-commence-a-droite-23-12-2406696.jpg\" />"
+    "title": "Ces Lyonnais qui font leurs achats de Noël à la dernière minute",
+    "link": "https://www.bfmtv.com/lyon/replay-emissions/bonjour-lyon/video-ces-lyonnais-qui-font-leurs-achats-de-noel-a-la-derniere-minute_VN-202612240173.html",
+    "date": "Thu, 24 Dec 2026 07:54:46 GMT",
+    "summary": "Ces Lyonnais qui font leurs achats de Noël à la dernière minute<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/Q81jOKauF38iym47VwPDXtku_qc=/0x0:1280x720/800x0/images/Ces-Lyonnais-qui-font-leurs-achats-de-Noel-a-la-derniere-minute-2406808.jpg\" />"
   },
   {
-    "id": "fc0421441bfac84c8f4145b1c3a15ca1",
+    "id": "581b447b44f8faa396cc30135bed44ed",
     "source": "BFMTV",
-    "title": "Rougeole: \"aucun cas secondaire identifié\" après l'apparition d'un cluster en Suisse avec 17 cas contact français",
-    "link": "https://www.bfmtv.com/sante/rougeole-aucun-cas-secondaire-identifie-apres-l-apparition-d-un-cluster-en-suisse-avec-17-cas-contact-francais_AD-202612230670.html",
-    "date": "Wed, 23 Dec 2026 22:49:49 GMT",
-    "summary": "Le centre de crises sanitaires a indiqué à BFMTV ce mercredi qu'aucun cas secondaire n'a été identifié après l'apparition d'un cluster de rougeole en Suisse, dont 17 Français étaient cas contact. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/0wbMG5NYlpbL-3ZSDSZMxGhYbcI=/0x212:2048x1364/800x0/images/Un-vaccin-contre-la-rougeole-prepare-a-Podgorica-au-Montenegro-le-16-fevrier-2020-2039813.jpg\" />"
+    "title": "Bientôt du camembert français, du parmesan italien ou du chorizo espagnol \"made in USA\" dans nos assiettes? Donald Trump veut banaliser 53 appellations protégées et inquiète l'Europe",
+    "link": "https://www.bfmtv.com/economie/entreprises/agriculture/bientot-du-camembert-francais-du-parmesan-italien-ou-du-chorizo-espagnol-made-in-usa-dans-nos-assiettes-donald-trump-veut-banaliser-53-appellations-protegees-et-inquiete-l-europe_AV-202612240167.html",
+    "date": "Thu, 24 Dec 2026 07:50:59 GMT",
+    "summary": "En signant une nouvelle loi agricole, Donald Trump ouvre la voie à l'utilisation de 53 dénominations alimentaires par les producteurs américains, dont plusieurs appellations emblématiques européennes. Une décision qui fait craindre une concurrence déloyale et suscite déjà des inquiétudes au sein de l'Union européenne.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/_OUZVP2jS6KTRBv6hqXNBAgtNIU=/0x0:2048x1152/800x0/images/Trump-Agriculture-Loi-Europe-France-Italie-2406766.jpg\" />"
   },
   {
-    "id": "363539f0df6253d531f9e0a060ba2e67",
+    "id": "b1a666d41b0392a964c6793d5790e14e",
     "source": "BFMTV",
-    "title": "Présidentielle avancée aux 11 et 25 avril: \"Ce qui est inquiétant dans une grande démocratie comme la France, c'est qu'on se pose la question le 23 décembre de changer les dates\", lance Guillaume Lacroix, président du Parti radical de gauche",
-    "link": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-avancee-aux-11-et-25-avril-ce-qui-est-inquietant-dans-une-grande-democratie-comme-la-france-c-est-qu-on-se-pose-la-question-le-23-decembre-de-changer-les-dates-lance-guillaume-lacroix-president-du-parti-radical-de-gauche_VN-202612230669.html",
-    "date": "Wed, 23 Dec 2026 22:47:15 GMT",
-    "summary": "L'Elysée a annoncé mercredi que l'élection présidentielle aura finalement lieu les 11 et 25 avril prochains, une semaine avant les dates initialement prévues, pour éviter un second tour au lendemain des défilés très politiques du 1er-Mai. \"Après nouvelle consultation des forces politiques, la date du dimanche 11 avril 2027 a été retenue pour l'organisation du premier tour de l'élection du président de la République et le 25 avril 2027 pour le second tour\", selon le communiqué publié par la présidence. Ces nouvelles dates chevauchent les vacances scolaires des trois zones qui s'étalent du 3 avril au 2 mai.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/nYgvOwrGUnDgYrYDI4TyaKvfEpU=/0x0:1280x720/800x0/images/Presidentielle-avancee-aux-11-et-25-avril-Ce-qui-est-inquietant-dans-une-grande-democratie-comme-la-France-c-est-qu-on-se-pose-la-question-le-23-decembre-de-changer-les-dates-lance-Guillaume-Lacroix-president-du-Parti-radical-de-gauche-2406693.jpg\" />"
+    "title": "BFM Crypto, la chronique : Vols de cryptos, 2026, une année record - 24/12",
+    "link": "https://www.bfmtv.com/economie/replay-emissions/good-morning-business/video-bfm-crypto-la-chronique-vols-de-cryptos-2026-une-annee-record-24-12_VN-202612240168.html",
+    "date": "Thu, 24 Dec 2026 07:50:42 GMT",
+    "summary": "Bitcoin, Stablecoins, Ethereum, Sandra Gandoin revient sur une actu du secteur crypto, et sur les différentes séquences de son émission BFM Crypto, diffusée tous les vendredis en direct de 15h00 à 15h30.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/Odmy4yN5lZsqQMuDccVbEtJAyBU=/0x0:1280x720/800x0/images/BFM-Crypto-la-chronique-Vols-de-cryptos-2026-une-annee-record-24-12-2406805.jpg\" />"
   },
   {
-    "id": "58ebd60045974e2e1d5d4a29dec74344",
+    "id": "57de21d88dc45a87e4e4f65f8359a1e4",
     "source": "BFMTV",
-    "title": "Pantin: 2 bébés en urgence absolue après avoir été jetés du 3e étage d'un immeuble",
-    "link": "https://www.bfmtv.com/police-justice/video-pantin-2-bebes-en-urgence-absolue-apres-avoir-ete-jetes-du-3e-etage-d-un-immeuble_VN-202612230668.html",
-    "date": "Wed, 23 Dec 2026 22:46:20 GMT",
-    "summary": "Deux nourrissons, âgés de trois mois, ont été jetés du troisième étage d'un immeuble à Pantin (Seine-Saint-Denis) ce mercredi après-midi.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/rt5lrMnOD0Odzg_AUw9jz8A5Nvg=/0x0:1280x720/800x0/images/Pantin-2-bebes-en-urgence-absolue-apres-avoir-ete-jetes-du-3e-etage-d-un-immeuble-2406692.jpg\" />"
+    "title": "Devoir conjugal, présomption de légitime défense pour les policiers... Huit lois publiées au Journal officiel ce jeudi",
+    "link": "https://www.bfmtv.com/politique/elysee/devoir-conjugal-presomption-de-legitime-defense-pour-les-policiers-huit-lois-publiees-au-journal-officiel-ce-jeudi_AN-202612240145.html",
+    "date": "Thu, 24 Dec 2026 07:31:40 GMT",
+    "summary": "Plusieurs lois importantes ont été promulguées par Emmanuel Macron et publiées au Journal officiel ce jeudi 24 décembre.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/6OXOEubPx-YGTYhDLv3JDdjTlWE=/0x88:2048x1240/800x0/images/Code-civil-1565957.jpg\" />"
   },
   {
-    "id": "8d5b212853c5749204bc758055eb9b5e",
+    "id": "58baaf2a44c2b9ed466af354587b1d1a",
     "source": "BFMTV",
-    "title": "Le président américain Donald Trump promulgue un plan d'aide aux agriculteurs",
-    "link": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-le-president-americain-donald-trump-promulgue-un-plan-d-aide-aux-agriculteurs_VN-202612230666.html",
-    "date": "Wed, 23 Dec 2026 22:45:10 GMT",
-    "summary": "Donald Trump a promulgué, mercredi 23 décembre, un vaste plan d'aide aux agriculteurs, touchés par une augmentation des coûts de production depuis le déclenchement de la guerre en Iran et les différents conflits commerciaux lancés par le président américain.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/NqS1GJPDucB5Ak8PRoEGFJD_MJ0=/0x0:1280x720/800x0/images/Le-president-americain-Donald-Trump-promulgue-un-plan-d-aide-aux-agriculteurs-2406690.jpg\" />"
+    "title": "Le journal de 8h du jeudi 24 décembre 2026",
+    "link": "https://www.bfmtv.com/grand-littoral/replay-emissions/bonjour-littoral/video-le-journal-de-8h-du-jeudi-24-decembre-2026_VN-202612240147.html",
+    "date": "Thu, 24 Dec 2026 07:30:20 GMT",
+    "summary": "Bonjour Littoral présentée par Adrien Lanoy, c’est le rendez-vous info en direct pour démarrer la journée avec un tour de l’actualité locale, la météo, les conditions de circulation et un journal dédié à la métropole. Au sommaire : Quels sont vos projets pour le réveillon ? Noël, des cadeaux made in Nord-Pas-de-Calais. Nord, des contrôles contre les cambriolages.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/92YJNbR_v4Sfqn-eHL11zshAHME=/0x0:1280x720/800x0/images/Le-journal-de-8h-du-jeudi-24-decembre-2026-2406788.jpg\" />"
   },
   {
-    "id": "c615fc6298e4711903afdad6ad8860f5",
+    "id": "da7ef59ab09ac45713aaf9ac3b875f02",
     "source": "BFMTV",
-    "title": "Présidentielle avancée aux 11 et 25 avril: \"Je pense que c'est une bonne décision\", déclare Marc Ferracci, député EPR",
-    "link": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-avancee-aux-11-et-25-avril-je-pense-que-c-est-une-bonne-decision-declare-marc-ferracci-depute-epr_VN-202612230664.html",
-    "date": "Wed, 23 Dec 2026 22:40:12 GMT",
-    "summary": "L'Elysée a annoncé mercredi que l'élection présidentielle aura finalement lieu les 11 et 25 avril prochains, une semaine avant les dates initialement prévues, pour éviter un second tour au lendemain des défilés très politiques du 1er-Mai. \"Après nouvelle consultation des forces politiques, la date du dimanche 11 avril 2027 a été retenue pour l'organisation du premier tour de l'élection du président de la République et le 25 avril 2027 pour le second tour\", selon le communiqué publié par la présidence. Ces nouvelles dates chevauchent les vacances scolaires des trois zones qui s'étalent du 3 avril au 2 mai.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/0qY7MLx1xRfuxbslvQ1O2qDDm3Q=/0x0:1280x720/800x0/images/Presidentielle-avancee-aux-11-et-25-avril-Je-pense-que-c-est-une-bonne-decision-declare-Marc-Ferracci-depute-EPR-2406688.jpg\" />"
+    "title": "Ligne TER Marseille-Nice :  une grève surprise aujourd'hui et demain",
+    "link": "https://www.bfmtv.com/marseille/replay-emissions/bonjour-marseille/video-ligne-ter-marseille-nice-une-greve-surprise-aujourd-hui-et-demain_VN-202612240133.html",
+    "date": "Thu, 24 Dec 2026 07:24:33 GMT",
+    "summary": "Ligne TER Marseille-Nice : une grève surprise aujourd'hui et demain<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/hM3bHYEoMLDaOl8umSfou3JrbpU=/0x0:1280x720/800x0/images/Ligne-TER-Marseille-Nice-une-greve-surprise-aujourd-hui-et-demain-2406779.jpg\" />"
   },
   {
-    "id": "82ba5911fd12a1262036320ce19dfead",
+    "id": "5d3696b8682430e53f77e533afe9bad6",
     "source": "BFMTV",
-    "title": "Présidentielle: Jean-Luc Mélenchon dénonce une \"situation insupportable\" après le changement de dates acté par l'Élysée",
-    "link": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-le-changement-de-dates-acte-par-l-elysee-apres-nouvelle-consultation-des-forces-politiques_LN-202612230463.html",
-    "date": "Wed, 23 Dec 2026 15:23:12 GMT",
-    "summary": "L'Élysée a annoncé ce mercredi 23 décembre que l'élection présidentielle se déroulera finalement les 11 et 25 avril, au lieu du 18 avril et du 2 mai. Une partie des candidats souhaitaient avancer ces dates, notamment en raison d'un second tour tombant le lendemain du 1er-Mai.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/1qSrP58K0XMlRX0Q5CzCGXrhSbw=/0x33:2048x1185/800x0/images/Le-leader-de-La-France-insoumise-Jean-Luc-Melenchon-le-14-octobre-2026-a-Paris-2370881.jpg\" />"
+    "title": "Trump s'affranchit des AOP européens... Spéculations sur Nissan... Le journal de l'éco du 24/12",
+    "link": "https://www.bfmtv.com/economie/replay-emissions/good-morning-business/video-trump-s-affranchit-des-aop-europeens-speculations-sur-nissan-le-journal-de-l-eco-du-24-12_VN-202612240130.html",
+    "date": "Thu, 24 Dec 2026 07:17:53 GMT",
+    "summary": "Le journal de l'éco du 24 décembre\n\nParmesan made in USA, Trump lève le verrou des AOP pour les agriculteurs américains... Spéculations sur une nouvelle alliance autour de Nissan... Hausse des forfaits hospitaliers... c'est l'essentiel de l'actu éco du jour !\n\nLéo Dumas<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/2rAU7ALzRaciJ8j6pylLVi1blYg=/0x0:1280x720/800x0/images/Trump-s-affranchit-des-AOP-europeens-Speculations-sur-Nissan-Le-journal-de-l-eco-du-24-12-2406776.jpg\" />"
   },
   {
-    "id": "6e4a46f9dfc9163f8ab2c1739b2008a0",
+    "id": "5ad83ebf7f67fc5d0df61635b17f3a4b",
     "source": "BFMTV",
-    "title": "Pantin: deux bébés de trois mois entre la vie et la mort après avoir été jetés du troisième étage d’un immeuble",
-    "link": "https://www.bfmtv.com/police-justice/video-pantin-deux-bebes-de-trois-mois-entre-la-vie-et-la-mort-apres-avoir-ete-jetes-du-troisieme-etage-d-un-immeuble_VN-202612230662.html",
-    "date": "Wed, 23 Dec 2026 22:29:17 GMT",
-    "summary": "Deux bébés, des jumelles de trois mois se trouvent en urgence absolue après avoir été jetés du troisième étage d'un immeuble à Pantin (Seine-Saint-Denis) ce mercredi 23 décembre dans l'après-midi, a appris BFMTV du parquet de Paris, confirmant une information d'Actu 17. Lorsqu'ils ont été pris en charge, les nourrissons étaient en arrêt cardio-respiratoire. Ils sont désormais entre la vie et la mort.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/mAccXMhZKwVI5raiDVuIt-Ou6HY=/0x0:1280x720/800x0/images/Pantin-deux-bebes-de-trois-mois-entre-la-vie-et-la-mort-apres-avoir-ete-jetes-du-troisieme-etage-d-un-immeuble-2406687.jpg\" />"
+    "title": "Guerre en Ukraine: le siège de la Croix-Rouge à Kiev en flammes avant la trêve de Noël",
+    "link": "https://www.bfmtv.com/international/asie/russie/video-guerre-en-ukraine-le-siege-de-la-croix-rouge-a-kiev-en-flammes-avant-la-treve-de-noel_VN-202612240121.html",
+    "date": "Thu, 24 Dec 2026 07:12:41 GMT",
+    "summary": "La Russie a tiré plusieurs vagues de missiles sur l'Ukraine la nuit dernière et dans la journée de mercredi, à quelques heures de l'entrée en vigueur d'une première courte trêve à l'occasion de Noël. Une frappe de drone a notamment provoqué un incendie au siège du Comité international de la Croix-Rouge (CICR) à Kiev.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/i0s7VtUgOm5XxZzoyfnu79CqP1M=/0x0:1280x720/800x0/images/Guerre-en-Ukraine-le-siege-de-la-Croix-Rouge-a-Kiev-en-flammes-avant-la-treve-de-Noel-2406768.jpg\" />"
   },
   {
-    "id": "40a84836adff3a11f1d7e3c5b08589fb",
+    "id": "4392edc7eb30c96572eddee361fb4a55",
     "source": "BFMTV",
-    "title": "LES DOSSIERS RIZET - Xavier Dupont de Ligonnès: et s'il était en vie?",
-    "link": "https://www.bfmtv.com/police-justice/video-les-dossiers-rizet-xavier-dupont-de-ligonnes-et-s-il-etait-en-vie_VN-202612230672.html",
-    "date": "Wed, 23 Dec 2026 22:26:27 GMT",
-    "summary": "Avril 2011, Nantes. Cinq membres d’une même famille, Agnès et ses quatre enfants, Arthur, Thomas, Anne et Benoît, sont retrouvés enterrés sous la terrasse de leur maison du boulevard Robert-Schuman, exécutés de sang-froid. Un seul homme manque à l’appel: le père de famille, Xavier Dupont de Ligonnès.\n\n\nQuinze ans après ce quintuple meurtre qui a bouleversé la France entière, comment l'homme le plus recherché du pays a-t-il pu s'évaporer dans la nature sans laisser la moindre trace fiable ? Retour chronologique sur une cavale méthodiquement préparée : de la résiliation des contrats et des courriers d'adieu envoyés aux proches jusqu'à sa dernière apparition filmée le 15 avril 2011 sur le parking d'un hôtel Formule 1 à Roquebrune-sur-Argens, dans le Var, un sac sur le dos.\n\n\nEntre la thèse privilégiée d'un suicide isolé dans le massif des Maures, l'hypothèse d'une fuite organisée à l'étranger sous une nouvelle identité, les dizaines de signalements infructueux — dont la spectaculaire fausse arrestation de Glasgow en 2019 — et les zones d'ombre persistantes du dossier judiciaire, plongée complète dans les coulisses de l'enquête et les raisons pour lesquelles l'énigme Xavier Dupont de Ligonnès continue de fasciner l'opinion publique.\n\n\n#XavierdupontdeLigonnes #Nantes #FaitsDivers<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/ZtxPvhX2VLmlWLttENFmAYfrgDU=/0x0:1280x720/800x0/images/LES-DOSSIERS-RIZET-Xavier-Dupont-de-Ligonnes-et-s-il-etait-en-vie-2406694.jpg\" />"
+    "title": "Modification des dates de la présidentielle: faut-il craindre une forte abstention?",
+    "link": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-modification-des-dates-de-la-presidentielle-faut-il-craindre-une-forte-abstention_VN-202612240107.html",
+    "date": "Thu, 24 Dec 2026 06:50:32 GMT",
+    "summary": "L'élection présidentielle 2027 aura finalement lieu les 11 et 25 avril prochains, une semaine avant les dates initialement prévues. Un changement qui était demandé par plusieurs candidats et qui permet d'éviter un second tour au lendemain des défilés très politiques du 1er-Mai. La France insoumise s'y opposait toutefois et Jean-Luc Mélenchon a dénoncé mercredi une situation \"insupportable\".<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/whzulMDVcOzP4-VmMHqd3Ratzso=/0x0:1280x720/800x0/images/Modification-des-dates-de-la-presidentielle-faut-il-craindre-une-forte-abstention-2406759.jpg\" />"
   },
   {
-    "id": "afa725db7f6f5f561afc729d5f2df07d",
+    "id": "20c97024681030030ccc85bc18e4bcdc",
     "source": "BFMTV",
-    "title": "Une rare pause: la trêve de 48 heures débute entre l'Ukraine et la Russie pour Noël",
-    "link": "https://www.bfmtv.com/international/europe/ukraine/une-rare-pause-la-treve-de-48-heures-debute-entre-l-ukraine-et-la-russie-pour-noel_AD-202612230659.html",
-    "date": "Wed, 23 Dec 2026 22:17:02 GMT",
-    "summary": "Ce mercredi 23 décembre débute une trêve de 48 heures entre la Russie et l'Ukraine pour Noël. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/-92jyFa6B-fMQI3cWLD3ZRHBfwE=/0x104:2000x1229/800x0/images/Volodymyr-Zelensky-2398490.jpg\" />"
+    "title": "Culture IA : L'IA, nouvelle arme anti-contrefaçon - 24/12",
+    "link": "https://www.bfmtv.com/economie/replay-emissions/culture-geek/video-culture-ia-l-ia-nouvelle-arme-anti-contrefacon-24-12_VN-202612240096.html",
+    "date": "Thu, 24 Dec 2026 06:36:54 GMT",
+    "summary": "Ce jeudi 24 décembre, la détection des faux produits en une fraction de seconde grâce à l'IA a été abordée par Anthony Morel, dans Culture IA, dans l'émission Good Morning Business. Retrouvez l'émission du lundi au vendredi et réécoutez la en podcast.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/IHQlsEUROwGYDC1-jU8F1a6NfJc=/0x0:1280x720/800x0/images/Culture-IA-L-IA-nouvelle-arme-anti-contrefacon-24-12-2406751.jpg\" />"
   },
   {
-    "id": "a404c7493f932115a1fd05b31850666c",
-    "source": "BFMTV",
-    "title": "Pantin : deux bébés de trois mois défenestrés du 3ème étage - 23/12",
-    "link": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-pantin-deux-bebes-de-trois-mois-defenestres-du-3eme-etage-23-12_VN-202612230657.html",
-    "date": "Wed, 23 Dec 2026 22:08:12 GMT",
-    "summary": "Chaque soir, Maxime Switek vous accompagne de 21h à 00h dans BFM Grand Soir.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/xAwYdM3kO3Lp7ahLw-1xaI9HowY=/0x0:1280x720/800x0/images/Pantin-deux-bebes-de-trois-mois-defenestres-du-3eme-etage-23-12-2406685.jpg\" />"
-  },
-  {
-    "id": "f171050fe69c69b7be0edd8d0225270f",
-    "source": "BFMTV",
-    "title": "Donald Trump confirme la prolongation de six mois de la trêve commerciale avec la Chine",
-    "link": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-donald-trump-confirme-la-prolongation-de-six-mois-de-la-treve-commerciale-avec-la-chine_VN-202612230653.html",
-    "date": "Wed, 23 Dec 2026 21:45:09 GMT",
-    "summary": "Les États-Unis et la Chine vont prolonger jusqu'au 10 juillet prochain la trêve concernant les droits de douane qu'ils s'appliquent réciproquement.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/7Gu76Meu1cn4fzkA9GF6UeKJN9w=/0x0:1280x720/800x0/images/Donald-Trump-confirme-la-prolongation-de-six-mois-de-la-treve-commerciale-avec-la-Chine-2406684.jpg\" />"
-  },
-  {
-    "id": "ed3ad2b6f32bacf55b773d0c2d414ec7",
+    "id": "06b01636a99ac0410e00d6756a967da3",
     "source": "BFMTV",
     "title": "Mort de Thomas à Crépol: pourvoi en cassation du parquet après la confirmation de la circonstance aggravante de racisme contre \"la race blanche et la nation française\"",
-    "link": "https://www.bfmtv.com/police-justice/mort-de-thomas-a-crepol-pourvoi-en-cassation-du-parquet-apres-la-confirmation-de-la-circonstance-aggravante-de-racisme-contre-la-race-blanche-et-la-nation-francaise_AD-202612230652.html",
-    "date": "Wed, 23 Dec 2026 21:35:06 GMT",
-    "summary": "Nouveau pourvoi en cassation dans l'affaire du meurtre de Thomas à Crépol. Après plusieurs avocats de la défense, c'est désormais le parquet général de Grenoble qui a décidé de former un pourvoi en cassation après la confirmation de la circonstance aggravante de racisme contre les Blancs. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/D3ny2wo_PDM7uOwKtNzUIfIJ7Ks=/0x61:2048x1213/800x0/images/Le-panneau-d-entree-du-village-de-Crepol-dans-la-Drome-auquel-un-tissu-noir-avait-ete-noue-apres-la-mort-du-jeune-Thomas-en-2023-2338847.jpg\" />"
+    "link": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-mort-de-thomas-a-crepol-pourvoi-en-cassation-du-parquet-apres-la-confirmation-de-la-circonstance-aggravante-de-racisme-contre-la-race-blanche-et-la-nation-francaise_VN-202612240092.html",
+    "date": "Thu, 24 Dec 2026 06:36:12 GMT",
+    "summary": "Nouveau pourvoi en cassation dans l'affaire du meurtre de Thomas à Crépol. Après plusieurs avocats de la défense, c'est désormais le parquet général de Grenoble qui a décidé de former un pourvoi en cassation après la confirmation de la circonstance aggravante de racisme contre les Blancs.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/ZTLrM_L64zwWymAPN8i_z4TUj88=/0x0:1280x720/800x0/images/Mort-de-Thomas-a-Crepol-pourvoi-en-cassation-du-parquet-apres-la-confirmation-de-la-circonstance-aggravante-de-racisme-contre-la-race-blanche-et-la-nation-francaise-2406750.jpg\" />"
+  },
+  {
+    "id": "b348bbf6f5b4574d974f917c1d4513e7",
+    "source": "BFMTV",
+    "title": "Placement d’un enfant des gens du voyage: Denzel pourra passer Noël \"dans sa famille\"",
+    "link": "https://www.bfmtv.com/police-justice/placement-d-un-enfant-des-gens-du-voyage-denzel-pourra-passer-noel-dans-sa-famille_AD-202612240078.html",
+    "date": "Thu, 24 Dec 2026 06:18:11 GMT",
+    "summary": "Après plusieurs jours de tensions dans le Morbihan, impliquant des gens du voyage, Denzel, le garçon qui avait été placé provisoirement, sera finalement confié à sa tante ce jeudi.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/C8t0KckOe20O0zmQzZ6sMs2FWF0=/0x0:1920x1080/800x0/images/Caravanes-de-Saint-Louis-1689020.jpg\" />"
+  },
+  {
+    "id": "0757f33efb939ca165262dbfe27b8f55",
+    "source": "BFMTV",
+    "title": "Fortes pluies en Bolivie: au moins 25 mineurs secourus dans une mine d'or inondée",
+    "link": "https://www.bfmtv.com/international/video-fortes-pluies-en-bolivie-au-moins-25-mineurs-secourus-dans-une-mine-d-or-inondee_VN-202612240077.html",
+    "date": "Thu, 24 Dec 2026 06:16:12 GMT",
+    "summary": "Au moins 25 ouvriers pris au piège par une crue éclair dans une mine d'or de l'ouest de la Bolivie ont pu être secourus mercredi, après de fortes pluies liées au phénomène El Niño, selon les autorités, qui ont fait également état d'un mort.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/DQsj8QWucoScYMnLOHH_zvXhiNE=/0x0:1280x720/800x0/images/Fortes-pluies-en-Bolivie-au-moins-25-mineurs-secourus-dans-une-mine-d-or-inondee-2406742.jpg\" />"
   }
 ]
