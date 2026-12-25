@@ -80,20 +80,12 @@
     "summary": "La Serbie retourne aux urnes dimanche pour une présidentielle sans surprise, alors que la Liste étudiante vient enfin de choisir son candidat au poste de premier ministre. Le gouvernement reste à former, mais les divisions politiques s’accentuent."
   },
   {
-    "id": "ca59292a32fb37b86dbedd02cf1a9754",
+    "id": "10613fe6c5bcb7629d0f43a43ece3f8c",
     "source": "Le Monde",
-    "title": "Alain Cabantous, historien : « Des impératifs religieux d’hier aux injonctions sociétales aujourd’hui, Noël n’a jamais été une fête apaisée »",
-    "link": "https://www.lemonde.fr/le-monde-des-religions/article/2026/12/24/alain-cabantous-historien-des-imperatifs-religieux-d-hier-aux-injonctions-societales-aujourd-hui-noel-n-a-jamais-ete-une-fete-apaisee_6825121_6038514.html",
-    "date": "Thu, 24 Dec 2026 19:00:17 +0100",
-    "summary": "Loin d’être une célébration immuable, la manière de fêter Noël a beaucoup changé tout au long des siècles. Chrétienne mais volontiers folklorique, sujette à débordements, elle a longtemps puisé dans divers imaginaires régionaux et nationaux, explique l’historien dans un entretien au « Monde »."
-  },
-  {
-    "id": "f4fec3a425034e3250d9d36e386e475e",
-    "source": "Le Monde",
-    "title": "EN DIRECT, guerre en Ukraine : l’Ukraine célèbre un cinquième Noël en temps de guerre, au cœur d’un cessez-le-feu provisoire globalement respecté",
-    "link": "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-l-ukraine-celebre-un-cinquieme-noel-en-temps-de-guerre-au-c-ur-d-un-cessez-le-feu-provisoire-globalement-respecte_6823647_3210.html",
-    "date": "Thu, 24 Dec 2026 23:36:26 +0100",
-    "summary": "La Russie ne pourra pas « voler » Noël aux Ukrainiens, a affirmé Volodymyr Zelensky qui a fait état d’une situation globalement « calme » à l’occasion de la trêve de Noël entre Moscou et Kiev, tout en évoquant des « violations » de la Russie. Vladimir Poutine a pour sa part déclaré que l’accord était « respecté par les deux parties » malgré quelques « violations mineures »."
+    "title": "Le christianisme, du message de Jésus à une religion universelle, par l’historien Pierre Maraval : l’émancipation du judaïsme",
+    "link": "https://www.lemonde.fr/le-monde-des-religions/article/2026/12/25/le-christianisme-du-message-de-jesus-a-une-religion-universelle-par-l-historien-pierre-maraval-l-emancipation-du-judaisme_6825233_6038514.html",
+    "date": "Fri, 25 Dec 2026 06:00:23 +0100",
+    "summary": "« Les débuts du christianisme » (1/3). Au départ simple tendance innovante au sein de la tradition juive, le culte du Christ s’en distingue peu à peu pour devenir une nouvelle religion à part entière. « Le Monde des religions » vous propose d’en redécouvrir les origines, à travers trois articles du grand historien mort en 2021."
   },
   {
     "id": "8fb9a3115a9a04573dd2456d855e7a4b",
@@ -104,12 +96,20 @@
     "summary": "Un rapport sur les modèles d’intelligence artificielle du laboratoire d’Anthropic ainsi que la démission d’un cadre de Google DeepMind ravivent les débats sur les risques liés à cette technologie, qui auront marqué l’année 2026."
   },
   {
-    "id": "a029c94749948cd456107e2575bac8f1",
+    "id": "033c4a7fa8e87b00ae433c569737e936",
     "source": "Le Monde",
-    "title": "Episode El Niño : « On va vers un état de fusion permanent entre la crise climatique et toutes les autres crises »",
-    "link": "https://www.lemonde.fr/planete/article/2026/12/24/episode-el-nino-on-va-vers-un-etat-de-fusion-permanent-entre-la-crise-climatique-et-toutes-les-autres-crises_6825041_3244.html",
-    "date": "Thu, 24 Dec 2026 06:00:04 +0100",
-    "summary": "Dans un entretien au « Monde », Jean-Michel Valantin, chercheur en études stratégiques et sociologie de la défense, explique que l’épisode en cours de ce phénomène naturel est d’autant plus inquiétant qu’il survient dans un contexte déjà déstabilisé par plusieurs conflits majeurs et le réchauffement climatique."
+    "title": "EN DIRECT, guerre en Ukraine : Vladimir Poutine n’envisage pas un cessez-le-feu plus long que les trois trêves négociées pour Noël et le Nouvel An",
+    "link": "https://www.lemonde.fr/international/live/2026/12/25/en-direct-guerre-en-ukraine-vladimir-poutine-n-envisage-pas-un-cessez-le-feu-plus-long-que-les-trois-treves-negociees-pour-noel-et-le-nouvel-an_6823647_3210.html",
+    "date": "Fri, 25 Dec 2026 06:54:45 +0100",
+    "summary": "Le premier des trois cessez-le-feu de quarante-huit heures prévus entre la Russie et l’Ukraine autour des festivités de fin d’année doit s’achever vendredi à 22 heures, heure de Paris. Le président russe a affirmé que Moscou n’avait reçu « aucune autre » demande concernant ces trêves."
+  },
+  {
+    "id": "567527e896bcdd7dff5317437fa5e75b",
+    "source": "Le Monde",
+    "title": "Comment les tradeurs de pétrole ont transformé le blocus d’Ormuz en bonus record",
+    "link": "https://www.lemonde.fr/economie/article/2026/12/25/comment-les-tradeurs-de-petrole-ont-transforme-le-blocus-d-ormuz-en-bonus-record_6825237_3234.html",
+    "date": "Fri, 25 Dec 2026 08:00:04 +0100",
+    "summary": "L’année noire pour les automobilistes lors du passage à la pompe est un âge d’or pour le négoce du pétrole. Les pactoles historiques engrangés par les grandes maisons de trading le doivent autant à l’envolée des cours liée à la guerre au Moyen-Orient qu’à des opérations spéciales, comme au Venezuela."
   },
   {
     "id": "056cc0764fec3268eeab0341f897f237",
@@ -120,12 +120,20 @@
     "summary": "Un homme de 33 ans a été interpellé le 17 décembre dans la ville normande, soupçonné de gestes racistes et d’avoir menacé de renverser avec sa voiture trois enfants noirs d’une même famille le 15 décembre. Il sera jugé le 15 février pour « menaces de mort » et « injures racistes »."
   },
   {
-    "id": "707fe78b7bec6dab65809c9e35c62206",
+    "id": "032b23f56463a478f42d60b22046e49b",
     "source": "Le Monde",
-    "title": "Au Maroc, le mariage des mineures persiste, tandis que la réforme du code de la famille se fait attendre",
-    "link": "https://www.lemonde.fr/afrique/article/2026/12/24/au-maroc-le-mariage-des-mineures-persiste-tandis-que-la-reforme-du-code-de-la-famille-se-fait-attendre_6825111_3212.html",
-    "date": "Thu, 24 Dec 2026 17:30:03 +0100",
-    "summary": "Près de 10 000 mariages de mineures ont été autorisés dans le pays en 2025, d’après le dernier rapport du Conseil supérieur du pouvoir judiciaire. Même s’il doit être réformé, le code de la famille devrait conserver une exception judiciaire qui abaisse l’âge légal du mariage à 17 ans."
+    "title": "Quiz : avez-vous bien suivi la Coupe du monde de football 2026 ?",
+    "link": "https://www.lemonde.fr/sport/article/2026/12/24/quiz-avez-vous-bien-suivi-la-coupe-du-monde-de-football-2026_6825075_3242.html",
+    "date": "Thu, 24 Dec 2026 12:00:14 +0100",
+    "summary": "Cet été a été marqué par le Mondial masculin de football, qui s’est déroulé aux Etats-Unis, au Mexique et au Canada. Voici 20 questions pour tester votre suivi assidu, ou non, de la compétition."
+  },
+  {
+    "id": "0385ebc802bc10155896fb1a0db0394f",
+    "source": "Le Monde",
+    "title": "En Polynésie, la dépression tropicale Zita a engendré des dégâts matériels sans faire de victime, ni de blessé",
+    "link": "https://www.lemonde.fr/planete/article/2026/12/25/en-polynesie-la-depression-tropicale-zita-a-engendre-des-degats-materiels-sans-faire-de-victime-ni-de-blesse_6825130_3244.html",
+    "date": "Fri, 25 Dec 2026 01:44:00 +0100",
+    "summary": "Les alertes cycloniques ont été levées, jeudi, pour les quatre atolls – Mataiva, Tikehau, Rangiroa et Makatea – placés en vigilance rouge. Des restrictions de sortie ou de circulation restent en vigueur face à des conditions météorologiques encore instables."
   },
   {
     "id": "e355dc5781f78869e8812678bc7c65b9",
@@ -138,34 +146,18 @@
   {
     "id": "daf077855d0768609797db0ef9b716da",
     "source": "Le Monde",
-    "title": "Donald Trump dit qu’il décidera dans les « prochaines semaines » d’une éventuelle intervention militaire des Etats-Unis contre Cuba",
+    "title": "Donald Trump dit qu’il décidera au cours des « prochaines semaines » d’une éventuelle intervention militaire des Etats-Unis contre Cuba",
     "link": "https://www.lemonde.fr/international/article/2026/12/24/donald-trump-dit-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-des-etats-unis-contre-cuba_6825126_3210.html",
     "date": "Thu, 24 Dec 2026 20:39:04 +0100",
-    "summary": "Déjà interrogé il y a quelques jours sur la possibilité de renverser les dirigeants de La Havane, le président américain avait déclaré que « quelque chose de très spectaculaire et de positif » se produirait à Cuba au cours des deux prochaines années, ou peut-être « plus vite »."
+    "summary": "Déjà interrogé il y a quelques jours sur la possibilité de renverser les dirigeants de La Havane, le président américain avait déclaré que « quelque chose de très spectaculaire et de positif » se produirait à Cuba au cours des deux prochaines années, ou peut-être « plus rapidement »."
   },
   {
-    "id": "0385ebc802bc10155896fb1a0db0394f",
+    "id": "1c21be49063ef8e48bd42acd1601035d",
     "source": "Le Monde",
-    "title": "En Polynésie, la dépression tropicale Zita a engendré des dégâts matériels sans faire de victime, ni de blessé",
-    "link": "https://www.lemonde.fr/planete/article/2026/12/25/en-polynesie-la-depression-tropicale-zita-a-engendre-des-degats-materiels-sans-faire-de-victime-ni-de-blesse_6825130_3244.html",
-    "date": "Fri, 25 Dec 2026 01:44:00 +0100",
-    "summary": "Les alertes cycloniques ont été levées, jeudi, pour les quatre atolls – Mataiva, Tikehau, Rangiroa et Makatea – placés en vigilance rouge. Des restrictions de sortie ou de circulation restent en vigueur face à des conditions météorologiques encore instables."
-  },
-  {
-    "id": "ca861f43f5b4437669f45f4ebf705f35",
-    "source": "Le Monde",
-    "title": "Bébés défenestrés à Pantin : l’une des jumelles est morte ; le suspect, ex-conjoint de la mère des deux enfants, placé en garde à vue",
-    "link": "https://www.lemonde.fr/societe/article/2026/12/24/bebes-defenestres-a-pantin-l-une-des-jumelles-est-morte-un-homme-a-ete-place-en-garde-a-vue_6825063_3224.html",
-    "date": "Thu, 24 Dec 2026 10:38:28 +0100",
-    "summary": "Le second nourrisson est toujours en soins intensifs. Les faits ont été requalifiés en « homicide volontaire sur mineur » de moins de 15 ans et « tentative d’homicide aggravé », a fait savoir le procureur de Bobigny."
-  },
-  {
-    "id": "ec6eee82f897edfaefbb61f22bcd7803",
-    "source": "Le Monde",
-    "title": "Violences sexuelles dans le périscolaire à Paris : un animateur poursuivi pour viol sur mineur remis en liberté sous bracelet électronique",
-    "link": "https://www.lemonde.fr/societe/article/2026/12/24/violences-sexuelles-dans-le-periscolaire-a-paris-un-animateur-poursuivi-pour-viol-sur-mineur-remis-en-liberte-sous-bracelet-electronique_6825117_3224.html",
-    "date": "Thu, 24 Dec 2026 18:26:52 +0100",
-    "summary": "L’avocat de plusieurs familles parties civiles dans les deux écoles où a travaillé l’animateur a qualifié jeudi la décision de la cour d’appel de « gifle au pied du sapin »."
+    "title": "Dans les Bouches-du-Rhône, la mystérieuse disparition de la Coupo Santo, un symbole provençal",
+    "link": "https://www.lemonde.fr/m-le-mag/article/2026/12/25/dans-les-bouches-du-rhone-la-mysterieuse-disparition-de-la-coupo-santo-un-symbole-provencal_6825234_4500055.html",
+    "date": "Fri, 25 Dec 2026 06:30:09 +0100",
+    "summary": "Cette coupe emblématique du mouvement Félibrige fondé par le poète Frédéric Mistral, a été cassée et dérobée début décembre, suscitant un vif émoi dans le sud de la France."
   },
   {
     "id": "223294a14ecc249277a4f3351c61f3fc",
@@ -176,6 +168,22 @@
     "summary": "Le grand magasin parisien, qui a connu de nombreux revers ces derniers mois, avait été placé en redressement judiciaire début novembre. Il s’apprête à être placé en liquidation judiciaire."
   },
   {
+    "id": "ca861f43f5b4437669f45f4ebf705f35",
+    "source": "Le Monde",
+    "title": "Bébés défenestrés à Pantin : l’une des jumelles est morte ; le suspect, ex-conjoint de la mère des deux enfants, placé en garde à vue",
+    "link": "https://www.lemonde.fr/societe/article/2026/12/24/bebes-defenestres-a-pantin-l-une-des-jumelles-est-morte-un-homme-a-ete-place-en-garde-a-vue_6825063_3224.html",
+    "date": "Thu, 24 Dec 2026 10:38:28 +0100",
+    "summary": "Le second nourrisson est toujours en soins intensifs. Les faits ont été requalifiés en « homicide volontaire sur mineur » de moins de 15 ans et « tentative d’homicide aggravé », a fait savoir le procureur de Bobigny."
+  },
+  {
+    "id": "79f0df24b235bb03992add0a39e068fe",
+    "source": "Le Monde",
+    "title": "L’exposition « Bruxelles 1900 » au Petit Palais, à Paris, plonge dans le bouillonnement artistique d’une époque",
+    "link": "https://www.lemonde.fr/culture/article/2026/12/25/l-exposition-bruxelles-1900-au-petit-palais-a-paris-plonge-dans-le-bouillonnement-artistique-d-une-epoque_6825229_3246.html",
+    "date": "Fri, 25 Dec 2026 06:00:07 +0100",
+    "summary": "Les 250 œuvres de l’exposition – peintures, sculptures, arts décoratifs, affiches, bijoux, photographies et même architecture – témoignent de l’effervescence artistique qui anima la capitale belge à l’aube du XXᵉ siècle."
+  },
+  {
     "id": "716d3674a69bf258c6c73428ed7c69be",
     "source": "Le Monde",
     "title": "ISS : la veille de Noël, deux astronautes sortent en urgence dans l’espace pour effectuer des réparations",
@@ -184,20 +192,44 @@
     "summary": "« Tout ce qu’on veut pour Noël, c’est un nouveau module de pompe », a plaisanté l’un de leurs collègues avant la sortie des astronautes dans le vide spatial, jeudi. Mais le blocage d’un dispositif de fixation a empêché d’avancer comme espéré pour résoudre une panne qui, selon la NASA, ne remet pas en cause la sécurité des sept membres d’équipage."
   },
   {
-    "id": "6a52d58f9b45eddbaaa909304003bdc1",
+    "id": "87d3ed5b6cf1f398762529a64c58b674",
     "source": "Le Monde",
-    "title": "« Emily in Paris », saison 6, sur Netflix : cap sur Mykonos pour une conclusion sans audace de l’aventure",
-    "link": "https://www.lemonde.fr/culture/article/2026/12/24/emily-in-paris-saison-6-sur-netflix-cap-sur-mykonos-pour-une-conclusion-sans-audace-de-l-aventure_6825112_3246.html",
-    "date": "Thu, 24 Dec 2026 17:30:00 +0100",
-    "summary": "Le showrunneur Darren Star propulse son héroïne dans les Cyclades pour une dernière saison aux atours de spot publicitaire, dont nous n’avons pu voir que les deux premiers épisodes."
+    "title": "A Kinshasa, au moins 115 morts dans des inondations provoquées par de fortes pluies",
+    "link": "https://www.lemonde.fr/afrique/article/2026/12/25/a-kinshasa-au-moins-115-morts-dans-des-inondations-provoquees-par-de-fortes-pluies_6825235_3212.html",
+    "date": "Fri, 25 Dec 2026 06:33:09 +0100",
+    "summary": "Les précipitations, combinées à un système de drainage urbain défaillant, ont fait déborder la rivière Ndjili et son affluent, qui traversent la capitale congolaise. Au moins 5 600 foyers ont été touchés, et 12 personnes sont portées disparues, selon les autorités."
   },
   {
-    "id": "044f34595650f29da1ca99d54171db18",
-    "source": "Le Monde",
-    "title": "Cancer du pancréas : Emmanuel Macron annonce un accord pour « un accès accéléré » au médicament Rasonque en France",
-    "link": "https://www.lemonde.fr/sante/article/2026/12/24/cancer-du-pancreas-emmanuel-macron-annonce-un-accord-pour-un-acces-accelere-au-medicament-rasonque-en-france_6825113_1651302.html",
-    "date": "Thu, 24 Dec 2026 17:40:19 +0100",
-    "summary": "Le traitement à base de daraxonrasib était autorisé depuis la mi-novembre dans l’Union européenne, mais pas encore en France. Le 22 décembre, une patiente française a saisi la Cour de justice de la République à ce sujet, pour non-assistance à personne en péril."
+    "id": "5d409ea9ef70d39fe0035fe0c55a55b3",
+    "source": "Libération",
+    "title": "Deux personnes meurent noyées à Ploemeur, près de Lorient",
+    "link": "https://www.liberation.fr/societe/deux-personnes-meurent-noyees-a-ploemeur-pres-de-lorient-20261225_GGJ7TFAAXNCQ3E7H4KJIWL6VXE/",
+    "date": "Fri, 25 Dec 2026 07:13:38 +0000",
+    "summary": "Une femme d’une quarantaine d’années, happée par une vague, ainsi qu’un jeune promeneur de 25 ans qui tentait de lui porter secours, sont morts jeudi 24 décembre dans l’après-midi."
+  },
+  {
+    "id": "537aeffbcc6dfcdd96c8e3971998b5b6",
+    "source": "Libération",
+    "title": "Junior Mesa, Sault, Findom… Qu’est-ce qu’on écoute à Noël ?",
+    "link": "https://www.liberation.fr/culture/musique/junior-mesa-sault-findom-quest-ce-quon-ecoute-a-noel-20261225_BR4LI6UKFJHHPM2LJUNBXW2OI4/",
+    "date": "Fri, 25 Dec 2026 07:00:00 +0000",
+    "summary": "Pop, rock, musiques électroniques… Cette semaine, «Libé» secoue un peu votre playlist des fêtes."
+  },
+  {
+    "id": "eac08717bdda363dea2d01f78d599820",
+    "source": "Libération",
+    "title": "Mon angoisse de Noël : «Je ne veux pas que mon père ou ma mère se sente lésé, moins aimé ou moins important que l’autre»",
+    "link": "https://www.liberation.fr/lifestyle/parentalites/mon-angoisse-de-noel-je-ne-veux-pas-que-mon-pere-ou-ma-mere-se-sente-lese-moins-aime-ou-moins-important-que-lautre-20261225_YI5OVHC74VBNTHWNJHDL7R5EQE/",
+    "date": "Fri, 25 Dec 2026 06:29:00 +0000",
+    "summary": "La semaine la plus stressante de l’année ? Dans le cinquième épisode de notre série, Valentin dévoile ses stratagèmes pour s’éviter les reproches au réveillon après la séparation de ses parents."
+  },
+  {
+    "id": "b786b31cb878c41928bd18847ac8b7e3",
+    "source": "Libération",
+    "title": "Mémoire des paysages : «En forêt, on marche très souvent sur des anciennes terres agricoles»",
+    "link": "https://www.liberation.fr/environnement/biodiversite/memoire-des-paysages-en-foret-on-marche-tres-souvent-sur-des-anciennes-terres-agricoles-20261225_LCX72JRNUJBUHBIK3THNJOMWBY/",
+    "date": "Fri, 25 Dec 2026 06:01:00 +0000",
+    "summary": "Fruit de vingt ans de travaux, une carte élaborée par l’Inrae et l’IGN révèle où se trouvent les forêts anciennes en France et comment l’histoire des activités humaines façonne encore la biodiversité, les sols et la santé des peuplements. Un document essentiel pour leur conservation."
   },
   {
     "id": "5af8adcc5b5ab1dfdccf3c4458dd53b5",
@@ -221,7 +253,7 @@
     "title": "Cyberattaque : un système de messagerie du ministère de l’Intérieur ciblé",
     "link": "https://www.liberation.fr/societe/police-justice/cyberattaque-un-systeme-de-messagerie-du-ministere-de-linterieur-cible-20261224_ZDGGT6ZFV5HK3CQIPZ6GMEUHPA/",
     "date": "Thu, 24 Dec 2026 18:10:24 +0000",
-    "summary": "Selon la place Beauvau, sur les 15 O00 comptes des agents administratifs utilisant la plateforme, «moins d’une vingtaine» auraient été touchés. La DGSI a été saisie de l’enquête, indique le parquet de Paris ce jeudi 24 décembre."
+    "summary": "Selon la place Beauvau, sur les 15 000 comptes des agents administratifs utilisant la plateforme, «moins d’une vingtaine» auraient été touchés. La DGSI a été saisie de l’enquête, indique le parquet de Paris ce jeudi 24 décembre."
   },
   {
     "id": "c0b0d9e935a89575002771f2a698194a",
@@ -288,155 +320,123 @@
     "summary": "Moscou a fait pleuvoir des missiles sur son voisin à la veille de la trêve conclue pour les fêtes. Notre correspondante à Kyiv, Kristina Berdynskykh, raconte la joie de vivre qui résiste aux bombardements."
   },
   {
-    "id": "74b1744a446c66d8beb1ad62b403dc23",
-    "source": "Libération",
-    "title": "Jouets de Noël : la Chine monopolise toujours le marché français",
-    "link": "https://www.liberation.fr/economie/jouets-de-noel-la-chine-monopolise-toujours-le-marche-francais-20261224_LV7HURODMNB6RO5PUBGFECHOSU/",
-    "date": "Thu, 24 Dec 2026 15:26:46 +0000",
-    "summary": "Avec la délocalisation de la fabrication des jeux dans les années 80 et l’avènement des plateformes de ventes en ligne, Pékin domine largement un secteur en forte croissance."
-  },
-  {
-    "id": "a1cb866f66b6511675732640e37c09fd",
-    "source": "Libération",
-    "title": "Infanticide à Pantin : «S’en prendre aux enfants pour atteindre la mère, une forme de violence qui va créer chez elle une détresse immense»",
-    "link": "https://www.liberation.fr/societe/infanticide-a-pantin-sen-prendre-aux-enfants-pour-atteindre-la-mere-une-forme-de-violence-qui-va-creer-chez-elle-une-detresse-immense-20261224_BM53T3LGBFCBLIEPH3XKRDNOSU/",
-    "date": "Thu, 24 Dec 2026 15:15:04 +0000",
-    "summary": "Mercredi 23 décembre, un homme de 48 ans a défenestré les jumelles de 3 mois de son ex-compagne. Une manière indirecte de créer chez elle «une forme de violence psychologique intense, que l’on nomme violence vicariante», explique le sociologue Pierre-Guillaume Prigent."
-  },
-  {
-    "id": "73608ba86d61034b89d80a0a0e17a608",
-    "source": "Libération",
-    "title": "«Pourquoi le monsieur a voulu nous écraser ?» Après une agression raciste contre trois enfants à Lisieux, la famille se confie à «Libération»",
-    "link": "https://www.liberation.fr/societe/pourquoi-le-monsieur-a-voulu-nous-ecraser-apres-une-agression-raciste-contre-trois-enfants-a-lisieux-la-famille-se-confie-a-liberation-20261223_4HFVZ4UUIFELLDVJUKWG3K3G6Q/",
-    "date": "Thu, 24 Dec 2026 15:01:50 +0000",
-    "summary": "Mardi 15 décembre, trois frères âgés de 5, 11 et 16 ans affirment avoir été la cible d’agression et d’insultes par un automobiliste en raison de leur couleur de peau. L’homme, visé dans d’autres affaires et proche des idées d’extrême droite, a été placé en détention provisoire."
-  },
-  {
-    "id": "1d9d8f200e526c3590b3376df7f35c2e",
-    "source": "Libération",
-    "title": "Identité de «Marcel» révélée : l’enseignant porte plainte pour menaces de mort",
-    "link": "https://www.liberation.fr/societe/education/identite-de-marcel-revelee-lenseignant-porte-plainte-pour-menaces-de-mort-20261224_3TVMQIZS6BDXPFEU63E3QX7ZHQ/",
-    "date": "Thu, 24 Dec 2026 14:52:53 +0000",
-    "summary": "Le nom et lieu de travail du professeur actif sur X ont été dévoilés mi-novembre par un compte pro-israélien qui l’accuse de «diabolisation des personnes juives». Une procédure judiciaire a été lancée ce jeudi."
-  },
-  {
-    "id": "b09709b702b92d65316f21c35c2039ae",
+    "id": "4457516dc03a5429c84592953a64f1f6",
     "source": "BFMTV",
-    "title": "Le Père Noël autorisé par la préfecture de police à survoler Paris ce soir !",
-    "link": "https://www.bfmtv.com/societe/insolite/video-le-pere-noel-autorise-par-la-prefecture-de-police-a-survoler-paris-ce-soir_VN-202612240561.html",
-    "date": "Thu, 24 Dec 2026 23:12:29 GMT",
-    "summary": "Le Père Noël est officiellement autorisé à survoler Paris dans la nuit de jeudi 24 à vendredi 25 décembre, selon un arrêté humoristique publié par la préfecture de police. Ce document parodique accorde à son traîneau immatriculé \"DUPA 2026\" et tiré par neuf rennes une dérogation exceptionnelle entre 23h et 5h du matin. Le texte précise que les haltes sur les toits devront rester \"brèves et silencieuses\" et autorise les pauses.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/k5pKoky3WP7cu99gebEvKHcustE=/0x0:1280x720/800x0/images/Le-Pere-Noel-autorise-par-la-prefecture-de-police-a-survoler-Paris-ce-soir-2407115.jpg\" />"
+    "title": "Les investissements s'effondrent et pèsent sur sa croissance: la Chine s'engage à accélérer ses dépenses budgétaires en 2027 pour soutenir l'économie",
+    "link": "https://www.bfmtv.com/economie/international/les-investissements-s-effondrent-et-pesent-sur-sa-croissance-la-chine-s-engage-a-accelerer-ses-depenses-budgetaires-en-2027-pour-soutenir-l-economie_AN-202612250094.html",
+    "date": "Fri, 25 Dec 2026 07:24:23 GMT",
+    "summary": "La Chine va accélérer les dépenses publiques en 2027 afin de renforcer l’efficacité de sa politique budgétaire, a déclaré le ministère des Finances, après que la lenteur des décaissements a fait des finances publiques un frein majeur à la croissance économique cette année. \n <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/jiFisn5I9vAQowlrveRWMbwrDXs=/0x53:1024x629/800x0/images/Chine-2299568.jpg\" />"
   },
   {
-    "id": "8e012a72d633e0fa6486e90e80686681",
+    "id": "712eb8bfad045000eee598091d2541f6",
     "source": "BFMTV",
-    "title": "Finlande : un engin volant venu de Russie abattu - 24/12",
-    "link": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-finlande-un-engin-volant-venu-de-russie-abattu-24-12_VN-202612240559.html",
-    "date": "Thu, 24 Dec 2026 23:07:11 GMT",
-    "summary": "Chaque soir, Maxime Switek vous accompagne de 21h à 00h dans BFM Grand Soir.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/yvWCY7svps_TU9UHXkvYej2GfBA=/0x0:1280x720/800x0/images/Finlande-un-engin-volant-venu-de-Russie-abattu-24-12-2407113.jpg\" />"
+    "title": "BFMTV dans les cuisines d'un restaurant de l'Hérault pour la préparation du déjeuner de Noël",
+    "link": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-bfmtv-dans-les-cuisines-d-un-restaurant-de-l-herault-pour-la-preparation-du-dejeuner-de-noel_VN-202612250093.html",
+    "date": "Fri, 25 Dec 2026 07:19:25 GMT",
+    "summary": "Pour le déjeuner du 25 décembre, de nombreux Français décident de se rendre aux restaurants. Les restaurateurs, sur le pont depuis plusieurs jours, ont emmené BFMTV dans leur cuisine pour la préparation du déjeuner de Noël.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/2E0AOJFsC3hhC8jriDgJym-TL9g=/0x0:1280x720/800x0/images/BFMTV-dans-les-cuisines-d-un-restaurant-de-l-Herault-pour-la-preparation-du-dejeuner-de-Noel-2407177.jpg\" />"
   },
   {
-    "id": "026cba6cd47d659703d92bffdeb9e31a",
+    "id": "8b4c6ea15900dd7dc96246c24bcd7ed0",
     "source": "BFMTV",
-    "title": "Ukraine/Russie : la trêve ne tient qu'à un fil ? - 24/12",
-    "link": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-ukraine-russie-la-treve-ne-tient-qu-a-un-fil-24-12_VN-202612240560.html",
-    "date": "Thu, 24 Dec 2026 23:02:21 GMT",
-    "summary": "Chaque soir, Maxime Switek vous accompagne de 21h à 00h dans BFM Grand Soir.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/9GIIw05pbqozuWJXRy0iEPBBO5A=/0x0:1280x720/800x0/images/Ukraine-Russie-la-treve-ne-tient-qu-a-un-fil-24-12-2407114.jpg\" />"
+    "title": "Emmanuel Macron annonce enfin un accord pour un \"accès accéléré\" au nouveau traitement Rasonque contre le cancer du pancréas",
+    "link": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-emmanuel-macron-annonce-enfin-un-accord-pour-un-acces-accelere-au-nouveau-traitement-rasonque-contre-le-cancer-du-pancreas_VN-202612250089.html",
+    "date": "Fri, 25 Dec 2026 07:13:36 GMT",
+    "summary": "C'est un médicament très attendu par les malades souffrant d'un cancer du pancréas. Le président de la République Emmanuel Macron vient d'annoncer, ce jeudi 24 décembre, avoir trouvé un accord avec le laboratoire américain Revolution Medicines, pour un \"accès accéléré\" au Rasonque, son traitement innovant contre le cancer du pancréas. \"L'engagement du laboratoire vient d'être obtenu pour un accès accéléré au Rasonque en France\", s'est félicité sur X le président français.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/7loZnCwMIYXN2uq1kgOM9Lg8i7k=/0x0:1280x720/800x0/images/Emmanuel-Macron-annonce-enfin-un-accord-pour-un-acces-accelere-au-nouveau-traitement-Rasonque-contre-le-cancer-du-pancreas-2407174.jpg\" />"
   },
   {
-    "id": "874023aab5f4cb49061c509faf304c24",
+    "id": "97054d54c0072ce11ad587a33bc43a68",
+    "source": "BFMTV",
+    "title": "Donald Trump affirme qu'il décidera \"dans les prochaines semaines\" d'une éventuelle intervention militaire contre Cuba",
+    "link": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-donald-trump-affirme-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-contre-cuba_VN-202612250087.html",
+    "date": "Fri, 25 Dec 2026 07:09:34 GMT",
+    "summary": "Alors que les tensions entre Washington et La Havane se sont intensifiées, Donald Trump a affirmé jeudi qu'il déciderait \"au cours des prochaines semaines\" d'une éventuelle intervention militaire des États-Unis contre Cuba.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/UfVuvD-eWivis2CeEcIFzH6vRok=/0x0:1280x720/800x0/images/Donald-Trump-affirme-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-contre-Cuba-2407173.jpg\" />"
+  },
+  {
+    "id": "7ffb03e86e3dea2d79bcff72a1ea89c0",
+    "source": "BFMTV",
+    "title": "Données piratées: voici ce que vous risquez vraiment",
+    "link": "https://www.bfmtv.com/societe/video-donnees-piratees-voici-ce-que-vous-risquez-vraiment_VN-202612250084.html",
+    "date": "Fri, 25 Dec 2026 07:03:55 GMT",
+    "summary": "Ikea, Leclerc, Darty... Les piratages se multiplient ces derniers jours. Près de 80% des Français auraient été touchés par des fuites de données en 2026. Voici ce que vous risquez si vos informations ont été piratées.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/i19C3CBpSw5hoCqRhV1UtsDXHvE=/0x0:1280x720/800x0/images/Donnees-piratees-voici-ce-que-vous-risquez-vraiment-2407172.jpg\" />"
+  },
+  {
+    "id": "e640f63090b37bb245b7b49f2904b226",
     "source": "BFMTV",
     "title": "Le pape Léon XIV dit espérer que \"la paix de Noël\" se répande sur toute la terre",
-    "link": "https://www.bfmtv.com/societe/religions/le-pape-leon-xiv-dit-esperer-que-la-paix-de-noel-se-repande-sur-toute-la-terre_AD-202612240555.html",
-    "date": "Thu, 24 Dec 2026 23:00:38 GMT",
-    "summary": "Le patriarche latin de Jérusalem doit célébrer la messe de minuit en l'église de la Nativité à Bethléem, dans les Territoires palestiniens où, selon la tradition, Jésus est né.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/zhP1MBfzWaU8pEXt-Ea0444muXY=/0x106:2048x1258/800x0/images/pape-Leon-XIV-2381928.jpg\" />"
+    "link": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-le-pape-leon-xiv-dit-esperer-que-la-paix-de-noel-se-repande-sur-toute-la-terre_VN-202612250081.html",
+    "date": "Fri, 25 Dec 2026 07:00:16 GMT",
+    "summary": "Le pape Léon XIV a prié pour que \"la paix de Noël\" se répande sur la planète, ce jeudi 24 décembre lors de la messe du réveillon de Noël, pendant que des fidèles célébraient la fête chrétienne à Bethléem dans l'espoir de jours meilleurs après plusieurs années de guerre au Proche-Orient.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/cm5gpE5xl0TlLqR94zo1G-lpUAU=/0x0:1280x720/800x0/images/Le-pape-Leon-XIV-dit-esperer-que-la-paix-de-Noel-se-repande-sur-toute-la-terre-2407169.jpg\" />"
   },
   {
-    "id": "316c9554e4709fb1d0183f51315ff00a",
+    "id": "0971d637461c8aa56a9608acc01ca257",
     "source": "BFMTV",
-    "title": "Explosion en Serbie: une enquête du New York Times relance la thèse de l'implication russe dans l'explosion",
-    "link": "https://www.bfmtv.com/international/asie/russie/video-explosion-en-serbie-une-enquete-du-new-york-times-relance-la-these-de-l-implication-russe-dans-l-explosion_VN-202612240554.html",
-    "date": "Thu, 24 Dec 2026 22:57:56 GMT",
-    "summary": "Le bilan de l’explosion survenue dans une usine d’explosifs près de Belgrade dans la nuit du 11 au 12 décembre s’est alourdi à au moins 20 morts. Alors que le New York Times a révélé que, d’après le renseignement américain, ce sont les services secrets russes qui seraient à l’origine de l’explosion, la Russie a démenti fermement.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/iU71dO4pHWFv81ulS1T-0WsAgiY=/0x0:1280x720/800x0/images/Explosion-en-Serbie-une-enquete-du-New-York-Times-relance-la-these-de-l-implication-russe-dans-l-explosion-2407111.jpg\" />"
+    "title": "L'ÉDITO INTERNATIONAL - Le récit de quatre soldats ukrainiens coupés du monde pendant 320 jours",
+    "link": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-l-edito-international-le-recit-de-quatre-soldats-ukrainiens-coupes-du-monde-pendant-320-jours_VN-202612250074.html",
+    "date": "Fri, 25 Dec 2026 06:32:02 GMT",
+    "summary": "Malgré la trêve temporaire entre la Russie et l'Ukraine, les combats continuent sur la ligne de front. Quatre soldats ukrainiens coupés du monde pendant 320 jours sont revenus du front et livrent leur témoignage.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/4hpCjBWJUUXwAYp8NNjd4wVMnLU=/0x0:1280x720/800x0/images/L-EDITO-INTERNATIONAL-Le-recit-de-quatre-soldats-ukrainiens-coupes-du-monde-pendant-320-jours-2407164.jpg\" />"
   },
   {
-    "id": "fbf94c70c2d3625320867098a6b1099f",
+    "id": "63d4f9417ed49b6b9d2a7e31845caa48",
     "source": "BFMTV",
-    "title": "La ville de Zaporijjia bombardée: le témoignage de Damien, Français vivant en Ukraine",
-    "link": "https://www.bfmtv.com/international/asie/russie/video-la-ville-de-zaporijjia-bombardee-le-temoignage-de-damien-francais-vivant-en-ukraine_VN-202612240552.html",
-    "date": "Thu, 24 Dec 2026 22:45:40 GMT",
-    "summary": "Malgré la trêve temporaire entre la Russie et l'Ukraine, les combats continuent sur la ligne de front. Plus tôt dans la journée, le président russe Vladimir Poutine affirmait que la trêve était \"respectée par les deux parties\" malgré quelques \"violations mineures\".<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/Qi43DzytAyZwERjJJqgE5Krk9wg=/0x0:1280x720/800x0/images/La-ville-de-Zaporijjia-bombardee-le-temoignage-de-Damien-Francais-vivant-en-Ukraine-2407106.jpg\" />"
+    "title": "Marine Le Pen, David Lisnard, Raphaël Glucksmann, Jean-Luc Mélenchon... Les candidats à la présidentielle s'adressent aux Français pour les traditionnels vœux de Noël",
+    "link": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-marine-le-pen-david-lisnard-raphael-glucksmann-jean-luc-melenchon-les-candidats-a-la-presidentielle-s-adressent-aux-francais-pour-les-traditionnels-v-ux-de-noel_VN-202612250073.html",
+    "date": "Fri, 25 Dec 2026 06:30:24 GMT",
+    "summary": "Sur les réseaux, des candidats à la présidentielle se sont adressés aux Français aux Français pour les traditionnels vœux de Noël.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/xFVH4HFkSYecP1BrM0ZndD3-69Y=/0x0:1280x720/800x0/images/Marine-Le-Pen-David-Lisnard-Raphael-Glucksmann-Jean-Luc-Melenchon-Les-candidats-a-la-presidentielle-s-adressent-aux-Francais-pour-les-traditionnels-voeux-de-Noel-2407163.jpg\" />"
   },
   {
-    "id": "6bf3cf2cce9907c5c6c9e86670adff96",
+    "id": "648ba1d47f85f3c63e3ee783812e8e61",
     "source": "BFMTV",
-    "title": "L'accès au système de télépaiement des contraventions suspendu après une suspicion de cyberattaque",
-    "link": "https://www.bfmtv.com/tech/cybersecurite/l-acces-au-systeme-de-telepaiement-des-contraventions-suspendu-apres-une-suspicion-de-cyberattaque_AV-202612240551.html",
-    "date": "Thu, 24 Dec 2026 22:43:12 GMT",
-    "summary": "Le système de télépaiement des contraventions a été suspendu ce jeudi 24 décembre après une suspicion de cyberattaque.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/SXFvfC9W0qqHPwlhkRNpOKpTp3E=/0x159:2048x1311/800x0/images/Place-Beauvau-1137979.jpg\" />"
+    "title": "\"Jusqu'à 15 à 20°C dans le Sud-Est\": une météo quasi printanière en France pour Noël",
+    "link": "https://www.bfmtv.com/meteo/jusqu-a-15-a-20-degres-dans-le-sud-est-une-meteo-quasi-printaniere-en-france-pour-noel_AV-202612250070.html",
+    "date": "Fri, 25 Dec 2026 06:25:12 GMT",
+    "summary": "Cette année, les Français vont profiter d'un Noël particulièrement doux avec des températures quasi printanières et un soleil souvent généreux au sud.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/gIhgRJ5qeQG6rFrK5uShkQddGhI=/0x106:2048x1258/800x0/images/Perpignan-2407157.jpg\" />"
   },
   {
-    "id": "ac5b59c860d5edde6088a81835f9e8f9",
+    "id": "7ae7b3fa2b596c332e694c473d5041ad",
     "source": "BFMTV",
-    "title": "\"Nous allons bien\": le récit de quatre soldats ukrainiens coupés du monde pendant 320 jours",
-    "link": "https://www.bfmtv.com/international/asie/russie/video-nous-allons-bien-le-recit-de-quatre-soldats-ukrainiens-coupes-du-monde-pendant-320-jours_VN-202612240550.html",
-    "date": "Thu, 24 Dec 2026 22:34:53 GMT",
-    "summary": "Malgré la trêve temporaire entre la Russie et l'Ukraine, les combats continuent sur la ligne de front. Plus tôt dans la journée, le président russe Vladimir Poutine affirmait que la trêve était \"respectée par les deux parties\" malgré quelques \"violations mineures\".<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/LgMdV5Zjc0gzgJ2VY6KGsUPs3Os=/0x0:1280x720/800x0/images/Nous-allons-bien-le-recit-de-quatre-soldats-ukrainiens-coupes-du-monde-pendant-320-jours-2407104.jpg\" />"
+    "title": "Guerre en Ukraine: dernières heures de trêve entre Moscou et Kiev après une nuit de Noël globalement calme",
+    "link": "https://www.bfmtv.com/international/europe/ukraine/guerre-en-ukraine-dernieres-heures-de-treve-entre-moscou-et-kiev-apres-une-nuit-de-noel-globalement-calme_AD-202612250067.html",
+    "date": "Fri, 25 Dec 2026 06:24:34 GMT",
+    "summary": "La première trêve de fin d'année entre la Russie et l'Ukraine dure jusqu'à ce vendredi soir. Deux autres pauses ont été convenues sous l'égide des États-Unis, du 31 décembre au 2 janvier pour Nouvel An et du 6 au 8 janvier pour le Noël orthodoxe. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/VaMAnZGZDcN4OFH5nva4-npQ6qg=/0x106:2048x1258/800x0/images/Messe-du-reveillon-de-Noel-au-monastere-Saint-Michel-au-Dome-d-Or-de-Kiev-le-24-decembre-2026-2407158.jpg\" />"
   },
   {
-    "id": "1af463e422b5bdb9aa3c6e47d36d00d7",
+    "id": "9b041751df90d8c04c6168012edbf6e6",
     "source": "BFMTV",
-    "title": "Deux personnes meurent noyées près de Lorient",
-    "link": "https://rmc.bfmtv.com/actualites/police-justice/faits-divers/deux-personnes-meurent-noyees-pres-de-lorient_AD-202612240549.html",
-    "date": "Thu, 24 Dec 2026 22:31:46 GMT",
-    "summary": "Un jeune homme de 25 ans qui se promenait avec sa famille sur la plage des Kaolins à Ploemeur, s'est jeté à l'eau pour porter secours à une femme d'une quarantaine d'années qui a été happée par une vague. Les deux personnes sont mortes, après d'importants moyens mis en place pour les secourir. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/JmqNKE8ILqfjzrcH52qaa_0TY8c=/0x0:2048x1152/800x0/images/De-fortes-vagues-a-Ploemeur-dans-le-Morbihan-2057114.jpg\" />"
+    "title": "BFMTV à vos côtés pour l'ouverture des cadeaux de Noël",
+    "link": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-bfmtv-a-vos-cotes-pour-l-ouverture-des-cadeaux-de-noel_VN-202612250069.html",
+    "date": "Fri, 25 Dec 2026 06:23:33 GMT",
+    "summary": "Ce vendredi 25 décembre l'heure est à l'ouverture des cadeaux de Noël dans de nombreuses familles.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/pXFLbe-wKungLxjI1WWX0VhEu_I=/0x0:1280x720/800x0/images/BFMTV-a-vos-cotes-pour-l-ouverture-des-cadeaux-de-Noel-2407161.jpg\" />"
   },
   {
-    "id": "7c59c44d7ee98f42ef26058af2972834",
+    "id": "b3e6f6d5a806fb894e5156bc6f848756",
     "source": "BFMTV",
-    "title": "Donald Trump s'est félicité du cessez-le-feu entre la Russie et l'Ukraine, qu'il affirme avoir initié",
-    "link": "https://www.bfmtv.com/international/asie/russie/video-donald-trump-s-est-felicite-du-cessez-le-feu-entre-la-russie-et-l-ukraine-qu-il-affirme-avoir-initie_VN-202612240548.html",
-    "date": "Thu, 24 Dec 2026 22:25:53 GMT",
-    "summary": "Malgré la trêve temporaire entre la Russie et l'Ukraine, les combats continuent sur la ligne de front. Plus tôt dans la journée, le président russe Vladimir Poutine affirmait que la trêve était \"respectée par les deux parties\" malgré quelques \"violations mineures\".<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/mY4TEDcxucF96H8_sFNT1R5AdRo=/0x0:1280x720/800x0/images/Donald-Trump-s-est-felicite-du-cessez-le-feu-entre-la-Russie-et-l-Ukraine-qu-il-affirme-avoir-initie-2407103.jpg\" />"
+    "title": "L'ENQUÊTE DE LA MATINALE - Que deviennent nos données piratées?",
+    "link": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-l-enquete-de-la-matinale-que-deviennent-nos-donnees-piratees_VN-202612250065.html",
+    "date": "Fri, 25 Dec 2026 06:20:45 GMT",
+    "summary": "Une part massive de Français ont de quoi s'inquiéter. Près de 80% des Français ont des données en vente sur le darknet en raison des piratages, a révélé jeudi un haut responsable de la gendarmerie lors d'une conférence en octobre dernier.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/qiy7F2UWITwE-tq81eNGWlKIflw=/0x0:1280x720/800x0/images/L-ENQUETE-DE-LA-MATINALE-Que-deviennent-nos-donnees-piratees-2407159.jpg\" />"
   },
   {
-    "id": "8114d2afde5b3f669c756f1ae62642e4",
+    "id": "b6ac7692357f2774225a6a8eb96182be",
     "source": "BFMTV",
-    "title": "Trêve temporaire entre la Russie et l'Ukraine: \"Pour l'instant ça tient, mais pas dans toutes les villes\", observe Marianne Babich, conseillère en communication franco-ukrainienne",
-    "link": "https://www.bfmtv.com/international/asie/russie/video-treve-temporaire-entre-la-russie-et-l-ukraine-pour-l-instant-ca-tient-mais-pas-dans-toutes-les-villes-observe-marianne-babich-conseillere-en-communication-franco-ukrainienne_VN-202612240546.html",
-    "date": "Thu, 24 Dec 2026 22:21:00 GMT",
-    "summary": "Malgré la trêve temporaire entre la Russie et l'Ukraine, les combats continuent sur la ligne de front. Plus tôt dans la journée, le président russe Vladimir Poutine affirmait que la trêve était \"respectée par les deux parties\" malgré quelques \"violations mineures\".<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/7FsJMvHZEW3T4zdwIXGxQQ0ujvw=/0x0:1280x720/800x0/images/Treve-temporaire-entre-la-Russie-et-l-Ukraine-Pour-l-instant-ca-tient-mais-pas-dans-toutes-les-villes-observe-Marianne-Babich-conseillere-en-communication-franco-ukrainienne-2407102.jpg\" />"
+    "title": "L'ÉDITO POLITIQUE - \"Retour pour un meilleur futur\": les équipes de François Hollande le mettent en scène pour souhaiter ses vœux aux Français",
+    "link": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-l-edito-politique-retour-pour-un-meilleur-futur-les-equipes-de-francois-hollande-le-mettent-en-scene-pour-souhaiter-ses-v-ux-aux-francais_VN-202612250064.html",
+    "date": "Fri, 25 Dec 2026 06:18:12 GMT",
+    "summary": "François Hollande, qui n'est pas candidat à l'élection présidentielle, multiplie les allusions, notamment sur ses réseaux sociaux. L'ancien président est mis en scène façon \"Retour vers le futur\".<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/MR1YOxOf1335rLM_-t8lzTcYMBs=/0x0:1280x720/800x0/images/L-EDITO-POLITIQUE-Retour-pour-un-meilleur-futur-les-equipes-de-Francois-Hollande-le-mettent-en-scene-pour-souhaiter-ses-voeux-aux-Francais-2407156.jpg\" />"
   },
   {
-    "id": "5d3ba2822c4da8805b5ad04e36abad54",
+    "id": "87c45fe7216e205a5a8b7da669268587",
     "source": "BFMTV",
-    "title": "Malgré la trêve temporaire entre la Russie et l'Ukraine, les combats continuent sur la ligne de front",
-    "link": "https://www.bfmtv.com/international/asie/russie/video-malgre-la-treve-temporaire-entre-la-russie-et-l-ukraine-les-combats-continuent-sur-la-ligne-de-front_VN-202612240545.html",
-    "date": "Thu, 24 Dec 2026 22:12:55 GMT",
-    "summary": "Malgré la trêve temporaire entre la Russie et l'Ukraine, les combats continuent sur la ligne de front. Plus tôt dans la journée, le président russe Vladimir Poutine affirmait que la trêve était \"respectée par les deux parties\" malgré quelques \"violations mineures\".<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/dPtbaZiQoLDcsZP5riX7rodg05M=/0x0:1280x720/800x0/images/Malgre-la-treve-temporaire-entre-la-Russie-et-l-Ukraine-les-combats-continuent-sur-la-ligne-de-front-2407098.jpg\" />"
+    "title": "Le maire du 16e arrondissement de Paris réclame une régulation des locations de voitures de luxe au nom de la sécurité routière",
+    "link": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-le-maire-du-16e-arrondissement-de-paris-reclame-une-regulation-des-locations-de-voitures-de-luxe-au-nom-de-la-securite-routiere_VN-202612250059.html",
+    "date": "Fri, 25 Dec 2026 06:06:35 GMT",
+    "summary": "Stationnées dans les quartiers touristiques de la capitale, des voitures de luxe sont proposées à la location pour quelques minutes, notamment pour effectuer un tour au volant de véhicules puissants. Une pratique qui inquiète le maire du XVIe arrondissement, à l’origine d’un vœu adopté au Conseil de Paris. L'élu réclame une régulation de cette activité, notamment au nom de la sécurité routière.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/QCvQV9cCv8Vd_Ym-OqNyijd0nQk=/0x0:1280x720/800x0/images/Le-maire-du-16e-arrondissement-de-Paris-reclame-une-regulation-des-locations-de-voitures-de-luxe-au-nom-de-la-securite-routiere-2407153.jpg\" />"
   },
   {
-    "id": "19efcfc1bd162c709fd063e141727dc5",
+    "id": "e47dd8018ef951fee19f2086068c6d06",
     "source": "BFMTV",
-    "title": "5.700 vols touchés, des milliers de foyers sans électricité... Une impressionnante tempête frappe les États-Unis à Noël",
-    "link": "https://www.bfmtv.com/international/amerique-nord/etats-unis/5-700-vols-touches-des-milliers-de-foyers-sans-electricite-une-impressionnante-tempete-frappe-les-etats-unis-a-noel_AV-202612240543.html",
-    "date": "Thu, 24 Dec 2026 21:54:20 GMT",
-    "summary": "Une importante tempête hivernale frappe actuellement les États-Unis, perturbant les festivités de fin d'année. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/b8jsoYVG6Z6sdKEM6DD3qtUu85Q=/0x0:1920x1080/800x0/images/La-tempete-qui-touche-les-Etats-Unis-a-Snoqualmie-Washington-le-21-decembre-2026-2407092.jpg\" />"
-  },
-  {
-    "id": "0e3ab5788db65cc4ee57bae77489d380",
-    "source": "BFMTV",
-    "title": "Une évolution favorable: alerte cyclonique levée face à l'approche de la dépression Zita en Polynésie française",
-    "link": "https://www.bfmtv.com/outre-mer/une-evolution-favorable-alerte-cyclonique-levee-face-a-l-approche-de-la-depression-zita-en-polynesie-francaise_AN-202612240540.html",
-    "date": "Thu, 24 Dec 2026 21:32:50 GMT",
-    "summary": "À l'approche de la dépression Zita, attendue dans la nuit du jeudi 24 au vendredi 25 décembre sur les îles du Vent, en Polynésie française, les alertes cycloniques ont été levées. L'évolution de la situation est jugée favorable par les services de l'État. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/bEg-Em-i0l3UiTaXvnTCCNT2WOE=/0x192:2048x1344/800x0/images/Motu-Tevairoa-2406712.jpg\" />"
-  },
-  {
-    "id": "3c35af19b7e2422a9684884f48c746d3",
-    "source": "BFMTV",
-    "title": "Paralysé par la grève, l'Opéra de Paris n'assurera pas ses spectacles des 24 et 25 décembre",
-    "link": "https://www.bfmtv.com/culture/spectacles-expositions/paralyse-par-la-greve-l-opera-de-paris-n-assurera-pas-ses-spectacles-des-24-et-25-decembre_AD-202612240537.html",
-    "date": "Thu, 24 Dec 2026 21:26:04 GMT",
-    "summary": "Une partie du personnel de l'Opéra national de Paris est en grève lundi pour des revendications salariales, occasionnant une perturbation des représentations pour la neuvième journée en quatre semaines.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/Mf_l7esIfYwFwBN67mkBttDjwJ0=/0x106:2048x1258/800x0/images/Opera-Garnier-2388795.jpg\" />"
+    "title": "\"C'est un projet de loi qui peut provoquer beaucoup de problèmes mais je vais le promulguer\": Donald Trump n'opposera pas son veto à la loi de restriction des exportations de puces américaines",
+    "link": "https://www.bfmtv.com/economie/international/c-est-un-projet-de-loi-qui-peut-provoquer-beaucoup-de-problemes-mais-je-vais-le-promulguer-donald-trump-n-opposera-pas-son-veto-a-la-loi-de-restriction-des-exportations-de-puces-americaines_AD-202612250058.html",
+    "date": "Fri, 25 Dec 2026 06:05:13 GMT",
+    "summary": "Donald Trump n'opposera pas son veto présidentiel à la loi phare adoptée par le Congrès pour restreindre les exportations de puces américaines, a-t-il annoncé jeudi 24 décembre, malgré ses réserves sur le texte qui risque d'entraîner une riposte de Pékin. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/j4y40pZZBnt1FjSCfNB8PGET8Fc=/0x106:2048x1258/800x0/images/Donald-Trump-a-Mar-a-Lago-en-Floride-le-24-decembre-2026-2407129.jpg\" />"
   }
 ]
