@@ -1,5 +1,29 @@
 [
   {
+    "id": "de10f7d95d85bb04bf62553612936f87",
+    "source": "Mediapart",
+    "title": "La RN88, nouvelle route de discorde en Occitanie",
+    "link": "https://www.mediapart.fr/journal/ecologie/261226/la-rn88-nouvelle-route-de-discorde-en-occitanie",
+    "date": "Sat, 26 Dec 2026 18:17:57 +0100",
+    "summary": "Fin décembre s’achève la concertation préalable sur un projet de 2 × 2 voies dans le nord de l’Aveyron. Le département invoque son ancienneté et son supposé potentiel économique. Dénonçant son coût social et écologique, un collectif d’opposants prône le réaménagement de l’existant et la relance du ferroviaire."
+  },
+  {
+    "id": "316a7ae7c16f4e804a99b1d3dc47582f",
+    "source": "Mediapart",
+    "title": "Après dix ans de macronisme, l’échec macroéconomique d’une politique néolibérale assumée",
+    "link": "https://www.mediapart.fr/journal/economie-et-social/261226/apres-dix-ans-de-macronisme-l-echec-macroeconomique-d-une-politique-neoliberale-assumee",
+    "date": "Sat, 26 Dec 2026 18:17:48 +0100",
+    "summary": "Arrivé au pouvoir en 2017 avec un plan précis pour l’économie française, Emmanuel Macron n’est pas parvenu à inverser l’affaiblissement de la croissance. Bien au contraire, il l’a davantage fragilisée en raison des coûts sociaux et budgétaires de sa politique."
+  },
+  {
+    "id": "7b83cf7cfd10da7ee914761b2dd64fd2",
+    "source": "Mediapart",
+    "title": "«Armala»: les veuves de Gaza et le féminisme des réceptions",
+    "link": "https://www.mediapart.fr/journal/international/261226/armala-les-veuves-de-gaza-et-le-feminisme-des-receptions",
+    "date": "Sat, 26 Dec 2026 15:22:50 +0100",
+    "summary": "À Gaza, le génocide tue un mari et détruit les tribunaux qui protégeaient sa femme. Puis la belle-famille et un système d’aide conçu autour des hommes prennent ce qui reste. Et à Genève, on m’a invitée à parler de guérison."
+  },
+  {
     "id": "84748afbbd6afd2e14470e688f2f278c",
     "source": "Mediapart",
     "title": "Les luttes sociales et écologiques des ouvriers de la donnée",
@@ -56,84 +80,60 @@
     "summary": "Faute de trouver un contrat, des jeunes enchaînent les missions en autoentreprise sur des plateformes comme Extracadabra ou StaffMe. La première sera jugée en mars 2027: l’inspection du travail la soupçonne de travail dissimulé, ce que l’entreprise conteste."
   },
   {
-    "id": "4c4a5359215a25f9211f8d6a38c797a7",
-    "source": "Mediapart",
-    "title": "Que vont devenir les 2 000 infirmières d’Asalée, dispositif avant-gardiste de coopération entre soignants?",
-    "link": "https://www.mediapart.fr/journal/france/251226/que-vont-devenir-les-2-000-infirmieres-d-asalee-dispositif-avant-gardiste-de-cooperation-entre-soignants",
-    "date": "Fri, 25 Dec 2026 18:03:45 +0100",
-    "summary": "Placée en liquidation sur fond de conflit avec l’assurance-maladie, qui est son principal financeur, l’association Asalée, qui salarie plus de 2 000 infirmières, attend de connaître son repreneur. Des salariées et des patients portent un projet de reprise pour tenter d’éviter la financiarisation de leur modèle."
-  },
-  {
-    "id": "ee32e185da567f17b008cae95b99be32",
-    "source": "Mediapart",
-    "title": "Barbe Bleue est parmi nous, par Jennifer Tamas",
-    "link": "https://www.mediapart.fr/journal/culture-et-idees/251226/barbe-bleue-est-parmi-nous-par-jennifer-tamas",
-    "date": "Fri, 25 Dec 2026 18:03:23 +0100",
-    "summary": "Telle une enquêtrice élucidant un «cold case», Jennifer Tamas s’empare du conte «La Barbe bleue» comme d’une scène de crime, celle des féminicides, des époux monstrueux et des violences conjugales."
-  },
-  {
-    "id": "b3ef36fcac46a1e6cffd8b9d5b6d4a6b",
-    "source": "Mediapart",
-    "title": "Ukraine et Russie dénoncent des violations à l’approche de la fin de la trêve de Noël",
-    "link": "https://www.mediapart.fr/journal/international/251226/ukraine-et-russie-denoncent-des-violations-l-approche-de-la-fin-de-la-treve-de-noel",
-    "date": "Fri, 25 Dec 2026 15:48:32 +0100",
-    "summary": "La trêve de Noël de 48 heures entre l’Ukraine et la Russie touche à sa fin le 25 décembre, sur fond de violations signalées par les deux camps et de refus de Moscou de répondre aux appels à sa prolongation."
-  },
-  {
-    "id": "a5e2bdb3cd1546009dfa6f374027a1e0",
+    "id": "900d6a30fff46dadb6d12813d8619e99",
     "source": "Le Monde",
-    "title": "En Ukraine, les crimes de guerre contre l’environnement, terrain d’une bataille judiciaire sans précédent",
-    "link": "https://www.lemonde.fr/planete/article/2026/12/26/en-ukraine-les-crimes-de-guerre-contre-l-environnement-terrain-d-une-bataille-judiciaire-sans-precedent_6825465_3244.html",
-    "date": "Sat, 26 Dec 2026 06:00:08 +0100",
-    "summary": "Depuis 2023 et la destruction d’un barrage sur le Dniepr, l’Ukraine a systématisé les poursuites pour écocide contre l’envahisseur russe. Grâce aux efforts de la justice et de la société civile pour surmonter le pénible travail de documentation, le pays espère que ces crimes contre la nature ne resteront pas impunis."
+    "title": "En Ukraine, à bord du train de nuit Lviv-Krementchouk le soir de Noël : « Je ne souhaite qu’une chose, un ciel sans missiles russes »",
+    "link": "https://www.lemonde.fr/international/article/2026/12/26/en-ukraine-a-bord-du-train-de-nuit-lviv-krementchouk-le-soir-de-noel-je-ne-souhaite-qu-une-chose-un-ciel-sans-missiles-russes-c-est-tout_6825509_3210.html",
+    "date": "Sat, 26 Dec 2026 17:00:04 +0100",
+    "summary": "Le soir du 24 décembre, à la faveur de quarante-huit heures de trêve entre l’Ukraine et la Russie, quelque 500 passagers ont pris place à bord du train reliant Lviv, dans l’Ouest, à Krementchouk, sur les bords du Dniepr. Parmi eux, des déplacés, des retraités, des étudiants et des cheminots racontent un pays épuisé par la guerre."
   },
   {
-    "id": "4f9b1f634117b180bfcbb0ee5bf114dc",
+    "id": "4186729cd223d1576f73160b18a02aae",
     "source": "Le Monde",
-    "title": "Présidentielle 2027 : l’avenir incertain d’Ambroise de Rancourt, artisan de la « normalisation » de Marine Le Pen",
-    "link": "https://www.lemonde.fr/politique/article/2026/12/26/presidentielle-2027-l-avenir-incertain-d-ambroise-de-rancourt-artisan-de-la-normalisation-de-marine-le-pen_6825464_823448.html",
-    "date": "Sat, 26 Dec 2026 06:00:08 +0100",
-    "summary": "L’énarque passé par la gauche radicale est dépossédé de son rôle de coordinateur du programme du RN depuis la condamnation en appel de Marine Le Pen. Mis à l’écart, il a aussi été ciblé et perquisitionné dans l’enquête sur les fuites en provenance du ministère de l’intérieur."
+    "title": "Entre Emmanuel Macron et les journalistes, l’histoire d’une grande défiance",
+    "link": "https://www.lemonde.fr/politique/article/2026/12/26/entre-emmanuel-macron-et-les-journalistes-l-histoire-d-une-grande-defiance_6825461_823448.html",
+    "date": "Sat, 26 Dec 2026 05:30:04 +0100",
+    "summary": "« Macron, histoire d’une révolution manquée » (5/7). Durant dix ans, le chef de l’Etat a entretenu une relation ambivalente avec les journalistes, soit en leur refusant d’être les témoins de son action politique, soit en les choisissant pour répercuter ses opérations de communication et ses messages politiques."
   },
   {
-    "id": "9e86282ef3103ef0eff2a49261b34376",
+    "id": "96402e68a5312aed7d6c88bd65196859",
     "source": "Le Monde",
-    "title": "Le christianisme, du message de Jésus à une religion universelle, par l’historien Pierre Maraval : la lente élaboration du Nouveau Testament",
-    "link": "https://www.lemonde.fr/le-monde-des-religions/article/2026/12/26/le-christianisme-du-message-de-jesus-a-une-religion-universelle-par-l-historien-pierre-maraval-la-lente-elaboration-du-nouveau-testament_6825470_6038514.html",
-    "date": "Sat, 26 Dec 2026 06:00:39 +0100",
-    "summary": "« Les débuts du christianisme » (2/3). Les adeptes du Christ ajoutent à la Bible hébraïque un ensemble d’écrits qui les caractérisent. Selon un processus complexe exposé par le grand historien disparu en 2021, ce recueil sacralise les textes qu’il rassemble et en exclut d’autres."
+    "title": "Bébés défenestrés à Pantin : le suspect mis en examen pour meurtre et tentatives de meurtre, et placé en détention provisoire",
+    "link": "https://www.lemonde.fr/societe/article/2026/12/26/bebes-defenestres-a-pantin-le-suspect-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre-et-place-en-detention-provisoire_6825503_3225.html",
+    "date": "Sat, 26 Dec 2026 18:11:30 +0100",
+    "summary": "Le mis en cause, Aboubacar G., risque la réclusion criminelle à perpétuité. L’une des jumelles, âgées d’à peine 3 mois, est morte, mercredi soir. Le deuxième nourrisson était toujours en soins intensifs, vendredi soir."
   },
   {
-    "id": "e723de1952c8b9cf57c004392aa546b3",
+    "id": "43b54ade743ec8430be87603f130e87b",
     "source": "Le Monde",
-    "title": "Quand des locataires quittent leur logement de peur d’une expulsion et se retrouvent sans solution durable",
-    "link": "https://www.lemonde.fr/societe/article/2026/12/26/quand-des-locataires-quittent-leur-logement-de-peur-d-une-expulsion-et-se-retrouvent-sans-solution-durable_6825492_3224.html",
-    "date": "Sat, 26 Dec 2026 12:00:10 +0100",
-    "summary": "Sous la menace de propriétaires agissant hors de toute procédure judiciaire, des ménages partent volontairement et se replient sur des hébergements provisoires qui peuvent durer, sans que les associations parviennent toujours à les suivre."
+    "title": "« Nous assistons à une forme de radicalisation composite, à la carte, où chacun se forge une idéologie ultrapersonnalisée »",
+    "link": "https://www.lemonde.fr/idees/article/2026/12/26/nous-assistons-a-une-forme-de-radicalisation-composite-a-la-carte-ou-chacun-se-forge-une-ideologie-ultrapersonnalisee_6825516_3232.html",
+    "date": "Sat, 26 Dec 2026 18:00:13 +0100",
+    "summary": "L’essor, aux côtés de menaces terroristes classiques, de nouvelles trajectoires doit inviter les autorités à adapter la politique de lutte contre la radicalisation, explique Laurence Bindner, spécialiste de la communication des groupes extrémistes violents, dans une tribune au « Monde »."
   },
   {
-    "id": "3b96e92710eb6d15f35db403dc248eef",
+    "id": "2fea87170aa28da02be5f39ed3548c39",
     "source": "Le Monde",
-    "title": "« Les gens hurlaient en appelant leurs enfants emportés par l’eau » : en RDC, la désolation à Kinshasa, balayée par des pluies meurtrières",
-    "link": "https://www.lemonde.fr/international/article/2026/12/26/les-gens-hurlaient-en-appelant-leurs-enfants-emportes-par-l-eau-en-rdc-la-desolation-dans-la-capitale-balayee-par-des-pluies-meurtrieres_6825491_3210.html",
-    "date": "Sat, 26 Dec 2026 11:56:45 +0100",
-    "summary": "Des pluies torrentielles se sont abattues sur la capitale dans la soirée de mercredi 23 décembre. Elles ont provoqué inondations et éboulements, et ont fait au moins 115 morts. Le gouvernement appelle à la vigilance. De nouveaux épisodes de précipitations extrêmes pourraient se produire."
+    "title": "En Russie, Azat Miftakhov, un doctorant condamné par le régime de Poutine, résout des problèmes mathématiques depuis sa prison",
+    "link": "https://www.lemonde.fr/international/article/2026/12/26/en-russie-azat-miftakhov-un-doctorant-condamne-par-le-regime-de-poutine-resout-des-problemes-mathematiques-depuis-sa-prison_6825505_3210.html",
+    "date": "Sat, 26 Dec 2026 15:30:09 +0100",
+    "summary": "Après près de huit ans d’emprisonnement pour « hooliganisme », une nouvelle enquête pénale pourrait empêcher la libération de ce mathématicien et militant anarchiste détenu dans le grand Nord russe. A Paris, la communauté mathématique se mobilise et lui soumet des problèmes."
   },
   {
-    "id": "d486dfc0e55b4beb6eb48672eea9c74b",
+    "id": "a06a0720636345a486f809c058b52180",
     "source": "Le Monde",
-    "title": "Ces restaurants où l’on sert de bons (et beaux) restes",
-    "link": "https://www.lemonde.fr/m-styles/article/2026/12/26/ces-restaurants-ou-l-on-sert-de-bons-et-beaux-restes_6825471_4497319.html",
-    "date": "Sat, 26 Dec 2026 06:00:44 +0100",
-    "summary": "Si les rayons spécialisés des librairies et les réseaux sociaux débordent de recettes permettant de cuisiner les rebuts, épluchures et autres carcasses, ce sont désormais les belles maisons qui s’emparent de cette tradition."
+    "title": "« J’entends votre souffrance, on va trouver une solution, Anna » : à Tours, avec l’équipe soignante du 3114, la ligne d’écoute pour prévenir les suicides",
+    "link": "https://www.lemonde.fr/societe/article/2026/12/26/j-entends-votre-souffrance-on-va-trouver-une-solution-anna-a-tours-avec-l-equipe-soignante-du-3114-la-ligne-d-ecoute-pour-prevenir-les-suicides_6825510_3224.html",
+    "date": "Sat, 26 Dec 2026 17:00:12 +0100",
+    "summary": "Le dispositif national de prévention du suicide, qui comprend 18 centres d’appels, voit le nombre de sollicitations croître alors que les hospitalisations de jeunes pour des tentatives de suicide et automutilations ont continué d’augmenter en 2025."
   },
   {
-    "id": "2870ecf0579e785ef2b28bdd149a69a2",
+    "id": "01b801b8fc07d61ab80de91307efc5bb",
     "source": "Le Monde",
-    "title": "Israël : Benyamin Nétanyahou appelle à une nouvelle manifestation à Tel-Aviv contre son successeur, Gadi Eisenkot",
-    "link": "https://www.lemonde.fr/international/article/2026/12/26/israel-benyamin-netanyahou-appelle-a-une-nouvelle-manifestation-a-tel-aviv-contre-son-successeur-gadi-eisenkot_6825498_3210.html",
-    "date": "Sat, 26 Dec 2026 13:52:57 +0100",
-    "summary": "La semaine précédente, la manifestation de plusieurs milliers de partisans de l’ancien premier ministre avait été marquée par des violences et des menaces de mort contre des passants arabes, avant de dégénérer en émeute et en affrontements contre les forces de l’ordre."
+    "title": "A Paris, 28 personnes interpellées après des dégradations lors de « manifestations sauvages », annonce la Préfecture de police",
+    "link": "https://www.lemonde.fr/societe/article/2026/12/26/a-paris-28-personnes-interpellees-apres-des-degradations-lors-de-manifestations-sauvages-annonce-la-prefecture-de-police_6825520_3224.html",
+    "date": "Sat, 26 Dec 2026 19:09:52 +0100",
+    "summary": "Depuis plusieurs jours, « des appels à des manifestations sauvages circulent sur les réseaux sociaux, visant à semer le désordre et à troubler l’ordre public », a affirmé la PP."
   },
   {
     "id": "ec7d29a923c971ac3a7ad1e4eb97eb08",
@@ -144,20 +144,28 @@
     "summary": "La famille de la jeune fille a signalé sa disparition jeudi matin. Sa trottinette et sa cigarette électronique ont été retrouvées par la gendarmerie de Lunéville, qui continue ses recherches, aidée par des bénévoles."
   },
   {
-    "id": "04d4f7f90f8ef87fee3b990ca39f7be4",
+    "id": "35539dce3767bbd48d9554ed6d4151fb",
     "source": "Le Monde",
-    "title": "Le Boxing Day, une institution au Royaume-Uni qui peine à séduire les autres grands championnats européens de football",
-    "link": "https://www.lemonde.fr/sport/article/2026/12/26/le-boxing-day-une-institution-au-royaume-uni-qui-peine-a-seduire-les-autres-grands-championnats-europeens-de-football_6825485_3242.html",
-    "date": "Sat, 26 Dec 2026 10:30:04 +0100",
-    "summary": "Sept rencontres de Premier League sont au programme, samedi 26 décembre, au lendemain des festivités de Noël. Les autres championnats du Big 5 continental, quant à eux, observent une trêve hivernale pour permettre aux joueurs de se ressourcer."
+    "title": "Le plaidoyer de Dominique Sopo pour replacer la lutte contre le racisme au cœur des préoccupations politiques",
+    "link": "https://www.lemonde.fr/idees/article/2026/12/26/le-plaidoyer-de-dominique-sopo-pour-replacer-la-lutte-contre-le-racisme-au-c-ur-des-preoccupations-politiques_6825519_3232.html",
+    "date": "Sat, 26 Dec 2026 19:00:01 +0100",
+    "summary": "Dans « Le racisme tue toujours », le président de SOS Racisme insiste sur les ravages de la banalisation du racisme et met en garde contre l’« altérophobie » de l’extrême droite."
   },
   {
-    "id": "54fbdebecf0be3c200fd4dd30a320748",
+    "id": "2870ecf0579e785ef2b28bdd149a69a2",
     "source": "Le Monde",
-    "title": "Rénovation de théâtres et de cinémas de niche, financement de festivals… Les nouveaux terrains de jeu du luxe",
-    "link": "https://www.lemonde.fr/m-styles/article/2026/12/26/renovation-de-theatres-et-de-cinemas-de-niche-financement-de-festivals-les-nouveaux-terrains-de-jeu-du-luxe_6825474_4497319.html",
-    "date": "Sat, 26 Dec 2026 07:00:02 +0100",
-    "summary": "Les marques de luxe choisissent de plus en plus de soutenir des lieux confidentiels, rénovent des petits théâtres ou des salles de cinéma d’art et d’essai, aident à la création de spectacles vivants exigeants… Un investissement discret mais très profitable en termes d’image."
+    "title": "Israël : Benyamin Nétanyahou appelle à une nouvelle manifestation à Tel-Aviv contre son successeur, Gadi Eisenkot",
+    "link": "https://www.lemonde.fr/international/article/2026/12/26/israel-benyamin-netanyahou-appelle-a-une-nouvelle-manifestation-a-tel-aviv-contre-son-successeur-gadi-eisenkot_6825498_3210.html",
+    "date": "Sat, 26 Dec 2026 13:52:57 +0100",
+    "summary": "La semaine précédente, la manifestation de plusieurs milliers de partisans de l’ancien premier ministre avait été marquée par des violences et des menaces de mort contre des passants arabes, avant de dégénérer en émeute et en affrontements contre les forces de l’ordre."
+  },
+  {
+    "id": "66a2ba18c2604563887694772fa5b60c",
+    "source": "Le Monde",
+    "title": "« A la jeunesse, nous demandons tout et nous voudrions qu’elle trouve normal de recevoir si peu »",
+    "link": "https://www.lemonde.fr/idees/article/2026/12/26/a-la-jeunesse-nous-demandons-tout-et-nous-voudrions-qu-elle-trouve-normal-de-recevoir-si-peu_6825507_3232.html",
+    "date": "Sat, 26 Dec 2026 16:30:04 +0100",
+    "summary": "Pour remédier aux difficultés financières des étudiants, les sénateurs socialistes Colombe Brossel et Patrick Kanner défendent, dans une tribune au « Monde », plusieurs mesures, dont l’instauration d’une allocation d’autonomie versée à chaque jeune de 18 à 25 ans."
   },
   {
     "id": "28a1b03259f68f2a7f7b3d52b89c794e",
@@ -168,36 +176,100 @@
     "summary": "Les propriétaires de ces voitures électriques à quatre roues motrices ont été prévenus jeudi et vendredi. « Nous sommes conscients du désagrément, en cette période de fêtes, et nous tâchons de trouver des solutions pour les personnes concernées », a déclaré le constructeur."
   },
   {
-    "id": "f96c87a5a4556d7ee1e5a26a53610050",
+    "id": "59232313d1a88043db36bec41681459b",
     "source": "Le Monde",
-    "title": "Au Guatemala, l’organisation indigène des 48 Cantons, prête à reprendre la lutte pour la démocratie",
-    "link": "https://www.lemonde.fr/international/article/2026/12/26/au-guatemala-l-organisation-indigene-des-48-cantons-prete-a-reprendre-la-lutte-pour-la-democratie_6825494_3210.html",
-    "date": "Sat, 26 Dec 2026 12:00:09 +0100",
-    "summary": "La structure, l’une des plus combatives du pays, avait notamment réussi en 2023 à empêcher le parquet d’annuler l’élection du président, Bernardo Arevalo. Elle se dit prête à se mobiliser de nouveau lors de la présidentielle de 2027, malgré la répression qu’elle subit régulièrement."
+    "title": "Au Nigeria, un nouveau mouvement de foule lors d’une distribution de cadeaux fait au moins 21 morts",
+    "link": "https://www.lemonde.fr/afrique/article/2026/12/26/au-nigeria-un-nouveau-mouvement-de-foule-lors-d-une-distribution-de-cadeaux-fait-au-moins-21-morts_6825513_3212.html",
+    "date": "Sat, 26 Dec 2026 17:47:36 +0100",
+    "summary": "La bousculade de samedi s’est produite dans l’Etat de Bauchi, dans le nord du pays, a déclaré le gouvernorat de l’Etat, lors d’un « hommage de Noël 2026 rendu par la communauté chrétienne »."
   },
   {
-    "id": "c1c8a8a95fdc5aeb5824875c0ffe30e3",
+    "id": "fb7985c182f45ccfdce6521de6207834",
     "source": "Le Monde",
-    "title": "Quand le coût de l’essence impose de changer de travail ou d’en refuser : « On ne peut pas faire des kilomètres et des kilomètres pour ne rien gagner »",
-    "link": "https://www.lemonde.fr/economie/article/2026/12/26/quand-le-cout-de-l-essence-impose-de-changer-de-travail-ou-d-en-refuser-on-ne-peut-pas-faire-des-kilometres-et-des-kilometres-pour-ne-rien-gagner_6825466_3234.html",
-    "date": "Sat, 26 Dec 2026 06:00:22 +0100",
-    "summary": "Avec des tarifs à la pompe qui se sont envolés depuis la guerre en Iran, la distance pour se rendre au travail vient rogner les fiches de paie et freine l’accès à l’emploi."
+    "title": "Côte d’Ivoire : la justice suspend provisoirement les activités du principal parti d’opposition",
+    "link": "https://www.lemonde.fr/afrique/article/2026/12/26/cote-d-ivoire-la-justice-suspend-provisoirement-les-activites-du-principal-parti-d-opposition_6825511_3212.html",
+    "date": "Sat, 26 Dec 2026 17:17:02 +0100",
+    "summary": "Le 17 décembre, le tribunal de première instance d’Abidjan a annulé l’élection de Tidjane Thiam à la tête du Parti démocratique de Côte d’Ivoire (PDCI), et ordonné la désignation d’un chef par intérim."
   },
   {
-    "id": "61d16d8cd87047531668fc787d624d18",
+    "id": "f6e7d5fd8f875b401661a40d0a639d23",
     "source": "Le Monde",
-    "title": "Bousculé par ChatGPT, Google investit massivement dans l’IA quitte à fragiliser son modèle fondé sur la publicité",
-    "link": "https://www.lemonde.fr/economie/article/2026/12/26/bouscule-par-chatgpt-google-investit-massivement-dans-l-ia-quitte-a-fragiliser-son-modele-fonde-sur-la-publicite_6825482_3234.html",
-    "date": "Sat, 26 Dec 2026 10:00:10 +0100",
-    "summary": "Le cœur de l’activité publicitaire du leader de la recherche en ligne est secoué par l’essor de l’intelligence artificielle. Mais la firme a l’avantage d’être présente sur toute la chaîne de valeur, des puces électroniques aux assistants IA, en passant par les centres de données."
+    "title": "« Tout l’amour que portent nos cœurs », une série Netflix prise en otage des tensions entre l’Inde et le Pakistan",
+    "link": "https://www.lemonde.fr/m-le-mag/article/2026/12/26/tout-l-amour-que-portent-nos-c-urs-une-serie-netflix-prise-en-otage-des-tensions-entre-l-inde-et-le-pakistan_6825502_4500055.html",
+    "date": "Sat, 26 Dec 2026 15:00:10 +0100",
+    "summary": "Très attendue par le public, la première série pakistanaise produite par la plateforme américaine a été interdite de diffusion en Inde dès sa sortie, début décembre. Dernière victime collatérale du conflit entre les deux pays."
   },
   {
-    "id": "2a766bd530cf413e4746b667db791d6a",
-    "source": "Le Monde",
-    "title": "Jay Duplass, cinéaste de la débrouille, signe son grand retour avec « The Baltimorons. Noël à Baltimore »",
-    "link": "https://www.lemonde.fr/culture/article/2026/12/26/jay-duplass-cineaste-de-la-debrouille-signe-son-grand-retour-avec-the-baltimorons-noel-a-baltimore_6825493_3246.html",
-    "date": "Sat, 26 Dec 2026 12:00:12 +0100",
-    "summary": "Le réalisateur américain de 53 ans, révélé au mitan des années 2000 pour les films bricolés à quatre mains avec son frère Mark, reprend la caméra en solo pour son 7ᵉ long-métrage, le premier à sortir en France."
+    "id": "1f45b950425990c5fdd9511176101d23",
+    "source": "Libération",
+    "title": "«J’ai l’impression qu’on nous torture» : à Kyiv, après la trêve, l’éternel recommencement de la guerre",
+    "link": "https://www.liberation.fr/international/europe/jai-limpression-quon-nous-torture-a-kyiv-apres-la-treve-leternel-recommencement-de-la-guerre-20261226_5EIDG3L6HJAXJAYHDNER3DE7F4/",
+    "date": "Sat, 26 Dec 2026 17:52:21 +0000",
+    "summary": "La première des trois trêves de fin d’année en Ukraine s’est achevée avec la reprise des frappes russes sur les infrastructures énergétiques à Kyiv, dont des quartiers entiers sont privés d’eau et d’électricité. Volodymyr Zelensky s’attend à une intensification, avant une nouvelle trêve en trompe-l’œil le jour du Nouvel an."
+  },
+  {
+    "id": "ee4a7ac4e4f975b2d86c5aa6bc7c5328",
+    "source": "Libération",
+    "title": "Au Nigeria, 21 morts dans une bousculade",
+    "link": "https://www.liberation.fr/international/afrique/au-nigeria-21-morts-dans-une-bousculade-20261226_QUFQCZUNJVD5HIAG3ZNSAPFTOM/",
+    "date": "Sat, 26 Dec 2026 17:47:32 +0000",
+    "summary": "Au moins 21 personnes sont mortes samedi 26 décembre dans un mouvement de foule à un événement caritatif, après un drame au bilan similaire la veille. Plus de 60% de la population vit sous le seuil de pauvreté au Nigeria, où de nouvelles élections sont prévues en janvier."
+  },
+  {
+    "id": "73af589b9414a37c7f7cf613a2cf230a",
+    "source": "Libération",
+    "title": "La Réunion : suspecté de l’assassinat de son ex-compagne, un homme écroué",
+    "link": "https://www.liberation.fr/societe/droits-des-femmes/la-reunion-suspecte-de-lassassinat-de-son-ex-compagne-un-homme-ecroue-20261226_3PAW6L3QOZDYNNH33YHEMLBPEE/",
+    "date": "Sat, 26 Dec 2026 16:20:19 +0000",
+    "summary": "Anny Chow Ting Cheung, 50 ans, avait été retrouvée morte dans la piscine de sa maison, le corps lesté de poids. Son ex-compagnon, suspecté d’être l’auteur de ce féminicide, vient d’être mis en examen et placé en détention provisoire."
+  },
+  {
+    "id": "2ea7bd41ffc95723198137f07fafee28",
+    "source": "Libération",
+    "title": "A Toulouse, l’incendie qui a visé le principal fournisseur de matériel de maintien de l’ordre revendiqué par des militants anti-violences policières",
+    "link": "https://www.liberation.fr/societe/police-justice/a-toulouse-lincendie-qui-a-vise-le-principal-fournisseur-de-materiel-de-maintien-de-lordre-revendique-par-des-militants-anti-violences-policieres-20261226_QCJEOGS6WVBOLNXD35NMZXCJMI/",
+    "date": "Sat, 26 Dec 2026 15:13:39 +0000",
+    "summary": "Deux bureaux du groupe Etienne Lacroix ont brûlé mercredi 23 décembre à Muret. Dans un texte publié par le média «Contre attaque», un collectif anonyme revendique un «sabotage» en réponse aux violences des forces de l’ordre."
+  },
+  {
+    "id": "855f6b1c632e2326b68a020cebe4f589",
+    "source": "Libération",
+    "title": "Incendies, évacuations, dévastations… Un été 2026 sous le signe du feu",
+    "link": "https://www.liberation.fr/plus/numeros-speciaux/incendies-evacuations-devastations-un-ete-2026-sous-le-signe-du-feu-20261226_XIWPD6XIU5CI3FUWEJKC4SDTDQ/",
+    "date": "Sat, 26 Dec 2026 14:26:00 +0000",
+    "summary": "Retour en images sur un été marqué par des incendies hors normes. En tout, ce sont plus de 260 000 personnes qui ont été évacuées à l’été 2026. ­Du jamais-vu en France."
+  },
+  {
+    "id": "c3dbab7f2d55f8c6469b41a0e80da6e7",
+    "source": "Libération",
+    "title": "Au Tchad, 56 militaires tués dans des combats contre Boko Haram",
+    "link": "https://www.liberation.fr/international/afrique/au-tchad-56-militaires-tues-dans-des-combats-avec-boko-haram-20261226_UEKKJCZ6PFHVJIHEYHUBS3VYUY/",
+    "date": "Sat, 26 Dec 2026 14:25:47 +0000",
+    "summary": "L’armée affirme avoir tué plus de 200 jihadistes dans des affrontements jeudi 24 décembre dans la région du lac Tchad. Les assaillants sont «venus du Niger», selon le président tchadien."
+  },
+  {
+    "id": "748f162fef8355f8ee7e1d89e23a4c4c",
+    "source": "Libération",
+    "title": "Guerre en Ukraine : Kyiv frappée par des missiles russes dès la fin de la trêve de Noël, un mort et 3 000 immeubles privés de chauffage",
+    "link": "https://www.liberation.fr/international/europe/guerre-en-ukraine-kyiv-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel-20261226_DGOZ7T66SZFJHI77U4QTVSCRI4/",
+    "date": "Sat, 26 Dec 2026 14:23:17 +0000",
+    "summary": "La capitale ukrainienne a été touchée par des frappes de Moscou dans la nuit du vendredi 25 au samedi 26 décembre, une heure après l’expiration du cessez-le-feu. Volodymyr Zelensky demande une «aide d’urgence supplémentaire» à l’Union européenne."
+  },
+  {
+    "id": "d23bc467c029224e37f60345ba3bfb2f",
+    "source": "Libération",
+    "title": "Le fleuve Paraguay atteint un niveau record à Asunción du fait des pluies liées à El Niño, le bilan humain s’alourdit",
+    "link": "https://www.liberation.fr/international/amerique/le-fleuve-paraguay-atteint-un-niveau-record-a-asuncion-du-fait-des-pluies-liees-a-el-nino-20261225_2A2QZJGKXZAPZA5LTDYJTLZPBM/",
+    "date": "Sat, 26 Dec 2026 14:13:46 +0000",
+    "summary": "Au moment où les inondations ont déjà fait 28 morts dans ce pays d’Amérique du Sud depuis le 8 décembre, le niveau relevé dans la capitale jeudi 24 décembre a dépassé d’un centimètre les 9,01 mètres enregistrés en mai 1983."
+  },
+  {
+    "id": "784d2dab57fc90afc9b466ecd4773bed",
+    "source": "Libération",
+    "title": "Jumelles défenestrées à Pantin : le mis en cause mis en examen pour meurtre et tentatives de meurtre",
+    "link": "https://www.liberation.fr/societe/police-justice/jumelles-defenestrees-a-pantin-le-mis-en-cause-va-etre-mis-en-examen-dans-la-journee-20261226_PQCUGRCFJNFN3HEANL3D4QOFOM/",
+    "date": "Sat, 26 Dec 2026 13:56:43 +0000",
+    "summary": "L’ex-compagnon de la mère des deux bébés, dont l’une est morte de ses blessures, risque la réclusion criminelle à perpétuité."
   },
   {
     "id": "c97061652d32970f7cddb40a5014ad21",
@@ -213,7 +285,7 @@
     "title": "Insultée sur CNews après une émission où elle dinait avec Bruno Retailleau, une militante porte plainte pour cyberharcèlement",
     "link": "https://www.liberation.fr/societe/police-justice/il-aurait-du-leur-chier-a-la-gueule-insultee-sur-cnews-apres-une-emission-ou-elle-dinait-avec-bruno-retailleau-une-militante-porte-plainte-pour-cyberharcelement-20261226_5JQ4LT533RAQRL2CJSEEAH3MN4/",
     "date": "Sat, 26 Dec 2026 13:24:13 +0000",
-    "summary": "Fadella Ouidef, 41 ans, est la cible de propos injurieux et racistes depuis son passage dans un programme de David Pujadas. Elle a saisi la justice et l’Arcom après une insulte proférée lundi par le polémiste Erik Tegner, révèle «le Parisien» samedi 26 décembre."
+    "summary": "Fadella Ouidef, 41 ans, est la cible de propos injurieux et racistes depuis son passage dans un programme de David Pujadas. Elle a saisi la justice et l’Arcom après une insulte proférée lundi par le polémiste Erik Tegnér, révèle «le Parisien» samedi 26 décembre."
   },
   {
     "id": "447e988293311c79f2dbc39250fe9fcd",
@@ -248,195 +320,123 @@
     "summary": "Joy Valentin, 15 ans, a quitté son domicile dans la nuit du 24 au 25 décembre. Un hélicoptère et la brigade fluviale ont été mobilisés par les autorités, qui n’écartent «aucune piste»."
   },
   {
-    "id": "c3dbab7f2d55f8c6469b41a0e80da6e7",
-    "source": "Libération",
-    "title": "Au Tchad, 56 militaires tués dans des combats avec Boko Haram",
-    "link": "https://www.liberation.fr/international/afrique/au-tchad-56-militaires-tues-dans-des-combats-avec-boko-haram-20261226_UEKKJCZ6PFHVJIHEYHUBS3VYUY/",
-    "date": "Sat, 26 Dec 2026 10:36:57 +0000",
-    "summary": "L’armée affirme avoir tué plus de 200 jihadistes dans des combats jeudi 24 décembre dans la région du lac Tchad. Emmanuel Macron a exprimé sur X sa «solidarité» avec le pays frappé par le «terrorisme»."
-  },
-  {
-    "id": "5008586707bc37675a427466f405a269",
-    "source": "Libération",
-    "title": "«Secte satanique des LGBT» : aux Etats-Unis, un habitué des propos homophobes et racistes nommé à la tête du bureau des affaires religieuses",
-    "link": "https://www.liberation.fr/international/amerique/secte-satanique-des-lgbt-aux-etats-unis-un-habitue-des-propos-homophobes-et-racistes-nomme-a-la-tete-du-bureau-des-affaires-religieuses-20261226_6AZSZCA5NFFJ3FK6ZRHBOOUISA/",
-    "date": "Sat, 26 Dec 2026 10:32:44 +0000",
-    "summary": "Ryan Higgins va diriger cette institution gouvernementale créée en septembre, selon un communiqué du 24 décembre. Conseiller de Pete Hegseth, il est l’auteur de centaines de posts et commentaires discriminants sur les réseaux sociaux, relève CNN."
-  },
-  {
-    "id": "94da4bc6cec64302643ea55ef3c62215",
-    "source": "Libération",
-    "title": "A Lisieux, un rassemblement annoncé après l’attaque raciste contre des enfants",
-    "link": "https://www.liberation.fr/societe/police-justice/a-lisieux-un-rassemblement-annonce-apres-lattaque-raciste-contre-des-enfants-20261226_57ZBAO4QMBH63CFLTSEJLYZ46Q/",
-    "date": "Sat, 26 Dec 2026 10:06:38 +0000",
-    "summary": "Les proches et soutiens de la famille des trois enfants victimes d’une agression raciste le 15 décembre dans le Calvados se rassembleront le 7 janvier pour montrer leur solidarité. Le suspect, en détention provisoire, sera jugé en février pour menaces de mort et injures racistes."
-  },
-  {
-    "id": "784d2dab57fc90afc9b466ecd4773bed",
-    "source": "Libération",
-    "title": "Jumelles défenestrées à Pantin : le mis en cause va être mis en examen dans la journée",
-    "link": "https://www.liberation.fr/societe/police-justice/jumelles-defenestrees-a-pantin-le-mis-en-cause-va-etre-mis-en-examen-dans-la-journee-20261226_PQCUGRCFJNFN3HEANL3D4QOFOM/",
-    "date": "Sat, 26 Dec 2026 08:23:30 +0000",
-    "summary": "L’ex-compagnon de la mère des deux petites, dont l’une est morte de ses blessures, risque la réclusion criminelle à perpétuité."
-  },
-  {
-    "id": "5d08d28cd6fc29ef7926283016832ee6",
-    "source": "Libération",
-    "title": "«Zapper Bolloré», affaire Thélyson Orélien… Nos temps forts culturels de l’année 2026",
-    "link": "https://www.liberation.fr/plus/numeros-speciaux/zapper-bollore-affaire-thelyson-orelien-nos-temps-forts-culturels-de-lannee-2026-20261226_ZER7FMUJVZCHVKT7W7CSDFPCIU/",
-    "date": "Sat, 26 Dec 2026 08:11:00 +0000",
-    "summary": "Du phénomène «GTA VI» au succès de «Notre Salut», tour d’horizon des événements qui ont marqué l’actualité pour «Libé»."
-  },
-  {
-    "id": "d1827a9208abb890086fd308d28127c9",
-    "source": "Libération",
-    "title": "Les destins suspendus des travailleurs sous OQTF : «Au lieu de leur pourrir la vie, on devrait les remercier»",
-    "link": "https://www.liberation.fr/societe/immigration/les-destins-suspendus-des-travailleurs-sous-oqtf-au-lieu-de-leur-pourrir-la-vie-on-devrait-les-remercier-20261226_RPODLYFQNFFOTCYWMKAN3KWIMY/",
-    "date": "Sat, 26 Dec 2026 08:00:00 +0000",
-    "summary": "Ils œuvrent en tant qu’artisan, enseignant, médecin, parfois depuis plusieurs années. Du jour au lendemain, une obligation de quitter le territoire français vient tout balayer. De la Creuse à la région parisienne, «Libé» raconte la vie de ces exilés."
-  },
-  {
-    "id": "748f162fef8355f8ee7e1d89e23a4c4c",
-    "source": "Libération",
-    "title": "Guerre en Ukraine : Kyiv frappée par des missiles russes dès la fin de la trêve de Noël",
-    "link": "https://www.liberation.fr/international/europe/guerre-en-ukraine-kyiv-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel-20261226_DGOZ7T66SZFJHI77U4QTVSCRI4/",
-    "date": "Sat, 26 Dec 2026 07:45:17 +0000",
-    "summary": "La capitale ukrainienne a été touchée par des frappes de Moscou dans la nuit du vendredi 25 au samedi 26 décembre, une heure après l’expiration du cessez-le-feu. L’armée dénombre onze blessés."
-  },
-  {
-    "id": "36ee48710395aa668e45b02315ae506d",
-    "source": "Libération",
-    "title": "Dans l’Eure, une femme et son fils de 6 ans percutés par deux trains successifs",
-    "link": "https://www.liberation.fr/societe/police-justice/dans-leure-une-femme-et-son-fils-de-six-percutes-par-deux-trains-successifs-20261226_5SLHNMPZSJFKZKFCS3X647LWGA/",
-    "date": "Sat, 26 Dec 2026 07:32:05 +0000",
-    "summary": "Les deux accidents ont eu lieu vendredi 25 décembre dans l’après-midi. Dans des circonstances encore inconnues, le garçon a d’abord été frappé, avant que sa mère, qui cherchait à le préserver, ne soit touchée."
-  },
-  {
-    "id": "121927eda1588d6679902344f8021de3",
-    "source": "Libération",
-    "title": "En Europe, une Gen Z en colère qui cherche son avenir politique",
-    "link": "https://www.liberation.fr/international/europe/en-europe-une-gen-z-en-colere-qui-cherche-son-avenir-politique-20261226_VKREKQWDZRF6NDDD32D376I4LI/",
-    "date": "Sat, 26 Dec 2026 07:03:00 +0000",
-    "summary": "D’un pays à l’autre, les revendications de la jeunesse diffèrent mais les slogans et les modes d’action circulent. Derrière les mobilisations de cet automne se dessine une même inquiétude face à l’avenir."
-  },
-  {
-    "id": "df66cacce4f33c5bf75dc2539e7d534c",
+    "id": "f662167d61b68b4c9489cc1d8b1230eb",
     "source": "BFMTV",
-    "title": "Cuba : “On va se défendre militairement” en cas d’intervention américaine, assure l’ambassadrice",
-    "link": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-cuba-on-va-se-defendre-militairement-en-cas-d-intervention-americaine-assure-l-ambassadrice_VN-202612260152.html",
-    "date": "Sat, 26 Dec 2026 13:51:49 GMT",
-    "summary": "Alors que les tensions entre Washington et La Havane se sont intensifiées, Donald Trump a affirmé jeudi qu'il déciderait \"au cours des prochaines semaines\" d'une éventuelle intervention militaire des États-Unis contre Cuba. Sur BFMTV, l'ambassadrice de Cuba en France,  Yurielkys Sarduy-Martinez,a assuré que le pays saurait \"se défendre militairement\" en cas d'attaque.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/T2AAcHsT9KoAzFxLWZEnfVrdac4=/0x0:1280x720/800x0/images/Cuba-On-va-se-defendre-militairement-en-cas-d-intervention-americaine-assure-l-ambassadrice-2407444.jpg\" />"
+    "title": "Disparition de Joy Valentin: le téléphone de l'adolescente retrouvé, une dizaine d'auditions réalisées... Le point sur l'enquête",
+    "link": "https://www.bfmtv.com/police-justice/disparition-de-joy-valentin-le-telephone-de-l-adolescente-retrouve-une-dizaine-d-auditions-realisees-le-point-sur-l-enquete_AV-202612260213.html",
+    "date": "Sat, 26 Dec 2026 18:31:38 GMT",
+    "summary": "Joy Valentin, 15 ans, a disparu en Meurthe-et-Moselle dans la nuit de mercredi à jeudi. D'importantes recherches sont menées sur le terrain, notamment autour d'un canal qui borde son village. Sa trottinette électrique et son téléphone portable y ont notamment été retrouvés immergés. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/Fy0mZgxH-vBIo83NKPc-OVEVcqo=/0x40:768x472/800x0/images/Des-gendarmes-participent-a-des-recherches-pour-retrouver-Joy-Valentin-une-adolescente-de-15-ans-portee-disparue-depuis-le-24-decembre-le-26-decembre-2026-a-Bauzemont-en-Meurthe-et-Moselle-2407438.jpg\" />"
   },
   {
-    "id": "e3b211a7d95d3e552eecfb8dc61e26ba",
+    "id": "c026bfcf8218afba5427402b05907f68",
     "source": "BFMTV",
-    "title": "\"Irrespectueux\", \"sensation de harcèlement\" et \"ton pas naturel\": des salariés désabusés face à l'usage croissant de l'IA par leurs managers",
-    "link": "https://www.bfmtv.com/economie/emploi/vie-de-bureau/irrespectueux-sensation-de-harcelement-et-ton-pas-naturel-des-salaries-desabuses-face-a-l-usage-croissant-de-l-ia-par-leurs-managers_AD-202612260149.html",
-    "date": "Sat, 26 Dec 2026 13:23:07 GMT",
-    "summary": "En France, 55% des managers ont recours à cet outil au moins une fois par semaine pour chercher des idées, rédiger des rapports, analyser des données mais aussi écrire des messages à leurs collaborateurs, selon une étude de l'Association pour l'emploi des cadres (Apec).<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/C7zqGF1qjxqbrUmlXFD3IVdDtk8=/7x111:2039x1254/800x0/images/IA-RH-2399377.jpg\" />"
+    "title": "Face aux inondations liées au phénomène El Niño, une ville de 7.500 habitants entièrement évacuée au Paraguay",
+    "link": "https://www.bfmtv.com/international/amerique-latine/face-aux-inondations-liees-au-phenomene-el-nino-une-ville-de-7-500-habitants-entierement-evacuee-au-paraguay_AD-202612260210.html",
+    "date": "Sat, 26 Dec 2026 18:23:51 GMT",
+    "summary": "À 150 kilomètres au sud de la capitale Asuncion, la ville paraguayenne d'Alberdi est presque entièrement encerclée par les eaux à la suite du phénomène météorologique El Niño et la crue du fleuve Paraguay.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/FWsX8UnOj7gEKJ5sgNimNUyxOVU=/0x106:2048x1258/800x0/images/Une-grande-avenue-inondee-par-la-crue-du-fleuve-Paraguay-qui-a-atteint-des-niveaux-historiques-et-touche-notamment-Asuncion-et-Puerto-Falcon-a-Asuncion-le-24-decembre-2026-2407358.jpg\" />"
   },
   {
-    "id": "d7b309f2c1098f423f968ec243142b3e",
+    "id": "fcfc4fdae6b9db56435559b856f07e3f",
     "source": "BFMTV",
-    "title": "\"Malheureusement, cette année le Père Noël doit passer à l'hôpital\": Gabin, deux ans, atteint de leucémie, attend une greffe de moelle osseuse",
-    "link": "https://www.bfmtv.com/marseille/malheureusement-cette-annee-le-pere-noel-doit-passer-a-l-hopital-gabin-deux-ans-atteint-de-leucemie-attend-une-greffe-de-moelle-osseuse_AN-202612260148.html",
-    "date": "Sat, 26 Dec 2026 13:15:19 GMT",
-    "summary": "Le garçonnet est hospitalisé à l'hôpital marseillais de La Timone, en attente d'une greffe de moelle osseuse. Sa famille lance un appel.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/8oupjjiSxnlIiLdPIZuQUkyEJQ0=/4x53:580x377/800x0/images/-453053.jpg\" />"
+    "title": "Disparition de Joy: son téléphone, sa trottinette et sa cigarette électronique repêchés",
+    "link": "https://www.bfmtv.com/police-justice/video-disparition-de-joy-son-telephone-sa-trottinette-et-sa-cigarette-electronique-repeches_VN-202612260212.html",
+    "date": "Sat, 26 Dec 2026 18:22:45 GMT",
+    "summary": "Joy Valentin, 15 ans est portée disparue depuis le jeudi 24 décembre. Une enquête a été ouverte par le parquet de Nancy. D'importants moyens ont été engagés par la gendarmerie pour la retrouver.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/cdzgFPADbQCs2ROOawU5tmprbeg=/0x0:1280x720/800x0/images/Disparition-de-Joy-son-telephone-sa-trottinette-et-sa-cigarette-electronique-repeches-2407491.jpg\" />"
   },
   {
-    "id": "100ed6fe86555da1571792657cbfb1f5",
+    "id": "8858e2043e91bc4b4b951aa8151c9bf3",
     "source": "BFMTV",
-    "title": "\"Ce cessez-le-feu a globalement été respecté\", mais \"il n'y a aujourd'hui aucune perspective de paix\", explique Patrick Martin-Genier, expert en géostratégie et enseignant à Sciences Po Paris",
-    "link": "https://www.bfmtv.com/international/asie/russie/video-ce-cessez-le-feu-a-globalement-ete-respecte-mais-il-n-y-a-aujourd-hui-aucune-perspective-de-paix-explique-patrick-martin-genier-expert-en-geostrategie-et-enseignant-a-sciences-po-paris_VN-202612260146.html",
-    "date": "Sat, 26 Dec 2026 13:03:29 GMT",
-    "summary": "La Russie a frappé Kiev avec des missiles balistiques dans la nuit de vendredi à samedi, ignorant les appels à prolonger le cessez-le-feu de Noël qui avait permis une nette diminution des hostilités. Vers minuit, à peine une heure après l'expiration de cette trêve marquée selon les deux camps par de multiples violations, des journalistes dans la capitale ukrainienne ont entendu au moins deux déflagrations.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/aYrqH8ql_FlHQ_-nrQ37f9plo_Y=/0x0:1280x720/800x0/images/Ce-cessez-le-feu-a-globalement-ete-respecte-mais-il-n-y-a-aujourd-hui-aucune-perspective-de-paix-explique-Patrick-Martin-Genier-expert-en-geostrategie-et-enseignant-a-Sciences-Po-Paris-2407440.jpg\" />"
+    "title": "Disparition de Joy: son téléphone, sa trottinette et sa cigarette électronique repêchés",
+    "link": "https://www.bfmtv.com/police-justice/video-disparition-de-joy-son-telephone-sa-trottinette-et-sa-cigarette-electronique-repeches_VN-202612260209.html",
+    "date": "Sat, 26 Dec 2026 18:18:14 GMT",
+    "summary": "Joy Valentin, 15 ans, est portée disparue depuis le jeudi 24 décembre. Une enquête a été ouverte par le parquet de Nancy. D'importants moyens ont été engagés par la gendarmerie pour la retrouver.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/41Er8uwvxJZGjRYWSxugCG364xg=/0x0:1280x720/800x0/images/Disparition-de-Joy-son-telephone-sa-trottinette-et-sa-cigarette-electronique-repeches-2407490.jpg\" />"
   },
   {
-    "id": "0552df70b1252adffc3afd9b4ca8297d",
+    "id": "510260149169b42f5e56335ec2e9889d",
     "source": "BFMTV",
-    "title": "L'ambassadrice de Cuba en France affirme que son pays est prêt à \"se défendre\" face aux États-Unis",
-    "link": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-l-ambassadrice-de-cuba-en-france-affirme-que-son-pays-est-pret-a-se-defendre-face-aux-etats-unis_VN-202612260145.html",
-    "date": "Sat, 26 Dec 2026 12:52:12 GMT",
-    "summary": "Au moment où Washington accentue sa pression contre Cuba, l'île communiste met en scène sa défense militaire. Le président cubain a appelé \"poursuivre et intensifier leur préparation\" au combat.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/2ZtdWxIfZIYYRdeBaj2nxIS48Ig=/0x0:1280x720/800x0/images/L-ambassadrice-de-Cuba-en-France-affirme-que-son-pays-est-pret-a-se-defendre-face-aux-Etats-Unis-2407439.jpg\" />"
+    "title": "Joy: son téléphone, sa trottinette et sa cigarette électronique ont été retrouvés immergés dans un canal",
+    "link": "https://www.bfmtv.com/police-justice/video-joy-son-telephone-sa-trottinette-et-sa-cigarette-electronique-ont-ete-retrouves-immerges-dans-un-canal_VN-202612260206.html",
+    "date": "Sat, 26 Dec 2026 17:52:40 GMT",
+    "summary": "Joy Valentin, 15 ans est portée disparue depuis le jeudi 24 décembre. Une enquête a été ouverte par le parquet de Nancy. D'importants moyens ont été engagés par la gendarmerie pour la retrouver.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/u6zVZ1BZcZGKpKPKdA8Alg70Yj4=/0x0:1280x720/800x0/images/Joy-son-telephone-sa-trottinette-et-sa-cigarette-electronique-ont-ete-retrouves-immerges-dans-un-canal-2407489.jpg\" />"
   },
   {
-    "id": "461afd8c927a629d7252e1f604065f17",
+    "id": "ef1fd4dedee61b83b41c8035e70448d2",
     "source": "BFMTV",
-    "title": "La Corée du Sud lance la construction de sous-marins nucléaires pour contrer la menace nord-coréenne et \"renforcer son autonomie\" militaire",
-    "link": "https://www.bfmtv.com/economie/entreprises/defense/la-coree-du-sud-lance-la-construction-de-sous-marins-nucleaires-pour-contrer-la-menace-nord-coreenne-et-renforcer-son-autonomie-militaire_AD-202612260144.html",
-    "date": "Sat, 26 Dec 2026 12:42:28 GMT",
-    "summary": "Séoul a entamé le processus de construction de sous-marins à propulsion nucléaire, a annoncé samedi le président Lee Jae Myung. Des discussions sont en cours avec Washington pour obtenir l’uranium enrichi nécessaire à leur fonctionnement, dans un contexte de tensions avec Pyongyang et d’incertitudes sur les garanties de sécurité américaines. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/j7lSVhnbTVWt4XxpNwrwa-VV9-8=/0x106:2048x1258/800x0/images/Lee-Jae-Myung-et-Donald-Trump-2333869.jpg\" />"
+    "title": "Élection présidentielle: en baisse dans les sondages, Teddy Riner à la recherche d'un second souffle",
+    "link": "https://www.bfmtv.com/politique/elections/presidentielle/video-election-presidentielle-en-baisse-dans-les-sondages-teddy-riner-a-la-recherche-d-un-second-souffle_VN-202612260205.html",
+    "date": "Sat, 26 Dec 2026 17:42:24 GMT",
+    "summary": "Le candidat à l'élection présidentielle Teddy Riner a annoncé qu'il tiendra ce samedi 26 décembre son premier meeting de campagne en Guadeloupe, son archipel d'origine. Teddy Riner prévoit un \"grand accueil populaire\" samedi à 14h à l'aéroport international de Pointe-à-Pitre.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/EDEylzWdaQhRyA-Hp5h1zT2gg4U=/0x0:1280x720/800x0/images/Election-presidentielle-en-baisse-dans-les-sondages-Teddy-Riner-a-la-recherche-d-un-second-souffle-2407486.jpg\" />"
   },
   {
-    "id": "ba4724c02aace962d8bacb826737c469",
+    "id": "5fa39869637c7c0989f323287825c4eb",
     "source": "BFMTV",
-    "title": "\"Nous sommes conscients du désagrément en cette période de fêtes\": Renault immobilise plus de 1.100 voitures Alpine pour risque d'incendie",
-    "link": "https://www.bfmtv.com/auto/nous-sommes-conscients-du-desagrement-en-cette-periode-de-fetes-renault-immobilise-plus-de-1-100-voitures-alpine-pour-risque-d-incendie_AD-202612260140.html",
-    "date": "Sat, 26 Dec 2026 12:27:32 GMT",
-    "summary": "Renault demande l’immobilisation de 1.152 Alpine A390 électriques en raison d’un défaut pouvant entraîner une surchauffe et un incendie du moteur. Les propriétaires ont été avertis et le constructeur cherche des solutions. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/XZhREaggJd_GPrw6wxqYVvwpnV4=/0x40:768x472/800x0/images/Une-Alpine-A390-presente-au-Salon-international-de-l-automobile-de-Paris-a-la-Porte-de-Versailles-le-12-octobre-2026-2407420.jpg\" />"
+    "title": "Tensions entre Donald Trump et Cuba: \"La Chine continuera à soutenir Cuba\", rappelle le porte-parole du ministère des Affaires étrangères chinois, Guo Jiakun",
+    "link": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-tensions-entre-donald-trump-et-cuba-la-chine-continuera-a-soutenir-cuba-rappelle-le-porte-parole-du-ministere-des-affaires-etrangeres-chinois-guo-jiakun_VN-202612260203.html",
+    "date": "Sat, 26 Dec 2026 17:31:07 GMT",
+    "summary": "Alors que les tensions entre Washington et La Havane se sont intensifiées, Donald Trump a affirmé jeudi qu'il déciderait \"au cours des prochaines semaines\" d'une éventuelle intervention militaire des États-Unis contre Cuba.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/U3_k7Zp6Fl5NxOZp92CFop8U9fY=/0x0:1280x720/800x0/images/Tensions-entre-Donald-Trump-et-Cuba-La-Chine-continuera-a-soutenir-Cuba-rappelle-le-porte-parole-du-ministere-des-Affaires-etrangeres-chinois-Guo-Jiakun-2407483.jpg\" />"
   },
   {
-    "id": "d107b467cff90e5987a1468299e82b83",
+    "id": "af1e92b5372a89ac01ea95051c08baca",
     "source": "BFMTV",
-    "title": "Multiplication des cyberattaques : \"Je dirais que 9 Français sur 10 ont eu leurs données piratées depuis le début de l'année\", estime Clément Domingo, alias SaxX Hacker Éthique et Cyber Diplomate",
-    "link": "https://www.bfmtv.com/societe/video-multiplication-des-cyberattaques-je-dirais-que-9-francais-sur-10-ont-eu-leurs-donnees-piratees-depuis-le-debut-de-l-annee-estime-clement-domingo-alias-sax-x-hacker-ethique-et-cyber-diplomate_VN-202612260141.html",
-    "date": "Sat, 26 Dec 2026 12:26:55 GMT",
-    "summary": "Le ministère de l'Intérieur a été la cible d'une cyberattaque, touchant une vingtaine de comptes de messagerie, une enquête a été ouverte. L’IA donne aux pirates une vitesse que les équipes de défense peinent à suivre. Mais leur épuisement vient aussi de plus loin: des décennies de logiciels fragiles, de mises à jour repoussées et d’alertes ignorées. Une dette technologique dont la facture arrive d’un coup. Combien de temps cette armée de cyberpompiers va-t-elle pouvoir tenir face à un ennemi qui ne dort jamais?<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/vdDi91bhZqBj06lYfJiDfw-TE2k=/0x0:1280x720/800x0/images/Multiplication-des-cyberattaques-Je-dirais-que-9-Francais-sur-10-ont-eu-leurs-donnees-piratees-depuis-le-debut-de-l-annee-estime-Clement-Domingo-alias-SaxX-Hacker-Ethique-et-Cyber-Diplomate-2407436.jpg\" />"
+    "title": "\"On est livrés à nous-mêmes\": le père de Luka, disparu à Kehl, regrette l'absence d'informations des autorités mais salue l'engagement des bénévoles",
+    "link": "https://www.bfmtv.com/international/europe/allemagne/on-est-livres-a-nous-memes-le-pere-de-luka-disparu-a-kehl-regrette-l-absence-d-informations-des-autorites-mais-salue-l-engagement-des-benevoles_AV-202612260202.html",
+    "date": "Sat, 26 Dec 2026 17:24:43 GMT",
+    "summary": "Steve Gaugein, le père de Luka, jeune homme qui a disparu à Kehl dans la nuit du 11 au 12 décembre, a témoigné sur BFMTV ce samedi. Il a déploré le manque d'informations des autorités mais a salué l'engagement des bénévoles. Il a précisé que les recherches se poursuivent. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/OHFSwQJZQJPLtmRZ10t4LPS6Qns=/0x0:1920x1080/800x0/images/La-police-lance-un-appel-a-temoins-pour-retrouver-Luka-un-jeune-Alsacien-porte-disparu-apres-sa-sortie-de-boite-de-nuit-en-Allemagne-2402139.jpg\" />"
   },
   {
-    "id": "1e6bb96cc903c0fcae95969b4d83d241",
+    "id": "69ac7b8d7cf87e6e89fd3fbeb27365b7",
     "source": "BFMTV",
-    "title": "\"Laissez Cuba tranquille\", lance l'ambassadrice de Cuba en France Yurielkys Sarduy-Martinez",
-    "link": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-laissez-cuba-tranquille-lance-l-ambassadrice-de-cuba-en-france-yurielkys-sarduy-martinez_VN-202612260139.html",
-    "date": "Sat, 26 Dec 2026 12:22:13 GMT",
-    "summary": "Au moment où Washington accentue sa pression contre Cuba, l'île communiste met en scène sa défense militaire. Le président cubain a appelé \"poursuivre et intensifier leur préparation\" au combat.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/xGojoeXOchExDZlyOTyRX9oH-2A=/0x0:1280x720/800x0/images/Laissez-Cuba-tranquille-lance-l-ambassadrice-de-Cuba-en-France-Yurielkys-Sarduy-Martinez-2407434.jpg\" />"
+    "title": "Bébés défenestrés à Pantin : le suspect a été placé en détention provisoire",
+    "link": "https://www.bfmtv.com/police-justice/video-bebes-defenestres-a-pantin-le-suspect-a-ete-place-en-detention-provisoire_VN-202612260199.html",
+    "date": "Sat, 26 Dec 2026 17:18:42 GMT",
+    "summary": "Présenté ce samedi 26 décembre dans la matinée à un juge d'instruction, Aboubacar G., 48 ans, soupçonné d'avoir défenestré des jumelles d'à peine trois mois, a été mis en examen pour meurtre et tentatives de meurtre. L'une des deux petites est morte, l'autre est toujours en réanimation avec un pronostic vital engagé. Il vient d'être placé en détention provisoire<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/9c9B0w0GKJtnLmN8b-DmfdpwdzQ=/0x0:1280x720/800x0/images/Bebes-defenestres-a-Pantin-le-suspect-a-ete-place-en-detention-provisoire-2407480.jpg\" />"
   },
   {
-    "id": "8b5170e80f4033b94781695333bcdf17",
+    "id": "875f1d168d3858287d16480f85001993",
     "source": "BFMTV",
-    "title": "Caraïbes : un navire de guerre américain filmé au large de Cuba",
-    "link": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-caraibes-un-navire-de-guerre-americain-filme-au-large-de-cuba_VN-202612260138.html",
-    "date": "Sat, 26 Dec 2026 12:14:40 GMT",
-    "summary": "Le navire de guerre américain USS Hershel “Woody” Williams a été filmé jeudi 24 décembre à environ 12 kilomètres de Playa Covarrubias, sur la côte cubaine, par des passagers du paquebot MS Volendam, dans un contexte de tensions accrues entre Washington et La Havane.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/40JCPeT4eDt5SqZTi3N_9VqNKCU=/0x0:1280x720/800x0/images/Caraibes-un-navire-de-guerre-americain-filme-au-large-de-Cuba-2407433.jpg\" />"
+    "title": "Disparition de Luka: les mots du père du jeune homme Steve Gaugein",
+    "link": "https://www.bfmtv.com/police-justice/video-disparition-de-luka-les-mots-du-pere-du-jeune-homme-steve-gaugein_VN-202612260200.html",
+    "date": "Sat, 26 Dec 2026 17:18:14 GMT",
+    "summary": "Cela fait maintenant des dizaines de jours que Luka Gaugein est porté disparu. Le jeune homme de 21 ans n'a plus donné signe de vie depuis la nuit du 11 au 12 décembre à Kehl, première commune allemande après le passage de la frontière depuis Strasbourg.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/DiOJB19mvyuMx4GTGIWtBFy0t5U=/0x0:1280x720/800x0/images/Disparition-de-Luka-les-mots-du-pere-du-jeune-homme-Steve-Gaugein-2407481.jpg\" />"
   },
   {
-    "id": "594a7ea5e73bc907572387bdb3fa6ad3",
+    "id": "9117e07cccc4e4ddb58c816f690424e6",
     "source": "BFMTV",
-    "title": "\"Cuba n'est pas une menace pour les États-Unis\", assure l'ambassadrice de Cuba en France Yurielkys Sarduy-Martinez",
-    "link": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-cuba-n-est-pas-une-menace-pour-les-etats-unis-assure-l-ambassadrice-de-cuba-en-france-yurielkys-sarduy-martinez_VN-202612260137.html",
-    "date": "Sat, 26 Dec 2026 12:10:26 GMT",
-    "summary": "Au moment où Washington accentue sa pression contre Cuba, l'île communiste met en scène sa défense militaire. Le président cubain a appelé \"poursuivre et intensifier leur préparation\" au combat.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/DxZWJDRbATklZVXxe2XUxrUjuCs=/0x0:1280x720/800x0/images/Cuba-n-est-pas-une-menace-pour-les-Etats-Unis-assure-l-ambassadrice-de-Cuba-en-France-Yurielkys-Sarduy-Martinez-2407432.jpg\" />"
+    "title": "Équateur : au moins 17 morts dans des glissements de terrain liés au phénomène El Niño",
+    "link": "https://www.bfmtv.com/international/video-equateur-au-moins-17-morts-dans-des-glissements-de-terrain-lies-au-phenomene-el-nino_VN-202612260196.html",
+    "date": "Sat, 26 Dec 2026 17:12:13 GMT",
+    "summary": "Au moins 17 personnes, selon un bilan publié vendredi 25 décembre, ont péri en Équateur dans des glissements de terrain causés par des pluies diluviennes liées au phénomène El Niño, dont les conséquences meurtrières frappent aussi le Paraguay et le Pérou.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/ZeXA6dzZ-sUwGMpTeAKT3ytUjZk=/0x0:1280x720/800x0/images/Equateur-au-moins-17-morts-dans-des-glissements-de-terrain-lies-au-phenomene-El-Nino-2407479.jpg\" />"
   },
   {
-    "id": "3cb2942485584354439f954ba375bb38",
+    "id": "b7829b78c4961aa00b0037d721ce2034",
     "source": "BFMTV",
-    "title": "\"On va se défendre militairement\" en cas d'intervention militaire des États-Unis, affirme l'ambassadrice de Cuba en France Yurielkys Sarduy-Martinez",
-    "link": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-on-va-se-defendre-militairement-en-cas-d-intervention-militaire-des-etats-unis-affirme-l-ambassadrice-de-cuba-en-france-yurielkys-sarduy-martinez_VN-202612260135.html",
-    "date": "Sat, 26 Dec 2026 12:07:18 GMT",
-    "summary": "Au moment où Washington accentue sa pression contre Cuba, l'île communiste met en scène sa défense militaire. Le président cubain a appelé \"poursuivre et intensifier leur préparation\" au combat.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/8-Myl5EQkNPTQ48mgpp-zcEHcOA=/0x0:1280x720/800x0/images/On-va-se-defendre-militairement-en-cas-d-intervention-militaire-des-Etats-Unis-affirme-l-ambassadrice-de-Cuba-en-France-Yurielkys-Sarduy-Martinez-2407431.jpg\" />"
+    "title": "Bébés défenestrés à Pantin: le suspect a été mis en examen pour meurtre et tentatives de meurtre",
+    "link": "https://www.bfmtv.com/police-justice/bebes-defenestres-a-pantin-le-suspect-a-ete-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre_AN-202612260155.html",
+    "date": "Sat, 26 Dec 2026 14:01:40 GMT",
+    "summary": "Présenté ce samedi 26 décembre dans la matinée à un juge d'instruction, Aboubacar G., 48 ans, soupçonné d'avoir défenestré des jumelles d'à peine trois mois, a été mis en examen pour meurtre et tentatives de meurtre. L'une des deux petites est morte, l'autre est toujours en réanimation avec un pronostic vital engagé.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/40C9veWuuDWI1tfWL3MjJnpqs3c=/0x106:2048x1258/800x0/images/Des-policiers-menent-l-enquete-a-l-interieur-du-batiment-ou-un-homme-a-jete-par-la-fenetre-les-jumelles-de-trois-mois-de-son-ex-compagne-a-Pantin-au-nord-de-Paris-le-23-decembre-2026-2406836.jpg\" />"
   },
   {
-    "id": "e19548affedbf1095dd07b8c63708a4e",
+    "id": "bf9e95c0a1a207cbd5a4c3b5f11a166c",
     "source": "BFMTV",
-    "title": "\"On a eu des échanges avec les États-Unis, mais sans résultats\", affirme l'ambassadrice de Cuba en France Yurielkys Sarduy-Martinez",
-    "link": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-on-a-eu-des-echanges-avec-les-etats-unis-mais-sans-resultats-affirme-l-ambassadrice-de-cuba-en-france-yurielkys-sarduy-martinez_VN-202612260134.html",
-    "date": "Sat, 26 Dec 2026 12:01:35 GMT",
-    "summary": "Au moment où Washington accentue sa pression contre Cuba, l'île communiste met en scène sa défense militaire. Le président cubain a appelé \"poursuivre et intensifier leur préparation\" au combat.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/CHds-49j26s_oKZd-Ioki5vgB5w=/0x0:1280x720/800x0/images/On-a-eu-des-echanges-avec-les-Etats-Unis-mais-sans-resultats-affirme-l-ambassadrice-de-Cuba-en-France-Yurielkys-Sarduy-Martinez-2407430.jpg\" />"
+    "title": "Bébés défenestrés à Pantin: le suspect a été placé en détention provisoire après sa mise en examen",
+    "link": "https://www.bfmtv.com/police-justice/video-bebes-defenestres-a-pantin-le-suspect-a-ete-place-en-detention-provisoire-apres-sa-mise-en-examen_VN-202612260192.html",
+    "date": "Sat, 26 Dec 2026 16:58:19 GMT",
+    "summary": "Présenté ce samedi 26 décembre dans la matinée à un juge d'instruction, Aboubacar G., 48 ans, soupçonné d'avoir défenestré des jumelles d'à peine trois mois, a été mis en examen pour meurtre et tentatives de meurtre. L'une des deux petites est morte, l'autre est toujours en réanimation avec un pronostic vital engagé.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/OztOPClpilMycIkz8O3G6mn1iwQ=/0x0:1280x720/800x0/images/Bebes-defenestres-a-Pantin-le-suspect-a-ete-place-en-detention-provisoire-apres-sa-mise-en-examen-2407478.jpg\" />"
   },
   {
-    "id": "682fdd197a4278d971a0e5a3dcfd2866",
+    "id": "dd67d436acc0a294c57cd01f12bc8622",
     "source": "BFMTV",
-    "title": "\"Il n'y a aucune base légale pour [justifier] une agression des États-Unis\", déclare l'ambassadrice de Cuba en France Yurielkys Sarduy-Martinez",
-    "link": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-il-n-y-a-aucune-base-legale-pour-justifier-une-agression-des-etats-unis-declare-l-ambassadrice-de-cuba-en-france-yurielkys-sarduy-martinez_VN-202612260131.html",
-    "date": "Sat, 26 Dec 2026 11:54:45 GMT",
-    "summary": "Au moment où Washington accentue sa pression contre Cuba, l'île communiste met en scène sa défense militaire. Le président cubain a appelé \"poursuivre et intensifier leur préparation\" au combat.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/yHE5vFpYEoze6tCpWhxTrxsH3_A=/0x0:1280x720/800x0/images/Il-n-y-a-aucune-base-legale-pour-justifier-une-agression-des-Etats-Unis-declare-l-ambassadrice-de-Cuba-en-France-Yurielkys-Sarduy-Martinez-2407428.jpg\" />"
+    "title": "Disparition de Luka: \"On est un peu livrés à nous-mêmes\", dénonce le père du jeune homme Steve Gaugein",
+    "link": "https://www.bfmtv.com/police-justice/video-disparition-de-luka-on-est-un-peu-livres-a-nous-memes-denonce-le-pere-du-jeune-homme-steve-gaugein_VN-202612260190.html",
+    "date": "Sat, 26 Dec 2026 16:48:48 GMT",
+    "summary": "Cela fait maintenant des dizaines de jours que Luka Gaugein est porté disparu. Le jeune homme de 21 ans n'a plus donné signe de vie depuis la nuit du 11 au 12 décembre à Kehl, première commune allemande après le passage de la frontière depuis Strasbourg.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/XXM5eWO9eiXV--Oym5SOJ52W8kU=/0x0:1280x720/800x0/images/Disparition-de-Luka-On-est-un-peu-livres-a-nous-memes-denonce-le-pere-du-jeune-homme-Steve-Gaugein-2407476.jpg\" />"
   },
   {
-    "id": "9370d9da0ae6f9e7a558fdf441b5e0f0",
+    "id": "b2a3cee8d09231556aa494b6522e45c4",
     "source": "BFMTV",
-    "title": "C'est un record historique: la Chine en passe d'atteindre 300 milliards de dollars de recettes fiscales sur le revenu, après une vaste offensive contre les grandes fortunes et les cryptomonnaies",
-    "link": "https://www.bfmtv.com/economie/international/c-est-un-record-historique-la-chine-en-passe-d-atteindre-300-milliards-de-dollars-de-recettes-fiscales-sur-le-revenu-apres-une-vaste-offensive-contre-les-grandes-fortunes-et-les-cryptomonnaies_AN-202612260124.html",
-    "date": "Sat, 26 Dec 2026 11:20:53 GMT",
-    "summary": "La Chine s’apprête à battre un record historique de recettes fiscales sur le revenu, avec près de 298 milliards de dollars attendus cette année. Une hausse portée par le durcissement des contrôles fiscaux, qui cible particulièrement les contribuables fortunés et leurs actifs non déclarés, y compris à l’étranger. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/z2uoB_YTWDmojMwq-7KDXAnUNwQ=/0x0:2048x1152/800x0/images/Chine-economie-argent-BFM-BUSINESS-2407415.jpg\" />"
+    "title": "Disparition de Luka: \"On est plus que déterminé à retrouver mon fils\", déclare le père du jeune homme Steve Gaugein",
+    "link": "https://www.bfmtv.com/police-justice/video-disparition-de-luka-on-est-plus-que-determine-a-retrouver-mon-fils-declare-le-pere-du-jeune-homme-steve-gaugein_VN-202612260189.html",
+    "date": "Sat, 26 Dec 2026 16:45:05 GMT",
+    "summary": "Cela fait maintenant des dizaines de jours que Luka Gaugein est porté disparu. Le jeune homme de 21 ans n'a plus donné signe de vie depuis la nuit du 11 au 12 décembre à Kehl, première commune allemande après le passage de la frontière depuis Strasbourg.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/CcqndGmefqTurMKrqgTpV0jSaLI=/0x0:1280x720/800x0/images/Disparition-de-Luka-On-est-plus-que-determine-a-retrouver-mon-fils-declare-le-pere-du-jeune-homme-Steve-Gaugein-2407475.jpg\" />"
   }
 ]
