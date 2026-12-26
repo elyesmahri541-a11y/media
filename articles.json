@@ -96,20 +96,20 @@
     "summary": "« Macron, histoire d’une révolution manquée » (5/7). Durant dix ans, le chef de l’Etat a entretenu une relation ambivalente avec les journalistes, soit en leur refusant d’être les témoins de son action politique, soit en les choisissant pour répercuter ses opérations de communication et ses messages politiques."
   },
   {
+    "id": "0d17733e7af7114df3d5fd2625f9fa2a",
+    "source": "Le Monde",
+    "title": "Opération « Boléro-Paprika » : quand la France expulsait des réfugiés espagnols vers des pays d’Europe de l’Est en pleine guerre froide",
+    "link": "https://www.lemonde.fr/histoire/article/2026/12/26/operation-bolero-paprika-quand-la-france-expulsait-des-refugies-espagnols-vers-l-urss-en-pleine-guerre-froide_6825462_4655323.html",
+    "date": "Sat, 26 Dec 2026 05:30:04 +0100",
+    "summary": "En septembre 1950, la police française a lancé plusieurs centaines d’arrestations visant principalement des républicains espagnols d’obédience communiste. Soupçonnés d’agir pour le compte de l’URSS, nombre de ces anciens combattants, installés légalement en France, ont été conduits hors du pays."
+  },
+  {
     "id": "96402e68a5312aed7d6c88bd65196859",
     "source": "Le Monde",
     "title": "Bébés défenestrés à Pantin : le suspect mis en examen pour meurtre et tentatives de meurtre, et placé en détention provisoire",
     "link": "https://www.lemonde.fr/societe/article/2026/12/26/bebes-defenestres-a-pantin-le-suspect-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre-et-place-en-detention-provisoire_6825503_3225.html",
     "date": "Sat, 26 Dec 2026 18:11:30 +0100",
     "summary": "Le mis en cause, Aboubacar G., risque la réclusion criminelle à perpétuité. L’une des jumelles, âgées d’à peine 3 mois, est morte, mercredi soir. Le deuxième nourrisson était toujours en soins intensifs, vendredi soir."
-  },
-  {
-    "id": "43b54ade743ec8430be87603f130e87b",
-    "source": "Le Monde",
-    "title": "« Nous assistons à une forme de radicalisation composite, à la carte, où chacun se forge une idéologie ultrapersonnalisée »",
-    "link": "https://www.lemonde.fr/idees/article/2026/12/26/nous-assistons-a-une-forme-de-radicalisation-composite-a-la-carte-ou-chacun-se-forge-une-ideologie-ultrapersonnalisee_6825516_3232.html",
-    "date": "Sat, 26 Dec 2026 18:00:13 +0100",
-    "summary": "L’essor, aux côtés de menaces terroristes classiques, de nouvelles trajectoires doit inviter les autorités à adapter la politique de lutte contre la radicalisation, explique Laurence Bindner, spécialiste de la communication des groupes extrémistes violents, dans une tribune au « Monde »."
   },
   {
     "id": "2fea87170aa28da02be5f39ed3548c39",
@@ -120,44 +120,36 @@
     "summary": "Après près de huit ans d’emprisonnement pour « hooliganisme », une nouvelle enquête pénale pourrait empêcher la libération de ce mathématicien et militant anarchiste détenu dans le grand Nord russe. A Paris, la communauté mathématique se mobilise et lui soumet des problèmes."
   },
   {
-    "id": "a06a0720636345a486f809c058b52180",
+    "id": "6b208348400f354661b5ccf8e33ee836",
     "source": "Le Monde",
-    "title": "« J’entends votre souffrance, on va trouver une solution, Anna » : à Tours, avec l’équipe soignante du 3114, la ligne d’écoute pour prévenir les suicides",
-    "link": "https://www.lemonde.fr/societe/article/2026/12/26/j-entends-votre-souffrance-on-va-trouver-une-solution-anna-a-tours-avec-l-equipe-soignante-du-3114-la-ligne-d-ecoute-pour-prevenir-les-suicides_6825510_3224.html",
-    "date": "Sat, 26 Dec 2026 17:00:12 +0100",
-    "summary": "Le dispositif national de prévention du suicide, qui comprend 18 centres d’appels, voit le nombre de sollicitations croître alors que les hospitalisations de jeunes pour des tentatives de suicide et automutilations ont continué d’augmenter en 2025."
+    "title": "Rencontre avec Mick Herron, auteur de la saga « Slow Horses » : « Ce qui m’intéresse vraiment, c’est l’échec »",
+    "link": "https://www.lemonde.fr/livres/article/2026/12/26/rencontre-avec-mick-herron-auteur-de-la-saga-slow-horses-ce-qui-m-interesse-vraiment-c-est-l-echec_6825518_3260.html",
+    "date": "Sat, 26 Dec 2026 19:00:01 +0100",
+    "summary": "Devenu une star avec le succès des séries adaptées de ses romans, le Britannique n’en conserve pas moins une passion pour les ratés, qu’il met de nouveau en scène dans « Les Heures secrètes »."
   },
   {
     "id": "01b801b8fc07d61ab80de91307efc5bb",
     "source": "Le Monde",
     "title": "A Paris, 28 personnes interpellées après des dégradations lors de « manifestations sauvages », annonce la Préfecture de police",
     "link": "https://www.lemonde.fr/societe/article/2026/12/26/a-paris-28-personnes-interpellees-apres-des-degradations-lors-de-manifestations-sauvages-annonce-la-prefecture-de-police_6825520_3224.html",
-    "date": "Sat, 26 Dec 2026 19:09:52 +0100",
-    "summary": "Depuis plusieurs jours, « des appels à des manifestations sauvages circulent sur les réseaux sociaux, visant à semer le désordre et à troubler l’ordre public », a affirmé la PP."
+    "date": "Sat, 26 Dec 2026 19:09:50 +0100",
+    "summary": "Depuis plusieurs jours, « des appels à des manifestations sauvages circulent sur les réseaux sociaux, visant à semer le désordre et à troubler l’ordre public », a affirmé la PP."
   },
   {
-    "id": "ec7d29a923c971ac3a7ad1e4eb97eb08",
+    "id": "b38dc1d64fc7be4b52624748b390ac3e",
     "source": "Le Monde",
-    "title": "Un avis de recherche national a été déposé pour retrouver Joy Valentin, une adolescente de 15 ans portée disparue en Meurthe-et-Moselle",
-    "link": "https://www.lemonde.fr/societe/article/2026/12/26/un-avis-de-recherche-national-a-ete-depose-pour-retrouver-joy-valentin-une-adolescente-de-15-ans-portee-disparue-en-meurthe-et-moselle_6825486_3224.html",
-    "date": "Sat, 26 Dec 2026 10:32:41 +0100",
-    "summary": "La famille de la jeune fille a signalé sa disparition jeudi matin. Sa trottinette et sa cigarette électronique ont été retrouvées par la gendarmerie de Lunéville, qui continue ses recherches, aidée par des bénévoles."
+    "title": "Meurthe-et-Moselle : Joy Valentin, une adolescente de 15 ans portée disparue toujours introuvable, les recherches se poursuivront dimanche",
+    "link": "https://www.lemonde.fr/societe/article/2026/12/26/meurthe-et-moselle-joy-valentin-une-adolescente-de-15-ans-portee-disparue-toujours-introuvable-les-recherches-poursuivront-dimanche_6825486_3225.html",
+    "date": "Sat, 26 Dec 2026 20:25:17 +0100",
+    "summary": "La famille de la jeune fille a signalé sa disparition jeudi matin. Sa trottinette, sa cigarette électronique et son téléphone ont été retrouvés."
   },
   {
-    "id": "35539dce3767bbd48d9554ed6d4151fb",
+    "id": "c326aebd9f378fdc91a10385562902b6",
     "source": "Le Monde",
-    "title": "Le plaidoyer de Dominique Sopo pour replacer la lutte contre le racisme au cœur des préoccupations politiques",
-    "link": "https://www.lemonde.fr/idees/article/2026/12/26/le-plaidoyer-de-dominique-sopo-pour-replacer-la-lutte-contre-le-racisme-au-c-ur-des-preoccupations-politiques_6825519_3232.html",
-    "date": "Sat, 26 Dec 2026 19:00:01 +0100",
-    "summary": "Dans « Le racisme tue toujours », le président de SOS Racisme insiste sur les ravages de la banalisation du racisme et met en garde contre l’« altérophobie » de l’extrême droite."
-  },
-  {
-    "id": "2870ecf0579e785ef2b28bdd149a69a2",
-    "source": "Le Monde",
-    "title": "Israël : Benyamin Nétanyahou appelle à une nouvelle manifestation à Tel-Aviv contre son successeur, Gadi Eisenkot",
-    "link": "https://www.lemonde.fr/international/article/2026/12/26/israel-benyamin-netanyahou-appelle-a-une-nouvelle-manifestation-a-tel-aviv-contre-son-successeur-gadi-eisenkot_6825498_3210.html",
-    "date": "Sat, 26 Dec 2026 13:52:57 +0100",
-    "summary": "La semaine précédente, la manifestation de plusieurs milliers de partisans de l’ancien premier ministre avait été marquée par des violences et des menaces de mort contre des passants arabes, avant de dégénérer en émeute et en affrontements contre les forces de l’ordre."
+    "title": "Serbie : une présidentielle sans suspense, mais un premier test pour le mouvement étudiant",
+    "link": "https://www.lemonde.fr/international/article/2026/12/26/serbie-une-presidentielle-sans-suspense-mais-un-premier-test-pour-le-mouvement-etudiant_6825523_3210.html",
+    "date": "Sat, 26 Dec 2026 20:31:12 +0100",
+    "summary": "Deux mois après sa victoire historique aux législatives, le mouvement étudiant aborde le scrutin du dimanche 27 décembre en grand favori avec la candidature professeur Radomir Saicic. L’enjeu principal de cette élection à la fonction essentiellement représentative réside dans la participation."
   },
   {
     "id": "66a2ba18c2604563887694772fa5b60c",
@@ -170,34 +162,66 @@
   {
     "id": "28a1b03259f68f2a7f7b3d52b89c794e",
     "source": "Le Monde",
-    "title": "Renault immobilise plus de 1 100 Alpine A390, un défaut faisant courir un risque d’incendie du moteur",
+    "title": "Renault immobilise plus de 1 100 voitures Alpine A390, un défaut faisant courir un risque d’incendie du moteur",
     "link": "https://www.lemonde.fr/economie/article/2026/12/26/renault-immobilise-plus-de-1-100-alpine-a390-un-defaut-faisant-courir-un-risque-d-incendie-du-moteur_6825497_3234.html",
-    "date": "Sat, 26 Dec 2026 13:06:23 +0100",
+    "date": "Sat, 26 Dec 2026 13:06:21 +0100",
     "summary": "Les propriétaires de ces voitures électriques à quatre roues motrices ont été prévenus jeudi et vendredi. « Nous sommes conscients du désagrément, en cette période de fêtes, et nous tâchons de trouver des solutions pour les personnes concernées », a déclaré le constructeur."
   },
   {
-    "id": "59232313d1a88043db36bec41681459b",
+    "id": "35539dce3767bbd48d9554ed6d4151fb",
     "source": "Le Monde",
-    "title": "Au Nigeria, un nouveau mouvement de foule lors d’une distribution de cadeaux fait au moins 21 morts",
-    "link": "https://www.lemonde.fr/afrique/article/2026/12/26/au-nigeria-un-nouveau-mouvement-de-foule-lors-d-une-distribution-de-cadeaux-fait-au-moins-21-morts_6825513_3212.html",
-    "date": "Sat, 26 Dec 2026 17:47:36 +0100",
-    "summary": "La bousculade de samedi s’est produite dans l’Etat de Bauchi, dans le nord du pays, a déclaré le gouvernorat de l’Etat, lors d’un « hommage de Noël 2026 rendu par la communauté chrétienne »."
+    "title": "Le plaidoyer de Dominique Sopo pour replacer la lutte contre le racisme au cœur des préoccupations politiques",
+    "link": "https://www.lemonde.fr/idees/article/2026/12/26/le-plaidoyer-de-dominique-sopo-pour-replacer-la-lutte-contre-le-racisme-au-c-ur-des-preoccupations-politiques_6825519_3232.html",
+    "date": "Sat, 26 Dec 2026 19:00:01 +0100",
+    "summary": "Dans « Le racisme tue toujours », le président de SOS Racisme insiste sur les ravages de la banalisation du racisme et met en garde contre l’« altérophobie » de l’extrême droite."
   },
   {
-    "id": "fb7985c182f45ccfdce6521de6207834",
+    "id": "61d16d8cd87047531668fc787d624d18",
     "source": "Le Monde",
-    "title": "Côte d’Ivoire : la justice suspend provisoirement les activités du principal parti d’opposition",
-    "link": "https://www.lemonde.fr/afrique/article/2026/12/26/cote-d-ivoire-la-justice-suspend-provisoirement-les-activites-du-principal-parti-d-opposition_6825511_3212.html",
-    "date": "Sat, 26 Dec 2026 17:17:02 +0100",
-    "summary": "Le 17 décembre, le tribunal de première instance d’Abidjan a annulé l’élection de Tidjane Thiam à la tête du Parti démocratique de Côte d’Ivoire (PDCI), et ordonné la désignation d’un chef par intérim."
+    "title": "Bousculé par ChatGPT, Google investit massivement dans l’IA quitte à fragiliser son modèle fondé sur la publicité",
+    "link": "https://www.lemonde.fr/economie/article/2026/12/26/bouscule-par-chatgpt-google-investit-massivement-dans-l-ia-quitte-a-fragiliser-son-modele-fonde-sur-la-publicite_6825482_3234.html",
+    "date": "Sat, 26 Dec 2026 10:00:10 +0100",
+    "summary": "Le cœur de l’activité publicitaire du leader de la recherche en ligne est secoué par l’essor de l’intelligence artificielle. Mais la firme a l’avantage d’être présente sur toute la chaîne de valeur, des puces électroniques aux assistants IA, en passant par les centres de données."
   },
   {
-    "id": "f6e7d5fd8f875b401661a40d0a639d23",
+    "id": "834d9f11949b2b41e919b5e913bcbed5",
     "source": "Le Monde",
-    "title": "« Tout l’amour que portent nos cœurs », une série Netflix prise en otage des tensions entre l’Inde et le Pakistan",
-    "link": "https://www.lemonde.fr/m-le-mag/article/2026/12/26/tout-l-amour-que-portent-nos-c-urs-une-serie-netflix-prise-en-otage-des-tensions-entre-l-inde-et-le-pakistan_6825502_4500055.html",
-    "date": "Sat, 26 Dec 2026 15:00:10 +0100",
-    "summary": "Très attendue par le public, la première série pakistanaise produite par la plateforme américaine a été interdite de diffusion en Inde dès sa sortie, début décembre. Dernière victime collatérale du conflit entre les deux pays."
+    "title": "Cuba : l’armée américaine repositionne des avions ravitailleurs en Floride",
+    "link": "https://www.lemonde.fr/international/article/2026/12/26/cuba-l-armee-americaine-repositionne-des-avions-ravitailleurs-en-floride_6825526_3210.html",
+    "date": "Sat, 26 Dec 2026 22:50:29 +0100",
+    "summary": "Ces mouvements interviennent alors que les spéculations se multiplient sur une possible opération américaine à Cuba."
+  },
+  {
+    "id": "2870ecf0579e785ef2b28bdd149a69a2",
+    "source": "Le Monde",
+    "title": "Israël : Benyamin Nétanyahou appelle à une nouvelle manifestation à Tel-Aviv contre son successeur, Gadi Eisenkot",
+    "link": "https://www.lemonde.fr/international/article/2026/12/26/israel-benyamin-netanyahou-appelle-a-une-nouvelle-manifestation-a-tel-aviv-contre-son-successeur-gadi-eisenkot_6825498_3210.html",
+    "date": "Sat, 26 Dec 2026 13:52:57 +0100",
+    "summary": "La semaine précédente, la manifestation de plusieurs milliers de partisans de l’ancien premier ministre avait été marquée par des violences et des menaces de mort contre des passants arabes, avant de dégénérer en émeute et en affrontements contre les forces de l’ordre."
+  },
+  {
+    "id": "ac65796d3cdef334f7cd7b92e9fc3408",
+    "source": "Libération",
+    "title": "Mort du lanceur d’alerte de la mine d’Imerys des suites d’une maladie respiratoire",
+    "link": "https://www.liberation.fr/economie/mort-du-lanceur-dalerte-de-la-mine-dimerys-des-suites-dune-maladie-respiratoire-20261226_5ZJKFAM3XRDSLJNOG6C22KFQGM/",
+    "date": "Sat, 26 Dec 2026 19:45:08 +0000",
+    "summary": "Cédric Gouagout qui avait contracté sa maladie après avoir travaillé sur la carrière bretonne du groupe, s’est éteint vendredi 25 décembre. Il se disait victime du géant français des minéraux."
+  },
+  {
+    "id": "8dd7ce3b43dcd6586ae26ec9a44397ca",
+    "source": "Libération",
+    "title": "Pas de retour à la normale sur le RER B au sud de Paris en début de semaine prochaine",
+    "link": "https://www.liberation.fr/economie/transports/pas-de-retour-a-la-normale-sur-le-rer-b-au-sud-de-paris-en-debut-de-semaine-prochaine-20261226_IRZME3IFRJHMNGAVEITFMKKF3M/",
+    "date": "Sat, 26 Dec 2026 19:34:46 +0000",
+    "summary": "La reprise du trafic sur la portion de la ligne entre Antony et Le Guichet interviendra à une date encore incertaine. La faute aux dégâts causés par un incendie en gare de Massy Palaiseau, le 19 décembre."
+  },
+  {
+    "id": "252d0b532ac6c8ea2033ec7756c8c15e",
+    "source": "Libération",
+    "title": "Le cabinet d’avocat de Nicolas Sarkozy et de Pavel Durov victime d’une cyberattaque",
+    "link": "https://www.liberation.fr/economie/economie-numerique/le-cabinet-davocat-de-nicolas-sarkozy-et-de-pavel-durov-victime-dune-cyberattaque-20261226_N5RKD7M2NNGIZOJUB6T3GTXS4Y/",
+    "date": "Sat, 26 Dec 2026 19:28:57 +0000",
+    "summary": "Spécialisé dans les fusions acquisitions, le cabinet parisien Darrois Villey Maillot Brochier a été attaqué par des cybercriminels. Ces derniers affirment avoir notamment récupéré des données confidentielles."
   },
   {
     "id": "1f45b950425990c5fdd9511176101d23",
@@ -266,7 +290,7 @@
   {
     "id": "784d2dab57fc90afc9b466ecd4773bed",
     "source": "Libération",
-    "title": "Jumelles défenestrées à Pantin : le mis en cause mis en examen pour meurtre et tentatives de meurtre",
+    "title": "Jumelles défenestrées à Pantin : le mis en cause mis en examen pour meurtre et tentatives de meurtre",
     "link": "https://www.liberation.fr/societe/police-justice/jumelles-defenestrees-a-pantin-le-mis-en-cause-va-etre-mis-en-examen-dans-la-journee-20261226_PQCUGRCFJNFN3HEANL3D4QOFOM/",
     "date": "Sat, 26 Dec 2026 13:56:43 +0000",
     "summary": "L’ex-compagnon de la mère des deux bébés, dont l’une est morte de ses blessures, risque la réclusion criminelle à perpétuité."
@@ -296,147 +320,123 @@
     "summary": "Alors que les deux tiers des Français voient le futur en noir, le pessimisme ambiant, sur lequel prospèrent les populismes, est propre aux démocraties qui ne déclarent pas l’avenir écrit d’avance. Pour le faire reculer, il faut multiplier les «images positives» en rendant visibles les rêves, les souhaits et les projets dans le débat public, analyse la chercheuse franco-allemande Florence Gaub."
   },
   {
-    "id": "01494d898876e8ce06c3e99a6ca00b82",
-    "source": "Libération",
-    "title": "Menaces russes en Finlande : après avoir abattu un probable missile russe, Helsinki dénonce une nouvelle violation de son espace aérien",
-    "link": "https://www.liberation.fr/international/europe/lengin-volant-abattu-en-finlande-est-probablement-un-missile-de-croisiere-russe-charge-dexplosifs-selon-helsinki-20261225_KDXJ4R5BQZGZ5BGJPQ65TYNKBY/",
-    "date": "Sat, 26 Dec 2026 12:39:31 +0000",
-    "summary": "Quelques heures seulement après une conférence de presse où il attribuait à Moscou l’engin abattu par les troupes finlandaises la veille, Helsinki a fait état d’une nouvelle violation de son espace aérien, vendredi 25 décembre, au large de Porvoo, dans le golfe de Finlande."
-  },
-  {
-    "id": "3cb09b89c72555168050afe2cb8eabf8",
-    "source": "Libération",
-    "title": "Israël : malgré les violences racistes, Nétanyahou continue d’appeler aux manifestations contre Eisenkot",
-    "link": "https://www.liberation.fr/international/moyen-orient/israel-malgre-les-violences-racistes-netanyahou-continue-dappeler-aux-manifestations-contre-eisenkot-20261226_6WE7E6MAOBGQBOOUJ2M3UDOEJY/",
-    "date": "Sat, 26 Dec 2026 12:14:31 +0000",
-    "summary": "L’ex-Premier ministre, évincé du pouvoir au début du mois, continue de demander à ses partisans de se rassembler, cette fois ce samedi 26 décembre. S’il leur demande d’éviter toutes violences, il continue de reproduire la rhétorique inflammatoire faisant des partis palestiniens israéliens des soutiens du Hamas."
-  },
-  {
-    "id": "5402bb102e8e9199be26219d9e1f0f35",
-    "source": "Libération",
-    "title": "Meurthe-et-Moselle : mobilisation pour retrouver Joy, une adolescente disparue la nuit de Noël",
-    "link": "https://www.liberation.fr/societe/police-justice/meurthe-et-moselle-mobilisation-pour-retrouver-joy-une-adolescente-disparue-la-nuit-de-noel-20261226_HSVFRAXVTVA3ZCD6UEKE5VAIOA/",
-    "date": "Sat, 26 Dec 2026 10:51:33 +0000",
-    "summary": "Joy Valentin, 15 ans, a quitté son domicile dans la nuit du 24 au 25 décembre. Un hélicoptère et la brigade fluviale ont été mobilisés par les autorités, qui n’écartent «aucune piste»."
-  },
-  {
-    "id": "f662167d61b68b4c9489cc1d8b1230eb",
+    "id": "97914c9ed49f927288ed9e04633a8587",
     "source": "BFMTV",
-    "title": "Disparition de Joy Valentin: le téléphone de l'adolescente retrouvé, une dizaine d'auditions réalisées... Le point sur l'enquête",
-    "link": "https://www.bfmtv.com/police-justice/disparition-de-joy-valentin-le-telephone-de-l-adolescente-retrouve-une-dizaine-d-auditions-realisees-le-point-sur-l-enquete_AV-202612260213.html",
-    "date": "Sat, 26 Dec 2026 18:31:38 GMT",
-    "summary": "Joy Valentin, 15 ans, a disparu en Meurthe-et-Moselle dans la nuit de mercredi à jeudi. D'importantes recherches sont menées sur le terrain, notamment autour d'un canal qui borde son village. Sa trottinette électrique et son téléphone portable y ont notamment été retrouvés immergés. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/Fy0mZgxH-vBIo83NKPc-OVEVcqo=/0x40:768x472/800x0/images/Des-gendarmes-participent-a-des-recherches-pour-retrouver-Joy-Valentin-une-adolescente-de-15-ans-portee-disparue-depuis-le-24-decembre-le-26-decembre-2026-a-Bauzemont-en-Meurthe-et-Moselle-2407438.jpg\" />"
+    "title": "Disparition de Joy: la battue citoyenne a rassemblé plus de 250 personnes",
+    "link": "https://www.bfmtv.com/police-justice/video-disparition-de-joy-la-battue-citoyenne-a-rassemble-plus-de-250-personnes_VN-202612260251.html",
+    "date": "Sat, 26 Dec 2026 22:15:08 GMT",
+    "summary": "Joy Valentin, 15 ans est portée disparue depuis le jeudi 24 décembre. Une enquête a été ouverte par le parquet de Nancy. D'importants moyens ont été engagés par la gendarmerie pour la retrouver.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/Fi5oeovN2q0F4s-rpOmYk0RkDpA=/0x0:1280x720/800x0/images/Disparition-de-Joy-la-battue-citoyenne-a-rassemble-plus-de-250-personnes-2407520.jpg\" />"
   },
   {
-    "id": "c026bfcf8218afba5427402b05907f68",
+    "id": "7c64dd51570bf3220c2273d53c35bd5f",
     "source": "BFMTV",
-    "title": "Face aux inondations liées au phénomène El Niño, une ville de 7.500 habitants entièrement évacuée au Paraguay",
-    "link": "https://www.bfmtv.com/international/amerique-latine/face-aux-inondations-liees-au-phenomene-el-nino-une-ville-de-7-500-habitants-entierement-evacuee-au-paraguay_AD-202612260210.html",
-    "date": "Sat, 26 Dec 2026 18:23:51 GMT",
-    "summary": "À 150 kilomètres au sud de la capitale Asuncion, la ville paraguayenne d'Alberdi est presque entièrement encerclée par les eaux à la suite du phénomène météorologique El Niño et la crue du fleuve Paraguay.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/FWsX8UnOj7gEKJ5sgNimNUyxOVU=/0x106:2048x1258/800x0/images/Une-grande-avenue-inondee-par-la-crue-du-fleuve-Paraguay-qui-a-atteint-des-niveaux-historiques-et-touche-notamment-Asuncion-et-Puerto-Falcon-a-Asuncion-le-24-decembre-2026-2407358.jpg\" />"
+    "title": "Les autorités du Mexique annoncent la saisie de 1,2 tonne de cocaïne dans le Pacifique",
+    "link": "https://www.bfmtv.com/international/amerique-latine/mexique/les-autorites-du-mexique-annoncent-la-saisie-de-1-2-tonne-de-cocaine-dans-le-pacifique_AD-202612260250.html",
+    "date": "Sat, 26 Dec 2026 22:14:17 GMT",
+    "summary": "Les autorités mexicaines ont annoncé, ce samedi, la saisie de 1,2 tonne de cocaïne dans les eaux du Pacifique. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/peZaPhXcfRUKkP7L4rquja70Dg4=/0x0:1024x576/800x0/images/La-presidente-du-Mexique-Claudia-Sheinbaum-lors-du-114e-anniversaire-de-la-revolution-mexicaine-sur-la-place-du-Zocalo-a-Mexico-le-20-novembre-2024-2025598.jpg\" />"
   },
   {
-    "id": "fcfc4fdae6b9db56435559b856f07e3f",
+    "id": "2cf2f139ae45edfbd1ea560111bdedd1",
     "source": "BFMTV",
-    "title": "Disparition de Joy: son téléphone, sa trottinette et sa cigarette électronique repêchés",
-    "link": "https://www.bfmtv.com/police-justice/video-disparition-de-joy-son-telephone-sa-trottinette-et-sa-cigarette-electronique-repeches_VN-202612260212.html",
-    "date": "Sat, 26 Dec 2026 18:22:45 GMT",
-    "summary": "Joy Valentin, 15 ans est portée disparue depuis le jeudi 24 décembre. Une enquête a été ouverte par le parquet de Nancy. D'importants moyens ont été engagés par la gendarmerie pour la retrouver.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/cdzgFPADbQCs2ROOawU5tmprbeg=/0x0:1280x720/800x0/images/Disparition-de-Joy-son-telephone-sa-trottinette-et-sa-cigarette-electronique-repeches-2407491.jpg\" />"
+    "title": "Donald Tusk annonce qu'un drone, \"probablement russe\", a violé l'espace aérien de la Pologne",
+    "link": "https://www.bfmtv.com/international/europe/donald-tusk-annonce-qu-un-drone-probablement-russe-a-viole-l-espace-aerien-de-la-pologne_AN-202612260232.html",
+    "date": "Sat, 26 Dec 2026 20:38:33 GMT",
+    "summary": "Un drone a violé l'espace aérien de la Pologne ce samedi soir, poussant les autorités à déclencher des alertes dans plusieurs localités de l'est du pays. L'appareil est \"probablement russe\" selon le Premier ministre polonais Donald Tusk.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/0EfaUqvE09Mcyw4GdSJ2kWsG1wk=/0x81:2048x1233/800x0/images/Donald-Tusk-1830772.jpg\" />"
   },
   {
-    "id": "8858e2043e91bc4b4b951aa8151c9bf3",
+    "id": "19f888c6be82cf06f062d5b57f68b11e",
     "source": "BFMTV",
-    "title": "Disparition de Joy: son téléphone, sa trottinette et sa cigarette électronique repêchés",
-    "link": "https://www.bfmtv.com/police-justice/video-disparition-de-joy-son-telephone-sa-trottinette-et-sa-cigarette-electronique-repeches_VN-202612260209.html",
-    "date": "Sat, 26 Dec 2026 18:18:14 GMT",
-    "summary": "Joy Valentin, 15 ans, est portée disparue depuis le jeudi 24 décembre. Une enquête a été ouverte par le parquet de Nancy. D'importants moyens ont été engagés par la gendarmerie pour la retrouver.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/41Er8uwvxJZGjRYWSxugCG364xg=/0x0:1280x720/800x0/images/Disparition-de-Joy-son-telephone-sa-trottinette-et-sa-cigarette-electronique-repeches-2407490.jpg\" />"
+    "title": "Un adolescent meurt accidentellement lors d'une partie de chasse en famille dans la Somme",
+    "link": "https://www.bfmtv.com/police-justice/faits-divers/un-adolescent-meurt-accidentellement-lors-d-une-partie-de-chasse-en-famille-dans-la-somme_AN-202612260242.html",
+    "date": "Sat, 26 Dec 2026 21:29:08 GMT",
+    "summary": "Un adolescent, âgé de 17 ans, est mort ce samedi matin lors d'une partie de chasse en famille. Il aurait été touché par un tir, causé par la chute d'une arme. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/Od_rOrp_VWSCkuE6rFYUSceBDno=/5x57:1045x642/800x0/images/1355270.jpg\" />"
   },
   {
-    "id": "510260149169b42f5e56335ec2e9889d",
+    "id": "f1630fa888b9beee58c8d26eb2d139bc",
     "source": "BFMTV",
-    "title": "Joy: son téléphone, sa trottinette et sa cigarette électronique ont été retrouvés immergés dans un canal",
-    "link": "https://www.bfmtv.com/police-justice/video-joy-son-telephone-sa-trottinette-et-sa-cigarette-electronique-ont-ete-retrouves-immerges-dans-un-canal_VN-202612260206.html",
-    "date": "Sat, 26 Dec 2026 17:52:40 GMT",
-    "summary": "Joy Valentin, 15 ans est portée disparue depuis le jeudi 24 décembre. Une enquête a été ouverte par le parquet de Nancy. D'importants moyens ont été engagés par la gendarmerie pour la retrouver.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/u6zVZ1BZcZGKpKPKdA8Alg70Yj4=/0x0:1280x720/800x0/images/Joy-son-telephone-sa-trottinette-et-sa-cigarette-electronique-ont-ete-retrouves-immerges-dans-un-canal-2407489.jpg\" />"
+    "title": "Résultats Loto FDJ: le tirage du samedi 26 décembre 2026",
+    "link": "https://www.bfmtv.com/loto/resultats-loto-fdj-le-tirage-du-samedi-26-decembre-2026_AN-202612260004.html",
+    "date": "Sat, 26 Dec 2026 21:20:00 GMT",
+    "summary": "Le troisième tirage du Loto de la semaine a été réalisé ce samedi 26 décembre 2026. Les résultats sont disponibles ci-dessous. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/jLILeGsU22lAemRjU2ox6ZzNWEE=/6x69:1254x771/800x0/images/Resultats-Loto-du-samedi-1656361.jpg\" />"
   },
   {
-    "id": "ef1fd4dedee61b83b41c8035e70448d2",
+    "id": "4deb5e62dce6a72c60b8f7d099f61301",
     "source": "BFMTV",
-    "title": "Élection présidentielle: en baisse dans les sondages, Teddy Riner à la recherche d'un second souffle",
-    "link": "https://www.bfmtv.com/politique/elections/presidentielle/video-election-presidentielle-en-baisse-dans-les-sondages-teddy-riner-a-la-recherche-d-un-second-souffle_VN-202612260205.html",
-    "date": "Sat, 26 Dec 2026 17:42:24 GMT",
-    "summary": "Le candidat à l'élection présidentielle Teddy Riner a annoncé qu'il tiendra ce samedi 26 décembre son premier meeting de campagne en Guadeloupe, son archipel d'origine. Teddy Riner prévoit un \"grand accueil populaire\" samedi à 14h à l'aéroport international de Pointe-à-Pitre.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/EDEylzWdaQhRyA-Hp5h1zT2gg4U=/0x0:1280x720/800x0/images/Election-presidentielle-en-baisse-dans-les-sondages-Teddy-Riner-a-la-recherche-d-un-second-souffle-2407486.jpg\" />"
+    "title": "Guerre en Ukraine: lors de la trêve de Noël, les Ukrainiens et les Russes se sont mutuellement reproché des milliers de violations",
+    "link": "https://www.bfmtv.com/international/asie/russie/video-guerre-en-ukraine-lors-de-la-treve-de-noel-les-ukrainiens-et-les-russes-se-sont-mutuellement-reproche-des-milliers-de-violations_VN-202612260226.html",
+    "date": "Sat, 26 Dec 2026 19:38:36 GMT",
+    "summary": "Le président ukrainien Volodymyr Zelensky a averti samedi que la Russie se préparait à mener de nouvelles frappes \"massives\" avant la nouvelle année, appelant à une \"désescalade\" et à privilégier la diplomatie.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/7BfvDav-bnSfryoirA_hkhPGxcI=/0x0:1280x720/800x0/images/Guerre-en-Ukraine-lors-de-la-treve-de-Noel-les-Ukrainiens-et-les-Russes-se-sont-mutuellement-reproche-des-milliers-de-violations-2407506.jpg\" />"
   },
   {
-    "id": "5fa39869637c7c0989f323287825c4eb",
+    "id": "9681f1aeb6a8bf1879eae61616089d9a",
     "source": "BFMTV",
-    "title": "Tensions entre Donald Trump et Cuba: \"La Chine continuera à soutenir Cuba\", rappelle le porte-parole du ministère des Affaires étrangères chinois, Guo Jiakun",
-    "link": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-tensions-entre-donald-trump-et-cuba-la-chine-continuera-a-soutenir-cuba-rappelle-le-porte-parole-du-ministere-des-affaires-etrangeres-chinois-guo-jiakun_VN-202612260203.html",
-    "date": "Sat, 26 Dec 2026 17:31:07 GMT",
-    "summary": "Alors que les tensions entre Washington et La Havane se sont intensifiées, Donald Trump a affirmé jeudi qu'il déciderait \"au cours des prochaines semaines\" d'une éventuelle intervention militaire des États-Unis contre Cuba.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/U3_k7Zp6Fl5NxOZp92CFop8U9fY=/0x0:1280x720/800x0/images/Tensions-entre-Donald-Trump-et-Cuba-La-Chine-continuera-a-soutenir-Cuba-rappelle-le-porte-parole-du-ministere-des-Affaires-etrangeres-chinois-Guo-Jiakun-2407483.jpg\" />"
+    "title": "Bientôt du camembert américain en Europe ? \"C'est une énorme menace\", explique Alexis Descamps, vice-président de la FNPL",
+    "link": "https://www.bfmtv.com/societe/video-bientot-du-camembert-americain-en-europe-c-est-une-enorme-menace-explique-alexis-descamps-vice-president-de-la-fnpl_VN-202612260225.html",
+    "date": "Sat, 26 Dec 2026 19:21:43 GMT",
+    "summary": "En signant une nouvelle loi agricole, Donald Trump ouvre la voie à l'utilisation de 53 dénominations alimentaires par les producteurs américains, dont plusieurs appellations emblématiques européennes. Une décision qui fait craindre une concurrence déloyale et suscite déjà des inquiétudes au sein de l'Union européenne.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/HkbJ0EbJk4UerF4ChAv_w787c7Q=/0x0:1280x720/800x0/images/Bientot-du-camembert-americain-en-Europe-C-est-une-enorme-menace-explique-Alexis-Descamps-vice-president-de-la-FNPL-2407504.jpg\" />"
   },
   {
-    "id": "af1e92b5372a89ac01ea95051c08baca",
+    "id": "6dc7cde6bdbf2026c76063b22a45a819",
     "source": "BFMTV",
-    "title": "\"On est livrés à nous-mêmes\": le père de Luka, disparu à Kehl, regrette l'absence d'informations des autorités mais salue l'engagement des bénévoles",
-    "link": "https://www.bfmtv.com/international/europe/allemagne/on-est-livres-a-nous-memes-le-pere-de-luka-disparu-a-kehl-regrette-l-absence-d-informations-des-autorites-mais-salue-l-engagement-des-benevoles_AV-202612260202.html",
-    "date": "Sat, 26 Dec 2026 17:24:43 GMT",
-    "summary": "Steve Gaugein, le père de Luka, jeune homme qui a disparu à Kehl dans la nuit du 11 au 12 décembre, a témoigné sur BFMTV ce samedi. Il a déploré le manque d'informations des autorités mais a salué l'engagement des bénévoles. Il a précisé que les recherches se poursuivent. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/OHFSwQJZQJPLtmRZ10t4LPS6Qns=/0x0:1920x1080/800x0/images/La-police-lance-un-appel-a-temoins-pour-retrouver-Luka-un-jeune-Alsacien-porte-disparu-apres-sa-sortie-de-boite-de-nuit-en-Allemagne-2402139.jpg\" />"
+    "title": "Bientôt du camembert américain en Europe ? Donald Trump a signé la Farm Bill, une loi agricole majeure de 1.400 milliards de dollars",
+    "link": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-bientot-du-camembert-americain-en-europe-donald-trump-a-signe-la-farm-bill-une-loi-agricole-majeure-de-1-400-milliards-de-dollars_VN-202612260224.html",
+    "date": "Sat, 26 Dec 2026 19:17:04 GMT",
+    "summary": "En signant une nouvelle loi agricole, Donald Trump ouvre la voie à l'utilisation de 53 dénominations alimentaires par les producteurs américains, dont plusieurs appellations emblématiques européennes. Une décision qui fait craindre une concurrence déloyale et suscite déjà des inquiétudes au sein de l'Union européenne.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/D7nXoSxamQNxPdzqclS-jqt7heE=/0x0:1280x720/800x0/images/Bientot-du-camembert-americain-en-Europe-Donald-Trump-a-signe-la-Farm-Bill-une-loi-agricole-majeure-de-1-400-milliards-de-dollars-2407503.jpg\" />"
   },
   {
-    "id": "69ac7b8d7cf87e6e89fd3fbeb27365b7",
+    "id": "4d760f48e9defc6239b1a44576b5b65d",
     "source": "BFMTV",
-    "title": "Bébés défenestrés à Pantin : le suspect a été placé en détention provisoire",
-    "link": "https://www.bfmtv.com/police-justice/video-bebes-defenestres-a-pantin-le-suspect-a-ete-place-en-detention-provisoire_VN-202612260199.html",
-    "date": "Sat, 26 Dec 2026 17:18:42 GMT",
-    "summary": "Présenté ce samedi 26 décembre dans la matinée à un juge d'instruction, Aboubacar G., 48 ans, soupçonné d'avoir défenestré des jumelles d'à peine trois mois, a été mis en examen pour meurtre et tentatives de meurtre. L'une des deux petites est morte, l'autre est toujours en réanimation avec un pronostic vital engagé. Il vient d'être placé en détention provisoire<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/9c9B0w0GKJtnLmN8b-DmfdpwdzQ=/0x0:1280x720/800x0/images/Bebes-defenestres-a-Pantin-le-suspect-a-ete-place-en-detention-provisoire-2407480.jpg\" />"
+    "title": "Campagne présidentielle: Teddy Riner est arrivé en Guadeloupe, où il doit tenir son premier meeting",
+    "link": "https://www.bfmtv.com/politique/elections/presidentielle/video-campagne-presidentielle-teddy-riner-est-arrive-en-guadeloupe-ou-il-doit-tenir-son-premier-meeting_VN-202612260222.html",
+    "date": "Sat, 26 Dec 2026 19:05:52 GMT",
+    "summary": "Le candidat à la présidentielle Teddy Riner est arrivé en Guadeloupe ce samedi soir. Il prévoit un grand meeting puis des rencontres avec des habitants.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/oL8w-iIcqR7Piqx6KiCiBuc61L4=/0x0:1280x720/800x0/images/Campagne-presidentielle-Teddy-Riner-est-arrive-en-Guadeloupe-ou-il-doit-tenir-son-premier-meeting-2407502.jpg\" />"
   },
   {
-    "id": "875f1d168d3858287d16480f85001993",
+    "id": "40fa6d20a8b8d507b6c59cfc4a3f4a75",
     "source": "BFMTV",
-    "title": "Disparition de Luka: les mots du père du jeune homme Steve Gaugein",
-    "link": "https://www.bfmtv.com/police-justice/video-disparition-de-luka-les-mots-du-pere-du-jeune-homme-steve-gaugein_VN-202612260200.html",
-    "date": "Sat, 26 Dec 2026 17:18:14 GMT",
-    "summary": "Cela fait maintenant des dizaines de jours que Luka Gaugein est porté disparu. Le jeune homme de 21 ans n'a plus donné signe de vie depuis la nuit du 11 au 12 décembre à Kehl, première commune allemande après le passage de la frontière depuis Strasbourg.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/DiOJB19mvyuMx4GTGIWtBFy0t5U=/0x0:1280x720/800x0/images/Disparition-de-Luka-les-mots-du-pere-du-jeune-homme-Steve-Gaugein-2407481.jpg\" />"
+    "title": "Teddy Riner, candidat à l'élection présidentielle est arrivé en Guadeloupe: \"Je ne m'attendais pas à un tel accueil\"",
+    "link": "https://www.bfmtv.com/politique/elections/presidentielle/video-teddy-riner-candidat-a-l-election-presidentielle-est-arrive-en-guadeloupe-je-ne-m-attendais-pas-a-un-tel-accueil_VN-202612260221.html",
+    "date": "Sat, 26 Dec 2026 19:03:02 GMT",
+    "summary": "Le candidat à la présidentielle Teddy Riner est arrivé en Guadeloupe ce samedi soir. Il prévoit un grand meeting puis des rencontres avec des habitants.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/nlQmgireDv4yc7cFr5gIPd72_EA=/0x0:1280x720/800x0/images/Teddy-Riner-candidat-a-l-election-presidentielle-est-arrive-en-Guadeloupe-Je-ne-m-attendais-pas-a-un-tel-accueil-2407501.jpg\" />"
   },
   {
-    "id": "9117e07cccc4e4ddb58c816f690424e6",
+    "id": "c53022a199ef28b1ad53f66705c88900",
     "source": "BFMTV",
-    "title": "Équateur : au moins 17 morts dans des glissements de terrain liés au phénomène El Niño",
-    "link": "https://www.bfmtv.com/international/video-equateur-au-moins-17-morts-dans-des-glissements-de-terrain-lies-au-phenomene-el-nino_VN-202612260196.html",
-    "date": "Sat, 26 Dec 2026 17:12:13 GMT",
-    "summary": "Au moins 17 personnes, selon un bilan publié vendredi 25 décembre, ont péri en Équateur dans des glissements de terrain causés par des pluies diluviennes liées au phénomène El Niño, dont les conséquences meurtrières frappent aussi le Paraguay et le Pérou.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/ZeXA6dzZ-sUwGMpTeAKT3ytUjZk=/0x0:1280x720/800x0/images/Equateur-au-moins-17-morts-dans-des-glissements-de-terrain-lies-au-phenomene-El-Nino-2407479.jpg\" />"
+    "title": "En campagne, Teddy Riner, candidat à l'élection présidentielle, est arrivé en Guadeloupe",
+    "link": "https://www.bfmtv.com/politique/elections/presidentielle/video-en-campagne-teddy-riner-candidat-a-l-election-presidentielle-est-arrive-en-guadeloupe_VN-202612260220.html",
+    "date": "Sat, 26 Dec 2026 18:58:36 GMT",
+    "summary": "Le candidat à la présidentielle Teddy Riner est arrivé en Guadeloupe ce samedi soir. Il prévoit un grand meeting puis des rencontres avec des habitants.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/fKDt9fgcF4TSO3Q96ahnASLgZWU=/0x0:1280x720/800x0/images/En-campagne-Teddy-Riner-candidat-a-l-election-presidentielle-est-arrive-en-Guadeloupe-2407499.jpg\" />"
   },
   {
-    "id": "b7829b78c4961aa00b0037d721ce2034",
+    "id": "8a9d606b9c8735a8160cd464564eb51c",
     "source": "BFMTV",
-    "title": "Bébés défenestrés à Pantin: le suspect a été mis en examen pour meurtre et tentatives de meurtre",
-    "link": "https://www.bfmtv.com/police-justice/bebes-defenestres-a-pantin-le-suspect-a-ete-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre_AN-202612260155.html",
-    "date": "Sat, 26 Dec 2026 14:01:40 GMT",
-    "summary": "Présenté ce samedi 26 décembre dans la matinée à un juge d'instruction, Aboubacar G., 48 ans, soupçonné d'avoir défenestré des jumelles d'à peine trois mois, a été mis en examen pour meurtre et tentatives de meurtre. L'une des deux petites est morte, l'autre est toujours en réanimation avec un pronostic vital engagé.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/40C9veWuuDWI1tfWL3MjJnpqs3c=/0x106:2048x1258/800x0/images/Des-policiers-menent-l-enquete-a-l-interieur-du-batiment-ou-un-homme-a-jete-par-la-fenetre-les-jumelles-de-trois-mois-de-son-ex-compagne-a-Pantin-au-nord-de-Paris-le-23-decembre-2026-2406836.jpg\" />"
+    "title": "En campagne, Teddy Riner, candidat à l'élection présidentielle, est arrivé en Guadeloupe, sa terre natale",
+    "link": "https://www.bfmtv.com/politique/elections/presidentielle/video-en-campagne-teddy-riner-candidat-a-l-election-presidentielle-est-arrive-en-guadeloupe-sa-terre-natale_VN-202612260218.html",
+    "date": "Sat, 26 Dec 2026 18:46:57 GMT",
+    "summary": "Le candidat à l'élection présidentielle Teddy Riner a annoncé qu'il tiendra ce samedi 26 décembre son premier meeting de campagne en Guadeloupe, sa terre natale. Teddy Riner a eu droit à un \"grand accueil populaire\" à l'aéroport international de Pointe-à-Pitre.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/0GKOts-lovFVllBLMCJlG_uV5C8=/0x0:1280x720/800x0/images/En-campagne-Teddy-Riner-candidat-a-l-election-presidentielle-est-arrive-en-Guadeloupe-sa-terre-natale-2407497.jpg\" />"
   },
   {
-    "id": "bf9e95c0a1a207cbd5a4c3b5f11a166c",
+    "id": "be4c0ee6e4468345f8c446fc9469f365",
     "source": "BFMTV",
-    "title": "Bébés défenestrés à Pantin: le suspect a été placé en détention provisoire après sa mise en examen",
-    "link": "https://www.bfmtv.com/police-justice/video-bebes-defenestres-a-pantin-le-suspect-a-ete-place-en-detention-provisoire-apres-sa-mise-en-examen_VN-202612260192.html",
-    "date": "Sat, 26 Dec 2026 16:58:19 GMT",
-    "summary": "Présenté ce samedi 26 décembre dans la matinée à un juge d'instruction, Aboubacar G., 48 ans, soupçonné d'avoir défenestré des jumelles d'à peine trois mois, a été mis en examen pour meurtre et tentatives de meurtre. L'une des deux petites est morte, l'autre est toujours en réanimation avec un pronostic vital engagé.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/OztOPClpilMycIkz8O3G6mn1iwQ=/0x0:1280x720/800x0/images/Bebes-defenestres-a-Pantin-le-suspect-a-ete-place-en-detention-provisoire-apres-sa-mise-en-examen-2407478.jpg\" />"
+    "title": "Teddy Riner est arrivé en Guadeloupe, où il doit tenir le premier meeting de sa campagne présidentielle",
+    "link": "https://www.bfmtv.com/politique/elections/presidentielle/teddy-riner-est-arrive-en-guadeloupe-ou-il-doit-tenir-le-premier-meeting-de-sa-campagne-presidentielle_AV-202612260216.html",
+    "date": "Sat, 26 Dec 2026 18:42:12 GMT",
+    "summary": "Le candidat à la présidentielle Teddy Riner est arrivé en Guadeloupe ce samedi soir. Il prévoit un grand meeting puis des rencontres avec des habitants. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/EsP542LupiKmNFh50uYyltMtw3Q=/0x0:1920x1080/800x0/images/Teddy-Riner-arrive-en-Guadeloupe-le-26-decembre-2026-2407495.jpg\" />"
   },
   {
-    "id": "dd67d436acc0a294c57cd01f12bc8622",
+    "id": "375832ca6a3b0ac390b4ed7181a62e42",
     "source": "BFMTV",
-    "title": "Disparition de Luka: \"On est un peu livrés à nous-mêmes\", dénonce le père du jeune homme Steve Gaugein",
-    "link": "https://www.bfmtv.com/police-justice/video-disparition-de-luka-on-est-un-peu-livres-a-nous-memes-denonce-le-pere-du-jeune-homme-steve-gaugein_VN-202612260190.html",
-    "date": "Sat, 26 Dec 2026 16:48:48 GMT",
-    "summary": "Cela fait maintenant des dizaines de jours que Luka Gaugein est porté disparu. Le jeune homme de 21 ans n'a plus donné signe de vie depuis la nuit du 11 au 12 décembre à Kehl, première commune allemande après le passage de la frontière depuis Strasbourg.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/XXM5eWO9eiXV--Oym5SOJ52W8kU=/0x0:1280x720/800x0/images/Disparition-de-Luka-On-est-un-peu-livres-a-nous-memes-denonce-le-pere-du-jeune-homme-Steve-Gaugein-2407476.jpg\" />"
+    "title": "Selon un sondage Ifop pour Leboncoin, plus d'un français sur 10 a déjà revendu un cadeau de Noël",
+    "link": "https://www.bfmtv.com/societe/video-selon-un-sondage-ifop-pour-leboncoin-plus-d-un-francais-sur-10-a-deja-revendu-un-cadeau-de-noel_VN-202612260215.html",
+    "date": "Sat, 26 Dec 2026 18:37:24 GMT",
+    "summary": "Selon un sondage Ifop pour Leboncoin, plus d'un français sur 10 a déjà revendu un cadeau de Noël. Un français sur trois chez les 25-34 ans.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/so76Hbe9E_WVaV0GusKkYhp4apw=/0x0:1280x720/800x0/images/Selon-un-sondage-Ifop-pour-Leboncoin-plus-d-un-francais-sur-10-a-deja-revendu-un-cadeau-de-Noel-2407493.jpg\" />"
   },
   {
-    "id": "b2a3cee8d09231556aa494b6522e45c4",
+    "id": "1ce9f8445124525334e67d87ce4d94dd",
     "source": "BFMTV",
-    "title": "Disparition de Luka: \"On est plus que déterminé à retrouver mon fils\", déclare le père du jeune homme Steve Gaugein",
-    "link": "https://www.bfmtv.com/police-justice/video-disparition-de-luka-on-est-plus-que-determine-a-retrouver-mon-fils-declare-le-pere-du-jeune-homme-steve-gaugein_VN-202612260189.html",
-    "date": "Sat, 26 Dec 2026 16:45:05 GMT",
-    "summary": "Cela fait maintenant des dizaines de jours que Luka Gaugein est porté disparu. Le jeune homme de 21 ans n'a plus donné signe de vie depuis la nuit du 11 au 12 décembre à Kehl, première commune allemande après le passage de la frontière depuis Strasbourg.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/CcqndGmefqTurMKrqgTpV0jSaLI=/0x0:1280x720/800x0/images/Disparition-de-Luka-On-est-plus-que-determine-a-retrouver-mon-fils-declare-le-pere-du-jeune-homme-Steve-Gaugein-2407475.jpg\" />"
+    "title": "Trottinette retrouvée, recherches autour du canal... Ce que l'on sait de la disparition inquiétante de Joy Valentin, 15 ans, en Meurthe-et-Moselle",
+    "link": "https://www.bfmtv.com/police-justice/trottinette-retrouvee-recherches-autour-du-canal-ce-que-l-on-sait-de-la-disparition-inquietante-de-joy-valentin-15-ans-en-meurthe-et-moselle_AV-202612260079.html",
+    "date": "Sat, 26 Dec 2026 08:57:07 GMT",
+    "summary": "Joy Valentin, 15 ans est portée disparue depuis le jeudi 24 décembre. Une enquête a été ouverte par le parquet de Nancy. D'importants moyens ont été engagés par la gendarmerie pour la retrouver.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/HItXh78RW9D4UYloa0LK_VfIceQ=/0x0:1920x1080/800x0/images/Joy-Valentin-15-ans-est-portee-disparue-depuis-le-jeudi-24-decembre-2407386.jpg\" />"
   }
 ]
