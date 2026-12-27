@@ -1,5 +1,53 @@
 [
   {
+    "id": "1c05e2ec3b255d761200b807f0990cfa",
+    "source": "Mediapart",
+    "title": "La lenteur de l’État face aux pollutions d’une méga-usine d’œufs",
+    "link": "https://www.mediapart.fr/journal/ecologie/271226/la-lenteur-de-l-etat-face-aux-pollutions-d-une-mega-usine-d-oeufs",
+    "date": "Sun, 27 Dec 2026 15:01:48 +0100",
+    "summary": "Dans les Deux-Sèvres, une usine d’œufs contrôlée par le géant Terrena a laissé des eaux souillées s’infiltrer vers une nappe phréatique, dans l’aire d’alimentation d’un captage d’eau potable. Averti dès juillet 2025, l’État n’a inspecté le site qu’en juin 2026, sans prononcer de sanction."
+  },
+  {
+    "id": "b899179f2ba0ea2f78886c318d8eb454",
+    "source": "Mediapart",
+    "title": "Le Canon français «fait commerce du fantasme de la “vieille France”»",
+    "link": "https://www.mediapart.fr/journal/france/271226/le-canon-francais-fait-commerce-du-fantasme-de-la-vieille-france",
+    "date": "Sun, 27 Dec 2026 15:01:39 +0100",
+    "summary": "Banquets du Canon français, vin retiré des colis de Noël à La Courneuve, appel de Mathilde Panot à convaincre ses aînés à table: l’alimentation s’invite dans la campagne présidentielle. Les autrices Gaëlle Guillou et Émilie Laystary décryptent ce que ces controverses disent de l’identité française et de sa récupération par l’extrême droite."
+  },
+  {
+    "id": "3f1120795a2c1965eecef25b14cc8341",
+    "source": "Mediapart",
+    "title": "Les dangers de la retraite par capitalisation à la lumière des expériences étrangères",
+    "link": "https://www.mediapart.fr/journal/economie-et-social/271226/les-dangers-de-la-retraite-par-capitalisation-la-lumiere-des-experiences-etrangeres",
+    "date": "Sun, 27 Dec 2026 15:00:57 +0100",
+    "summary": "Pour les candidats de droite et d’extrême droite, la retraite par capitalisation est la formule magique qui permet de résoudre tous les problèmes. De nombreux pays européens ont pourtant emprunté ce chemin auparavant, menant au même constat: ce système coûte plus cher, est plus inégalitaire et plus risqué."
+  },
+  {
+    "id": "065a4614d01d30d976a0f55a34c23e1a",
+    "source": "Mediapart",
+    "title": "«L’esprit critique» expositions: des feux, des fleurs et des habits",
+    "link": "https://www.mediapart.fr/journal/culture-et-idees/271226/l-esprit-critique-expositions-des-feux-des-fleurs-et-des-habits",
+    "date": "Sun, 27 Dec 2026 12:02:46 +0100",
+    "summary": "Le podcast culturel de «Mediapart» visite la saison du Palais de Tokyo intitulée «Tous les feux les fleurs» avant de se rendre au musée Bourdelle, qui présente une exposition intitulée «L’étoffe de l’artiste»."
+  },
+  {
+    "id": "9952d31d59f65ce21330184dcbffd784",
+    "source": "Mediapart",
+    "title": "Big Tech: le danger démocratique et les moyens d’y résister",
+    "link": "https://www.mediapart.fr/journal/culture-et-idees/271226/big-tech-le-danger-democratique-et-les-moyens-d-y-resister",
+    "date": "Sun, 27 Dec 2026 10:52:08 +0100",
+    "summary": "Comment contourner la prégnance des géants du numérique dans nos vies quotidiennes? Échange entre la chercheuse Anne Bellon et les chercheurs Olivier Alexandre et Dominique Cardon."
+  },
+  {
+    "id": "a08a35b45c286ed3603d91dbb2385083",
+    "source": "Mediapart",
+    "title": "En Cisjordanie occupée, l’impunité quasi totale d’une famille de colons",
+    "link": "https://www.mediapart.fr/journal/international/271226/en-cisjordanie-occupee-l-impunite-quasi-totale-d-une-famille-de-colons",
+    "date": "Sun, 27 Dec 2026 10:51:55 +0100",
+    "summary": "En décembre 2023, la famille Luski, fusil en bandoulière, ouvrait à «Mediapart» son avant-poste situé sur les collines du sud d’Hébron. Depuis, l’un d’eux, réserviste en uniforme, a abattu un Palestinien de 28 ans, et grièvement blessé un autre. Il n’est toujours pas inculpé. Son père et son frère attendent, eux, d’être jugés pour l’attaque d’une famille palestinienne en 2025."
+  },
+  {
     "id": "214241f15e989da41090e7e2f5694e92",
     "source": "Mediapart",
     "title": "Le Hezbollah confirme la mort de son chef militaire, tué par Israël au sud de Beyrouth",
@@ -32,411 +80,363 @@
     "summary": "Fin décembre s’achève la concertation préalable sur un projet de 2 × 2 voies dans le nord de l’Aveyron. Le département invoque son ancienneté et son supposé potentiel économique. Dénonçant son coût social et écologique, un collectif d’opposants prône le réaménagement de l’existant et la relance du ferroviaire."
   },
   {
-    "id": "316a7ae7c16f4e804a99b1d3dc47582f",
-    "source": "Mediapart",
-    "title": "Après dix ans de macronisme, l’échec macroéconomique d’une politique néolibérale assumée",
-    "link": "https://www.mediapart.fr/journal/economie-et-social/261226/apres-dix-ans-de-macronisme-l-echec-macroeconomique-d-une-politique-neoliberale-assumee",
-    "date": "Sat, 26 Dec 2026 18:17:48 +0100",
-    "summary": "Arrivé au pouvoir en 2017 avec un plan précis pour l’économie française, Emmanuel Macron n’est pas parvenu à inverser l’affaiblissement de la croissance. Bien au contraire, il l’a davantage fragilisée en raison des coûts sociaux et budgétaires de sa politique."
-  },
-  {
-    "id": "7b83cf7cfd10da7ee914761b2dd64fd2",
-    "source": "Mediapart",
-    "title": "«Armala»: les veuves de Gaza et le féminisme des réceptions",
-    "link": "https://www.mediapart.fr/journal/international/261226/armala-les-veuves-de-gaza-et-le-feminisme-des-receptions",
-    "date": "Sat, 26 Dec 2026 15:22:50 +0100",
-    "summary": "À Gaza, le génocide tue un mari et détruit les tribunaux qui protégeaient sa femme. Puis la belle-famille et un système d’aide conçu autour des hommes prennent ce qui reste. Et à Genève, on m’a invitée à parler de guérison."
-  },
-  {
-    "id": "84748afbbd6afd2e14470e688f2f278c",
-    "source": "Mediapart",
-    "title": "Les luttes sociales et écologiques des ouvriers de la donnée",
-    "link": "https://www.mediapart.fr/journal/culture-et-idees/261226/les-luttes-sociales-et-ecologiques-des-ouvriers-de-la-donnee",
-    "date": "Sat, 26 Dec 2026 14:01:31 +0100",
-    "summary": "Comment se battre contre l’exploitation des travailleurs et des terres par les géants du numérique? Discussion entre des activistes kényan et chilien et le sociologue Antonio Casilli."
-  },
-  {
-    "id": "9c3c2906dd415803decfa42de9473b04",
-    "source": "Mediapart",
-    "title": "À la recherche de l’astre fantôme aux confins du système solaire",
-    "link": "https://www.mediapart.fr/journal/culture-et-idees/261226/la-recherche-de-l-astre-fantome-aux-confins-du-systeme-solaire",
-    "date": "Sat, 26 Dec 2026 12:01:56 +0100",
-    "summary": "Depuis que Pluton a perdu son statut de planète en 2006, le système solaire n’en compte plus que huit. Du moins officiellement, car un neuvième monde pourrait se cacher au-delà de Neptune."
-  },
-  {
-    "id": "091c8ca620f5a6b1ab21b406fc35f51c",
-    "source": "Mediapart",
-    "title": "Kyiv frappée par des missiles russes dès la fin de la trêve de Noël",
-    "link": "https://www.mediapart.fr/journal/international/261226/kyiv-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel",
-    "date": "Sat, 26 Dec 2026 10:40:16 +0100",
-    "summary": "Une heure après l’expiration du cessez-le-feu, dans la nuit du 25 au 26 décembre, des missiles balistiques ont fait au moins un mort et 13 blessés, et privé d’eau une partie de la capitale ukrainienne. Moscou a refusé de prolonger la trêve négociée par Washington."
-  },
-  {
-    "id": "9b05299e73ff7c4a4f756005057f1553",
-    "source": "Mediapart",
-    "title": "Tchad: 56 militaires tués dans des combats avec Boko Haram, selon l’armée",
-    "link": "https://www.mediapart.fr/journal/international/261226/tchad-56-militaires-tues-dans-des-combats-avec-boko-haram-selon-l-armee",
-    "date": "Sat, 26 Dec 2026 10:39:53 +0100",
-    "summary": "L’attaque d’une patrouille, jeudi 24 décembre près de la frontière avec le Niger, a aussi fait 145 blessés. L’armée tchadienne affirme avoir tué plus de 200 jihadistes. En octobre 2024, une quarantaine de soldats étaient morts dans l’assaut d’une base du lac Tchad."
-  },
-  {
-    "id": "7ed364e61c6f099e86671a85fafaa1a9",
+    "id": "772d1dc99085c8d71af8ed03ff801171",
     "source": "Le Monde",
-    "title": "Menace russe : visualisez comment l’Europe fortifie ses frontières à l’Est",
-    "link": "https://www.lemonde.fr/les-decodeurs/article/2026/12/27/menace-russe-visualisez-comment-l-europe-fortifie-ses-frontieres-a-l-est_6825593_4355770.html",
-    "date": "Sun, 27 Dec 2026 05:30:10 +0100",
-    "summary": "A la lisière de la Russie et de la Biélorussie, les clôtures et les barbelés érigés historiquement pour bloquer les migrants se doublent désormais de fossés antichars et d’obstacles destinés à freiner une éventuelle offensive russe."
+    "title": "« StravaLeaks » : les déplacements privés de Vladimir Poutine localisables grâce aux données sportives de ses gardes du corps",
+    "link": "https://www.lemonde.fr/international/article/2026/12/27/stravaleaks-les-deplacements-prives-de-vladimir-poutine-localisables-grace-aux-donnees-sportives-de-ses-gardes-du-corps_6825869_3210.html",
+    "date": "Sun, 27 Dec 2026 12:00:08 +0100",
+    "summary": "Malgré la guerre en Ukraine et les précédentes révélations du « Monde » sur les failles de l’application sportive Strava, des gardes du corps du président russe continuent d’alimenter leur profil personnel. Ils révèlent ainsi des informations sur les déplacements et les lieux de villégiature du chef du Kremlin."
   },
   {
-    "id": "b80c6d9f9419d5c7c155fab6ff99042d",
+    "id": "44a7346e5dc5b1b50c687079ed98ed31",
     "source": "Le Monde",
-    "title": "Au Liban, le Hezbollah annonce la mort de son chef militaire, Bilal Abou Issa, dans un bombardement d’Israël au sud de Beyrouth ; l’est du pays également touché par des frappes",
-    "link": "https://www.lemonde.fr/international/article/2026/12/27/liban-le-hezbollah-confirme-la-mort-de-son-chef-militaire-dans-une-frappe-d-israel-au-sud-de-beyrouth_6825664_3210.html",
-    "date": "Sun, 27 Dec 2026 06:02:32 +0100",
-    "summary": "Le mouvement islamiste a précisé que Bilal Abou Issa, 55 ans, avait rejoint ses rangs au milieu des années 1980 et en avait pris le commandement militaire en 2025."
+    "title": "Vincent Bounes, directeur du SAMU 31 : « Ce qu’on nous demande est impossible, et nous le faisons quand même, tous les jours »",
+    "link": "https://www.lemonde.fr/idees/article/2026/12/27/vincent-bounes-directeur-du-samu-31-ce-qu-on-nous-demande-est-impossible-et-nous-le-faisons-quand-meme-tous-les-jours_6825662_3232.html",
+    "date": "Sun, 27 Dec 2026 06:00:14 +0100",
+    "summary": "Dans une tribune au « Monde », le médecin urgentiste au CHU de Toulouse estime que le 15 est devenu l’endroit où l’on dépose toutes les responsabilités que plus personne ne veut prendre. Il appelle à réorganiser la prise en charge des urgences."
   },
   {
-    "id": "c326aebd9f378fdc91a10385562902b6",
+    "id": "c8099038342efa9a4d4b805fa56f3183",
     "source": "Le Monde",
-    "title": "En Serbie, une présidentielle sans suspense, mais un premier test pour le mouvement étudiant",
-    "link": "https://www.lemonde.fr/international/article/2026/12/26/serbie-une-presidentielle-sans-suspense-mais-un-premier-test-pour-le-mouvement-etudiant_6825523_3210.html",
-    "date": "Sat, 26 Dec 2026 20:31:07 +0100",
-    "summary": "Deux mois après sa victoire historique aux législatives, le mouvement étudiant aborde le scrutin du dimanche 27 décembre en grand favori avec la candidature du professeur Radomir Saicic. L’enjeu principal de cette élection à cette fonction essentiellement représentative réside dans la participation."
+    "title": "Pierre Rigaux, un naturaliste en mission contre les chasses à courre",
+    "link": "https://www.lemonde.fr/planete/article/2026/12/27/pierre-rigaux-un-naturaliste-en-mission-contre-les-chasses-a-courre_6825692_3244.html",
+    "date": "Sun, 27 Dec 2026 06:30:08 +0100",
+    "summary": "Depuis plus de deux ans, le militant écologiste filme les pratiques du rallye de Fontainebleau lors de face-à-face tendus, avant de poster les vidéos sur les réseaux sociaux. Sa pétition appelant à abolir la vénerie, lancée le 3 novembre sur le site de l’Assemblée nationale, a recueilli quelque 145 000 signatures."
   },
   {
-    "id": "f10b9f2c3aa5b55c5f859d1d7a31bb82",
+    "id": "3193cc54af734518b3d49d0cb32b40fa",
     "source": "Le Monde",
-    "title": "« Nous, associations d’anciens combattants issues de la Résistance et de la déportation, n’acceptons plus la présence de personnes dont nos parents ou grands-parents ont combattu les idées »",
-    "link": "https://www.lemonde.fr/idees/article/2026/12/27/nous-associations-d-anciens-combattants-issues-de-la-resistance-et-de-la-deportation-n-acceptons-plus-la-presence-de-personnes-dont-nos-parents-ou-grands-parents-ont-combattu-les-idees_6825856_3232.html",
-    "date": "Sun, 27 Dec 2026 08:00:07 +0100",
-    "summary": "Dans une tribune au « Monde », Jacques David et Jean-Pierre Raynaud, responsables d’associations défendant la mémoire des morts de la Résistance, s’indignent de la présence du RN lors de l’hommage national à Ginette Kolinka. Ils demandent que les associations d’anciens combattants et de victimes de guerre puissent refuser la venue de certaines personnalités aux cérémonies qu’elles organisent."
+    "title": "Au Cameroun, une bousculade avant un concert de Tiakola provoque la mort d’au moins 21 personnes",
+    "link": "https://www.lemonde.fr/afrique/article/2026/12/27/au-cameroun-une-bousculade-avant-un-concert-de-tiakola-provoque-la-mort-d-au-moins-21-personnes_6825862_3213.html",
+    "date": "Sun, 27 Dec 2026 16:09:03 +0100",
+    "summary": "Le concert du rappeur français a de nouveau fait l’objet d’un mouvement de foule, samedi à Yaoundé, une semaine après l’interruption de son précédent spectacle à Abidjan."
   },
   {
-    "id": "edda1a8d0157f0d20aeab648ae99ef44",
+    "id": "a0b25ffa8b8d52e85e17837d2874ad9e",
     "source": "Le Monde",
-    "title": "Présidentielle 2027 : Teddy Riner en Guadeloupe pour relancer sa campagne",
-    "link": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/27/presidentielle-2027-teddy-riner-en-guadeloupe-pour-relancer-sa-campagne_6825757_6205049.html",
-    "date": "Sun, 27 Dec 2026 06:55:29 +0100",
-    "summary": "Le candidat à l’Elysée a tenu son premier meeting de campagne dans son archipel natal, samedi soir, où il espère récolter de nombreux parrainages."
+    "title": "La langue française, hôte de mots venus de l’Antiquité sans qu’on le sache",
+    "link": "https://www.lemonde.fr/la-matinale/article/2026/12/27/la-langue-francaise-hote-de-mots-venus-de-l-antiquite-sans-qu-on-le-sache_6825559_4866763.html",
+    "date": "Sun, 27 Dec 2026 05:00:08 +0100",
+    "summary": "Le dernier dimanche de chaque mois, le service Correction du « Monde » propose sa sélection de curiosités, de trésors et de perles du français. Place, cette fois, à des mots dont l’origine antique passe totalement inaperçue."
   },
   {
-    "id": "834d9f11949b2b41e919b5e913bcbed5",
+    "id": "805d330893f21071d170e8f4f225fa81",
     "source": "Le Monde",
-    "title": "Cuba : l’armée américaine repositionne une vingtaine d’avions ravitailleurs en Floride, accroissant la pression sur La Havane",
-    "link": "https://www.lemonde.fr/international/article/2026/12/26/cuba-l-armee-americaine-repositionne-des-avions-ravitailleurs-en-floride_6825526_3210.html",
-    "date": "Sat, 26 Dec 2026 22:50:27 +0100",
-    "summary": "Ces mouvements interviennent alors que les spéculations se multiplient sur une possible opération américaine. Le président cubain, Miguel Diaz-Canel, a de son côté affirmé samedi que, en cas d’attaque lancée par les Etats-Unis, son pays ne se rendrait pas."
+    "title": "Les romans préférés des lecteurs du « Monde » en 2026",
+    "link": "https://www.lemonde.fr/les-decodeurs/article/2026/12/27/les-romans-preferes-des-lecteurs-du-monde-en-2026_6825663_4355770.html",
+    "date": "Sun, 27 Dec 2026 06:00:23 +0100",
+    "summary": "« Nous aussi », « L’Inconnue du quai de Javel », « Les Lieux souterrains »… Voici les romans qui vous ont le plus marqués au cours de l’année."
   },
   {
-    "id": "67cf32fccf8cf0e8b62b05ff1f969622",
+    "id": "b43ce2344a7ab64a5cfd620b3b57c766",
     "source": "Le Monde",
-    "title": "Catherine Nay : « J’avais juste envie d’être journaliste pour partir seule et être libre »",
-    "link": "https://www.lemonde.fr/actualite-medias/article/2026/12/27/catherine-nay-j-avais-juste-envie-d-etre-journaliste-pour-partir-seule-et-etre-libre_6825592_3236.html",
-    "date": "Sun, 27 Dec 2026 05:30:12 +0100",
-    "summary": "« Je ne serais pas arrivée là si… » Chaque semaine, « Le Monde » interroge une personnalité sur un moment décisif de son existence. L’éditorialiste et biographe revient sur l’origine de sa passion pour la politique."
+    "title": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky dénonce les « attaques cyniques » et « massives » de la Russie cette semaine",
+    "link": "https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-volodymyr-zelensky-denonce-les-attaques-cyniques-et-massives-de-la-russie-cette-semaine_6825724_3210.html",
+    "date": "Sun, 27 Dec 2026 14:05:32 +0100",
+    "summary": "Au cours des dernières vingt-quatre heures, quatre personnes ont été tuées dans différentes attaques aériennes russes sur l’oblast de Kharkiv, selon le gouverneur militaire régional, et une attaque russe à Krementchouk a fait 26 blessés."
   },
   {
-    "id": "8a0300a822fcf3f48a79c326bf48db00",
+    "id": "4d56af253705523241604d2bfec0c91c",
     "source": "Le Monde",
-    "title": "El Niño : le Paraguay évacue des habitants cernés par les eaux ; au moins 17 morts dans un éboulement en Equateur",
-    "link": "https://www.lemonde.fr/climat/article/2026/12/27/el-nino-le-paraguay-evacue-des-habitants-cernes-par-les-eaux-17-morts-dans-un-eboulement-en-equateur-et-13-victimes-de-la-chaleur-en-bolivie_6825328_1652613.html",
-    "date": "Sun, 27 Dec 2026 04:39:22 +0100",
-    "summary": "Asuncion a décrété mercredi l’état de « catastrophe climatique », autorisant ainsi le déploiement des forces armées et leur participation aux opérations de secours. Les intempéries ont fait au moins 28 morts, dans le pays, depuis le 8 décembre."
+    "title": "EN IMAGES - Israël élimine un chef militaire du Hezbollah et bombarde l’est du Liban ; Gadi Eisenkot salue « la neutralisation de menaces immédiates »",
+    "link": "https://www.lemonde.fr/flux-video-immersif/video/2026/12/27/en-images-israel-elimine-un-chef-militaire-du-hezbollah-et-bombarde-l-est-du-liban-gadi-eisenkot-salue-la-neutralisation-de-menaces-immediates_6825881_6717263.html",
+    "date": "Sun, 27 Dec 2026 14:05:16 +0100",
+    "summary": "Le premier ministre israélien a félicité l’armée pour la mort du chef militaire du Hezbollah, Bilal Abou Issa, dans un bombardement israélien au sud de Beyrouth, le samedi 26 décembre."
   },
   {
-    "id": "84541eb6a1e942515785f81b84adaa50",
+    "id": "29981b232e883a17d398d44ab6320e1f",
     "source": "Le Monde",
-    "title": "La rapide montée en puissance de l’industrie du ski chinoise inquiète les acteurs européens du secteur",
-    "link": "https://www.lemonde.fr/economie/article/2026/12/27/la-rapide-montee-en-puissance-de-l-industrie-du-ski-chinoise-inquiete-les-acteurs-europeens-du-secteur_6825691_3234.html",
-    "date": "Sun, 27 Dec 2026 06:27:48 +0100",
-    "summary": "Canons à neige, télésièges et skis… En dix ans, la Chine est devenue une industrie exportatrice capable de fournir des équipements à des prix défiant toute concurrence."
+    "title": "Israël : une centaine de personnes arrêtées après de nouvelles émeutes lors d’un nouveau rassemblement contre le gouvernement de Gadi Eisenkot",
+    "link": "https://www.lemonde.fr/international/article/2026/12/27/israel-une-centaine-de-personnes-arretees-apres-de-nouvelles-emeutes-lors-d-un-nouveau-rassemblement-contre-le-gouvernement-de-gadi-eisenkot_6825877_3210.html",
+    "date": "Sun, 27 Dec 2026 13:06:00 +0100",
+    "summary": "Le troisième samedi consécutif de manifestations, appelées par l’ex-premier ministre Benyamin Nétanyahou, a réuni des milliers de personnes à Tel-Aviv, où des émeutes se sont encore produites."
   },
   {
-    "id": "91091681d88b16d5f1742326b24a1239",
+    "id": "9e7e112c78287ef9e16637ccd2bfda9c",
     "source": "Le Monde",
-    "title": "Israël : heurts entre policiers et manifestants lors d’un nouveau rassemblement à Tel-Aviv, contre le gouvernement Eisenkot",
-    "link": "https://www.lemonde.fr/international/article/2026/12/27/israel-heurts-entre-policiers-et-manifestants-lors-d-un-nouveau-rassemblement-a-tel-aviv-contre-le-gouvernement-eisenkot_6825498_3211.html",
-    "date": "Sun, 27 Dec 2026 00:45:21 +0100",
-    "summary": "Plusieurs milliers de personnes ont répondu au nouvel appel à descendre dans la rue lancé par l’ancien premier ministre Benyamin Nétanyahou. La police a annoncé que 31 de ses agents avaient été blessés et que 29 émeutiers avaient été interpellés, dans la nuit de samedi à dimanche."
+    "title": "Dans la Somme, un adolescent trouve la mort lors d’une partie de chasse ; une enquête a été ouverte",
+    "link": "https://www.lemonde.fr/societe/article/2026/12/27/dans-la-somme-un-mineur-trouve-la-mort-lors-d-une-partie-de-chasse-une-enquete-a-ete-ouverte_6825866_3224.html",
+    "date": "Sun, 27 Dec 2026 11:34:52 +0100",
+    "summary": "Agée de 17 ans, la victime se trouvait, avec une autre personne, dans une cabane de chasse lorsqu’elle a été touchée par un tir. La thèse de l’accident est privilégiée."
   },
   {
-    "id": "b38dc1d64fc7be4b52624748b390ac3e",
+    "id": "10d0872878a810c8dcb5af95d10fc739",
     "source": "Le Monde",
-    "title": "Meurthe-et-Moselle : Joy Valentin, une adolescente de 15 ans portée disparue toujours introuvable, les recherches se poursuivront dimanche",
-    "link": "https://www.lemonde.fr/societe/article/2026/12/26/meurthe-et-moselle-joy-valentin-une-adolescente-de-15-ans-portee-disparue-toujours-introuvable-les-recherches-poursuivront-dimanche_6825486_3225.html",
-    "date": "Sat, 26 Dec 2026 20:25:17 +0100",
-    "summary": "La famille de la jeune fille a signalé sa disparition jeudi matin. Sa trottinette, sa cigarette électronique et son téléphone ont été retrouvés."
+    "title": "Crise de l’eau à Mayotte : la reprise autorisée des travaux de l’usine de dessalement ne répond pas aux urgences",
+    "link": "https://www.lemonde.fr/politique/article/2026/12/27/crise-de-l-eau-a-mayotte-la-reprise-autorisee-des-travaux-de-l-usine-de-dessalement-ne-repond-pas-aux-urgences_6825882_823448.html",
+    "date": "Sun, 27 Dec 2026 15:00:09 +0100",
+    "summary": "Alors qu’une pollution naturelle au manganèse rend le peu d’eau disponible impropre à la consommation dans 41 villages de ce département français, le tribunal administratif a rejeté une requête qui visait à interrompre le chantier à Ironi Bé. L’usine devrait entrer en service en 2028."
   },
   {
-    "id": "01b801b8fc07d61ab80de91307efc5bb",
+    "id": "fab0eadafbbc2d7573f8a7a9b2cdc819",
     "source": "Le Monde",
-    "title": "A Paris, 28 personnes interpellées après des dégradations lors de « manifestations sauvages », annonce la Préfecture de police",
-    "link": "https://www.lemonde.fr/societe/article/2026/12/26/a-paris-28-personnes-interpellees-apres-des-degradations-lors-de-manifestations-sauvages-annonce-la-prefecture-de-police_6825520_3224.html",
-    "date": "Sat, 26 Dec 2026 19:09:50 +0100",
-    "summary": "Depuis plusieurs jours, « des appels à des manifestations sauvages circulent sur les réseaux sociaux, visant à semer le désordre et à troubler l’ordre public », a affirmé la PP."
+    "title": "« Le consommateur croit acquérir un pain de meilleure qualité, alors qu’en réalité il est trompé »",
+    "link": "https://www.lemonde.fr/idees/article/2026/12/27/le-consommateur-croit-acquerir-un-pain-de-meilleure-qualite-alors-qu-en-realite-il-est-trompe_6825870_3232.html",
+    "date": "Sun, 27 Dec 2026 12:00:17 +0100",
+    "summary": "Dans une tribune au « Monde », un collectif d’artisans et de chercheurs défend la fabrication du pain à base de levain 100 % naturel. Ils regrettent que le décret de 1993 autorise à désigner pareillement des produits fabriqués à grand renfort de levure ou de levains industriels, et d’autres, à la fabrication certes plus longue, plus digestes et moins standardisés."
   },
   {
-    "id": "41945427a562b73e22175a34d91879bb",
+    "id": "a1a0eecd10ab7118ed6c85879e6b42b6",
     "source": "Le Monde",
-    "title": "Le papier devait disparaître, pourtant il encombre toujours nos bureaux",
-    "link": "https://www.lemonde.fr/m-perso/article/2026/12/27/le-papier-devait-disparaitre-pourtant-il-encombre-toujours-nos-bureaux_6825660_4497916.html",
-    "date": "Sun, 27 Dec 2026 06:00:13 +0100",
-    "summary": "« Futurs manqués » (2/5). A chaque innovation, les futurologues nous prédisent, parfois un peu vite, une révolution de nos usages. Le papier, avec sa fonction rassurante, résiste ainsi à la dématérialisation, et est plus difficile à pirater, raconte Guillemette Faure dans sa chronique."
+    "title": "Derrière la croissance de Korean Air, la puissance méconnue du transport aérien sud-coréen",
+    "link": "https://www.lemonde.fr/economie/article/2026/12/27/derriere-la-croissance-de-korean-air-la-puissance-meconnue-du-transport-aerien-sud-coreen_6825880_3234.html",
+    "date": "Sun, 27 Dec 2026 14:00:08 +0100",
+    "summary": "Depuis le 17 décembre, la compagnie nationale sud-coréenne a absorbé sa compatriote Asiana et est entrée dans le top 20 des compagnies, hors low cost, en nombre de sièges. Elle peut compter sur son hub de Séoul-Incheon, l’un des plus fréquentés au monde."
   },
   {
-    "id": "43b54ade743ec8430be87603f130e87b",
+    "id": "d1e0859d79beb229e4f5938c9d6b4cf3",
     "source": "Le Monde",
-    "title": "« Nous assistons à une forme de radicalisation composite, à la carte, où chacun se forge une idéologie ultrapersonnalisée »",
-    "link": "https://www.lemonde.fr/idees/article/2026/12/26/nous-assistons-a-une-forme-de-radicalisation-composite-a-la-carte-ou-chacun-se-forge-une-ideologie-ultrapersonnalisee_6825516_3232.html",
-    "date": "Sat, 26 Dec 2026 18:00:08 +0100",
-    "summary": "L’essor, aux côtés de menaces terroristes classiques, de nouvelles trajectoires doit inviter les autorités à adapter la politique de lutte contre la radicalisation, explique Laurence Bindner, spécialiste de la communication des groupes extrémistes violents, dans une tribune au « Monde »."
+    "title": "Le BHV, emblématique grand magasin parisien, vit ses dernières heures, après 170 ans d’histoire",
+    "link": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-vit-ses-dernieres-heures-apres-170-ans-d-histoire_6825863_3234.html",
+    "date": "Sun, 27 Dec 2026 10:56:13 +0100",
+    "summary": "L’établissement parisien, héritier du Bazar de l’Hôtel de Ville, fondé en 1856 au 52 rue de Rivoli, à Paris, et le BHV Parly 2, situé dans les Yvelines, fermeront définitivement leurs portes dimanche à 19 heures."
   },
   {
-    "id": "d96a416c4b7122eed14b4630766a1a77",
+    "id": "f3a5f7da58438e2a980e07ea53532667",
     "source": "Le Monde",
-    "title": "Dans la Creuse, les métiers du bâtiment font rayonner la petite ville de Felletin : « Ce qui se construit ici, c’est un récit alternatif à celui des grandes métropoles »",
-    "link": "https://www.lemonde.fr/m-le-mag/article/2026/12/27/dans-la-creuse-les-metiers-du-batiment-font-rayonner-la-petite-ville-de-felletin-ce-qui-se-construit-ici-c-est-un-recit-alternatif-a-celui-des-grandes-metropoles_6825823_4500055.html",
-    "date": "Sun, 27 Dec 2026 07:30:04 +0100",
-    "summary": "Dans le sud d’un département emblématique de l’exode rural et du vieillissement, la commune attire plusieurs centaines d’élèves dans son lycée des métiers du bâtiment. Un succès qui dynamise la vie économique et culturelle, suscite des projets collectifs et place même la commune aux avant-postes de l’écoconstruction en France."
+    "title": "« Les Red Devils sont dans un déni total » : le déclassement historique de Manchester United vu d’Angleterre",
+    "link": "https://www.lemonde.fr/sport/article/2026/12/27/les-red-devils-sont-dans-un-deni-total-le-declassement-historique-de-manchester-united-vu-d-angleterre_6825878_3242.html",
+    "date": "Sun, 27 Dec 2026 13:30:04 +0100",
+    "summary": "Lanterne rouge du championnat à Noël pour la première fois depuis la saison 1936-1937, le club de football, qui compte parmi les plus emblématiques du Royaume-Uni, voit la menace d’une relégation se préciser après plusieurs années de déclin."
+  },
+  {
+    "id": "45a35eda4d6a567cf707b3d2810db2be",
+    "source": "Libération",
+    "title": "Disparition de Joy Valentin, fermeture du BHV, tensions en Israël… L’actu de ce week-end des 26 et 27 décembre",
+    "link": "https://www.liberation.fr/international/disparition-de-joy-valentin-fermeture-du-bhv-tensions-en-israel-lactu-de-ce-week-end-des-26-et-27-decembre-20261227_5IEPN4GNK5CBNGS3PUEN4QB5FM/",
+    "date": "Sun, 27 Dec 2026 16:30:51 +0000",
+    "summary": "La rédaction de «Libération» récapitule les principales actualités du week-end."
+  },
+  {
+    "id": "c1a7a4ee82d3540c40bdb6515fd2b9af",
+    "source": "Libération",
+    "title": "«Ils nous ont abandonnés» : clap de fin pour le BHV, après 170 ans d’histoire",
+    "link": "https://www.liberation.fr/economie/ils-nous-ont-abandonnes-clap-de-fin-pour-le-bhv-apres-170-ans-dhistoire-20261227_6JV57YM37BGJ3JC6BSUOICQUXM/",
+    "date": "Sun, 27 Dec 2026 16:24:58 +0000",
+    "summary": "L’emblématique magasin parisien a ouvert ses portes pour la dernière fois ce dimanche. Dans les rayons quasiment vides de l’établissement du Marais, badauds nostalgiques et acheteurs à la recherche d’une bonne affaire ont tous le sentiment d’assister à la fin d’une époque."
+  },
+  {
+    "id": "457cbbcc15aa2a8310bbca4930938e89",
+    "source": "Libération",
+    "title": "«Une opposition franche et idéologique» : comment l’Europe se prépare à l’éventuel «choc» de Marine Le Pen à l’Elysée",
+    "link": "https://www.liberation.fr/politique/elections/une-opposition-franche-et-ideologique-comment-leurope-se-prepare-a-leventuel-choc-de-marine-le-pen-a-lelysee-20261227_M333EU5ST5DWZPYU372E4GL5DY/",
+    "date": "Sun, 27 Dec 2026 16:16:45 +0000",
+    "summary": "La candidate d’extrême droite a promis d’engager un «bras de fer» avec l’UE si elle était élue, notamment sur les questions budgétaires. Face à cette hostilité assumée et au flou sur les méthodes utilisées, les institutions européennes oscillent entre crainte et anticipation."
   },
   {
     "id": "962bdd17904800fb6c44ffe9c213b3ed",
     "source": "Libération",
-    "title": "Concert de Tiakola au Cameroun : une bousculade fait au moins neuf morts",
+    "title": "Concert de Tiakola au Cameroun : le bilan de la bousculade grimpe à au moins 21 morts et 31 blessés",
     "link": "https://www.liberation.fr/international/afrique/concert-de-tiakola-au-cameroun-une-bousculade-fait-au-moins-neuf-morts-20261227_KSHSZWHGANACXHA6AHIXWXLXUQ/",
-    "date": "Sun, 27 Dec 2026 09:17:30 +0000",
+    "date": "Sun, 27 Dec 2026 15:13:00 +0000",
     "summary": "Les faits ont eu lieu dans un stade militaire de la capitale Yaoundé, alors que l’affluence aurait dépassé les prévisions. Le rappeur français n’est finalement pas monté sur scène."
-  },
-  {
-    "id": "ce7d4b6f5b29bfd35bfc52bc9f58213f",
-    "source": "Libération",
-    "title": "Israël frappe le Liban et tue le chef militaire du Hezbollah, le président Aoun dénonce une «dangereuse escalade»",
-    "link": "https://www.liberation.fr/international/moyen-orient/israel-frappe-le-liban-et-tue-le-chef-militaire-du-hezbollah-le-president-aoun-denonce-une-dangereuse-escalade-20261227_TUNKIHYS4BB6DI2Q6VWXPQ2CCE/",
-    "date": "Sun, 27 Dec 2026 08:49:10 +0000",
-    "summary": "Tsahal a notamment bombardé ce week-end les environs de la capitale Beyrouth pour la première fois depuis le mois de juin. Le dirigeant libanais fustige «une série de violations israéliennes de l’accord-cadre conclu sous l’égide des États-Unis»."
-  },
-  {
-    "id": "6287f7dea77351195ae4351d0264c3b7",
-    "source": "Libération",
-    "title": "Chantiers de l’Atlantique : à Saint-Nazaire, les travailleurs détachés peinent à se loger",
-    "link": "https://www.liberation.fr/economie/chantiers-de-latlantique-a-saint-nazaire-les-travailleurs-detaches-peinent-a-se-loger-20261227_6BRZGRR6QFHI3JYG7YYNTTOCN4/",
-    "date": "Sun, 27 Dec 2026 08:45:11 +0000",
-    "summary": "Porté par la construction navale, l’éolien en mer ou l’énergie, l’emploi industriel a fortement augmenté ces dernières années en Loire-Atlantique. Les employeurs imaginent diverses solutions pour loger cette main-d’œuvre encore précaire."
   },
   {
     "id": "eedabcd9f402a46596c7a09312d7f5d4",
     "source": "Libération",
-    "title": "Les Etats-Unis déploient une vingtaine d’avions près de Cuba, dont le président balaye toute «surprise ou reddition»",
+    "title": "Les Etats-Unis déploient des avions près de Cuba, des parlementaires américains inquiets d’une possible attaque contre l’île",
     "link": "https://www.liberation.fr/international/amerique/les-etats-unis-deploient-une-vingtaine-davions-pres-de-cuba-dont-le-president-balaye-toute-surprise-ou-reddition-20261227_OCIFLPFRZNGP5FPTHAZRHKF2MA/",
-    "date": "Sun, 27 Dec 2026 08:06:11 +0000",
-    "summary": "Des avions ravitailleurs américains ont voyagé depuis tout le pays vers la Floride, ce qui laisse présager d’une possible offensive militaire contre le régime communiste près d’un an après l’opération au Venezuela."
+    "date": "Sun, 27 Dec 2026 14:47:19 +0000",
+    "summary": "Près d’un an après l’opération américaine au Venezuela, le président cubain, Miguel Diaz Canel, a souligné samedi qu’«il n’y aura ni reddition ni surprise»."
   },
   {
-    "id": "d89ec8cdf811cf3a05bd0c4b6ca8256c",
+    "id": "f615c2ff60c2df2bf2afaedcc480e901",
     "source": "Libération",
-    "title": "«Je veux une France qui n’oublie aucun de ses territoires» : en Guadeloupe, Teddy Riner tient son premier meeting",
-    "link": "https://www.liberation.fr/politique/je-veux-une-france-qui-noublie-aucun-de-ses-territoires-en-guadeloupe-teddy-riner-tient-son-premier-meeting-20261227_MIC2RZ6V7FCOVPWBE7TW2IQGDY/",
-    "date": "Sun, 27 Dec 2026 07:40:11 +0000",
-    "summary": "Le champion de judo, à la peine dans les sondages, a cherché à balayer les critiques sur sa candidature depuis son archipel d’origine."
+    "title": "Au Royaume-Uni, la dédiabolisation de Marine Le Pen peine à traverser la Manche",
+    "link": "https://www.liberation.fr/international/europe/au-royaume-uni-la-dediabolisation-de-marine-le-pen-peine-a-traverser-la-manche-20261227_WCW5PZZBZZG6RN5NXRQANPFWXE/",
+    "date": "Sun, 27 Dec 2026 14:46:46 +0000",
+    "summary": "A Londres, la perspective d’une victoire de la candidate du Rassemblement national en 2027 inquiète jusque dans les rangs conservateurs."
   },
   {
-    "id": "1c7ac739bca6f6f62b08a5e1200e82e7",
+    "id": "4cdda20ceb57c8b285e5403a62c20d28",
     "source": "Libération",
-    "title": "En Israël, un nouveau samedi de manifestations à l’appel de Nétanyahou tourne à l’affrontement avec la police",
-    "link": "https://www.liberation.fr/international/moyen-orient/en-israel-un-nouveau-samedi-de-manifestations-a-lappel-de-netanyahou-tourne-a-laffrontement-avec-la-police-20261227_UPRPMRF2OZAITD5IHMPUYGO54A/",
-    "date": "Sun, 27 Dec 2026 07:16:31 +0000",
-    "summary": "Les forces de l’ordre, qui avaient mobilisé un important dispositif, ont annoncé avoir interpellé «29 émeutiers» «dans un contexte de troubles violents»."
+    "title": "«J’ai été délibérément mis en danger» : le cycliste professionnel Kevin Geniets agressé par un automobiliste",
+    "link": "https://www.liberation.fr/sports/cyclisme/jai-ete-deliberement-mis-en-danger-le-cycliste-professionnel-kevin-geniets-agresse-par-un-automobiliste-20261227_IVGXXZM5XRCINBUYPV37376RXI/",
+    "date": "Sun, 27 Dec 2026 14:20:52 +0000",
+    "summary": "Le coureur luxembourgeois de l’équipe française Groupama-FDJ United apparaît le visage en sang sur une photo publiée samedi 26 décembre sur Instagram."
   },
   {
-    "id": "61c5afe4b25dab42241db3c506066cea",
+    "id": "6131e7f419d9132553da0bc4606d0884",
     "source": "Libération",
-    "title": "Zidane sélectionneur des Bleus, les exploits de Thomas Coville… Nos temps forts sportifs de l’année 2026",
-    "link": "https://www.liberation.fr/sports/zidane-selectionneur-des-bleus-les-exploits-de-thomas-coville-nos-temps-forts-sportifs-de-lannee-2026-20261227_BUENBQIOUZEBPMF56SY6CHYNZM/",
-    "date": "Sun, 27 Dec 2026 07:11:00 +0000",
-    "summary": "De la voile au ballon rond, tour d’horizon des événements qui ont marqué l’actualité pour «Libé»."
+    "title": "Guillaume Guisset, humoriste : culture d’entreprise",
+    "link": "https://www.liberation.fr/portraits/guillaume-guisset-humoriste-culture-dentreprise-20261227_Q563NZOXIZGT3GOWMDCRNLB6LU/",
+    "date": "Sun, 27 Dec 2026 14:05:00 +0000",
+    "summary": "Transfuge doué du secteur tertiaire, le comédien citadin s’accomplit désormais en pourfendeur des us et coutumes bobo."
   },
   {
-    "id": "a1259638ed70231646ebfac170f612b1",
+    "id": "46d40f5cd25133aa8320d18100730dc2",
     "source": "Libération",
-    "title": "En Indonésie, la génération Z redoute le retour de la dictature",
-    "link": "https://www.liberation.fr/international/asie-pacifique/en-indonesie-la-generation-z-redoute-le-retour-de-la-dictature-20261227_24O7DCUSNBDBLBXNORKGCJX7JQ/",
-    "date": "Sun, 27 Dec 2026 07:00:00 +0000",
-    "summary": "Sur les campus, les jeunes s’inspirent de leurs aînés qui ont renversé, en 1998, le dictateur Suharto. Un début de crise économique et les dérives autoritaires de son ancien gendre, désormais président, alimentent la colère."
+    "title": "17 octobre, affaire Lyhanna, éclipse, municipales… Ce qui a marqué l’année 2026 en France",
+    "link": "https://www.liberation.fr/plus/numeros-speciaux/17-octobre-affaire-lyhanna-eclipse-municipales-ce-qui-a-marque-lannee-2026-en-france-20261227_OT3VBS2N4NH2RABYGD5IIN22BA/",
+    "date": "Sun, 27 Dec 2026 12:10:00 +0000",
+    "summary": "Des blocus lycéens à l’attentat de Trappes, de la guerre des gauches à la flambée des prix de l’essence, l’actualité française a été riche en colères et en tensions."
   },
   {
-    "id": "10b32592a77d7f51df3b0426d907959f",
+    "id": "73d838b149f7235afa6dcc98a0b6afc9",
     "source": "Libération",
-    "title": "«Il est scientifiquement faux de dire que nos désirs sont fixés par l’évolution»",
-    "link": "https://www.liberation.fr/sciences/biologie/il-est-scientifiquement-faux-de-dire-que-nos-desirs-sont-fixes-par-levolution-20261227_3OPNGYXZWBE5DEOL3RQVHSFSDE/",
-    "date": "Sun, 27 Dec 2026 06:00:00 +0000",
-    "summary": "Le neuroscientifique Jérémie Naudé fustige dans son livre «Neuro arnaque» des lectures fausses et conservatrices du fonctionnement du cerveau. Il défend un message optimiste : non, nous ne sommes pas prisonniers d’un câblage neuronal qui nous priverait de notre libre arbitre ou de notre capacité à changer."
+    "title": "En Italie, le rapprochement entre Giorgia Meloni et Marine Le Pen divise l’extrême droite au pouvoir",
+    "link": "https://www.liberation.fr/international/europe/en-italie-le-rapprochement-entre-giorgia-meloni-et-marine-le-pen-divise-lextreme-droite-au-pouvoir-20261227_B3EP6BDHMVHLVD5FFSROUCOGJM/",
+    "date": "Sun, 27 Dec 2026 12:01:47 +0000",
+    "summary": "La Française cherche à rassurer en s’affichant aux côtés de la présidente du Conseil italien. Menacée sur sa droite, cette dernière pourrait être tentée de radicaliser son discours à l’approche des législatives."
   },
   {
-    "id": "ac65796d3cdef334f7cd7b92e9fc3408",
+    "id": "26be53db688add30c7abfdaa2e6db614",
     "source": "Libération",
-    "title": "Mort du lanceur d’alerte de la mine d’Imerys des suites d’une maladie respiratoire",
-    "link": "https://www.liberation.fr/economie/mort-du-lanceur-dalerte-de-la-mine-dimerys-des-suites-dune-maladie-respiratoire-20261226_5ZJKFAM3XRDSLJNOG6C22KFQGM/",
-    "date": "Sat, 26 Dec 2026 19:45:08 +0000",
-    "summary": "Cédric Gouagout qui avait contracté sa maladie après avoir travaillé sur la carrière bretonne du groupe, s’est éteint vendredi 25 décembre. Il se disait victime du géant français des minéraux."
+    "title": "A Colombey-les-Deux-Eglises, la maison du général de Gaulle au cœur d’une querelle d’héritage : «Le but, c’est d’éviter qu’elle tombe entre de mauvaises mains»",
+    "link": "https://www.liberation.fr/politique/a-colombey-les-deux-eglises-la-maison-du-general-de-gaulle-au-coeur-dune-querelle-dheritage-le-but-cest-deviter-quelle-tombe-entre-de-mauvaises-mains-20261225_VCZ2CTHQDZEUZA6JCE2MOHBH24/",
+    "date": "Sun, 27 Dec 2026 11:32:14 +0000",
+    "summary": "Divisés depuis plusieurs mois sur une éventuelle vente de la Boisserie, les trois petits-fils de l’ancien Président se sont accordés sur son classement au titre des monuments historiques, annoncé dimanche 27 décembre. Le sort de la demeure familiale de Haute-Marne préoccupe jusqu’à l’Elysée."
   },
   {
-    "id": "8dd7ce3b43dcd6586ae26ec9a44397ca",
+    "id": "5402bb102e8e9199be26219d9e1f0f35",
     "source": "Libération",
-    "title": "Pas de retour à la normale sur le RER B au sud de Paris en début de semaine prochaine",
-    "link": "https://www.liberation.fr/economie/transports/pas-de-retour-a-la-normale-sur-le-rer-b-au-sud-de-paris-en-debut-de-semaine-prochaine-20261226_IRZME3IFRJHMNGAVEITFMKKF3M/",
-    "date": "Sat, 26 Dec 2026 19:34:46 +0000",
-    "summary": "La reprise du trafic sur la portion de la ligne entre Antony et Le Guichet interviendra à une date encore incertaine. La faute aux dégâts causés par un incendie en gare de Massy Palaiseau, le 19 décembre."
+    "title": "Disparition de Joy : affaires retrouvées, canal vidé… Ce que l’on sait sur les recherches menées en Meurthe-et-Moselle",
+    "link": "https://www.liberation.fr/societe/police-justice/meurthe-et-moselle-mobilisation-pour-retrouver-joy-une-adolescente-disparue-la-nuit-de-noel-20261226_HSVFRAXVTVA3ZCD6UEKE5VAIOA/",
+    "date": "Sun, 27 Dec 2026 11:24:40 +0000",
+    "summary": "L’adolescente de 15 ans a quitté son domicile la veille de Noël. Ses affaires ont été retrouvées dans un canal près de chez elle. Les autorités disent privilégier «la piste accidentelle», tandis que son père «ne croit pas à une fugue»."
   },
   {
-    "id": "252d0b532ac6c8ea2033ec7756c8c15e",
+    "id": "8f9066a71b134d63c20265153eb7cce4",
     "source": "Libération",
-    "title": "Le cabinet d’avocat de Nicolas Sarkozy et de Pavel Durov victime d’une cyberattaque",
-    "link": "https://www.liberation.fr/economie/economie-numerique/le-cabinet-davocat-de-nicolas-sarkozy-et-de-pavel-durov-victime-dune-cyberattaque-20261226_N5RKD7M2NNGIZOJUB6T3GTXS4Y/",
-    "date": "Sat, 26 Dec 2026 19:28:57 +0000",
-    "summary": "Spécialisé dans les fusions acquisitions, le cabinet parisien Darrois Villey Maillot Brochier a été attaqué par des cybercriminels. Ces derniers affirment avoir notamment récupéré des données confidentielles."
+    "title": "Brie, camembert, jambon de la Forêt-Noire… Comment les appellations d’origine protégée sont visées par une loi américaine",
+    "link": "https://www.liberation.fr/environnement/agriculture/brie-camembert-jambon-de-la-foret-noire-comment-les-appellations-dorigine-protegee-sont-visees-par-une-loi-americaine-20261227_Q5IOT43WTBBBJDF4WMR4I7QSP4/",
+    "date": "Sun, 27 Dec 2026 11:18:43 +0000",
+    "summary": "Des producteurs dans toute l’Europe s’alarment d’une loi américaine promulguée par Donald Trump le 23 décembre. Ils craignent que ces derniers leur fassent concurrence, sans pour autant se plier au même cahier des charges."
   },
   {
-    "id": "1f45b950425990c5fdd9511176101d23",
+    "id": "7758b6f4cfa584a4a2a247ff69ca8d3d",
     "source": "Libération",
-    "title": "«J’ai l’impression qu’on nous torture» : à Kyiv, après la trêve, l’éternel recommencement de la guerre",
-    "link": "https://www.liberation.fr/international/europe/jai-limpression-quon-nous-torture-a-kyiv-apres-la-treve-leternel-recommencement-de-la-guerre-20261226_5EIDG3L6HJAXJAYHDNER3DE7F4/",
-    "date": "Sat, 26 Dec 2026 17:52:21 +0000",
-    "summary": "La première des trois trêves de fin d’année en Ukraine s’est achevée avec la reprise des frappes russes sur les infrastructures énergétiques à Kyiv, dont des quartiers entiers sont privés d’eau et d’électricité. Volodymyr Zelensky s’attend à une intensification, avant une nouvelle trêve en trompe-l’œil le jour du Nouvel an."
+    "title": "Un adolescent de 17 ans meurt d’un accident de chasse dans la Somme",
+    "link": "https://www.liberation.fr/societe/police-justice/un-adolescent-de-17-ans-meurt-dun-accident-de-chasse-dans-la-somme-20261227_NKAC7ARU5ZEGRMDGRRZVASUDXY/",
+    "date": "Sun, 27 Dec 2026 11:16:25 +0000",
+    "summary": "La jeune victime pourrait avoir subi un tir d’un fusil chargé qui aurait fait une chute, selon le porte-parole de la Fédération des chasseurs de la Somme."
   },
   {
-    "id": "ee4a7ac4e4f975b2d86c5aa6bc7c5328",
+    "id": "76fa59ca918b1d243ff7a6b330d23af8",
     "source": "Libération",
-    "title": "Au Nigeria, 21 morts dans une bousculade",
-    "link": "https://www.liberation.fr/international/afrique/au-nigeria-21-morts-dans-une-bousculade-20261226_QUFQCZUNJVD5HIAG3ZNSAPFTOM/",
-    "date": "Sat, 26 Dec 2026 17:47:32 +0000",
-    "summary": "Au moins 21 personnes sont mortes samedi 26 décembre dans un mouvement de foule à un événement caritatif, après un drame au bilan similaire la veille. Plus de 60% de la population vit sous le seuil de pauvreté au Nigeria, où de nouvelles élections sont prévues en janvier."
+    "title": "«On peut parler de miracle» : des skieurs piégés par une avalanche en Savoie secourus par deux jeunes frères judokas",
+    "link": "https://www.liberation.fr/societe/police-justice/on-peut-parler-de-miracle-des-skieurs-pieges-par-une-avalanche-en-savoie-secourus-par-deux-jeunes-freres-judokas-20261227_MFXC6PRWQZE7FDT73LQ6TJXNJ4/",
+    "date": "Sun, 27 Dec 2026 11:05:03 +0000",
+    "summary": "Dayyan et Shain Boulemtafes, 21 et 17 ans, ont sauvé deux personnes ensevelies jeudi sous plusieurs mètres de neige, près de la station de Saint-François-Longchamp."
   },
   {
-    "id": "73af589b9414a37c7f7cf613a2cf230a",
-    "source": "Libération",
-    "title": "La Réunion : suspecté de l’assassinat de son ex-compagne, un homme écroué",
-    "link": "https://www.liberation.fr/societe/droits-des-femmes/la-reunion-suspecte-de-lassassinat-de-son-ex-compagne-un-homme-ecroue-20261226_3PAW6L3QOZDYNNH33YHEMLBPEE/",
-    "date": "Sat, 26 Dec 2026 16:20:19 +0000",
-    "summary": "Anny Chow Ting Cheung, 50 ans, avait été retrouvée morte dans la piscine de sa maison, le corps lesté de poids. Son ex-compagnon, suspecté d’être l’auteur de ce féminicide, vient d’être mis en examen et placé en détention provisoire."
-  },
-  {
-    "id": "fdd6dd2f37e45bef68526d33298a488a",
+    "id": "4bec1eb9ef7a55a7818b0762f2457ded",
     "source": "BFMTV",
-    "title": "Disparition de Joy Valentin: les images d'une caméra de vidéosurveillance d'un voisin de la jeune fille ont été saisies",
-    "link": "https://www.bfmtv.com/police-justice/video-disparition-de-joy-valentin-les-images-d-une-camera-de-videosurveillance-d-un-voisin-de-la-jeune-fille-ont-ete-saisies_VN-202612270090.html",
-    "date": "Sun, 27 Dec 2026 09:09:43 GMT",
-    "summary": "Joy Valentin, 15 ans, a disparu en Meurthe-et-Moselle dans la nuit de mercredi à jeudi. D'importantes recherches sont menées sur le terrain, notamment autour d'un canal qui borde son village. Sa trottinette électrique et son téléphone portable y ont notamment été retrouvés immergés.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/mzprg-Emmj0-SgbmAEqP_7k2YuQ=/0x0:1280x720/800x0/images/Disparition-de-Joy-Valentin-les-images-d-une-camera-de-videosurveillance-d-un-voisin-de-la-jeune-fille-ont-ete-saisies-2407585.jpg\" />"
+    "title": "Cuba : 22 avions militaires US déployés en Floride",
+    "link": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-cuba-22-avions-militaires-us-deployes-en-floride_VN-202612270172.html",
+    "date": "Sun, 27 Dec 2026 16:35:37 GMT",
+    "summary": "L'armée américaine a déployé au moins 22 avions ravitailleurs vers des bases en Floride, près de Cuba, selon une analyse de l'AFP réalisée sur fond de spéculations quant à une éventuelle intervention militaire dans l'île dont le président a juré samedi qu'elle ne se rendrait jamais.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/25z5QwuLheDR8kvhqf0CpSctCco=/0x0:1280x720/800x0/images/Cuba-22-avions-militaires-US-deployes-en-Floride-2407658.jpg\" />"
   },
   {
-    "id": "08982ecfb5dfa6451c01c5cc9f9cee59",
+    "id": "735d46b6a023f9677d8587a3f9518c8f",
     "source": "BFMTV",
-    "title": "\"Le seul à pouvoir incarner une alternative\": 120 personnalités de la politique et de la société civile signent une tribune demandant \"la victoire de Dominique de Villepin\" en 2027",
-    "link": "https://www.bfmtv.com/politique/elections/presidentielle/le-seul-a-pouvoir-incarner-une-alternative-120-personnalites-de-la-politique-et-de-la-societe-civile-signent-une-tribune-demandant-la-victoire-de-dominique-de-villepin-en-2027_AN-202612270086.html",
-    "date": "Sun, 27 Dec 2026 09:05:31 GMT",
-    "summary": "Dans les colonnes de La Tribune dimanche ce 27 décembre, 120 personnalités politiques et membres de la société civile ont signé un texte de soutien à Dominique de Villepin pour l'élection présidentielle. Ils défendent \"le seul à pouvoir incarner\" une \"alternative\" face à des candidats qui \"opposent les Français entre eux\".<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/VIl6_gORYE1grNlV7ZfxPCTzhRI=/4x96:1796x1104/800x0/images/Dominique-de-Villepin-2203395.jpg\" />"
+    "title": "Manifestation antigouvernementale à Tel-Aviv à l'appel de Benjamin Netanyahu: une centaine de personnes interpellées, 31 policiers blessés",
+    "link": "https://www.bfmtv.com/international/moyen-orient/israel/manifestation-antigouvernementale-a-tel-aviv-a-l-appel-de-benjamin-netanyahu-une-centaine-de-personnes-interpellees-31-policiers-blesses_AD-202612270167.html",
+    "date": "Sun, 27 Dec 2026 16:19:25 GMT",
+    "summary": "Il s'agissait du troisième samedi consécutif de mobilisation depuis l'investiture le 10 décembre du gouvernement de Gadi Eisenkot, à l'appel de Benjamin Netanyahu, qui dénonce \"un gouvernement contrôlé par des soutiens du terrorisme qui veulent mettre fin à l'État juif\". <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/glG-Betx9r2WrxKqfa3NQrj6mZM=/0x106:2048x1258/800x0/images/Des-manifestations-contre-le-nouveau-gouvernement-de-Gadi-Eisenkot-a-Tel-Aviv-en-Israel-le-26-decembre-2026-2407656.jpg\" />"
   },
   {
-    "id": "b7829b78c4961aa00b0037d721ce2034",
+    "id": "0850a1f3600187c89b0059755ed19af9",
     "source": "BFMTV",
-    "title": "Bébés défenestrés à Pantin: le suspect a été mis en examen pour meurtre et tentatives de meurtre",
-    "link": "https://www.bfmtv.com/police-justice/bebes-defenestres-a-pantin-le-suspect-a-ete-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre_AN-202612260155.html",
-    "date": "Sat, 26 Dec 2026 14:01:40 GMT",
-    "summary": "Présenté ce samedi 26 décembre dans la matinée à un juge d'instruction, Aboubacar G., 48 ans, soupçonné d'avoir défenestré des jumelles d'à peine trois mois, a été mis en examen pour meurtre et tentatives de meurtre. L'une des deux petites est morte, l'autre est toujours en réanimation avec un pronostic vital engagé.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/40C9veWuuDWI1tfWL3MjJnpqs3c=/0x106:2048x1258/800x0/images/Des-policiers-menent-l-enquete-a-l-interieur-du-batiment-ou-un-homme-a-jete-par-la-fenetre-les-jumelles-de-trois-mois-de-son-ex-compagne-a-Pantin-au-nord-de-Paris-le-23-decembre-2026-2406836.jpg\" />"
+    "title": "Disparition de Joy Valentin : le canal progressivement vidé, \"une opération qui a durer plusieurs jours\"",
+    "link": "https://www.bfmtv.com/police-justice/video-disparition-de-joy-valentin-le-canal-progressivement-vide-une-operation-qui-a-durer-plusieurs-jours_VN-202612270166.html",
+    "date": "Sun, 27 Dec 2026 16:14:29 GMT",
+    "summary": "Joy Valentin, 15 ans, a disparu en Meurthe-et-Moselle dans la nuit de mercredi à jeudi. \"Elle n'est jamais sortie dans la nuit, sauf le jour de sa disparition\", déclare le père de l'adolescente aux équipes de BFMTV, ce dimanche 27 décembre. D'importantes recherches sont menées sur le terrain, notamment autour d'un canal qui borde son village qui est en cours d'apurement.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/hg68_QpLSXyzL4sDyddRfEr6IQk=/0x0:1280x720/800x0/images/Disparition-de-Joy-Valentin-le-canal-progressivement-vide-une-operation-qui-a-durer-plusieurs-jours-2407657.jpg\" />"
   },
   {
-    "id": "122fe2898d7c969951f2e638992d27ec",
+    "id": "a279e41ebd9daaa1f87db30fb60ec212",
     "source": "BFMTV",
-    "title": "Le BHV Marais ferme définitivement ce dimanche après 170 ans d'existence",
-    "link": "https://www.bfmtv.com/economie/le-bhv-marais-et-le-bhv-parly-2-fermeront-definitivement-le-27-decembre_AD-202612240496.html",
-    "date": "Thu, 24 Dec 2026 19:10:09 GMT",
-    "summary": "Après 170 ans d’existence, le BHV, emblématique grand magasin parisien, s'apprête à être placé en liquidation judiciaire, faute d'offre de reprise en mesure de remplir toutes les conditions nécessaires à sa survie. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/4S0s4ZvImZ3hxGlBmWb8slWLkGE=/0x40:768x472/800x0/images/Le-BHV-Marais-situe-en-face-de-l-Hotel-de-Ville-de-Paris-rouvrira-samedi-a-10H00-2395946.jpg\" />"
+    "title": "La météo pour ce lundi 28 décembre 2026",
+    "link": "https://www.bfmtv.com/meteo/video-la-meteo-pour-ce-lundi-28-decembre-2026_VN-202612270163.html",
+    "date": "Sun, 27 Dec 2026 16:05:52 GMT",
+    "summary": "Les prévisions météo du moment par l'équipe météo de BFMTV.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/QAwC7Rxz0VU1uGcVHMZcamxmYhg=/0x0:1280x720/800x0/images/La-meteo-pour-ce-lundi-28-decembre-2026-2407655.jpg\" />"
   },
   {
-    "id": "f57b629423652da7ca202a6b08b4182f",
+    "id": "98f061892e26c90c45c0dc87d7223dbf",
     "source": "BFMTV",
-    "title": "Elle a bâti une start-up à 9 milliards de dollars sur du vent: comment Elizabeth Holmes a réussi à duper les plus grands investisseurs de la Silicon Valley avec son \"iPod de la santé\"",
-    "link": "https://www.bfmtv.com/economie/entreprises/elle-a-bati-une-start-up-a-9-milliards-de-dollars-sur-du-vent-comment-elizabeth-holmes-a-reussi-a-duper-les-plus-grands-investisseurs-de-la-silicon-valley-avec-son-i-pod-de-la-sante_GN-202612270077.html",
-    "date": "Sun, 27 Dec 2026 08:19:47 GMT",
-    "summary": "En salles le 30 décembre, le documentaire You Can See Everything suit les derniers jours de liberté d'Elizabeth Holmes, condamnée à 11 ans de prison pour la plus retentissante arnaque ayant touché la Silicon Valley. Retour sur l'ascension et la chute de cette ex-star de la tech, longtemps surnommée \"la Steve Jobs au féminin\".<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/ozxdCP4iHCLHdgFe6SMDQWiy-G0=/0x2:2048x1154/800x0/images/Elizabeth-Holmes-2402825.jpg\" />"
+    "title": "Guerre en Ukraine: trois drones détectés en Moldavie, une partie de l'espace aérien brièvement fermé",
+    "link": "https://www.bfmtv.com/international/europe/guerre-en-ukraine-trois-drones-detectes-en-moldavie-une-partie-de-l-espace-aerien-brievement-ferme_AD-202612270161.html",
+    "date": "Sun, 27 Dec 2026 15:52:23 GMT",
+    "summary": "La Moldavie, voisine de l'Ukraine, a signalé à de nombreuses reprises la chute de débris de drones russes sur son territoire depuis le début de l'invasion russe de l'Ukraine en février 2022.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/fWMP1yux7E18zcjbVvJ4poTqLJM=/0x36:2048x1188/800x0/images/Moldavie-Chisinau-2017766.jpg\" />"
   },
   {
-    "id": "883ae4c5d012abcb5a7d41e0f39dcd22",
+    "id": "0fed7e01c8a7d7aa96ba9a6c1fc37843",
     "source": "BFMTV",
-    "title": "La Bulgarie championne de la Bourse en 2026",
-    "link": "https://www.bfmtv.com/economie/video-la-bulgarie-championne-de-la-bourse-en-2026_VN-202612270073.html",
-    "date": "Sun, 27 Dec 2026 08:00:03 GMT",
-    "summary": "Avec une progression fulgurante de 95% sur l'année, la Bourse de Sofia a été la plus dynamique au monde en 2026. Un succès dû à l'entrée du pays dans la zone euro mais qu'il faut relativiser : la Bourse bulgare reste un nain en termes de transactions.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/pMB97h24-zKHrMTVDcCZTyDNz_s=/0x0:1280x720/800x0/images/La-Bulgarie-championne-de-la-Bourse-en-2026-2407579.jpg\" />"
+    "title": "Guerre en Ukraine: le coureur triple champion d'Ukraine Viktor Solianov tué au combat à 29 ans",
+    "link": "https://rmcsport.bfmtv.com/athletisme/guerre-en-ukraine-le-coureur-triple-champion-d-ukraine-viktor-solianov-tue-au-combat-a-29-ans_AV-202612270159.html",
+    "date": "Sun, 27 Dec 2026 15:41:00 GMT",
+    "summary": "L'un des visages de l'athlétisme ukrainien a été tué au front à l'âge de 29 ans. Engagé auprès des forces de Défense de son pays depuis près de deux ans, la fédération ukrainienne d'athlétisme a annoncé son décès ce mercredi. Il était triple champion d'Ukraine de sa discipline.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/jkt6CFSmOZRM8RruJDVDnTLZgAM=/14x82:766x505/800x0/images/Le-hurdler-Viktor-Solyanov-tue-au-front-en-Ukraine-a-29-ans-Il-etait-triple-champion-d-Ukraine-de-sa-discipline-2407647.jpg\" />"
   },
   {
-    "id": "678429ec35c5acb4448e956c0fae8b7e",
+    "id": "9a7f67109b3799416a6503be24b26a61",
     "source": "BFMTV",
-    "title": "La Bulgarie championne de la Bourse en 2026",
-    "link": "https://www.bfmtv.com/economie/video-la-bulgarie-championne-de-la-bourse-en-2026_VN-202612270072.html",
-    "date": "Sun, 27 Dec 2026 08:00:03 GMT",
-    "summary": "Avec une progression fulgurante de 95% sur l'année, la Bourse de Sofia a été la plus dynamique au monde en 2026. Un succès dû à l'entrée du pays dans la zone euro mais qu'il faut relativiser : la Bourse bulgare reste un nain en termes de transactions.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/OQ5HVzQaIgisHW3Cg5Ipf1LK1dM=/0x0:1280x720/800x0/images/La-Bulgarie-championne-de-la-Bourse-en-2026-2407577.jpg\" />"
+    "title": "\"Elle a été piétinée\": une bousculade avant un concert de Tiakola au Cameroun fait au moins 21 morts",
+    "link": "https://www.bfmtv.com/people/elle-a-ete-pietinee-une-bousculade-avant-un-concert-de-tiakola-au-cameroun-fait-au-moins-neuf-morts_AD-202612270042.html",
+    "date": "Sun, 27 Dec 2026 06:34:16 GMT",
+    "summary": "Ce samedi 26 décembre à Yaoundé, au moins 21 personnes sont mortes dans une bousculade avant un concert du rappeur français Tiakola.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/CxHRJWdVsnEULa4v03SPpZDYbNI=/0x106:2048x1258/800x0/images/Stade-Militaire-de-Yaounde-encore-rempli-de-spectateurs-ou-une-bousculade-s-est-produite-avant-le-debut-d-un-concert-du-rappeur-francais-Tiakola-prevu-a-Yaounde-le-26-decembre-2027-2407556.jpg\" />"
   },
   {
-    "id": "6546023ae043ac636022b613651487fd",
+    "id": "0b12bfb4d36721a5b4f827bce4537e83",
     "source": "BFMTV",
-    "title": "Cuba: \"Il n'y a plus du tout de sources de revenus\", explique Antony Dabila, spécialiste des relations internationales",
-    "link": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-cuba-il-n-y-a-plus-du-tout-de-sources-de-revenus-explique-antony-dabila-specialiste-des-relations-internationales_VN-202612270068.html",
-    "date": "Sun, 27 Dec 2026 07:44:21 GMT",
-    "summary": "L'armée américaine a déployé au moins 22 avions ravitailleurs vers des bases en Floride, près de Cuba, selon une analyse de l'AFP réalisée sur fond de spéculations quant à une éventuelle intervention militaire dans l'île dont le président a juré samedi qu'elle ne se rendrait jamais.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/O-uZ3faUiQaC8XsHCRDsg4BJjJk=/0x0:1280x720/800x0/images/Cuba-Il-n-y-a-plus-du-tout-de-sources-de-revenus-explique-Antony-Dabila-specialiste-des-relations-internationales-2407574.jpg\" />"
+    "title": "La BCE conseille de garder 70 à 100 euros en espèces par personne dans un foyer: les cyberattaques à répétition pourraient finalement enrayer le déclin du cash",
+    "link": "https://www.bfmtv.com/economie/economie-social/france/la-bce-conseille-de-garder-70-a-100-euros-en-especes-par-personne-dans-un-foyer-les-cyberattaques-a-repetition-pourraient-finalement-enrayer-le-declin-du-cash_AD-202612270156.html",
+    "date": "Sun, 27 Dec 2026 15:01:52 GMT",
+    "summary": "Alors que les cyberattaques se multiplient, la Banque centrale européenne conseille de conserver du liquide chez soi au cas où une banque se retrouverait paralysée après avoir été la cible de hackers.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/h-hPNPLOn2TaKWwye-HPVpVxkeE=/0x53:2048x1205/800x0/images/Une-liasse-de-billets-de-banque-especes-cash-2380644.jpg\" />"
   },
   {
-    "id": "47c8619f636232a4bbff69b051eedb98",
+    "id": "ae7b254466ff98ed24fdecf677bfa356",
     "source": "BFMTV",
-    "title": "L'armée israélienne frappe un village de l'est du Liban après un ordre d'évacuation, le Liban dénonce une \"série de frappes\" en dehors du périmètre annoncé",
-    "link": "https://www.bfmtv.com/international/moyen-orient/israel/l-armee-israelienne-ordonne-l-evacuation-d-un-village-dans-l-est-du-liban-avant-une-frappe_AD-202612270066.html",
-    "date": "Sun, 27 Dec 2026 07:39:10 GMT",
-    "summary": "Ce dimanche 27 décembre, l'armée israélienne a frappé un secteur dans l'est du Liban, après avoir diffusé un ordre d'évacuation. Le Liban a fait état d'une \"série de frappes\" en dehors de la zone visée par l'avertissement. Dans la matinée, le président libanais a dénoncé une \"escalade dangereuse\" après cette frappe et celle de la veille, qui a tué un chef militaire du Hezbollah près de Beyrouth.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/4ERDhnmp0rj4RkonffRl57aFVlE=/0x63:1200x738/800x0/images/De-la-fumee-s-eleve-apres-une-frappe-israelienne-dans-le-sud-du-Liban-le-5-juin-2026-2298798.jpg\" />"
+    "title": "Tensions entre Cuba et les États-Unis: les Cubains de France divisés sur une éventuelle opération militaire dans leur pays",
+    "link": "https://www.bfmtv.com/international/amerique-latine/tensions-entre-cuba-et-les-etats-unis-les-cubains-de-france-divises-sur-une-eventuelle-operation-militaire-dans-leur-pays_AV-202612270155.html",
+    "date": "Sun, 27 Dec 2026 14:59:38 GMT",
+    "summary": "Spéculant sur une éventuelle opération militaire des États-Unis sur leur île, les Cubains vivant en France sont partagés. Alors que certains assurent qu'il \"faut libérer Cuba\", d'autres estiment qu'une opération militaire américaine n'apporterait aucun bénéfice au peuple cubain.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/I703MdxBl24t45aLrFXUK1LviBA=/0x26:512x314/800x0/images/-137351.jpg\" />"
   },
   {
-    "id": "7b7cb1b0bc0ca6066c323579162af4dd",
+    "id": "0e0046dc9159104f56e9c4c0301becb1",
     "source": "BFMTV",
-    "title": "\"Elle préfigure ce qu'on va avoir dans le futur\": l'année 2026 est-elle la plus froide du reste de notre vie?",
-    "link": "https://www.bfmtv.com/environnement/climat/elle-prefigure-de-ce-qu-on-va-avoir-dans-le-futur-l-annee-2026-est-elle-la-plus-froide-du-reste-de-notre-vie_AV-202612270012.html",
-    "date": "Sun, 27 Dec 2026 07:36:00 GMT",
-    "summary": "INTERVIEW. Avec un mercure moyen estimé de 15°C, l'année qui s'achève est la plus chaude jamais mesurée en France. Au-delà des seules températures, ces douze derniers mois offrent une bonne idée de notre futur climatique. Olivier Proust, prévisionniste chez Météo-France.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/KHKX2v8Krd13p5JzacDQHXnmyak=/0x40:768x472/800x0/images/Un-champs-de-ble-apres-une-recolte-precoce-en-raison-des-vagues-de-chaleur-pres-de-Marmande-Lot-et-Garonne-debut-juillet-2026-2376015.jpg\" />"
+    "title": "Jean-Luc Mélenchon dénonce la préparation d’une “invasion violente et destructrice” et d’un “massacre” à Cuba et fustige “l’Empire criminel de Trump”",
+    "link": "https://www.bfmtv.com/international/amerique-latine/jean-luc-melenchon-denonce-la-preparation-d-une-invasion-violente-et-destructrice-et-d-un-massacre-a-cuba-et-fustige-l-empire-criminel-de-trump_AD-202612270154.html",
+    "date": "Sun, 27 Dec 2026 14:59:14 GMT",
+    "summary": "Le candidat insoumis à l'élection présidentielle a accusé samedi 26 décembre les États-Unis de préparer une \"invasion violente et destructrice\" à Cuba, ainsi qu'un \"massacre\" des habitants. Le Parti communiste français appelle à se mobiliser pour \"pousser le gouvernement français à agir pour la paix et le respect du droit international\".<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/wUQRUZmtxbbNmahJe6zMUJegyL4=/0x40:768x472/800x0/images/Le-candidat-LFI-a-la-presidentielle-Jean-Luc-Melenchon-fait-un-discours-lors-de-Assises-economiques-de-la-mer-a-Montpellier-le-25-novembre-2026-2399873.jpg\" />"
   },
   {
-    "id": "9110f24741a25bf7500dc6d974b15351",
+    "id": "9502c2f8374a785fcc88c59bd4532118",
     "source": "BFMTV",
-    "title": "Grippe, Covid-19... BFMTV suit une tournée de SOS Médecins à Paris",
-    "link": "https://www.bfmtv.com/sante/video-grippe-covid-19-bfmtv-suit-une-tournee-de-sos-medecins-a-paris_VN-202612270065.html",
-    "date": "Sun, 27 Dec 2026 07:35:58 GMT",
-    "summary": "Cabinets médicaux saturés, hôpitaux sous tension: le système de santé affronte actuellement une triple épidémie de grippe, de bronchiolite et de Covid-19. Cette circulation simultanée des trois virus met les soignants à rude épreuve.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/rmaHENfYX2BUX3Qz-RAnnF5lkNw=/0x0:1280x720/800x0/images/Grippe-Covid-19-BFMTV-suit-une-tournee-de-SOS-Medecins-a-Paris-2407573.jpg\" />"
+    "title": "Prévisions de ce soir et du 28 décembre 2026",
+    "link": "https://www.bfmtv.com/meteo/video-previsions-de-ce-soir-et-du-28-decembre-2026_VN-202612270153.html",
+    "date": "Sun, 27 Dec 2026 14:50:00 GMT",
+    "summary": "La météo du jour et du lendemain par l'équipe météo de BFMTV.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/M2L-QhbK4A-vxVY8dO08LohJG7s=/0x0:1280x720/800x0/images/Previsions-de-ce-soir-et-du-28-decembre-2026-2407643.jpg\" />"
   },
   {
-    "id": "edb14faf6035ff15fe25b1c9fe28f475",
+    "id": "43ba0caa865212eae3c6be4c7e0aea59",
     "source": "BFMTV",
-    "title": "Présidentielle 2027: Teddy Riner a donné son premier meeting de campagne en Guadeloupe",
-    "link": "https://www.bfmtv.com/politique/video-presidentielle-2027-teddy-riner-a-donne-son-premier-meeting-de-campagne-en-guadeloupe_VN-202612270058.html",
-    "date": "Sun, 27 Dec 2026 07:15:44 GMT",
-    "summary": "Accueilli en enfant du pays samedi 26 décembre en Guadeloupe pour son premier meeting, Teddy Riner a répliqué aux critiques sur ses débuts de campagne difficiles, plaidant pour \"une France qui n'oublie aucun de ses territoires\".<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/h_VoLNh4jqlfcSw7AL7xDGkr4S0=/0x0:1280x720/800x0/images/Presidentielle-2027-Teddy-Riner-a-donne-son-premier-meeting-de-campagne-en-Guadeloupe-2407569.jpg\" />"
+    "title": "\"J'ai toujours du mal à y croire\": la marraine des jumelles défenestrées à Pantin témoigne",
+    "link": "https://www.bfmtv.com/police-justice/j-ai-toujours-du-mal-a-y-croire-la-marraine-des-jumelles-defenestrees-a-pantin-temoigne_AN-202612270151.html",
+    "date": "Sun, 27 Dec 2026 14:41:54 GMT",
+    "summary": "Quatre jours après le drame qui s'est noué à Pantin, en Seine-Saint-Denis, la marraine des jumelles, dont l'une est toujours entre la vie et la mort, se confie.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/ejKBMjJfm-QAHSNYi5tF8ujd934=/0x40:768x472/800x0/images/Des-fleurs-des-bougies-et-des-peluches-deposees-lors-d-un-rassemblement-de-voisins-et-de-residents-en-hommage-aux-jumelles-agees-de-trois-mois-defenestrees-la-veille-le-24-decembre-2026-a-Pantin-en-Seine-Saint-Denis-2407024.jpg\" />"
   },
   {
-    "id": "76924e2ad231feeefd30585d5e108cae",
+    "id": "e0a64ffe9c400cc301e39dadcbcaba5b",
     "source": "BFMTV",
-    "title": "Christian Clavier interprète André Malraux dans son dernier film, \"Avis de tempête\"",
-    "link": "https://www.bfmtv.com/culture/video-christian-clavier-interprete-andre-malraux-dans-son-dernier-film-avis-de-tempete_VN-202612270055.html",
-    "date": "Sun, 27 Dec 2026 07:09:24 GMT",
-    "summary": "Christian Clavier quitte ses rôles comiques habituels pour prêter ses traits à André Malraux dans \"Avis de tempête\". Entre portrait historique et tension dramatique, le film explore les zones d'ombre de l'écrivain et ancien ministre.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/gMejzWgy9JXh1Cg2Hvku9WX1f3o=/0x0:1280x720/800x0/images/Christian-Clavier-interprete-Andre-Malraux-dans-son-dernier-film-Avis-de-tempete-2407566.jpg\" />"
+    "title": "Pologne, Finlande, Moldavie... La Russie soupçonnée d'avoir violé l'espace de aérien de plusieurs pays européens",
+    "link": "https://www.bfmtv.com/international/asie/russie/video-pologne-finlande-moldavie-la-russie-soupconnee-d-avoir-viole-l-espace-de-aerien-de-plusieurs-pays-europeens_VN-202612270149.html",
+    "date": "Sun, 27 Dec 2026 14:25:03 GMT",
+    "summary": "Un drone a violé l'espace aérien de la Pologne ce samedi soir, poussant les autorités à déclencher des alertes dans plusieurs localités de l'est du pays. L'appareil est \"probablement russe\" selon le Premier ministre polonais Donald Tusk.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/snV5RgQTRibQc1skiniFjk6UZo8=/0x0:1280x720/800x0/images/Pologne-Finlande-Moldavie-La-Russie-soupconnee-d-avoir-viole-l-espace-de-aerien-de-plusieurs-pays-europeens-2407640.jpg\" />"
   },
   {
-    "id": "fce8211c7ef6a330f623e272fcc76cc0",
+    "id": "79f8ba40b64f335235c6c40bdec224ad",
     "source": "BFMTV",
-    "title": "Cet influenceur s’est lancé le défi de lire 100 livres en une année",
-    "link": "https://www.bfmtv.com/culture/video-cet-influenceur-s-est-lance-le-defi-de-lire-100-livres-en-une-annee_VN-202612270053.html",
-    "date": "Sun, 27 Dec 2026 06:59:30 GMT",
-    "summary": "Paul-Denis Mbenga est devenu en quelques mois un prescripteur littéraire suivi par plus de 100.000 personnes. Créateur du compte Instagram \"En Direct De La Bibliothèque\", il s’est lancé le défi de lire 100 livres en une année.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/mNzALf79B6vbtzrIdLJHBUvJEyU=/0x0:1280x720/800x0/images/Cet-influenceur-s-est-lance-le-defi-de-lire-100-livres-en-une-annee-2407565.jpg\" />"
+    "title": "L'Ukraine attend toujours une soixantaine d'intercepteurs Patriot américains: \"un véritable scandale\", estime Yves Doutriaux, ancien ambassadeur de France à l’OSCE",
+    "link": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-l-ukraine-attend-toujours-une-soixantaine-d-intercepteurs-patriot-americains-un-veritable-scandale-estime-yves-doutriaux-ancien-ambassadeur-de-france-a-l-osce_VN-202612270147.html",
+    "date": "Sun, 27 Dec 2026 14:12:12 GMT",
+    "summary": "Le répit fut de courte durée après la trêve de Noël. Le président ukrainien Volodymyr Zelensky a averti samedi 26 décembre que la Russie se préparait à mener de nouvelles frappes \"massives\" avant la nouvelle année, appelant à une \"désescalade\" et à privilégier la diplomatie.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/Z4BgNl66AIZ5SUXmT6CGMd2ZRcQ=/0x0:1280x720/800x0/images/L-Ukraine-attend-toujours-une-soixantaine-d-intercepteurs-Patriot-americains-un-veritable-scandale-estime-Yves-Doutriaux-ancien-ambassadeur-de-France-a-l-OSCE-2407637.jpg\" />"
   },
   {
-    "id": "525259eb183bdce9dd01a84a0541298a",
+    "id": "f69e06f5b24443a479ea4f0215e15117",
     "source": "BFMTV",
-    "title": "Vanessa Paradis, quatre décennies de tubes",
-    "link": "https://www.bfmtv.com/culture/video-vanessa-paradis-quatre-decennies-de-tubes_VN-202612270050.html",
-    "date": "Sun, 27 Dec 2026 06:43:42 GMT",
-    "summary": "\"Le retour des beaux jours\", est le huitième album studio de Vanessa Paradis, paru en octobre 2025.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/YtDAS6Qnyv-VyKbdOoo_rfpFmd8=/0x0:1280x720/800x0/images/Vanessa-Paradis-quatre-decennies-de-tubes-2407563.jpg\" />"
+    "title": "Cuba : les autorités promettent de se défendre en cas d'intervention américaine",
+    "link": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-cuba-les-autorites-promettent-de-se-defendre-en-cas-d-intervention-americaine_VN-202612270146.html",
+    "date": "Sun, 27 Dec 2026 14:03:25 GMT",
+    "summary": "L'armée américaine a déployé au moins 22 avions ravitailleurs vers des bases en Floride, près de Cuba, selon une analyse de l'AFP réalisée sur fond de spéculations quant à une éventuelle intervention militaire dans l'île dont le président a juré samedi qu'elle ne se rendrait jamais.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/excGHx3HDtOPPji6mEdFe018QSU=/0x0:1280x720/800x0/images/Cuba-les-autorites-promettent-de-se-defendre-en-cas-d-intervention-americaine-2407636.jpg\" />"
   }
 ]
