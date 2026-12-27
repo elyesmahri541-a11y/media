@@ -80,20 +80,20 @@
     "summary": "Faute de trouver un contrat, des jeunes enchaînent les missions en autoentreprise sur des plateformes comme Extracadabra ou StaffMe. La première sera jugée en mars 2027: l’inspection du travail la soupçonne de travail dissimulé, ce que l’entreprise conteste."
   },
   {
-    "id": "900d6a30fff46dadb6d12813d8619e99",
-    "source": "Le Monde",
-    "title": "En Ukraine, à bord du train de nuit Lviv-Krementchouk le soir de Noël : « Je ne souhaite qu’une chose, un ciel sans missiles russes »",
-    "link": "https://www.lemonde.fr/international/article/2026/12/26/en-ukraine-a-bord-du-train-de-nuit-lviv-krementchouk-le-soir-de-noel-je-ne-souhaite-qu-une-chose-un-ciel-sans-missiles-russes-c-est-tout_6825509_3210.html",
-    "date": "Sat, 26 Dec 2026 17:00:04 +0100",
-    "summary": "Le soir du 24 décembre, à la faveur de quarante-huit heures de trêve entre l’Ukraine et la Russie, quelque 500 passagers ont pris place à bord du train reliant Lviv, dans l’Ouest, à Krementchouk, sur les bords du Dniepr. Parmi eux, des déplacés, des retraités, des étudiants et des cheminots racontent un pays épuisé par la guerre."
-  },
-  {
     "id": "4186729cd223d1576f73160b18a02aae",
     "source": "Le Monde",
     "title": "Entre Emmanuel Macron et les journalistes, l’histoire d’une grande défiance",
     "link": "https://www.lemonde.fr/politique/article/2026/12/26/entre-emmanuel-macron-et-les-journalistes-l-histoire-d-une-grande-defiance_6825461_823448.html",
     "date": "Sat, 26 Dec 2026 05:30:04 +0100",
     "summary": "« Macron, histoire d’une révolution manquée » (5/7). Durant dix ans, le chef de l’Etat a entretenu une relation ambivalente avec les journalistes, soit en leur refusant d’être les témoins de son action politique, soit en les choisissant pour répercuter ses opérations de communication et ses messages politiques."
+  },
+  {
+    "id": "900d6a30fff46dadb6d12813d8619e99",
+    "source": "Le Monde",
+    "title": "En Ukraine, à bord du train de nuit Lviv-Krementchouk le soir de Noël : « Je ne souhaite qu’une chose, un ciel sans missiles russes »",
+    "link": "https://www.lemonde.fr/international/article/2026/12/26/en-ukraine-a-bord-du-train-de-nuit-lviv-krementchouk-le-soir-de-noel-je-ne-souhaite-qu-une-chose-un-ciel-sans-missiles-russes-c-est-tout_6825509_3210.html",
+    "date": "Sat, 26 Dec 2026 17:00:04 +0100",
+    "summary": "Le soir du 24 décembre, à la faveur de quarante-huit heures de trêve entre l’Ukraine et la Russie, quelque 500 passagers ont pris place à bord du train reliant Lviv, dans l’Ouest, à Krementchouk, sur les bords du Dniepr. Parmi eux, des déplacés, des retraités, des étudiants et des cheminots racontent un pays épuisé par la guerre."
   },
   {
     "id": "0d17733e7af7114df3d5fd2625f9fa2a",
@@ -128,6 +128,22 @@
     "summary": "Devenu une star avec le succès des séries adaptées de ses romans, le Britannique n’en conserve pas moins une passion pour les ratés, qu’il met de nouveau en scène dans « Les Heures secrètes »."
   },
   {
+    "id": "834d9f11949b2b41e919b5e913bcbed5",
+    "source": "Le Monde",
+    "title": "Cuba : l’armée américaine repositionne une vingtaine d’avions ravitailleurs en Floride",
+    "link": "https://www.lemonde.fr/international/article/2026/12/26/cuba-l-armee-americaine-repositionne-des-avions-ravitailleurs-en-floride_6825526_3210.html",
+    "date": "Sat, 26 Dec 2026 22:50:27 +0100",
+    "summary": "Ces mouvements interviennent alors que les spéculations se multiplient sur une possible opération américaine à Cuba."
+  },
+  {
+    "id": "91091681d88b16d5f1742326b24a1239",
+    "source": "Le Monde",
+    "title": "Israël : heurts entre policiers et manifestants lors d’un nouveau rassemblement à Tel Aviv, contre le gouvernement Eisenkot",
+    "link": "https://www.lemonde.fr/international/article/2026/12/27/israel-heurts-entre-policiers-et-manifestants-lors-d-un-nouveau-rassemblement-a-tel-aviv-contre-le-gouvernement-eisenkot_6825498_3211.html",
+    "date": "Sun, 27 Dec 2026 00:45:21 +0100",
+    "summary": "Plusieurs milliers de personnes ont répondu au nouvel appel à descendre dans la rue lancé par l’ancien premier ministre, Benyamin Nétanyahou. La police a annoncé que 31 de ses agents avaient été blessés et que 29 émeutiers avaient été interpellés, dans la nuit de samedi à dimanche."
+  },
+  {
     "id": "01b801b8fc07d61ab80de91307efc5bb",
     "source": "Le Monde",
     "title": "A Paris, 28 personnes interpellées après des dégradations lors de « manifestations sauvages », annonce la Préfecture de police",
@@ -148,16 +164,16 @@
     "source": "Le Monde",
     "title": "Serbie : une présidentielle sans suspense, mais un premier test pour le mouvement étudiant",
     "link": "https://www.lemonde.fr/international/article/2026/12/26/serbie-une-presidentielle-sans-suspense-mais-un-premier-test-pour-le-mouvement-etudiant_6825523_3210.html",
-    "date": "Sat, 26 Dec 2026 20:31:12 +0100",
-    "summary": "Deux mois après sa victoire historique aux législatives, le mouvement étudiant aborde le scrutin du dimanche 27 décembre en grand favori avec la candidature professeur Radomir Saicic. L’enjeu principal de cette élection à la fonction essentiellement représentative réside dans la participation."
+    "date": "Sat, 26 Dec 2026 20:31:07 +0100",
+    "summary": "Deux mois après sa victoire historique aux législatives, le mouvement étudiant aborde le scrutin du dimanche 27 décembre en grand favori avec la candidature du professeur Radomir Saicic. L’enjeu principal de cette élection à cette fonction essentiellement représentative réside dans la participation."
   },
   {
-    "id": "66a2ba18c2604563887694772fa5b60c",
+    "id": "61d16d8cd87047531668fc787d624d18",
     "source": "Le Monde",
-    "title": "« A la jeunesse, nous demandons tout et nous voudrions qu’elle trouve normal de recevoir si peu »",
-    "link": "https://www.lemonde.fr/idees/article/2026/12/26/a-la-jeunesse-nous-demandons-tout-et-nous-voudrions-qu-elle-trouve-normal-de-recevoir-si-peu_6825507_3232.html",
-    "date": "Sat, 26 Dec 2026 16:30:04 +0100",
-    "summary": "Pour remédier aux difficultés financières des étudiants, les sénateurs socialistes Colombe Brossel et Patrick Kanner défendent, dans une tribune au « Monde », plusieurs mesures, dont l’instauration d’une allocation d’autonomie versée à chaque jeune de 18 à 25 ans."
+    "title": "Bousculé par ChatGPT, Google investit massivement dans l’IA quitte à fragiliser son modèle fondé sur la publicité",
+    "link": "https://www.lemonde.fr/economie/article/2026/12/26/bouscule-par-chatgpt-google-investit-massivement-dans-l-ia-quitte-a-fragiliser-son-modele-fonde-sur-la-publicite_6825482_3234.html",
+    "date": "Sat, 26 Dec 2026 10:00:10 +0100",
+    "summary": "Le cœur de l’activité publicitaire du leader de la recherche en ligne est secoué par l’essor de l’intelligence artificielle. Mais la firme a l’avantage d’être présente sur toute la chaîne de valeur, des puces électroniques aux assistants IA, en passant par les centres de données."
   },
   {
     "id": "28a1b03259f68f2a7f7b3d52b89c794e",
@@ -176,28 +192,12 @@
     "summary": "Dans « Le racisme tue toujours », le président de SOS Racisme insiste sur les ravages de la banalisation du racisme et met en garde contre l’« altérophobie » de l’extrême droite."
   },
   {
-    "id": "61d16d8cd87047531668fc787d624d18",
+    "id": "66a2ba18c2604563887694772fa5b60c",
     "source": "Le Monde",
-    "title": "Bousculé par ChatGPT, Google investit massivement dans l’IA quitte à fragiliser son modèle fondé sur la publicité",
-    "link": "https://www.lemonde.fr/economie/article/2026/12/26/bouscule-par-chatgpt-google-investit-massivement-dans-l-ia-quitte-a-fragiliser-son-modele-fonde-sur-la-publicite_6825482_3234.html",
-    "date": "Sat, 26 Dec 2026 10:00:10 +0100",
-    "summary": "Le cœur de l’activité publicitaire du leader de la recherche en ligne est secoué par l’essor de l’intelligence artificielle. Mais la firme a l’avantage d’être présente sur toute la chaîne de valeur, des puces électroniques aux assistants IA, en passant par les centres de données."
-  },
-  {
-    "id": "834d9f11949b2b41e919b5e913bcbed5",
-    "source": "Le Monde",
-    "title": "Cuba : l’armée américaine repositionne des avions ravitailleurs en Floride",
-    "link": "https://www.lemonde.fr/international/article/2026/12/26/cuba-l-armee-americaine-repositionne-des-avions-ravitailleurs-en-floride_6825526_3210.html",
-    "date": "Sat, 26 Dec 2026 22:50:29 +0100",
-    "summary": "Ces mouvements interviennent alors que les spéculations se multiplient sur une possible opération américaine à Cuba."
-  },
-  {
-    "id": "2870ecf0579e785ef2b28bdd149a69a2",
-    "source": "Le Monde",
-    "title": "Israël : Benyamin Nétanyahou appelle à une nouvelle manifestation à Tel-Aviv contre son successeur, Gadi Eisenkot",
-    "link": "https://www.lemonde.fr/international/article/2026/12/26/israel-benyamin-netanyahou-appelle-a-une-nouvelle-manifestation-a-tel-aviv-contre-son-successeur-gadi-eisenkot_6825498_3210.html",
-    "date": "Sat, 26 Dec 2026 13:52:57 +0100",
-    "summary": "La semaine précédente, la manifestation de plusieurs milliers de partisans de l’ancien premier ministre avait été marquée par des violences et des menaces de mort contre des passants arabes, avant de dégénérer en émeute et en affrontements contre les forces de l’ordre."
+    "title": "« A la jeunesse, nous demandons tout et nous voudrions qu’elle trouve normal de recevoir si peu »",
+    "link": "https://www.lemonde.fr/idees/article/2026/12/26/a-la-jeunesse-nous-demandons-tout-et-nous-voudrions-qu-elle-trouve-normal-de-recevoir-si-peu_6825507_3232.html",
+    "date": "Sat, 26 Dec 2026 16:30:04 +0100",
+    "summary": "Pour remédier aux difficultés financières des étudiants, les sénateurs socialistes Colombe Brossel et Patrick Kanner défendent, dans une tribune au « Monde », plusieurs mesures, dont l’instauration d’une allocation d’autonomie versée à chaque jeune de 18 à 25 ans."
   },
   {
     "id": "ac65796d3cdef334f7cd7b92e9fc3408",
@@ -320,6 +320,30 @@
     "summary": "Alors que les deux tiers des Français voient le futur en noir, le pessimisme ambiant, sur lequel prospèrent les populismes, est propre aux démocraties qui ne déclarent pas l’avenir écrit d’avance. Pour le faire reculer, il faut multiplier les «images positives» en rendant visibles les rêves, les souhaits et les projets dans le débat public, analyse la chercheuse franco-allemande Florence Gaub."
   },
   {
+    "id": "fc278d8fdf902ce22cb20d91b4ee4e5e",
+    "source": "BFMTV",
+    "title": "\"Un drone probablement russe a violé l'espace aérien polonais\", annonce sur X le Premier ministre de la Pologne Donald Tusk",
+    "link": "https://www.bfmtv.com/international/asie/russie/video-un-drone-probablement-russe-a-viole-l-espace-aerien-polonais-annonce-sur-x-le-premier-ministre-de-la-pologne-donald-tusk_VN-202612260259.html",
+    "date": "Sat, 26 Dec 2026 22:50:12 GMT",
+    "summary": "Un drone a violé l'espace aérien de la Pologne ce samedi soir, poussant les autorités à déclencher des alertes dans plusieurs localités de l'est du pays. L'appareil est \"probablement russe\" selon le Premier ministre polonais Donald Tusk.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/TXgmCn8tCfCzbAWaF_7vAbueryQ=/0x0:1280x720/800x0/images/Un-drone-probablement-russe-a-viole-l-espace-aerien-polonais-annonce-sur-X-le-Premier-ministre-de-la-Pologne-Donald-Tusk-2407526.jpg\" />"
+  },
+  {
+    "id": "2a6ea7ee722dc24f7c44b0eee6ced5c2",
+    "source": "BFMTV",
+    "title": "Manifestation à Tel-Aviv à l'appel de Benjamin Netanyahu: 13 policiers blessés, sept évacués pour soins médicaux",
+    "link": "https://www.bfmtv.com/international/moyen-orient/israel/manifestation-a-tel-aviv-a-l-appel-de-benjamin-netanyahu-13-policiers-blesses-sept-evacues-pour-soins-medicaux_AD-202612260255.html",
+    "date": "Sat, 26 Dec 2026 22:41:36 GMT",
+    "summary": "Des heurts entre manifestants et policiers ont lieu ce samedi soir à Tel-Aviv. Ils se sont rassemblés à l'appel de l'ancien Premier ministre Benjamin Netanyahu, contre le gouvernement de Gadi Eisenkot. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/BvURnZnTfAUdaVs2zgUhZeWT4iA=/0x106:2048x1258/800x0/images/Photo-d-illustration-du-drapeau-d-Israel-1923082.jpg\" />"
+  },
+  {
+    "id": "29afbb277eebdefe14f11a7ca6ea4134",
+    "source": "BFMTV",
+    "title": "Guerre en Ukraine: \"Nous pensons que la Russie fait fi de la diplomatie et tente de dévaloriser les efforts des États-Unis\", déclare sur X Volodymyr Zelensky",
+    "link": "https://www.bfmtv.com/international/asie/russie/video-guerre-en-ukraine-nous-pensons-que-la-russie-fait-fi-de-la-diplomatie-et-tente-de-devaloriser-les-efforts-des-etats-unis-declare-sur-x-volodymyr-zelensky_VN-202612260256.html",
+    "date": "Sat, 26 Dec 2026 22:41:33 GMT",
+    "summary": "Le président ukrainien Volodymyr Zelensky a averti samedi que la Russie se préparait à mener de nouvelles frappes \"massives\" avant la nouvelle année, appelant à une \"désescalade\" et à privilégier la diplomatie.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/iYivyReiAShXTNP3wLFBBGwwiz0=/0x0:1280x720/800x0/images/Guerre-en-Ukraine-Nous-pensons-que-la-Russie-fait-fi-de-la-diplomatie-et-tente-de-devaloriser-les-efforts-des-Etats-Unis-declare-sur-X-Volodymyr-Zelensky-2407524.jpg\" />"
+  },
+  {
     "id": "97914c9ed49f927288ed9e04633a8587",
     "source": "BFMTV",
     "title": "Disparition de Joy: la battue citoyenne a rassemblé plus de 250 personnes",
@@ -414,29 +438,5 @@
     "link": "https://www.bfmtv.com/politique/elections/presidentielle/video-en-campagne-teddy-riner-candidat-a-l-election-presidentielle-est-arrive-en-guadeloupe-sa-terre-natale_VN-202612260218.html",
     "date": "Sat, 26 Dec 2026 18:46:57 GMT",
     "summary": "Le candidat à l'élection présidentielle Teddy Riner a annoncé qu'il tiendra ce samedi 26 décembre son premier meeting de campagne en Guadeloupe, sa terre natale. Teddy Riner a eu droit à un \"grand accueil populaire\" à l'aéroport international de Pointe-à-Pitre.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/0GKOts-lovFVllBLMCJlG_uV5C8=/0x0:1280x720/800x0/images/En-campagne-Teddy-Riner-candidat-a-l-election-presidentielle-est-arrive-en-Guadeloupe-sa-terre-natale-2407497.jpg\" />"
-  },
-  {
-    "id": "be4c0ee6e4468345f8c446fc9469f365",
-    "source": "BFMTV",
-    "title": "Teddy Riner est arrivé en Guadeloupe, où il doit tenir le premier meeting de sa campagne présidentielle",
-    "link": "https://www.bfmtv.com/politique/elections/presidentielle/teddy-riner-est-arrive-en-guadeloupe-ou-il-doit-tenir-le-premier-meeting-de-sa-campagne-presidentielle_AV-202612260216.html",
-    "date": "Sat, 26 Dec 2026 18:42:12 GMT",
-    "summary": "Le candidat à la présidentielle Teddy Riner est arrivé en Guadeloupe ce samedi soir. Il prévoit un grand meeting puis des rencontres avec des habitants. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/EsP542LupiKmNFh50uYyltMtw3Q=/0x0:1920x1080/800x0/images/Teddy-Riner-arrive-en-Guadeloupe-le-26-decembre-2026-2407495.jpg\" />"
-  },
-  {
-    "id": "375832ca6a3b0ac390b4ed7181a62e42",
-    "source": "BFMTV",
-    "title": "Selon un sondage Ifop pour Leboncoin, plus d'un français sur 10 a déjà revendu un cadeau de Noël",
-    "link": "https://www.bfmtv.com/societe/video-selon-un-sondage-ifop-pour-leboncoin-plus-d-un-francais-sur-10-a-deja-revendu-un-cadeau-de-noel_VN-202612260215.html",
-    "date": "Sat, 26 Dec 2026 18:37:24 GMT",
-    "summary": "Selon un sondage Ifop pour Leboncoin, plus d'un français sur 10 a déjà revendu un cadeau de Noël. Un français sur trois chez les 25-34 ans.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/so76Hbe9E_WVaV0GusKkYhp4apw=/0x0:1280x720/800x0/images/Selon-un-sondage-Ifop-pour-Leboncoin-plus-d-un-francais-sur-10-a-deja-revendu-un-cadeau-de-Noel-2407493.jpg\" />"
-  },
-  {
-    "id": "1ce9f8445124525334e67d87ce4d94dd",
-    "source": "BFMTV",
-    "title": "Trottinette retrouvée, recherches autour du canal... Ce que l'on sait de la disparition inquiétante de Joy Valentin, 15 ans, en Meurthe-et-Moselle",
-    "link": "https://www.bfmtv.com/police-justice/trottinette-retrouvee-recherches-autour-du-canal-ce-que-l-on-sait-de-la-disparition-inquietante-de-joy-valentin-15-ans-en-meurthe-et-moselle_AV-202612260079.html",
-    "date": "Sat, 26 Dec 2026 08:57:07 GMT",
-    "summary": "Joy Valentin, 15 ans est portée disparue depuis le jeudi 24 décembre. Une enquête a été ouverte par le parquet de Nancy. D'importants moyens ont été engagés par la gendarmerie pour la retrouver.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/HItXh78RW9D4UYloa0LK_VfIceQ=/0x0:1920x1080/800x0/images/Joy-Valentin-15-ans-est-portee-disparue-depuis-le-jeudi-24-decembre-2407386.jpg\" />"
   }
 ]
