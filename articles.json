@@ -1,5 +1,61 @@
 [
   {
+    "id": "b738536eafbdfa70256fe33dfc8ed07e",
+    "source": "Mediapart",
+    "title": "Les créations d’emploi, une fable macroniste qui a fait pschitt",
+    "link": "https://www.mediapart.fr/journal/economie-et-social/281226/les-creations-d-emploi-une-fable-macroniste-qui-fait-pschitt",
+    "date": "Mon, 28 Dec 2026 17:54:51 +0100",
+    "summary": "Le bilan d’Emmanuel Macron en matière d’emploi est bien plus fragile qu’il veut le faire croire. Le chômage a certes un peu baissé, mais le nombre d’emplois précaires a explosé. Avec notamment une forte hausse du nombre d’autoentrepreneurs et d’autoentrepreneuses. Un choix politique."
+  },
+  {
+    "id": "ecb9787b1ed6d6c02ef453059d95047f",
+    "source": "Mediapart",
+    "title": "De Caracas à La Havane, une année de menaces contre Cuba",
+    "link": "https://www.mediapart.fr/journal/international/281226/de-caracas-la-havane-une-annee-de-menaces-contre-cuba",
+    "date": "Mon, 28 Dec 2026 17:19:38 +0100",
+    "summary": "Un an après l’enlèvement de Nicolás Maduro, la Maison-Blanche a fait bombarder le port de la capitale cubaine. À la veille d’une prise de contrôle du Congrès par le Parti démocrate, c’est la suite logique de l’opération menée contre le Venezuela."
+  },
+  {
+    "id": "124a32c24e84bb97709f95eec1321679",
+    "source": "Mediapart",
+    "title": "La lutte inégale de Bruno Retailleau face au RN dans le monde rural",
+    "link": "https://www.mediapart.fr/journal/politique/281226/la-lutte-inegale-de-bruno-retailleau-face-au-rn-dans-le-monde-rural",
+    "date": "Mon, 28 Dec 2026 15:39:49 +0100",
+    "summary": "Le candidat Les Républicains arpente petites villes et villages en porte-parole d’une France rurale «mise au ban par les bobos» et poussée «dans les bras du Rassemblement national». Mais sa rhétorique est proche de celle du parti d’extrême droite, qui a une longueur d’avance."
+  },
+  {
+    "id": "22f89bf147e257c7ada79bb65ec61451",
+    "source": "Mediapart",
+    "title": "«Les campagnes ne sont pas des communautés homogènes naturellement conservatrices»",
+    "link": "https://www.mediapart.fr/journal/politique/281226/les-campagnes-ne-sont-pas-des-communautes-homogenes-naturellement-conservatrices",
+    "date": "Mon, 28 Dec 2026 15:38:06 +0100",
+    "summary": "À la faveur du scrutin présidentiel à venir, l’idée simpliste de «France périphérique» refait surface, favorisant une lecture réactionnaire des territoires ruraux. Le sociologue Julian Mischi tord le cou à cet imaginaire dominant et invite la gauche à réintroduire les rapports de classe dans son appréhension de la ruralité."
+  },
+  {
+    "id": "7b4d09639ad86f661980de97d21c6216",
+    "source": "Mediapart",
+    "title": "À la prison des Baumettes, des femmes cassent les fenêtres pour un peu d’air",
+    "link": "https://www.mediapart.fr/journal/france/281226/la-prison-des-baumettes-des-femmes-cassent-les-fenetres-pour-un-peu-d-air",
+    "date": "Mon, 28 Dec 2026 12:54:12 +0100",
+    "summary": "Matelas au sol, cellules à trois, fenêtres «antibruit» qui s’ouvrent à peine: à Marseille, la maison d’arrêt pour femmes est occupée à 149%. En visite surprise mi-décembre, le sénateur écologiste Guy Benarroche a constaté que ces fenêtres, dénoncées dès 2021, sont toujours en place."
+  },
+  {
+    "id": "1babe035cf61580be8aae7be25b438d3",
+    "source": "Mediapart",
+    "title": "De la Silicon Valley à Gaza, les géants de la tech et les armes",
+    "link": "https://www.mediapart.fr/journal/culture-et-idees/281226/de-la-silicon-valley-gaza-les-geants-de-la-tech-et-les-armes",
+    "date": "Mon, 28 Dec 2026 12:51:42 +0100",
+    "summary": "La forme la plus rentable de l’IA est celle qui équipe des armes mortelles en cours de déploiement partout dans le monde, et notamment sur deux terrains de guerre: l’Ukraine et Gaza. Interventions et échanges entre la chercheuse Laure de Roucy-Rochegonde et le vidéaste palestinien Mahmoud Alhaj."
+  },
+  {
+    "id": "08524d1c0e63e7d651aec579df2aea34",
+    "source": "Mediapart",
+    "title": "Après des mois de pression, les États-Unis bombardent le port de La Havane",
+    "link": "https://www.mediapart.fr/journal/international/281226/apres-des-mois-de-pression-les-etats-unis-bombardent-le-port-de-la-havane",
+    "date": "Mon, 28 Dec 2026 12:22:58 +0100",
+    "summary": "Dans la nuit du dimanche 27 au lundi 28 décembre, Donald Trump a annoncé avoir ordonné «une frappe de précision contre Cuba afin d’éliminer son programme offensif de drones et de missiles». Lors d’une conférence de presse, il a menacé d’aller «jusqu’au bout»."
+  },
+  {
     "id": "bb670185f885405e87f0e5b7433bbeed",
     "source": "Mediapart",
     "title": "À Trappes, la marche contre le racisme s’achève par un hommage à Pengo Bossio Wangi",
@@ -24,419 +80,363 @@
     "summary": "\"\"«Mediapart» a eu accès aux textes doctrinaux de ce groupuscule violent, dont était proche le militant Quentin Deranque. Antisémitisme obsessionnel, appel à la guerre raciale, culte assumé du IIIe Reich: ces écrits ne restent pas théoriques, l’un de ses militants s’étant constitué un arsenal d’armes lourdes."
   },
   {
-    "id": "1c05e2ec3b255d761200b807f0990cfa",
-    "source": "Mediapart",
-    "title": "La lenteur de l’État face aux pollutions d’une méga-usine d’œufs",
-    "link": "https://www.mediapart.fr/journal/ecologie/271226/la-lenteur-de-l-etat-face-aux-pollutions-d-une-mega-usine-d-oeufs",
-    "date": "Sun, 27 Dec 2026 15:01:48 +0100",
-    "summary": "Dans les Deux-Sèvres, une usine d’œufs contrôlée par le géant Terrena a laissé des eaux souillées s’infiltrer vers une nappe phréatique, dans l’aire d’alimentation d’un captage d’eau potable. Averti dès juillet 2025, l’État n’a inspecté le site qu’en juin 2026, sans prononcer de sanction."
-  },
-  {
-    "id": "b899179f2ba0ea2f78886c318d8eb454",
-    "source": "Mediapart",
-    "title": "Le Canon français «fait commerce du fantasme de la “vieille France”»",
-    "link": "https://www.mediapart.fr/journal/france/271226/le-canon-francais-fait-commerce-du-fantasme-de-la-vieille-france",
-    "date": "Sun, 27 Dec 2026 15:01:39 +0100",
-    "summary": "Banquets du Canon français, vin retiré des colis de Noël à La Courneuve, appel de Mathilde Panot à convaincre ses aînés à table: l’alimentation s’invite dans la campagne présidentielle. Les autrices Gaëlle Guillou et Émilie Laystary décryptent ce que ces controverses disent de l’identité française et de sa récupération par l’extrême droite."
-  },
-  {
-    "id": "3f1120795a2c1965eecef25b14cc8341",
-    "source": "Mediapart",
-    "title": "Les dangers de la retraite par capitalisation à la lumière des expériences étrangères",
-    "link": "https://www.mediapart.fr/journal/economie-et-social/271226/les-dangers-de-la-retraite-par-capitalisation-la-lumiere-des-experiences-etrangeres",
-    "date": "Sun, 27 Dec 2026 15:00:57 +0100",
-    "summary": "Pour les candidats de droite et d’extrême droite, la retraite par capitalisation est la formule magique qui permet de résoudre tous les problèmes. De nombreux pays européens ont pourtant emprunté ce chemin auparavant, menant au même constat: ce système coûte plus cher, est plus inégalitaire et plus risqué."
-  },
-  {
-    "id": "065a4614d01d30d976a0f55a34c23e1a",
-    "source": "Mediapart",
-    "title": "«L’esprit critique» expositions: des feux, des fleurs et des habits",
-    "link": "https://www.mediapart.fr/journal/culture-et-idees/271226/l-esprit-critique-expositions-des-feux-des-fleurs-et-des-habits",
-    "date": "Sun, 27 Dec 2026 12:02:46 +0100",
-    "summary": "Le podcast culturel de «Mediapart» visite la saison du Palais de Tokyo intitulée «Tous les feux les fleurs» avant de se rendre au musée Bourdelle, qui présente une exposition intitulée «L’étoffe de l’artiste»."
-  },
-  {
-    "id": "9952d31d59f65ce21330184dcbffd784",
-    "source": "Mediapart",
-    "title": "Big Tech: le danger démocratique et les moyens d’y résister",
-    "link": "https://www.mediapart.fr/journal/culture-et-idees/271226/big-tech-le-danger-democratique-et-les-moyens-d-y-resister",
-    "date": "Sun, 27 Dec 2026 10:52:08 +0100",
-    "summary": "Comment contourner la prégnance des géants du numérique dans nos vies quotidiennes? Échange entre la chercheuse Anne Bellon et les chercheurs Olivier Alexandre et Dominique Cardon."
-  },
-  {
-    "id": "a08a35b45c286ed3603d91dbb2385083",
-    "source": "Mediapart",
-    "title": "En Cisjordanie occupée, l’impunité quasi totale d’une famille de colons",
-    "link": "https://www.mediapart.fr/journal/international/271226/en-cisjordanie-occupee-l-impunite-quasi-totale-d-une-famille-de-colons",
-    "date": "Sun, 27 Dec 2026 10:51:55 +0100",
-    "summary": "En décembre 2023, la famille Luski, fusil en bandoulière, ouvrait à «Mediapart» son avant-poste situé sur les collines du sud d’Hébron. Depuis, l’un d’eux, réserviste en uniforme, a abattu un Palestinien de 28 ans, et grièvement blessé un autre. Il n’est toujours pas inculpé. Son père et son frère attendent, eux, d’être jugés pour l’attaque d’une famille palestinienne en 2025."
-  },
-  {
-    "id": "214241f15e989da41090e7e2f5694e92",
-    "source": "Mediapart",
-    "title": "Le Hezbollah confirme la mort de son chef militaire, tué par Israël au sud de Beyrouth",
-    "link": "https://www.mediapart.fr/journal/international/271226/le-hezbollah-confirme-la-mort-de-son-chef-militaire-tue-par-israel-au-sud-de-beyrouth",
-    "date": "Sun, 27 Dec 2026 10:26:04 +0100",
-    "summary": "Bilal Abou Issa a été tué samedi 26 décembre, dans l’attaque la plus proche de la capitale libanaise depuis l’arrivée au pouvoir de Gadi Eisenkot en Israël. Le mouvement pro-iranien a suspendu le blocage de l’aéroport pour ses funérailles, sans renoncer à sa mobilisation."
-  },
-  {
-    "id": "91442dd194a1b233faf2e7158e1a82d3",
+    "id": "49035a0f416c76977e96df79e327b531",
     "source": "Le Monde",
-    "title": "EN DIRECT, Cuba : Donald Trump annonce que les Etats-Unis ont mené « une frappe de précision » dans le port de La Havane",
-    "link": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-cuba-donald-trump-annonce-que-les-etats-unis-ont-mene-une-frappe-de-precision-dans-le-port-de-la-havane_6826037_3210.html",
-    "date": "Mon, 28 Dec 2026 08:29:03 +0100",
-    "summary": "L’armée américaine a « détruit » une installation militaire et un chantier naval, selon le président américain, lequel menace Cuba d’une « attaque beaucoup plus puissante » en cas de riposte."
+    "title": "EN DIRECT, Cuba : « Cuba n’attaquera jamais les Etats-Unis, mais nous ne renoncerons jamais à notre droit souverain de nous défendre », affirme le président Miguel Diaz-Canel",
+    "link": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-cuba-cuba-n-attaquera-jamais-les-etats-unis-mais-nous-ne-renoncerons-jamais-a-notre-droit-souverain-de-nous-defendre-affirme-le-president-miguel-diaz-canel_6826037_3210.html",
+    "date": "Mon, 28 Dec 2026 20:39:51 +0100",
+    "summary": "Le chef de l’Etat cubain s’est exprimé à la télévision cubaine avant de rejoindre une manifestation devant l’ambassade américaine à La Havane. Lors d’une conférence de presse, Donald Trump a justifié les bombardements de lundi matin sur La Havane et envisagé de « ne pas en rester là »."
   },
   {
-    "id": "6f1854a8c30c7a3343e7c31cfea47d7a",
+    "id": "c3a639c2ed40a6d5531ed5d5616ee185",
     "source": "Le Monde",
-    "title": "La France à l’heure du déclassement : enquête sur un modèle qui vacille",
-    "link": "https://www.lemonde.fr/politique/article/2026/12/28/la-france-a-l-heure-du-declassement-enquete-sur-un-modele-qui-vacille_6826021_823448.html",
-    "date": "Mon, 28 Dec 2026 05:29:37 +0100",
-    "summary": "« La peur du déclassement français » (1/10). De la désindustrialisation au recul des performances en matière d’éducation, en passant par la dette record et l’instabilité gouvernementale, de nombreux indicateurs alimentent un profond pessimisme quant à la situation française. Un contexte qui influence la campagne pour l’élection présidentielle de 2027."
+    "title": "« Où serons-nous en sécurité ? » : le regard de deux familles françaises, l’une de confession juive, l’autre musulmane, sur l’antisémitisme et le racisme",
+    "link": "https://www.lemonde.fr/societe/article/2026/12/28/ou-serons-nous-en-securite-le-regard-de-deux-familles-francaises-l-une-de-confession-juive-l-autre-musulmane-sur-l-antisemitisme-et-le-racisme_6826067_3224.html",
+    "date": "Mon, 28 Dec 2026 16:30:01 +0100",
+    "summary": "Trois générations racontent leurs craintes pour l’avenir de leurs proches dans une France où les actes contre les juifs et les musulmans se maintiennent à un niveau historiquement haut."
   },
   {
-    "id": "fbbf9ea9d4e4f15b1972dc8feebff472",
+    "id": "8d01cb3d232704699cf1b6cfa378d598",
     "source": "Le Monde",
-    "title": "En Israël, les citoyens arabes confrontés à un déferlement de racisme : « Nous nous attendons à voir des gens mourir dans les rues »",
-    "link": "https://www.lemonde.fr/international/article/2026/12/28/en-israel-les-citoyens-arabes-confrontes-a-un-deferlement-de-racisme-nous-nous-attendons-a-voir-des-gens-mourir-dans-les-rues_6826030_3210.html",
-    "date": "Mon, 28 Dec 2026 06:00:20 +0100",
-    "summary": "Depuis l’investiture du nouveau gouvernement, rendue possible par le soutien des formations politiques arabes, les agressions se multiplient en marge des manifestations de la droite radicale. Une stratégie de la tension assumée par le camp de l’ancien premier ministre Benyamin Nétanyahou."
+    "title": "Missile russe abattu en Finlande : Vladimir Poutine reconnaît la « responsabilité » de la Russie et évoque une erreur technique",
+    "link": "https://www.lemonde.fr/international/article/2026/12/28/missile-russe-abattu-en-finlande-vladimir-poutine-reconnait-la-responsabilite-de-la-russie-et-evoque-une-erreur-technique_6826073_3211.html",
+    "date": "Mon, 28 Dec 2026 18:39:37 +0100",
+    "summary": "Lors d’un appel à son initiative avec son homologue finlandais, Alexandre Stubb, le président de la Russie a « présenté ses excuses » à la Finlande. Le missile identifié comme russe par Helsinki, avait été abattu dans son espace aérien le 23 décembre."
   },
   {
-    "id": "4b084f212c76d8c9de988f6b3285886f",
+    "id": "00240a5cc4d99accb00c0de3052f73a4",
     "source": "Le Monde",
-    "title": "En frappant le Hezbollah, Israël s’invite au cœur de la crise libanaise",
-    "link": "https://www.lemonde.fr/international/article/2026/12/28/en-frappant-le-hezbollah-israel-s-invite-au-c-ur-de-la-crise-libanaise_6826041_3210.html",
-    "date": "Mon, 28 Dec 2026 09:23:09 +0100",
-    "summary": "La frappe lancée par l’Etat hébreu, samedi 26 décembre, qui a tué Mohammed Ali Charaf, le chef militaire du Hezbollah, non loin de Beyrouth, survient alors que le parti-milice chiite fait monter la pression sur le gouvernement libanais et intensifie son mouvement de contestation."
+    "title": "Après l’offensive lancée au Soudan par des paramilitaires en Ethiopie, le risque de l’escalade régionale",
+    "link": "https://www.lemonde.fr/afrique/article/2026/12/28/apres-l-offensive-lancee-au-soudan-par-des-paramilitaires-depuis-l-ethiopie-le-risque-de-l-escalade-regionale_6826082_3212.html",
+    "date": "Mon, 28 Dec 2026 18:49:38 +0100",
+    "summary": "Les combats se poursuivent depuis l’assaut du 25 décembre, lorsque des soldats des FSR venus d’Ethiopie ont ciblé une ville située à la frontière soudanaise. Le premier ministre éthiopien, Abiy Ahmed, nie pour l’heure l’implication de son pays."
   },
   {
-    "id": "e0c6786a3beefef3fcc7052fe2b586c3",
+    "id": "5e5346a0fa0311afb163b20c972a3b37",
     "source": "Le Monde",
-    "title": "Les Etats-Unis relancent la « guerre des fromages » en encourageant les imitations américaines de produits européens dans les pays tiers",
-    "link": "https://www.lemonde.fr/economie/article/2026/12/28/les-etats-unis-relancent-la-guerre-des-fromages-en-encourageant-les-imitations-americaines-de-produits-europeens-dans-les-pays-tiers_6826029_3234.html",
-    "date": "Mon, 28 Dec 2026 06:00:20 +0100",
-    "summary": "Promulgué le 23 décembre, le Farm Bill promeut l’exportation de plusieurs produits américains, en grande partie des fromages, sous des noms protégés en Europe, tels que le brie, le camembert ou le parmesan."
+    "title": "La cicatrice d’Eliane, 54 ans : « Je me sens “déventrée”. C’est affreux »",
+    "link": "https://www.lemonde.fr/intimites/article/2026/12/28/la-cicatrice-d-eliane-54-ans-je-me-sens-deventree-c-est-affreux_6826071_6190330.html",
+    "date": "Mon, 28 Dec 2026 17:40:19 +0100",
+    "summary": "« Dans la peau ». On a tous des cicatrices. Stigmates d’une chute, d’un accident, d’une maladie. Même refermées, ces blessures font désormais partie de notre identité. Eliane, enseignante originaire de Bretagne, vit depuis seize ans avec une balafre de 15 centimètres en travers du ventre."
   },
   {
-    "id": "32d816bd37a2de41bef5aa5c42992ecd",
+    "id": "2a8ae2406d48c59fec2f84e0b6474b49",
     "source": "Le Monde",
-    "title": "Stéphane Varupenne, comédien caméléon de la Comédie-Française : « Il y a toujours chez moi le syndrome de l’imposteur »",
-    "link": "https://www.lemonde.fr/culture/article/2026/12/28/stephane-varupenne-comedien-cameleon-de-la-comedie-francaise-il-y-a-toujours-chez-moi-le-syndrome-de-l-imposteur_6826028_3246.html",
-    "date": "Mon, 28 Dec 2026 06:00:20 +0100",
-    "summary": "A l’affiche de « Ruy Blas », pièce de Victor Hugo dont il incarne le rôle-titre avec une force saisissante, l’acteur de 44 ans est un pilier essentiel de la troupe."
+    "title": "Philippe Druillet, auteur de BD et artiste protéiforme : « J’espère avoir une petite place dans une éternité réduite »",
+    "link": "https://www.lemonde.fr/culture/article/2026/12/28/philippe-druillet-auteur-de-bd-et-artiste-proteiforme-j-espere-avoir-une-petite-place-dans-une-eternite-reduite_6826084_3246.html",
+    "date": "Mon, 28 Dec 2026 19:00:05 +0100",
+    "summary": "Malgré une créativité intacte, l’artiste qui a inspiré George Lucas se sent entravé par son âge et le deuil de son épouse. De rééditions en expositions, comme celle proposée par le Fonds Bilal jusqu’en mai 2027, l’univers unique qu’il a créé n’a pourtant jamais été autant été célébré et mis en valeur."
   },
   {
-    "id": "46d8490a20697e6ede8c8956c5008581",
+    "id": "c8bc0445eabd2fb428fb6bbad0888e59",
     "source": "Le Monde",
-    "title": "L’UE s’apprête à bannir le GNL russe, un embargo aux enjeux conséquents pour l’Europe et la Russie",
-    "link": "https://www.lemonde.fr/economie/article/2026/12/28/l-ue-s-apprete-a-bannir-le-gnl-russe-un-embargo-aux-enjeux-consequents-pour-l-europe-et-la-russie_6826031_3234.html",
-    "date": "Mon, 28 Dec 2026 06:12:00 +0100",
-    "summary": "A compter du 1ᵉʳ janvier, l’Union européenne arrêtera d’importer du gaz naturel liquéfié en provenance de Russie. Un embargo qui entraînera une redistribution complexe des cargaisons russes vers l’Asie et pourrait attiser les tensions sur un marché perturbé par la guerre au Moyen-Orient."
+    "title": "Disparition de Joy Valentin : le corps retrouvé dans un canal est « très probablement » celui de l’adolescente, annonce le parquet de Nancy, qui privilégie la thèse de l’accident",
+    "link": "https://www.lemonde.fr/societe/article/2026/12/28/disparition-de-joy-valentin-le-corps-retrouve-dans-un-canal-est-tres-probablement-celui-de-l-adolescente-annonce-le-parquet-de-nancy-qui-privilegie-la-these-de-l-accident_6826048_3225.html",
+    "date": "Mon, 28 Dec 2026 15:03:04 +0100",
+    "summary": "L’adolescente avait disparu dans la nuit du 23 au 24 décembre de son domicile de Bauzemont, un village proche de Nancy."
   },
   {
-    "id": "0c8b2c3c961ada8f3142ed6a9a12f7f4",
+    "id": "7d05e1dc1d188f0fa6d3b03ad0a84f7f",
     "source": "Le Monde",
-    "title": "Le Cameroun sidéré après la bousculade meurtrière lors d’un concert du rappeur français Tiakola",
-    "link": "https://www.lemonde.fr/international/article/2026/12/27/le-cameroun-sidere-apres-la-bousculade-meurtriere-lors-d-un-concert-du-rappeur-francais-tiakola_6825902_3210.html",
-    "date": "Sun, 27 Dec 2026 19:20:42 +0100",
-    "summary": "Au moins 21 personnes sont mortes samedi 26 décembre au cours d’un mouvement de foule qui s’est produit à l’entrée du stade de Yaoundé où devait se produire l’artiste. Après un autre concert à l’organisation défaillante en Côte d’Ivoire, l’artiste français a décidé d’annuler sa tournée en Afrique."
+    "title": "Nigeria : en pleine campagne présidentielle, les dons de nourriture tournent aux drames à répétition",
+    "link": "https://www.lemonde.fr/afrique/article/2026/12/28/nigeria-en-pleine-campagne-presidentielle-les-dons-de-nourriture-tournent-aux-drames-a-repetition_6826077_3212.html",
+    "date": "Mon, 28 Dec 2026 18:30:05 +0100",
+    "summary": "Au moins 52 personnes sont mortes dans des mouvements de foules, alors que beaucoup espéraient recevoir des dons alimentaires de responsables politiques. A trois semaines des élections présidentielle et législatives prévues le 16 janvier 2027, l’opposition accuse le pouvoir d’exploiter la pauvreté."
   },
   {
-    "id": "9450209145be61dc5708811d4ac15475",
+    "id": "dc8259564436108a653a7b561ed3022f",
     "source": "Le Monde",
-    "title": "Bangladesh : Sheikh Hasina, ancienne première ministre exilée en Inde, dit s’être vu interdire l’entrée dans son pays",
-    "link": "https://www.lemonde.fr/international/article/2026/12/28/bangladesh-sheikh-hasina-ancienne-premiere-ministre-exilee-en-inde-declare-vouloir-rentrer-dans-son-pays-pour-retablir-la-democratie_6826039_3210.html",
-    "date": "Mon, 28 Dec 2026 08:39:37 +0100",
-    "summary": "L’ancienne dirigeante de 79 ans, condamnée à mort par contumace pour crimes contre l’humanité dans son pays, affirme depuis plusieurs mois vouloir rentrer au Bangladesh. Elle est apparue publiquement à un poste-frontière pour la première fois depuis son exil, en 2024."
+    "title": "L’enseignement supérieur a accueilli 32 000 étudiants supplémentaires en 2025-2026",
+    "link": "https://www.lemonde.fr/campus/article/2026/12/28/l-enseignement-superieur-a-accueilli-32-000-etudiants-supplementaires-en-2025-2026_6826085_4401467.html",
+    "date": "Mon, 28 Dec 2026 19:00:03 +0100",
+    "summary": "Le secteur privé enregistre un recul inédit depuis dix ans, en lien avec les restrictions de prise en charge financière de l’apprentissage, selon une note statistique publiée par le ministère de l’enseignement supérieur."
   },
   {
-    "id": "625634f98fa31f5a678590d152a68d39",
+    "id": "45fc7223226fef2fa8f4ce8048c51b71",
     "source": "Le Monde",
-    "title": "Frais bancaires à l’étranger : les banques de réseau affûtent leurs offres",
-    "link": "https://www.lemonde.fr/argent/article/2026/12/28/frais-bancaires-a-l-etranger-les-banques-de-reseau-affutent-leurs-offres_6826027_1657007.html",
-    "date": "Mon, 28 Dec 2026 06:00:16 +0100",
-    "summary": "Options internationales et offres groupées, les banques de réseau multiplient les possibilités pour réduire les frais sur les paiements et retraits en devises, un terrain largement dominé par les banques en ligne."
+    "title": "Présidentielle 2027 : « Je vais devoir prendre part à ce match », affirme François Hollande sans pour autant annoncer sa candidature",
+    "link": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/28/presidentielle-2027-je-vais-devoir-prendre-part-a-ce-match-affirme-francois-hollande-sans-pour-autant-annoncer-sa-candidature_6826061_6205049.html",
+    "date": "Mon, 28 Dec 2026 15:27:14 +0100",
+    "summary": "« Je suis, d’une certaine manière, en réserve de la République », a encore affirmé l’ancien chef de l’Etat dans un podcast de « Paris Match », disant toutefois qu’il ne savait pas « encore quelle forme prendra » son engagement dans la présidentielle."
   },
   {
-    "id": "a5523008a5a72334a26e535a018b2fa1",
+    "id": "0d62be45b2c8c6b9ef6d06a73a63606c",
     "source": "Le Monde",
-    "title": "Finlande : l’engin volant abattu était bien un « missile russe Kh-101 », confirme l’enquête technique",
-    "link": "https://www.lemonde.fr/international/article/2026/12/27/finlande-l-engin-volant-abattu-etait-bien-un-missile-russe-kh-101-confirme-l-enquete-technique_6825904_3210.html",
-    "date": "Sun, 27 Dec 2026 20:48:54 +0100",
-    "summary": "Le 23 décembre, ce missile chargé d’explosifs avait pénétré dans l’espace aérien finlandais depuis la Russie, et avait été traqué pendant trente-cinq minutes par des avions de chasse F/A-18 Hornet avant d’être intercepté dans le centre du pays, à Pyhäjärvi."
+    "title": "Guillaume Letourneur, politiste : « Dans sa composition sociale, le RN ne reflète pas complètement la diversité de la France rurale »",
+    "link": "https://www.lemonde.fr/idees/article/2026/12/28/guillaume-letourneur-politiste-dans-sa-composition-sociale-le-rn-ne-reflete-pas-completement-la-diversite-de-la-france-rurale_6826032_3232.html",
+    "date": "Mon, 28 Dec 2026 06:30:08 +0100",
+    "summary": "Pour son livre « A la conquête de la “France des oubliés” », le chercheur a enquêté sur le fonctionnement interne du Rassemblement national dans le département de l’Yonne. Dans un entretien au « Monde », il révèle que les postes à responsabilité y sont rarement confiés à des militants issus des catégories populaires et des petites classes moyennes."
   },
   {
-    "id": "a126b23de05cc0a5961335aefe94a898",
+    "id": "4ab5106777b7d1b0a020beffbde474da",
     "source": "Le Monde",
-    "title": "Controverse autour de l’héritage des Qing, dernière dynastie chinoise",
-    "link": "https://www.lemonde.fr/international/article/2026/12/28/controverse-autour-de-l-heritage-des-qing-derniere-dynastie-chinoise_6825990_3210.html",
-    "date": "Mon, 28 Dec 2026 05:00:03 +0100",
-    "summary": "Des nationalistes chinois s’en sont pris sur Internet à l’histoire des Qing, d’origine mandchoue. Cette critique vient troubler la vision de grande nation multiethnique défendue par le pouvoir chinois actuel, qui a suspendu la sortie d’un film patriotique sur la conquête de Taïwan."
+    "title": "« Trump, le début de la fin » (5/7) : Donald Trump, main basse sur la culture",
+    "link": "https://www.lemonde.fr/podcasts/article/2026/12/28/trump-le-debut-de-la-fin-5-7-donald-trump-main-basse-sur-la-culture_6825989_5463015.html",
+    "date": "Mon, 28 Dec 2026 05:00:04 +0100",
+    "summary": "Huit journalistes du « Monde » décryptent l’ère Trump en podcast. Dans ce cinquième épisode, Michel Guerrin, rédacteur en chef au « Monde », s’intéresse à la politique culturelle de Donald Trump."
   },
   {
-    "id": "eb578bae3b9339f1a8708dcc51cf9505",
+    "id": "02284cfbdac2fb5bb81028083436d6bd",
     "source": "Le Monde",
-    "title": "Donald Trump juge « extrêmement néfaste et dangereuse » la loi restreignant les exportations de puces informatiques",
-    "link": "https://www.lemonde.fr/international/article/2026/12/28/donald-trump-juge-extremement-nefaste-et-dangereuse-la-loi-restreignant-les-exportations-de-puces-informatiques_6825955_3210.html",
-    "date": "Mon, 28 Dec 2026 02:08:10 +0100",
-    "summary": "Le président américain redoute notamment que ce texte, qu’il ne signera pas mais qu’il laissera « suivre son cours », sans mettre son veto, ne porte « gravement atteinte » aux relations entre Washington et Pékin."
+    "title": "Ultradroite : deux hommes condamnés à un an de prison avec sursis pour « violences volontaires » dans un bar du Gard proche du PCF",
+    "link": "https://www.lemonde.fr/societe/article/2026/12/28/ultradroite-deux-hommes-condamnes-a-un-an-de-prison-avec-sursis-pour-violences-volontaires-dans-un-bar-du-gard-proche-du-pcf_6826078_3224.html",
+    "date": "Mon, 28 Dec 2026 18:30:18 +0100",
+    "summary": "L’agression, en mai 2025, de bénévoles et de clients du bar associatif « Le Prolé » avait fait l’objet d’une « organisation préalable » des membres d’ultradroite, d’après le tribunal judiciaire d’Alès."
   },
   {
-    "id": "6863a15613a0f4f178e9a417c4fe91af",
+    "id": "69ad2d391122bd0d4b4985d0a3b6cf9c",
     "source": "Le Monde",
-    "title": "Disparition de Joy Valentin en Meurthe-et-Moselle : les recherches se poursuivent avec une vaste opération de vidange d’un canal",
-    "link": "https://www.lemonde.fr/societe/article/2026/12/27/disparition-de-joy-valentin-en-meurthe-et-moselle-les-recherches-se-poursuivent-avec-une-vaste-operation-de-vidange-d-un-canal_6825864_3225.html",
-    "date": "Sun, 27 Dec 2026 21:14:23 +0100",
-    "summary": "Le canal traversant la commune de Bauzemont, où les gendarmes ont découvert la trottinette électrique, la cigarette électronique ainsi que le téléphone portable de la mineure de 15 ans, est au centre de l’attention des enquêteurs."
+    "title": "A Leverkusen, en Allemagne, deux morts et plusieurs personnes portées disparues après l’effondrement d’un immeuble",
+    "link": "https://www.lemonde.fr/international/article/2026/12/28/en-allemagne-11-personnes-portees-disparues-apres-l-effondrement-d-un-immeuble_6826045_3210.html",
+    "date": "Mon, 28 Dec 2026 10:21:54 +0100",
+    "summary": "L’immeuble s’est écroulé tôt dans la matinée, et les secours ont pu sauver trois personnes des décombres. « Nous ne pouvons absolument rien dire sur la cause » de l’explosion, a déclaré le maire de Leverkusen."
   },
   {
-    "id": "44515d78b00b85926dcf9243b31334df",
+    "id": "af1804d6bd657db5d9298ff7d33234cc",
     "source": "Le Monde",
-    "title": "Le FMI solde son programme de prêts à l’Egypte et salue des progrès « satisfaisants » mais « inégaux »",
-    "link": "https://www.lemonde.fr/economie/article/2026/12/28/le-fmi-solde-son-programme-de-prets-a-l-egypte-et-salue-des-progres-satisfaisants-mais-inegaux_6826040_3234.html",
-    "date": "Mon, 28 Dec 2026 09:00:04 +0100",
-    "summary": "L’institution financière a débloqué un dernier prêt de 2,3 milliards de dollars dans le cadre d’un programme entamé en 2022. Si la croissance est solide, les vulnérabilités structurelles de l’économie égyptienne demeurent."
+    "title": "Parité : le président du conseil départemental de l’Eure, mis à l’amende pour avoir nommé trop de femmes, dénonce une décision contraire à « l’esprit de la loi »",
+    "link": "https://www.lemonde.fr/politique/article/2026/12/28/parite-le-president-du-conseil-departemental-de-l-eure-mis-a-l-amende-pour-avoir-nomme-trop-de-femmes-denonce-une-decision-contraire-a-l-esprit-de-la-loi_6826076_823448.html",
+    "date": "Mon, 28 Dec 2026 18:27:29 +0100",
+    "summary": "Une loi de 2012, remaniée en 2019, pose des conditions de parité entre hommes et femmes dans les nominations aux postes d’encadrement et de direction. Alexandre Rassaërt espère obtenir l’exonération de la pénalité financière de 90 000 euros."
   },
   {
     "id": "41a555e344b272ce50c7ca81a32b82c3",
     "source": "Libération",
-    "title": "EN DIRECT – Attaque contre Cuba : les Etats-Unis ont «détruit toutes les armes offensives» du régime, affirme Donald Trump",
+    "title": "EN DIRECT – Frappes américaines sur Cuba : Donald Trump invite Emmanuel Macron à «se concentrer sur la Révolution française»",
     "link": "https://www.liberation.fr/international/amerique/en-direct-les-etats-unis-ont-mene-une-frappe-de-precision-contre-cuba-annonce-donald-trump-20261228_66G4PTGA3JHCJCWPYF5QLQ7ZRE/",
-    "date": "Mon, 28 Dec 2026 08:51:13 +0000",
-    "summary": "Le président américain a annoncé ce lundi matin que l’armée a notamment mené une frappe contre une installation militaire au port de La Havane. Selon le chef du Pentagone, des drones d’attaque cubains «menaçaient les Etats-Unis»."
+    "date": "Mon, 28 Dec 2026 19:45:35 +0000",
+    "summary": "Les Etats-Unis ont mené ce lundi matin une attaque aérienne contre une installation militaire au port de La Havane. Le président français avait dénoncé une «violation du droit international» et appelé Washington à faire «preuve de retenue»."
   },
   {
-    "id": "12784669c6e08bed845e2307c4a90446",
+    "id": "db9b83151a7a483a2f37b5a133b229a6",
     "source": "Libération",
-    "title": "Bernard d’Ormale, ancien compagnon de «BB», présente ses excuses après des insultes homophobes contre Max Guazzini, président de la Fondation Brigitte-Bardot",
-    "link": "https://www.liberation.fr/culture/bernard-dormale-ancien-compagnon-de-bb-presente-ses-excuses-apres-des-insultes-homophobes-contre-max-guazzini-president-de-la-fondation-brigitte-bardot-20261228_YQRTQRA5Q5ADVCRFNH4UG2COBY/",
-    "date": "Mon, 28 Dec 2026 08:47:43 +0000",
-    "summary": "Une vidéo révélée par «le Figaro» montre l’octogénaire s’en prendre violemment à son interlocuteur, avec lequel il est en conflit depuis la mort de son ex-compagne. Des propos qu’il «regrette» dans un communiqué cité par BFM TV dimanche 27 décembre."
+    "title": "A La Havane, après les frappes des Etats-Unis : «Si Trump veut Cuba, qu’il vienne en paix»",
+    "link": "https://www.liberation.fr/international/amerique/a-la-havane-apres-les-frappes-des-etats-unis-si-trump-veut-cuba-quil-vienne-en-paix-20261228_4YWAAJZL2JCKXOCY3IS3GKPW3Q/",
+    "date": "Mon, 28 Dec 2026 19:27:50 +0000",
+    "summary": "La population, déjà étranglée par la crise économique et sociale, s’interroge sur l’avenir de l’île face aux pressions militaires des Etats-Unis, rendues concrètes par le bombardement d’un site militaire dans la capitale ce lundi 28 décembre."
   },
   {
-    "id": "69152b737a3a8e5a55752ab28e9d7811",
+    "id": "4a0b415c6b1140000c4477fda846d314",
     "source": "Libération",
-    "title": "Présidentielle 2027 : David Lisnard propose le retour du septennat, renouvelable une fois",
-    "link": "https://www.liberation.fr/politique/elections/presidentielle-2027-david-lisnard-propose-le-retour-du-septennat-renouvelable-une-fois-20261228_ZUIGGIKKEJB55FDLWSIZNQN2YU/",
-    "date": "Mon, 28 Dec 2026 08:45:55 +0000",
-    "summary": "Dans un entretien à la revue Le Grand Continent ce lundi 28 décembre, le candidat Nouvelle Energie a précisé sa feuille de route politique, qui prévoit également d’interdire le Syndicat de la magistrature et le port du voile pour les jeunes mineures."
+    "title": "La relation Cuba-Etats-Unis : un an de négociations et toujours pas d’issue visible",
+    "link": "https://www.liberation.fr/international/amerique/la-relation-cuba-etats-unis-un-an-de-negociations-et-toujours-pas-dissue-visible-20261228_PQDDZX4BINBMFPD6H4UAJRPWRI/",
+    "date": "Mon, 28 Dec 2026 19:19:00 +0000",
+    "summary": "Washington a pensé, un peu vite, que la recette qui lui avait réussi au Venezuela pouvait être dupliquée sur l’île, jusqu’à y mener des frappes ce lundi 28 décembre. C’est mal connaître l’histoire et le peuple cubains."
   },
   {
-    "id": "d4e74168b71d3863479b681553f27734",
+    "id": "75e39fcd36893374c3ee65ffd09aa82d",
     "source": "Libération",
-    "title": "Présidentielle 2027 : la démocratie, ça se vit, et c’est maintenant qu’il faut la faire vivre ! par Marshall Ganz",
-    "link": "https://www.liberation.fr/idees-et-debats/opinions/presidentielle-2027-la-democratie-ca-se-vit-et-cest-maintenant-quil-faut-la-faire-vivre-par-marshall-ganz-20261228_NJRAJKMV2NBLJNQVHVFHQYGRGM/",
-    "date": "Mon, 28 Dec 2026 07:55:08 +0000",
-    "summary": "Alors que la France est en pleine présidentielle, Marshall Ganz, qui a conçu l’organisation de terrain de la campagne d’Obama en 2008, partage avec ses amis français son expérience autour de deux manières distinctes de faire de la politique : le «marketing» basé sur les données ou «l’organizing» qui se fonde sur les personnes. Une seule est démocratique."
+    "title": "Frappes sur Cuba : le dernier coup bas de Donald Trump",
+    "link": "https://www.liberation.fr/idees-et-debats/editorial/frappes-sur-cuba-le-dernier-coup-bas-de-donald-trump-20261228_IRUKAP2TYJABHDZL746SJDJJYU/",
+    "date": "Mon, 28 Dec 2026 19:13:48 +0000",
+    "summary": "Pour la première fois depuis 1961, des avions de combat américains ont bombardé Cuba dans la nuit du dimanche 27 à ce lundi 28 décembre. Un nouveau bras d’honneur du président américain au droit international."
   },
   {
-    "id": "dfb68166d1462c39f35adb3f96bb1308",
+    "id": "5a125d3f664943920f79942b951d3ed7",
     "source": "Libération",
-    "title": "Marche antiraciste, accident de manège, présidentielle en Serbie… L’actu de ce lundi 28 décembre au matin",
-    "link": "https://www.liberation.fr/international/europe/marche-antiraciste-accident-de-manege-presidentielle-en-serbie-lactu-de-ce-lundi-28-decembre-au-matin-20261228_CJZHZKGNUNF3RFTBYEI47YTDZE/",
-    "date": "Mon, 28 Dec 2026 07:09:51 +0000",
-    "summary": "La rédaction de «Libération» compile les principales infos du jour"
+    "title": "Mort à 114 ans de Madeleine Dellamonica, doyenne des Français",
+    "link": "https://www.liberation.fr/societe/mort-a-114-ans-de-madeleine-dellamonica-doyenne-des-francais-20261228_UIHTZVT2PNC7LK6QCP3J5DEAII/",
+    "date": "Mon, 28 Dec 2026 19:10:28 +0000",
+    "summary": "L’égyptologue s’est éteinte au Vésinet, dans les Yvelines, où elle vivait depuis quelques années. Les centenaires sont de plus en plus nombreux en France."
   },
   {
-    "id": "8a40412b09996e018a8fcaf4ee4a5262",
+    "id": "5f652a53e31aa5fb87d5fcb80bce1d41",
     "source": "Libération",
-    "title": "Cyberattaque contre Mistral AI : enquête en cours à la section cybercriminalité du parquet de Paris",
-    "link": "https://www.liberation.fr/economie/economie-numerique/le-champion-francais-de-lintelligence-artificielle-mistral-ai-victime-dune-cyberattaque-20261227_RJ4GHAD7QZELFAG5DJ5K47J3FM/",
-    "date": "Mon, 28 Dec 2026 07:06:37 +0000",
-    "summary": "Lee champion français de l’intelligence artificielle a reconnu auprès de «Libération» «l’accès non autorisé de tiers» à «une part très mineure de son infrastructure». La faille pourrait remonter à plusieurs semaines, selon le site spécialisé FrenchBreaches."
+    "title": "«Soleil et Lune»: rencontre sur la palette Terre entre Andreas Eriksson et Ivan Aguéli",
+    "link": "https://www.liberation.fr/culture/soleil-et-lune-rencontre-sur-la-palette-terre-entre-andreas-eriksson-et-ivan-agueli-20261228_TL52AZH4LFA2FCTBK76SHSZOAQ/",
+    "date": "Mon, 28 Dec 2026 19:00:00 +0000",
+    "summary": "Dans l’exposition que lui consacre l’Institut suédois, Andreas Eriksson met en regard ses tableaux, massifs et caverneux, avec ceux de son lointain ancêtre peu connu, voyageur mystique assoiffé de couleurs."
   },
   {
-    "id": "513101829b958daa85f59d2f6f7039a2",
+    "id": "f24e98c1fe462669556b846fe55ad89a",
     "source": "Libération",
-    "title": "Une fillette de 6 ans meurt dans un accident de manège la Grande-Motte, deux personnes en garde à vue",
-    "link": "https://www.liberation.fr/societe/une-fillette-de-6-ans-meurt-dans-un-accident-de-manege-a-la-grande-motte-20261227_AHS4WI7TRFAXRHFZDFEGDYP27Y/",
-    "date": "Mon, 28 Dec 2026 06:48:11 +0000",
-    "summary": "La jeune victime serait tombée d’un manège de type «chenille», avant d’être percutée par un wagon. Une enquête a été ouverte pour homicide involontaire, et le responsable de la sécurité ainsi que le propriétaire du manège ont été placés en garde à vue."
+    "title": "Frappes américaines : «Trump peut difficilement présenter Cuba comme une menace aussi grande que l’Iran»",
+    "link": "https://www.liberation.fr/international/amerique/frappes-americaines-trump-peut-difficilement-presenter-cuba-comme-une-menace-aussi-grande-que-liran-20261228_4UTCETM35NFO5PS6ZJBHAGPHQ4/",
+    "date": "Mon, 28 Dec 2026 18:58:12 +0000",
+    "summary": "Pour l’historien des Etats-Unis Olivier Burtin, Donald Trump a peut-être voulu s’offrir un dernier coup d’éclat avant la prise de contrôle du Congrès par les démocrates. Mais si le régime castriste se maintient, le président pourrait décevoir une partie de ses soutiens."
   },
   {
-    "id": "3a6b92ce8e2f745134d3f6e54edb1ec6",
+    "id": "f701bedae42122b83330126f9a64a474",
     "source": "Libération",
-    "title": "Ghosting : «Cette disparition réveille une blessure ancienne, vieille de quarante ans»",
-    "link": "https://www.liberation.fr/lifestyle/intimites/ghosting-cette-disparition-reveille-une-blessure-ancienne-vieille-de-quarante-ans-20261228_43BLXELZG5HMZMTORELOESTNQM/",
-    "date": "Mon, 28 Dec 2026 06:06:00 +0000",
-    "summary": "Du jour au lendemain, il ou elle cesse de répondre, sans la moindre explication. Dans le septième épisode, Barbara nous raconte comment son amant Pierre a rompu tout contact après presque neuf années de relation."
+    "title": "Présidentielle : sur les institutions, David Lisnard dit tout et son contraire, et plutôt deux fois qu’une",
+    "link": "https://www.liberation.fr/politique/elections/presidentielle-sur-les-institutions-david-lisnard-dit-tout-et-son-contraire-et-plutot-deux-fois-quune-20261228_H7X2YVFZ7RBWPNJPTP5RQUG2QE/",
+    "date": "Mon, 28 Dec 2026 18:29:27 +0000",
+    "summary": "Dans une interview au «Grand Continent» publiée ce lundi 28 décembre, le candidat Nouvelle Energie présente une vision de l’exercice du pouvoir bien floue… mais qui dessine, déjà, un pouvoir exécutif puissant flanqué de pouvoirs législatif et judiciaire affaiblis."
   },
   {
-    "id": "d18097c55e36d9afcdc314bbd28beed0",
+    "id": "ed983499fcd2785243562731ff51e477",
     "source": "Libération",
-    "title": "Grippe, Covid et bronchiolite : «Nous sommes capables de beaucoup mieux nous armer pour protéger la population»",
-    "link": "https://www.liberation.fr/societe/sante/grippe-covid-et-bronchiolite-nous-sommes-capables-de-beaucoup-mieux-nous-armer-pour-proteger-la-population-20261228_D25WEXC36ZCKVEW3A55232N67Q/",
-    "date": "Mon, 28 Dec 2026 05:50:00 +0000",
-    "summary": "Ancien directeur général de Santé publique France, le médecin François Bourdillon estime que le pays peut encore faire beaucoup mieux sur le front de la vaccination et de la prévention, rappelant au gouvernement que cette dernière «ne se résume pas à de la communication institutionnelle»."
+    "title": "Missile abattu en Finlande : Poutine reconnaît la responsabilité de la Russie et évoque une «défaillance technique»",
+    "link": "https://www.liberation.fr/international/europe/missile-abattu-en-finlande-poutine-reconnait-la-responsabilite-de-la-russie-et-evoque-une-defaillance-technique-20261228_YAKI6NGM75DTHNU7EAOPUJPNSU/",
+    "date": "Mon, 28 Dec 2026 18:11:58 +0000",
+    "summary": "Lors d’un entretien téléphonique avec son homologue finlandais, ce lundi 28 décembre, le chef du Kremlin a reconnu l’origine russe du projectile intercepté cinq jours plus tôt et a présenté ses excuses. Une enquête est toujours en cours en Finlande."
   },
   {
-    "id": "15d0d4289c4442a9cfc11c0c27ba3859",
+    "id": "631c98faa1c78d8442d239858ba6b0c3",
     "source": "Libération",
-    "title": "Avec le quartet AMG, le jazz dans la fleur du partage",
-    "link": "https://www.liberation.fr/culture/musique/avec-amg-le-jazz-dans-la-fleur-du-partage-20261228_5TDDCHNDPBBANCX23ECP433ZCQ/",
-    "date": "Mon, 28 Dec 2026 05:28:00 +0000",
-    "summary": "Rencontre avec les quatre jeunes Français, qui ont forgé leur son entre les clubs et le conservatoire, toujours dans un esprit collectif."
+    "title": "«Diktat de la force» contre Cuba et «programme impérialiste» : la communauté internationale condamne «l’agression» des Etats-Unis",
+    "link": "https://www.liberation.fr/international/amerique/diktat-de-la-force-contre-cuba-et-programme-imperialiste-la-communaute-internationale-condamne-lagression-des-etats-unis-20261228_2N6WPP3V3JABZETTCNPWBYTX2M/",
+    "date": "Mon, 28 Dec 2026 17:48:26 +0000",
+    "summary": "Les frappes ordonnées par Donald Trump ce lundi 28 décembre suscitent de vives inquiétudes à travers le monde. Parmi les rares soutiens de Washington, le président d’extrême droite de Colombie, qui a salué l’intervention militaire."
   },
   {
-    "id": "18674a17eba932f5df02d470de1e281d",
+    "id": "bc26bf5358a2bcb3b1ae4f1a514dfabb",
     "source": "Libération",
-    "title": "Hantavirus, cafards, Master poulet, aura… Les mots de l’année 2026",
-    "link": "https://www.liberation.fr/plus/numeros-speciaux/hantavirus-cafards-master-poulet-aura-les-mots-de-lannee-2026-20261228_K4GIVM452NAL7NUYGFFFOCVAUU/",
-    "date": "Mon, 28 Dec 2026 05:16:00 +0000",
-    "summary": "Quel lien entre «slopaganda», «cadmium» et «for sure» ? Ce sont des mots qui ont marqué l’actualité de l’année écoulée. Tour d’horizon."
+    "title": "Disparition de Joy Valentin : le corps retrouvé dans un canal est «très probablement» celui de l’adolescente, selon le parquet",
+    "link": "https://www.liberation.fr/societe/police-justice/disparition-de-joy-valentin-les-plongeurs-reprennent-leurs-recherches-20261228_ILWGNY6HJRHQDOMFID53FLTTQE/",
+    "date": "Mon, 28 Dec 2026 17:37:50 +0000",
+    "summary": "La jeune fille de 15 ans avait quitté le domicile familial à Bauzemont (Meurthe-et-Moselle) dans la nuit du 23 au 24 décembre. Les enquêteurs privilégient la piste de l’accident. Une autopsie du corps découvert ce lundi 28 décembre doit être pratiquée mardi matin."
   },
   {
-    "id": "1251e121aa874ad2f686de9bf6fa8ff8",
+    "id": "e8e9c338e0b894f2c9c62c3a9730394c",
     "source": "Libération",
-    "title": "Entre arrêt des aides financières et euroscepticisme, l’Ukraine redoute la victoire de Marine Le Pen",
-    "link": "https://www.liberation.fr/international/europe/entre-arret-des-aides-financieres-et-euroscepticisme-lukraine-redoute-la-victoire-de-marine-le-pen-20261228_ADD3APC345CN3K73WPJKUH6IIU/",
-    "date": "Mon, 28 Dec 2026 05:12:00 +0000",
-    "summary": "La candidate du Rassemblement national est perçue avec une grande méfiance à Kyiv. En cas d’accession au pouvoir en 2027, la population ukrainienne s’attend à de nouvelles difficultés."
+    "title": "Série de cyberattaques : les francs-maçons de la Grande Loge de France à leur tour victimes d’un piratage",
+    "link": "https://www.liberation.fr/societe/police-justice/serie-de-cyberattaques-les-francs-macons-de-la-grande-loge-de-france-a-leur-tour-victimes-dun-piratage-20261228_YRXVBXGMKJCRHMNDQT7MN62HAE/",
+    "date": "Mon, 28 Dec 2026 16:55:54 +0000",
+    "summary": "Le groupe LunarisSec revendique l’accès à quelque 37 000 documents sur lesquels figurent notamment des données personnelles. L’obédience maçonnique confirme mais ne communique pas sur l’ampleur exacte du piratage."
   },
   {
-    "id": "4e997892205069fa6b11abe294168c3b",
+    "id": "9b9fe46ac499803ab6f421616287b51f",
     "source": "Libération",
-    "title": "Pour le couple franco-allemand, l’arrivée de Marine Le Pen au pouvoir serait le «pire des scénarios»",
-    "link": "https://www.liberation.fr/international/europe/pour-le-couple-franco-allemand-larrivee-de-marine-le-pen-au-pouvoir-serait-le-pire-des-scenarios-20261228_BAEDOA5RYFG7NHMX3WKPYZJQJU/",
-    "date": "Mon, 28 Dec 2026 05:07:00 +0000",
-    "summary": "La perspective de la victoire de la candidate d’extrême droite à l’élection présidentielle française de 2027 pousse les responsables allemands à envisager une recomposition de leurs alliances européennes."
+    "title": "Attaque américaine à Cuba, disparition de Joy, paracétamol «made in France»… L’actu de ce lundi 28 décembre",
+    "link": "https://www.liberation.fr/international/europe/attaque-americaine-a-cuba-disparition-de-joy-paracetamol-made-in-france-lactu-de-ce-lundi-28-decembre-20261228_HNSLKOV2IJERVHGQQ5XENHZJNU/",
+    "date": "Mon, 28 Dec 2026 16:50:17 +0000",
+    "summary": "La rédaction de «Libération» récapitule les principales actualités du jour."
   },
   {
-    "id": "34d0b508825379e5e9846298f9bdd94a",
+    "id": "54e6ca2f37f79285b77551bc72ed48e0",
     "source": "Libération",
-    "title": "Transformer la Commission européenne en «secrétariat» : le RN prêt au bras de fer avec Bruxelles",
-    "link": "https://www.liberation.fr/politique/elections/transformer-la-commission-europeenne-en-secretariat-le-rn-pret-au-bras-de-fer-avec-bruxelles-20261228_QZ3VOYYNGNE2DFAC5I7S4QJNCM/",
-    "date": "Mon, 28 Dec 2026 04:19:00 +0000",
-    "summary": "En cas d’arrivée à l’Elysée, Marine Le Pen entend remodeler l’architecture européenne et réduire drastiquement le rôle de son organe exécutif. Une ambition qui pourrait se heurter à d’importants obstacles institutionnels et politiques."
+    "title": "Plus d’une vingtaine de morts lors d’un concert de Tiakola au Cameroun : l’organisation et des militaires mis en cause",
+    "link": "https://www.liberation.fr/international/afrique/plus-dune-vingtaine-de-morts-lors-dun-concert-de-tiakola-au-cameroun-lorganisation-et-des-militaires-mis-en-cause-20261228_UPVXCRUPFRHSDOUCXOCL2KFP3M/",
+    "date": "Mon, 28 Dec 2026 16:47:14 +0000",
+    "summary": "Après le mouvement de foule mortel survenu samedi 26 décembre en marge de l’événement, les témoignages de participants et les premiers éléments de l’enquête révèlent notamment qu’un nombre trop important de billets ont été vendus."
   },
   {
-    "id": "fd12c77a91e128d8085a6096429ff216",
+    "id": "613d814d360528c06cdf1e9791ad5262",
     "source": "Libération",
-    "title": "En Serbie, le candidat Radomir Saicic scelle la victoire de la Liste étudiante",
-    "link": "https://www.liberation.fr/international/europe/en-serbie-le-candidat-radomir-saicic-scelle-la-victoire-de-la-liste-etudiante-20261227_AJHMU4VBXRF4XMV7X4DGQ57VYQ/",
-    "date": "Sun, 27 Dec 2026 22:23:48 +0000",
-    "summary": "Sans surprise et avec une faible participation, Radomir Saicic a confortablement été élu Président de Serbie, un poste honorifique, deux mois après la victoire de la Liste étudiante aux législatives, qui le soutenait."
+    "title": "Au Frac Auvergne, pour la mue de l’art",
+    "link": "https://www.liberation.fr/culture/au-frac-auvergne-pour-la-mue-de-lart-20261228_DTAQRXKUE5D65F2ZNA72CYOVNM/",
+    "date": "Mon, 28 Dec 2026 16:47:00 +0000",
+    "summary": "Créatures légendaires, matière mouvante, contours liquéfiés… A Clermont-Ferrand, l’exposition «les Mues éternelles» dessine, à travers des accrochages harmonieux, toute l’instabilité du monde."
   },
   {
-    "id": "5298fe38ccdbc44f54a53fd6e19b7c5e",
+    "id": "5d5d56ba852e9c5daa60f37449491df0",
     "source": "BFMTV",
-    "title": "Nicolas Sarkozy et le patron de Telegram figurent parmi ses clients: un grand cabinet d'avocats parisien victime d'une cyberattaque",
-    "link": "https://www.bfmtv.com/tech/cybersecurite/nicolas-sarkozy-et-le-patron-de-telegram-figurent-parmi-ses-clients-un-grand-cabinet-d-avocats-parisien-victime-d-une-cyberattaque_AD-202612280186.html",
-    "date": "Mon, 28 Dec 2026 08:58:10 GMT",
-    "summary": "Le cabinet d'avocats Darrois Villey Maillot Brochier a confirmé avoir été victime d'une cyberattaque après les informations révélées par la plateforme FrenchBreaches. Il n'a cependant pas donné de détails sur les données dérobées.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/xflqTmW0XMesZYeZSIX8RHID5wI=/4x67:1252x769/800x0/images/-457686.jpg\" />"
+    "title": "Frappes américaines à Cuba: \"Donald Trump fait exactement le contraire de ce qu'il avait annoncé lors de sa 2e campagne présidentielle\", affirme Bruno Tertrais",
+    "link": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-frappes-americaines-a-cuba-donald-trump-fait-exactement-le-contraire-de-ce-qu-il-avait-annonce-lors-de-sa-2e-campagne-presidentielle-affirme-bruno-tertrais_VN-202612280475.html",
+    "date": "Mon, 28 Dec 2026 19:48:23 GMT",
+    "summary": "Après plusieurs jours de montée de tension entre les États-Unis et Cuba, Donald Trump s'est félicité lundi 28 décembre d'avoir mené \"des attaques de précision\" et atteint les objectifs américains, menaçant La Havane de représailles en cas de riposte et assurant qu'il ira \"jusqu'au bout\".<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/38i6z9Pyls0qHLq9Jyjvuo3NfqE=/0x0:1280x720/800x0/images/Frappes-americaines-a-Cuba-Donald-Trump-fait-exactement-le-contraire-de-ce-qu-il-avait-annonce-lors-de-sa-2e-campagne-presidentielle-affirme-Bruno-Tertrais-2408116.jpg\" />"
+  },
+  {
+    "id": "a112a46023fb080fa926267a632b3550",
+    "source": "BFMTV",
+    "title": "Frappes à Cuba: le président cubain dénonce \"un génocide\" contre son peuple",
+    "link": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-frappes-a-cuba-le-president-cubain-denonce-un-genocide-contre-son-peuple_VN-202612280474.html",
+    "date": "Mon, 28 Dec 2026 19:46:12 GMT",
+    "summary": "Après plusieurs jours de montée de tension entre les États-Unis et Cuba, Donald Trump s'est félicité lundi 28 décembre d'avoir mené \"des attaques de précision\" et atteint les objectifs américains, menaçant La Havane de représailles en cas de riposte et assurant qu'il ira \"jusqu'au bout\".<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/aqfjE2XaZIJSfHILn56psEyuvQE=/0x0:1280x720/800x0/images/Frappes-a-Cuba-le-president-cubain-denonce-un-genocide-contre-son-peuple-2408114.jpg\" />"
+  },
+  {
+    "id": "26628d47bb1e2bf58cd22b276ec4095e",
+    "source": "BFMTV",
+    "title": "Frappes américaines sur Cuba: repérage, planification, exécution... Le récit de l'attaque minute par minute",
+    "link": "https://www.bfmtv.com/international/amerique-nord/etats-unis/frappes-americaines-sur-cuba-reperage-planification-execution-le-recit-de-l-attaque-minute-par-minute_AV-202612280472.html",
+    "date": "Mon, 28 Dec 2026 19:35:09 GMT",
+    "summary": "Dans la nuit du dimanche 27 au lundi 28 décembre, les États-Unis ont lancé des frappes sur Cuba. Lors d'une conférence de presse, Dan Caine, le chef d'état-major des armées des États-Unis, a détaillé le déroulement des opérations. \n<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/1VZRRcqEwSkO8CyB-WbUCnvDpUU=/0x0:2048x1152/800x0/images/Le-drapeau-de-Cuba-flottant-devant-l-ambassade-des-Etats-Unis-a-La-Havane-janvier-2025-2204534.jpg\" />"
+  },
+  {
+    "id": "10a0b65f671c706ed2f282f0ec00a50e",
+    "source": "BFMTV",
+    "title": "Frappes américaines sur Cuba: le président cubain dénonce \"un génocide\"",
+    "link": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-frappes-americaines-sur-cuba-le-president-cubain-denonce-un-genocide_VN-202612280471.html",
+    "date": "Mon, 28 Dec 2026 19:32:43 GMT",
+    "summary": "Après plusieurs jours de montée de tension entre les États-Unis et Cuba, Donald Trump s'est félicité lundi 28 décembre d'avoir mené \"des attaques de précision\" et atteint les objectifs américains, menaçant La Havane de représailles en cas de riposte et assurant qu'il ira \"jusqu'au bout\".<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/CdHxjNgzpZa60a1iQEqPC3JGPmo=/0x0:1280x720/800x0/images/Frappes-americaines-sur-Cuba-le-president-cubain-denonce-un-genocide-2408108.jpg\" />"
   },
   {
     "id": "8dcdbe495d4033962b7adabcc8224192",
     "source": "BFMTV",
-    "title": "DIRECT. Frappes américaines contre Cuba: Donald Trump menace d'une attaque \"bien plus puissante et sévère\" en cas de riposte",
+    "title": "DIRECT. Frappes américaines sur Cuba: le président cubain, Miguel Diaz-Canel, affirme que l'île \"n'attaquera jamais\" les États-Unis",
     "link": "https://www.bfmtv.com/international/amerique-latine/direct-frappe-americaine-contre-cuba-donald-trump-menace-d-une-attaque-bien-plus-puissante-et-severe-en-cas-de-riposte_LN-202612280130.html",
     "date": "Mon, 28 Dec 2026 07:43:27 GMT",
-    "summary": "Après plusieurs jours de montée de tension entre les États-Unis et Cuba, Donald Trump a annoncé ce lundi 28 décembre avoir ordonné \"une frappe de précision\" contre l'île. Le président américain a également promis \"une attaque bien plus puissante et sévère\" si La Havane venait à riposter.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/F_bnrnSmbjxsW_4-zAlCcrtII4A=/14x196:2046x1339/800x0/images/Donald-Trump-2358025.jpg\" />"
+    "summary": "Après plusieurs jours de montée de tension entre les États-Unis et Cuba, Donald Trump s'est félicité lundi 28 décembre d'avoir mené \"des attaques de précision\" et atteint les objectifs américains, menaçant La Havane de représailles en cas de riposte et assurant qu'il ira \"jusqu'au bout\".<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/LC9whDUXoCSyc95etl7NhX3wHrA=/7x123:2039x1266/800x0/images/Miguel-Diaz-Canel-2288154.jpg\" />"
   },
   {
-    "id": "ebf857b53d7a68687f9dda8f500b74c8",
+    "id": "661d67f47ed9202d2616279c5de93db1",
     "source": "BFMTV",
-    "title": "Le prix du paracétamol \"Made in France\" sera revalorisé de 6 centimes: le gouvernement annonce que les premières boîtes de médicaments arriveront dès juillet dans les pharmacies",
-    "link": "https://www.bfmtv.com/economie/economie-social/le-prix-du-paracetamol-made-in-france-sera-revalorise-de-6-centimes-le-gouvernement-annonce-que-les-premieres-boites-de-medicaments-arriveront-des-juillet-dans-les-pharmacies_AD-202612280184.html",
-    "date": "Mon, 28 Dec 2026 08:49:32 GMT",
-    "summary": "Un accord a été finalisé vendredi dernier entre l'État, le chimiste Seqens et les laboratoires Opella et Upsa, qui \"s'engagent à acheter pendant cinq ans le principe actif (du paracétamol) produit en France\", a indiqué le ministre de l'industrie, Sébastien Martin. Son prix sera revalorisé de 6 centimes pour les industriels.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/g29kakM4H2XbRrNZ6Jcy1ZK6LoY=/0x6:1232x699/800x0/images/-316127.jpg\" />"
+    "title": "Le service de consultation du plan cadastral victime d'un vol de données, annonce le ministère de l'Économie",
+    "link": "https://www.bfmtv.com/tech/cybersecurite/le-service-de-consultation-du-plan-cadastral-victime-d-un-vol-de-donnees-annonce-le-ministere-de-l-economie_AD-202612280468.html",
+    "date": "Mon, 28 Dec 2026 19:31:23 GMT",
+    "summary": "Une intrusion informatique visant le service de consultation du plan cadastral a été détectée dans la nuit du 23 au 24 décembre, a annoncé Bercy lundi. Les données dérobées pourraient concerner les comptes utilisateurs ainsi que des informations sur les parcelles, les biens immobiliers et leurs propriétaires. L’ampleur de la fuite reste à déterminer. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/yOb27CKvdEhYZqr5kre9N60Ze-g=/0x0:2048x1152/800x0/images/Bercy-ministere-2343193.jpg\" />"
   },
   {
-    "id": "a372e0c504ec05a3d92e209afacfdf7c",
+    "id": "5401459ea35ada7d16271e8f93880d58",
     "source": "BFMTV",
-    "title": "Des chars des années 1960, des avions de chasse cloués au sol et d'anciens chalutiers transformés en navires de guerre: mais avec quelle armée Cuba pourrait-elle résister à Trump?",
-    "link": "https://www.bfmtv.com/economie/entreprises/defense/des-chars-des-annees-1960-des-avions-de-chasse-cloues-au-sol-et-d-anciens-chalutiers-transformes-en-navires-de-guerre-mais-avec-quelle-armee-cuba-pourrait-elle-resister-a-trump_AN-202612280180.html",
-    "date": "Mon, 28 Dec 2026 08:43:34 GMT",
-    "summary": "Alors que les États-Unis ont mené une frappe \"de précision\" contre une installation militaire de Cuba, l'île apparaît militairement très vulnérable. Mais drones iraniens et stations d'écoute chinoises pourraient offrir à La Havane des capacités de nuisance susceptibles de compliquer les plans de Washington. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/2bqyQ2olmTt6wCkzgQIikiGvlro=/0x0:2048x1152/800x0/images/Cuba-Armee-BFM-BUSINESS-ECONOMIE-2405235.jpg\" />"
+    "title": "Frappes à Cuba: Donald Trump tacle Emmanuel Macron et lui conseille de “se concentrer” sur la France",
+    "link": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-frappes-a-cuba-donald-trump-tacle-emmanuel-macron-et-lui-conseille-de-se-concentrer-sur-la-france_VN-202612280466.html",
+    "date": "Mon, 28 Dec 2026 19:26:45 GMT",
+    "summary": "Donald Trump tacle Emmanuel Macron, qui a dénoncé une \"violation du droit international\", et lui conseille de \"se concentrer\" sur la France<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/KtL_G-QB8jBvYsI_VH38hFwpUig=/0x0:1280x720/800x0/images/Frappes-a-Cuba-Donald-Trump-tacle-Emmanuel-Macron-et-lui-conseille-de-se-concentrer-sur-la-France-2408103.jpg\" />"
   },
   {
-    "id": "6832b3bc2801eb6681862e4116f4ac6a",
+    "id": "3c6d06d1142378292d1c736ccbab931d",
     "source": "BFMTV",
-    "title": "Candidat des étudiants, novice en politique... Qui est Radomir Saicic, le nouveau président élu en Serbie?",
-    "link": "https://www.bfmtv.com/international/europe/candidat-des-etudiants-novice-en-politique-qui-est-radomir-saicic-le-nouveau-president-elu-en-serbie_AD-202612280177.html",
-    "date": "Mon, 28 Dec 2026 08:41:09 GMT",
-    "summary": "La Serbie a élu dès le premier tour comme nouveau président le candidat de la Liste étudiante, déjà majoritaire au Parlement, à l'issue d'un scrutin qui a peu mobilisé après la dramatique explosion d'une usine d'armement il y a quinze jours.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/hY9rQFHgBzcefnxgHtd8ofxf4IY=/0x131:2048x1283/800x0/images/Radomir-Saicic-apres-avoir-revendique-sa-victoire-aux-elections-en-Serbie-a-Belgrade-le-27-decembre-2026-2407837.jpg\" />"
+    "title": "Fabien Roussel, candidat PCF à la présidentielle: \"Le seul tyran aujourd'hui que nous avons et qui est dangereux, c'est celui qui dirige les États-Unis\"",
+    "link": "https://www.bfmtv.com/replay-emissions/100-mabrouk/video-fabien-roussel-candidat-pcf-a-la-presidentielle-le-seul-tyran-aujourd-hui-que-nous-avons-et-qui-est-dangereux-c-est-celui-qui-dirige-les-etats-unis_VN-202612280464.html",
+    "date": "Mon, 28 Dec 2026 19:21:47 GMT",
+    "summary": "Après plusieurs jours de montée de tension entre les États-Unis et Cuba, Donald Trump s'est félicité lundi 28 décembre d'avoir mené \"des attaques de précision\" et atteint les objectifs américains, menaçant La Havane de représailles en cas de riposte et assurant qu'il ira \"jusqu'au bout\".<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/0L13laykRzegyPwLRp-C9jFbWp4=/0x0:1280x720/800x0/images/Fabien-Roussel-candidat-PCF-a-la-presidentielle-Le-seul-tyran-aujourd-hui-que-nous-avons-et-qui-est-dangereux-c-est-celui-qui-dirige-les-Etats-Unis-2408102.jpg\" />"
   },
   {
-    "id": "6036488906554eb1b5865eab68191609",
+    "id": "bf9749a529cd389d308ceb2711a06132",
     "source": "BFMTV",
-    "title": "Frappes américaines sur Cuba: La Havane dénonce une \"agression\" qui \"viole le droit international\" et exige \"le respect de la souveraineté cubaine\"",
-    "link": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-frappes-americaines-sur-cuba-la-havane-denonce-une-agression-qui-viole-le-droit-international-et-exige-le-respect-de-la-souverainete-cubaine_VN-202612280178.html",
-    "date": "Mon, 28 Dec 2026 08:40:15 GMT",
-    "summary": "Le président Donald Trump a déclaré lundi que les États-Unis avaient lancé une frappe \"de précision\" contre une installation militaire à Cuba, où Washington fait pression pour que le gouvernement quitte le pouvoir.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/r143Q7OBGYyXXWi_hT9vlCMMbMQ=/0x0:1280x720/800x0/images/Frappes-americaines-sur-Cuba-La-Havane-denonce-une-agression-qui-viole-le-droit-international-et-exige-le-respect-de-la-souverainete-cubaine-2407873.jpg\" />"
+    "title": "Cuba, Finlande, Liban... Les Écologistes demande à Emmanuel Macron une \"réunion d'urgence de l’ensemble des forces politiques\"",
+    "link": "https://www.bfmtv.com/politique/europe-ecologie-les-verts/cuba-finlande-liban-les-ecologistes-demande-a-emmanuel-macron-une-reunion-d-urgence-de-l-ensemble-des-forces-politiques_AN-202612280462.html",
+    "date": "Mon, 28 Dec 2026 19:10:52 GMT",
+    "summary": "\"Il n’y aura pas eu de trêve de fin d’année pour les violations du droit international\", a écrit ce lundi sur son compte X Marine Tondelier, qui a demandé au chef de l'État une réunion sur la \"situation internationale\".<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/ESbTIfHsCf8lo84GXsqC2sEfBy8=/0x106:2048x1258/800x0/images/Marine-Tondelier-a-Vitry-sur-Seine-Val-de-Marne-le-17-mars-2026-2258009.jpg\" />"
   },
   {
-    "id": "a7b5f68a394b4d0ed070af6c31e50b09",
+    "id": "25c150c0515f26585039231eba376059",
     "source": "BFMTV",
-    "title": "Liban: explosions au sud de Beyrouth, le Hezbollah invoque un accident industriel",
-    "link": "https://www.bfmtv.com/international/moyen-orient/video-liban-explosions-au-sud-de-beyrouth-le-hezbollah-invoque-un-accident-industriel_VN-202612280174.html",
-    "date": "Mon, 28 Dec 2026 08:36:07 GMT",
-    "summary": "Trois puissantes explosions ont secoué tôt lundi matin la banlieue sud de Beyrouth, fief du mouvement pro-iranien Hezbollah, qui a invoqué un accident industriel après avoir de nouveau bloqué d'importantes routes de la capitale.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/NgtzPCajVlRqDWvlWvJE3RzGvWE=/0x0:1280x720/800x0/images/Liban-explosions-au-sud-de-Beyrouth-le-Hezbollah-invoque-un-accident-industriel-2407869.jpg\" />"
+    "title": "Frappes américaines sur Cuba: le chef des droits de l'homme de l'ONU estime que le peuple cubain doit décider librement de son avenir",
+    "link": "https://www.bfmtv.com/international/amerique-nord/etats-unis/frappes-americaines-sur-cuba-le-chef-des-droits-de-l-homme-de-l-onu-estime-que-le-peuple-cubain-doit-decider-librement-de-son-avenir_AD-202612280458.html",
+    "date": "Mon, 28 Dec 2026 19:07:38 GMT",
+    "summary": "Volker Türk, Haut-Commissaire de l'ONU aux droits de l'homme, a appelé au respect de l'autodétermination du peuple cubain en réaction aux frappes américaines, appelant à \"trouver une voie pacifique par le dialogue\". <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/HZzXcAZrM3axCvthn-8XNvf1Qos=/0x106:2048x1258/800x0/images/Volker-Turk-2347690.jpg\" />"
   },
   {
-    "id": "1e8171db57bc4a3c3f4f872c245ca654",
+    "id": "4f570332063dc4a9a0aa95c87efe55c7",
     "source": "BFMTV",
-    "title": "Un mort et quatre blessés graves dans un accident sous le tunnel de Siaix en Savoie",
-    "link": "https://www.bfmtv.com/police-justice/faits-divers/un-mort-et-quatre-blesses-graves-dans-un-accident-sous-le-tunnel-de-siaix-en-savoie_AN-202612280170.html",
-    "date": "Mon, 28 Dec 2026 08:26:08 GMT",
-    "summary": "Le tunnel de Siaix a été temporairement fermé après un accident survenu dimanche 27 décembre, qui a fait un mort et quatre blessés graves.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/OB5R7Ahbulc6OH42Mvtapr1Bt54=/0x106:2048x1258/800x0/images/Deux-militaires-tues-par-un-train-a-un-passage-a-niveau-dans-le-Pas-de-Calais-2051244.jpg\" />"
+    "title": "Frappes à Cuba: Fabien Roussel, candidat PCF à la présidentielle, dénonce \"une déclaration de guerre totalement illégale contre Cuba\"",
+    "link": "https://www.bfmtv.com/replay-emissions/100-mabrouk/video-frappes-a-cuba-fabien-roussel-candidat-pcf-a-la-presidentielle-denonce-une-declaration-de-guerre-totalement-illegale-contre-cuba_VN-202612280459.html",
+    "date": "Mon, 28 Dec 2026 19:05:49 GMT",
+    "summary": "Après plusieurs jours de montée de tension entre les États-Unis et Cuba, Donald Trump s'est félicité lundi 28 décembre d'avoir mené \"des attaques de précision\" et atteint les objectifs américains, menaçant La Havane de représailles en cas de riposte et assurant qu'il ira \"jusqu'au bout\".<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/PravLVTe5uSw0qlDdBCVZSClQ5M=/0x0:1280x720/800x0/images/Frappes-a-Cuba-Fabien-Roussel-candidat-PCF-a-la-presidentielle-denonce-une-declaration-de-guerre-totalement-illegale-contre-Cuba-2408100.jpg\" />"
   },
   {
-    "id": "97f1dee4344562da052b72b07cedf4d4",
+    "id": "c95384a39ea08db56df6d73b3ddeeaa4",
     "source": "BFMTV",
-    "title": "Alerte info : Donald Trump affirme avoir détruit un site militaire à Cuba",
-    "link": "https://www.bfmtv.com/economie/replay-emissions/good-morning-business/video-alerte-info-donald-trump-affirme-avoir-detruit-un-site-militaire-a-cuba_VN-202612280169.html",
-    "date": "Mon, 28 Dec 2026 08:20:32 GMT",
-    "summary": "Alerte info : Donald Trump affirme avoir détruit un site militaire à Cuba\n\n\n@dumasleo_\n@antoineheulard\n@mjolivet<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/47KO2LUMEUytxJBTtxiczHr69L4=/0x0:1280x720/800x0/images/Alerte-info-Donald-Trump-affirme-avoir-detruit-un-site-militaire-a-Cuba-2407866.jpg\" />"
+    "title": "Édition spéciale : Trump à Cuba, « Riposter serait fou » - 28/12",
+    "link": "https://www.bfmtv.com/replay-emissions/bfm-story/video-edition-speciale-trump-a-cuba-riposter-serait-fou-28-12_VN-202612280469.html",
+    "date": "Mon, 28 Dec 2026 19:01:41 GMT",
+    "summary": "Marschall Truchot, du lundi au jeudi de 17h à 19h avec Olivier Truchot & Alain Marschall. Deux heures pour faire un tour complet de l’actualité en présence d’invités pour expliquer et débattre sur les grands sujets qui ont marqué la journée.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/5CKph00UtxCgXLnxcgqLKkzdXMk=/0x0:1280x720/800x0/images/Edition-speciale-Trump-a-Cuba-Riposter-serait-fou-28-12-2408106.jpg\" />"
   },
   {
-    "id": "b255e84cd0181e85bd07218a8da6d8c0",
+    "id": "57013632385d8ef4a7e4ec54a3ca7012",
     "source": "BFMTV",
-    "title": "Donald Trump annonce que les États-Unis ont mené une \"frappe de précision\" contre Cuba",
-    "link": "https://www.bfmtv.com/international/amerique-nord/etats-unis/donald-trump-annonce-que-les-etats-unis-ont-mene-une-frappe-de-precision-contre-cuba_AN-202612280099.html",
-    "date": "Mon, 28 Dec 2026 07:18:15 GMT",
-    "summary": "Les États-Unis annoncent avoir mené une \"frappe de précision\" contre Cuba.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/j4y40pZZBnt1FjSCfNB8PGET8Fc=/0x106:2048x1258/800x0/images/Donald-Trump-a-Mar-a-Lago-en-Floride-le-24-decembre-2026-2407129.jpg\" />"
+    "title": "\"Fou\", \"fascinant\", \"obsédant\": pourquoi tout le monde parle déjà du documentaire \"You can see everything\" sur Elizabeth Holmes?",
+    "link": "https://www.bfmtv.com/culture/cinema-series/fou-fascinant-obsedant-pourquoi-tout-le-monde-parle-deja-du-documentaire-you-can-see-everything-sur-elizabeth-holmes_AN-202612280455.html",
+    "date": "Mon, 28 Dec 2026 18:58:56 GMT",
+    "summary": "Avant même sa sortie française ce 30 décembre, le vrai-faux documentaire de Nathan Fielder et Lance Oppenheim sur cette star déchue de la tech' est déjà un phénomène mondial. Explications.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/j9a0B2P9k2zN0lcRWBM8A0B0knw=/7x4:2039x1147/800x0/images/You-Can-See-Everything-2407978.jpg\" />"
   },
   {
-    "id": "b1641e1a0304899a151504134623efbd",
+    "id": "6885f1d937b4d64473b6b966f9e9e1ee",
     "source": "BFMTV",
-    "title": "Comment Disney a réussi à ajouter une scène à \"Avengers: Doomsday\" après sa sortie au cinéma à coup de fichiers numériques et de clés de chiffrement",
-    "link": "https://www.bfmtv.com/tech/innovation/comment-disney-a-reussi-a-ajouter-une-scene-a-avengers-doomsday-apres-sa-sortie-au-cinema-a-coup-de-fichiers-numeriques-et-de-cles-de-chiffrement_AN-202612280164.html",
-    "date": "Mon, 28 Dec 2026 08:12:08 GMT",
-    "summary": "Après un tollé parmi les fans de Marvel, Disney a renoncé à réserver la scène post-générique de son dernier blockbuster aux seules salles certifiées Infinity Vision. Mais comment modifier un film déjà distribué dans des milliers de cinémas à travers le monde?<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/XzQtbtqcazesPZbb84AHcxuIzr4=/0x0:1200x675/800x0/images/Comment-Disney-a-reussi-a-ajouter-une-scene-a-la-fin-d-Avengers-Doomsday-alors-que-le-film-etait-deja-sorti-en-salle-2406996.jpg\" />"
+    "title": "Bousculade mortelle au concert de Tiakola au Cameroun: les organisateurs interpellés",
+    "link": "https://www.bfmtv.com/people/video-bousculade-mortelle-au-concert-de-tiakola-au-cameroun-les-organisateurs-interpelles_VN-202612280456.html",
+    "date": "Mon, 28 Dec 2026 18:57:21 GMT",
+    "summary": "Les organisateurs du concert de Tiakola ont été interpellés au Cameroun après la bousculade mortelle qui a fait au moins 21 morts ce 26 décembre. Le gouvernement camerounais explique qu’ils ont été appréhendés “pour les besoins de l’enquête.\"<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/1cNEfCj_QBsN0YRfzRwBmc9AMc4=/0x0:1280x720/800x0/images/Bousculade-mortelle-au-concert-de-Tiakola-au-Cameroun-les-organisateurs-interpelles-2408099.jpg\" />"
   },
   {
-    "id": "ae7f7241bdb686f965950f8827e3a319",
+    "id": "7725a8b14e57bd1c0b6ba814d34ac0c0",
     "source": "BFMTV",
-    "title": "Crans-Montana: un an après, deux rescapées de l'incendie témoignent",
-    "link": "https://www.bfmtv.com/international/video-crans-montana-un-an-apres-deux-rescapees-de-l-incendie-temoignent_VN-202612280165.html",
-    "date": "Mon, 28 Dec 2026 08:10:21 GMT",
-    "summary": "Victoria et Albane font partie des huit personnes présentes à Crans-Montana le soir de l'incendie du Constellation au Nouvel An 2026 à s'en être sorties sans une égratignure. Elles vivent depuis un an avec le traumatisme du drame et un important syndrome du survivant.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/evJpnaFMgxpUQjM8RJHKguwr8bY=/0x0:1280x720/800x0/images/Crans-Montana-un-an-apres-deux-rescapees-de-l-incendie-temoignent-2407864.jpg\" />"
-  },
-  {
-    "id": "bc5a6202ed8211b579c2478d4e957632",
-    "source": "BFMTV",
-    "title": "Trump affirme avoir détruit un site militaire à Cuba",
-    "link": "https://www.bfmtv.com/economie/replay-emissions/good-morning-business/video-trump-affirme-avoir-detruit-un-site-militaire-a-cuba_VN-202612280162.html",
-    "date": "Mon, 28 Dec 2026 08:09:20 GMT",
-    "summary": "L'armée américaine a lancé une opération contre Cuba. Elle a frappé avec succès une cible militaire. Le président américain explique ses intentions ce matin sur les réseaux sociaux...<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/VCcHSE4FcvuWL5fxRJo7UTfXXRA=/0x0:1280x720/800x0/images/Trump-affirme-avoir-detruit-un-site-militaire-a-Cuba-2407862.jpg\" />"
-  },
-  {
-    "id": "76bfe9bfd82621b60b8061ff2f239603",
-    "source": "BFMTV",
-    "title": "\"L'accès non autorisé de tiers a été contenu en quelques heures\": le champion français de l'IA Mistral révèle avoir été victime d'un incident de sécurité en novembre",
-    "link": "https://www.bfmtv.com/tech/cybersecurite/l-acces-non-autorise-de-tiers-a-ete-contenu-en-quelques-heures-le-champion-francais-de-l-ia-mistral-revele-avoir-ete-victime-d-un-incident-de-securite-en-novembre_AD-202612280157.html",
-    "date": "Mon, 28 Dec 2026 08:02:07 GMT",
-    "summary": "L'entreprise française d'IA Mistral a assuré avoir \"pris les mesures nécessaires pour sécuriser et renforcer\" sa plateforme après avoir été victime d'un incident de sécurité début novembre.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/mLjfpqbGEJDs25AVCej7wr-ApsA=/0x40:768x472/800x0/images/La-societe-francaise-d-intelligence-artificielle-IA-Mistral-a-indique-dimanche-qu-elle-avait-ete-victime-en-novembre-d-un-incident-de-securite-contenu-en-quelques-heures-2407697.jpg\" />"
-  },
-  {
-    "id": "0aa15ad7689eeed2d400f5cb855b2c2d",
-    "source": "BFMTV",
-    "title": "Présidentielle 2027: David Lisnard souhaite le rétablissement du septennat, \"renouvelable une fois\"",
-    "link": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-david-lisnard-souhaite-le-retablissement-du-septennat-renouvelable-une-fois_AD-202612280154.html",
-    "date": "Mon, 28 Dec 2026 08:01:44 GMT",
-    "summary": "Le candidat Nouvelle Énergie David Lisnard a indiqué dans un long entretien être favorable au retour du septennat pour un mandat présidentiel, \"renouvelable une fois\".<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/y9Zhn_-SzifG0MlHMgCbvfTxbsM=/0x0:1024x576/800x0/images/David-Lisnard-a-Valence-le-29-octobre-2026-2387039.jpg\" />"
+    "title": "Frappes américaines sur Cuba: Donald Trump allègue que La Havane \"a financé Black Lives Matter, en cherchant à semer le trouble\"",
+    "link": "https://www.bfmtv.com/international/amerique-nord/etats-unis/frappes-americaines-sur-cuba-donald-trump-allegue-que-la-havane-a-finance-black-lives-matter-en-cherchant-a-semer-le-trouble_AV-202612280452.html",
+    "date": "Mon, 28 Dec 2026 18:49:15 GMT",
+    "summary": "Le président des États-Unis a avancé plusieurs raisons pour justifier les frappes contre Cuba. Il a ainsi assuré ce lundi 28 décembre que La Havane avait \"dépensé énormément d’argent dans un endroit appelé le Minnesota\".<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/vuHRBoGegVK2CwVnpBp0_i3X6cg=/0x0:1920x1080/800x0/images/Donald-Trump-lors-d-une-conference-de-presse-a-Mar-a-Lago-en-Floride-ce-lundi-28-decembre-2026-2408023.jpg\" />"
   }
 ]
