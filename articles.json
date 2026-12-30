@@ -1,5 +1,37 @@
 [
   {
+    "id": "b399fd2b6b30f98b1590fae9a02437a9",
+    "source": "Mediapart",
+    "title": "Féminicides: l’indifférence mortifère de la macronie",
+    "link": "https://www.mediapart.fr/journal/france/301226/feminicides-l-indifference-mortifere-de-la-macronie",
+    "date": "Wed, 30 Dec 2026 19:03:57 +0100",
+    "summary": "L’année 2026 s’achève sur un nouveau bilan désastreux en matière de violences envers les femmes. Les féminicides se succèdent et l’exécutif ne réagit que si on l’interroge, même quand les défaillances de la justice sont manifestes, comme dans le cas de Christine Hamel, tuée par son ex-conjoint."
+  },
+  {
+    "id": "5e8cae60302fd91cbf1a77e7539c97c9",
+    "source": "Mediapart",
+    "title": "«Trop facile»: l’Assemblée nationale piratée en quelques minutes",
+    "link": "https://www.mediapart.fr/journal/politique/301226/trop-facile-l-assemblee-nationale-piratee-en-quelques-minutes",
+    "date": "Wed, 30 Dec 2026 19:01:12 +0100",
+    "summary": "Un même hacker a revendiqué le piratage, dans la nuit de mardi à mercredi, des sites de l’Assemblée nationale et d’elections-legislatives.fr, après celui du cadastre, confirmé lundi par Bercy. Sébastien Lecornu promet que le gouvernement va «accélérer» sur la cybersécurité."
+  },
+  {
+    "id": "285716135ba9ef2f4acfddc0756c928e",
+    "source": "Mediapart",
+    "title": "Les escrocs de la crypto et moi",
+    "link": "https://www.mediapart.fr/journal/culture-et-idees/301226/les-escrocs-de-la-crypto-et-moi",
+    "date": "Wed, 30 Dec 2026 18:12:34 +0100",
+    "summary": "Le journaliste spécialiste des cryptomonnaies Zeke Faux nous embarque dans son voyage halluciné à la rencontre des drôles de types et des criminels qui peuplent cet univers."
+  },
+  {
+    "id": "e1933a4f1a102c58b14974b9e5672bb4",
+    "source": "Mediapart",
+    "title": "Lille: la maison Corinne-Masiero, un refuge pour les femmes à la rue et consommatrices de drogues",
+    "link": "https://www.mediapart.fr/journal/france/301226/lille-la-maison-corinne-masiero-un-refuge-pour-les-femmes-la-rue-et-consommatrices-de-drogues",
+    "date": "Wed, 30 Dec 2026 14:58:09 +0100",
+    "summary": "Ouverte en 2023, cette structure, unique dans les Hauts-de-France, héberge des femmes sans domicile et souffrant d’addictions, que les dispositifs classiques peinent à toucher. Pas d’horaires imposés ni de jugement: l’équipe cherche d’abord à les mettre à l’abri et à gagner leur confiance."
+  },
+  {
     "id": "d60b3e61db8bdfbcba00e2c7e6a7fd1a",
     "source": "Mediapart",
     "title": "Le rêve d’une transition pacifique et démocratique pour Cuba",
@@ -48,395 +80,483 @@
     "summary": "Le vrai-faux documentaire de Nathan Fielder et Lance Oppenheim autour d’Elizabeth Holmes, une ancienne figure de la Silicon Valley condamnée pour escroquerie, est un énorme succès aux États-Unis, doublé d’une entreprise de manipulation vertigineuse. Au risque de nourrir un relativisme douteux?"
   },
   {
-    "id": "f036820005674cba7e414b666b1d4d7b",
-    "source": "Mediapart",
-    "title": "Violences en cuisine: «Le “Guide Michelin”, c’est la cata»",
-    "link": "https://www.mediapart.fr/journal/france/291226/violences-en-cuisine-le-guide-michelin-c-est-la-cata",
-    "date": "Tue, 29 Dec 2026 19:02:02 +0100",
-    "summary": "Du bistrot à l’étoilé, les univers diffèrent, mais en cuisine, celles et ceux qui osent parler décrivent la même réalité: un milieu professionnel violent, où l’on pardonne toutes les dérives aux chefs rendus célèbres par la téléréalité ou par les étoiles d’un guide prestigieux."
-  },
-  {
-    "id": "6d875968a5c6fea7cd7451ae71bb275f",
-    "source": "Mediapart",
-    "title": "Cuba: «L’enjeu qui compte pour Trump est d’obtenir un changement de régime»",
-    "link": "https://www.mediapart.fr/journal/international/291226/cuba-l-enjeu-qui-compte-pour-trump-est-d-obtenir-un-changement-de-regime",
-    "date": "Tue, 29 Dec 2026 18:33:06 +0100",
-    "summary": "L’universitaire Marie Laure Geoffray analyse les ressorts de l’intervention militaire lancée par Donald Trump à La Havane à l’aune des relations historiques entre les deux pays. Les États-Unis, rappelle-t-elle, n’avaient pas bombardé l’île depuis les années 1960."
-  },
-  {
-    "id": "75042926ec57ea0e2649813f7fcdcd4f",
-    "source": "Mediapart",
-    "title": "Keziah Nuissier, militant anti-chlordécone: «Nos territoires dits d’outre-mer sont des laboratoires»",
-    "link": "https://www.mediapart.fr/journal/ecologie/291226/keziah-nuissier-militant-anti-chlordecone-nos-territoires-dits-d-outre-mer-sont-des-laboratoires",
-    "date": "Tue, 29 Dec 2026 16:26:13 +0100",
-    "summary": "Accusé de violences sur des membres des forces de l’ordre lors d’un rassemblement militant, le musicien Keziah Nuissier est devenu l’incarnation des luttes qui traversent la Martinique: celle face à l’empoisonnement au chlordécone, mais aussi contre les violences policières et leur continuum colonial."
-  },
-  {
-    "id": "65112ef1c11cfbc71faa2bdda292700a",
-    "source": "Mediapart",
-    "title": "La chaîne WellNess complique l’accès de ses salles de sport aux femmes portant le voile",
-    "link": "https://www.mediapart.fr/journal/france/291226/la-chaine-wellness-complique-l-acces-de-ses-salles-de-sport-aux-femmes-portant-le-voile",
-    "date": "Tue, 29 Dec 2026 16:18:47 +0100",
-    "summary": "À Lyon ou Marseille, WellNess Sport Club empêche depuis plus d’un an l’accès à ses salles aux femmes portant le hijab, même sportif. L’enseigne de salles de fitness haut de gamme, qui a changé son règlement intérieur en conséquence, peine à justifier cette pratique."
-  },
-  {
-    "id": "ece3e63f0d8c39f4fccbfa9f29bea755",
+    "id": "92e18c8f956208c0dad579fb174de281",
     "source": "Le Monde",
-    "title": "Bombardements américains à Cuba : les démocrates comptent mettre la pression sur Donald Trump au Congrès",
-    "link": "https://www.lemonde.fr/international/article/2026/12/30/bombardements-americains-a-cuba-les-democrates-comptent-mettre-la-pression-sur-donald-trump-au-congres_6826552_3210.html",
-    "date": "Wed, 30 Dec 2026 06:00:08 +0100",
-    "summary": "La nouvelle majorité démocrate, qui doit s’installer, le 3 janvier, à la Chambre des représentants et au Sénat, semble décidée à brider les ambitions de la Maison Blanche en matière d’intervention militaire."
+    "title": "Budget 2027 : avec le feu vert du Conseil constitutionnel, la France aura un budget au 31 décembre, une première depuis deux ans",
+    "link": "https://www.lemonde.fr/politique/article/2026/12/30/budget-2027-le-conseil-constitutionnel-valide-quasi-integralement-la-copie-du-gouvernement_6826639_823448.html",
+    "date": "Wed, 30 Dec 2026 20:39:41 +0100",
+    "summary": "Dans ses décisions, rendues mercredi 30 décembre, l’institution a notamment validé le durcissement de la fiscalité des indemnités de rupture du contrat de travail ainsi que la rétroactivité de cette mesure. La résiliation anticipée d’anciens contrats de rachat d’électricité photovoltaïques a aussi passé le filtre constitutionnel."
   },
   {
-    "id": "820509ea30c46458e4588213645f3193",
+    "id": "9889426c6a743f8a8e54ec1f1f1743bb",
     "source": "Le Monde",
-    "title": "Alain Jérôme, présentateur emblématique des « Dossiers de l’écran », est mort",
-    "link": "https://www.lemonde.fr/disparitions/article/2026/12/30/alain-jerome-presentateur-emblematique-des-dossiers-de-l-ecran-est-mort_6826583_3382.html",
-    "date": "Wed, 30 Dec 2026 12:42:28 +0100",
-    "summary": "Le journaliste, devenu une figure populaire du petit écran en animant l’émission de débat de 1967 à 1995, est mort le 29 décembre, à l’âge de 90 ans."
+    "title": "La tempête Eric, avec des vents de 110 km/h, va perturber la fin de l’année 2026 dans une grande partie de la France",
+    "link": "https://www.lemonde.fr/planete/article/2026/12/30/tempete-eric-une-fin-d-annee-et-un-nouvel-an-perturbes-en-france-des-trains-risquent-d-etre-supprimes-dans-plusieurs-regions_6826617_3244.html",
+    "date": "Wed, 30 Dec 2026 17:44:08 +0100",
+    "summary": "Le vent pourrait atteindre 130 km/h localement entre la Bretagne et le Cotentin. De fortes précipitations sont également attendues, notamment en Nouvelle-Aquitaine, et des chutes de neige pourraient se produire à basse altitude dans le Nord et le Nord-Est."
   },
   {
-    "id": "d7c4f20cc9b0f69068c353733c4f17b9",
+    "id": "9696d122dbfc499a485165e246d4d0c9",
     "source": "Le Monde",
-    "title": "EN DIRECT, guerre en Ukraine : la Russie a envoyé plus de 50 missiles, dont 15 missiles balistiques, annonce Volodymyr Zelensky",
-    "link": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-guerre-en-ukraine-le-pays-attaque-sebastopol-en-crimee-occupee-le-bilan-de-l-attaque-nocturne-a-kiev-s-alourdit_6825724_3210.html",
-    "date": "Wed, 30 Dec 2026 09:51:21 +0100",
-    "summary": "Le président ukrainien a fait état, mercredi, de 15 missiles balistiques lancés par la Russie sur le territoire depuis mardi soir à 18 heures, mais aussi « jusqu’à 40 missiles de croisière et environ 350 drones d’attaque, pour la plupart à réaction », a-t-il décrit dans un communiqué, dans lequel il dit aussi redouter de nouveaux tirs de missiles."
+    "title": "Guy Sorman, essayiste : « Ce que recherche Donald Trump à Cuba, c’est une splendide petite guerre qui ferait oublier tous ses autres échecs »",
+    "link": "https://www.lemonde.fr/idees/article/2026/12/30/guy-sorman-essayiste-ce-que-recherche-donald-trump-a-cuba-c-est-une-splendide-petite-guerre-qui-ferait-oublier-tous-ses-autres-echecs_6826557_3232.html",
+    "date": "Wed, 30 Dec 2026 06:00:20 +0100",
+    "summary": "Le président américain, qui accumule les déconvenues, espère trouver à Cuba de quoi refaire son image, déplore le président de la Maison française à la New York University, qui analyse dans une tribune au « Monde » la façade idéologique sur laquelle se fonde l’agression américaine contre cette île."
   },
   {
-    "id": "f54a74fb07039982d5bcfead1ed7cb15",
+    "id": "927e4b4a30786c87bfbf16eea26e61d4",
     "source": "Le Monde",
-    "title": "Dans la tech, le difficile retour sur terre des licornes françaises",
-    "link": "https://www.lemonde.fr/economie/article/2026/12/30/dans-la-tech-le-difficile-retour-sur-terre-des-licornes-francaises_6826555_3234.html",
-    "date": "Wed, 30 Dec 2026 06:00:26 +0100",
-    "summary": "La fin de l’argent facile a rebattu les cartes de la French Tech. Certaines « pépites » pourraient ne plus valoir qu’une fraction de leur valorisation passée."
+    "title": "Mouvement lycéen : après les menaces de mort adressées à Nathanaël Combary, visage médiatique de la mobilisation, plusieurs enquêtes ouvertes",
+    "link": "https://www.lemonde.fr/societe/article/2026/12/30/mouvement-lyceen-apres-les-menaces-de-mort-adressees-a-nathanael-combary-visage-mediatique-de-la-mobilisation-plusieurs-enquetes-ouvertes_6826613_3224.html",
+    "date": "Wed, 30 Dec 2026 17:00:20 +0100",
+    "summary": "L’étudiant de 18 ans, ancien président de Renouveau lycéen, est devenu une figure des manifestations lycéennes. Courriers de menaces lui reprochant de se « gauchiser »,  cyberharcèlement, injures racistes et homophobes en ligne… Son cas est un exemple de la violence à laquelle ont été confrontées plusieurs leaders du mouvement de jeunesse."
   },
   {
-    "id": "64fff921240cb6691b25e8520ac79f06",
+    "id": "806bf5dfa00f94886c354ceab6cb6181",
     "source": "Le Monde",
-    "title": "L’archevêque de Rabat, le cardinal Cristobal Lopez Romero, démissionne après des accusations de violences sexuelles",
-    "link": "https://www.lemonde.fr/societe/article/2026/12/30/l-archeveque-de-rabat-le-cardinal-cristobal-lopez-romero-demissionne-apres-des-accusations-de-violences-sexuelles_6826587_3224.html",
-    "date": "Wed, 30 Dec 2026 13:38:20 +0100",
-    "summary": "La démission du cardinal, qui nie les violences, suit sa mise en retrait après la publication de premiers témoignages en juillet. Lors du conclave de mai 2025, il figurait parmi les possibles successeurs au pape François, mais s’était retiré publiquement du vote."
+    "title": "EN DIRECT, guerre en Ukraine : des coupures d’électricité « massives » dans de nombreuses régions d’Ukraine, et une grande partie de la ville de Kiev, après des attaques russes",
+    "link": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-guerre-en-ukraine-des-coupures-d-electricite-massives-dans-de-nombreuses-regions-d-ukraine-et-une-grande-partie-de-la-ville-de-kiev-apres-des-attaques-russes_6825724_3210.html",
+    "date": "Wed, 30 Dec 2026 18:15:54 +0100",
+    "summary": "L’opérateur national d’électricité ukrainien a annoncé de vastes coupures, conséquence des dernières attaques russes contre des sites énergétiques. Volodymyr Zelensky a accusé Moscou d’empêcher une « véritable désescalade » et la paix, quelques heures avant l’entrée en vigueur d’un cessez-le-feu du Nouvel An."
   },
   {
-    "id": "d991efb14fdd550a51565d31a643e30e",
+    "id": "b0f528505cb6da8f511e49c0ac96230e",
     "source": "Le Monde",
-    "title": "Une partie du Brésil accablée par une étouffante vague de chaleur",
-    "link": "https://www.lemonde.fr/planete/article/2026/12/30/une-partie-du-bresil-accablee-par-une-etouffante-vague-de-chaleur_6826581_3244.html",
-    "date": "Wed, 30 Dec 2026 12:30:03 +0100",
-    "summary": "Les fortes températures, situées entre 5 °C et 7 °C au-dessus des normales de saison, devraient durer jusqu’au 7 janvier. Le phénomène, dû à un blocage atmosphérique, est amplifié par le changement climatique et El Niño, particulièrement intense cette année."
+    "title": "A Gaza, le « cessez-le-feu » meurtrier perdure, malgré l’arrivée de Gadi Eisenkot à la tête du gouvernement israélien",
+    "link": "https://www.lemonde.fr/international/article/2026/12/30/a-gaza-le-cessez-le-feu-meurtrier-perdure-malgre-l-arrivee-de-gadi-eisenkot-a-la-tete-du-gouvernement-israelien_6826631_3210.html",
+    "date": "Wed, 30 Dec 2026 19:00:08 +0100",
+    "summary": "Les assassinats se poursuivent dans l’enclave palestinienne depuis l’investiture du successeur de Benyamin Nétanyahou, le 10 décembre. Plus de 75 000 Palestiniens y ont été tués depuis le 7 octobre 2023."
   },
   {
-    "id": "690f8493ba6a6fb758922cb9b6c75908",
+    "id": "747b6fd3759fcc6e1d57db9b6043f9e2",
     "source": "Le Monde",
-    "title": "Dans « Les Cœurs affamés », Nanni Moretti renoue avec la fantaisie en faisant le plein de sentiments",
-    "link": "https://www.lemonde.fr/culture/article/2026/12/29/dans-les-c-urs-affames-nanni-moretti-renoue-avec-la-fantaisie-en-faisant-le-plein-de-sentiments_6826202_3246.html",
-    "date": "Tue, 29 Dec 2026 06:22:14 +0100",
-    "summary": "Le cinéaste italien livre, dans son nouveau film, le récit sur près de vingt ans d’un amour qui n’adviendra jamais vraiment, entre Matteo (Louis Garrel), libraire à Rome, et Greta (Jasmine Trinca), comédienne."
+    "title": "Au moins 4 400 hommes, femmes et enfants sont morts ou ont disparu sur les voies migratoires maritimes en 2026, selon le HCR",
+    "link": "https://www.lemonde.fr/international/article/2026/12/30/au-moins-4-400-morts-ou-disparus-sur-les-voies-migratoires-maritimes-en-2026-selon-le-hcr_6826633_3210.html",
+    "date": "Wed, 30 Dec 2026 19:18:42 +0100",
+    "summary": "Sur la voie de la Méditerranée orientale, le nombre de morts et de disparus a presque doublé entre janvier et novembre par rapport à 2025 pour la même période, atteignant son niveau le plus élevé depuis plus de dix ans."
   },
   {
-    "id": "226c0c25b22d32d9d475cff57e2fe1e7",
+    "id": "2c5265bcd1370e18c88bb3cfb863e0f4",
     "source": "Le Monde",
-    "title": "Présidentielle 2027 : l’inquiétante offensive contre la Constitution et le Conseil constitutionnel",
-    "link": "https://www.lemonde.fr/idees/article/2026/12/30/presidentielle-2027-l-inquietante-offensive-contre-la-constitution-et-le-conseil-constitutionnel_6826577_3232.html",
-    "date": "Wed, 30 Dec 2026 12:00:02 +0100",
-    "summary": "Marine Le Pen et David Lisnard – et, dans une moindre mesure, Jean-Luc Mélenchon – multiplient les propositions pour passer outre le texte de 1958 et contestent le travail des juges constitutionnels. Un combat qui signe une régression démocratique."
+    "title": "Aux Etats-Unis, la santé de millions d’Américains menacée par les nouvelles réformes : « J’ai dû renoncer à des examens médicaux, devenus trop chers »",
+    "link": "https://www.lemonde.fr/international/article/2026/12/30/aux-etats-unis-la-sante-de-millions-d-americains-menacee-par-les-nouvelles-reformes-j-ai-du-renoncer-a-des-examens-medicaux-devenus-trop-chers_6826551_3210.html",
+    "date": "Wed, 30 Dec 2026 05:30:06 +0100",
+    "summary": "Une réforme de Medicaid est prévue pour 2027, et la fin des subventions au système de l’Obamacare est, elle, effective depuis 2026. Une situation que les démocrates, forts de leur nouvelle majorité au Congrès, espèrent faire évoluer."
   },
   {
     "id": "d950daf6f9159438a46fdc74646eacc8",
     "source": "Le Monde",
-    "title": "Pour lutter contre la vague de cyberattaques « sans précédent » et les menaces de l’IA, Sébastien Lecornu veut « accélérer » la sécurisation des systèmes informatiques",
+    "title": "Après « une vague de cyberattaques d’une intensité sans précédent », le gouvernement veut « accélérer » la sécurisation des systèmes informatiques",
     "link": "https://www.lemonde.fr/politique/article/2026/12/30/pour-lutter-contre-la-vague-de-cyberattaques-sans-precedent-et-les-menaces-de-l-ia-sebastien-lecornu-veut-accelerer-la-securisation-des-systemes-informatiques_6826594_823448.html",
-    "date": "Wed, 30 Dec 2026 14:18:17 +0100",
-    "summary": "Le premier ministre a demandé à l’Agence nationale de la sécurité des systèmes d’information de « renforcer ses capacités d’intervention auprès des ministères » et fixera, dès janvier, « à chaque ministre ses priorités en matière de cybersécurité »."
+    "date": "Wed, 30 Dec 2026 14:18:13 +0100",
+    "summary": "Le premier ministre, Sébastien Lecornu, a demandé à l’Anssi de « renforcer ses capacités d’intervention auprès des ministères » et fixera, dès janvier, « à chaque ministre ses priorités en matière de cybersécurité »."
   },
   {
-    "id": "2488ac544992c193a9be71b247b2cc44",
+    "id": "44f9d3ac3654a30f3829b0aebef933d1",
     "source": "Le Monde",
-    "title": "Gaëtan Bruel, président du CNC : « Le modèle français du cinéma n’a jamais été aussi utile »",
-    "link": "https://www.lemonde.fr/economie/article/2026/12/30/gaetan-bruel-president-du-cnc-le-modele-francais-du-cinema-n-a-jamais-ete-aussi-utile_6826562_3234.html",
-    "date": "Wed, 30 Dec 2026 06:55:09 +0100",
-    "summary": "Les salles de cinéma françaises ont enregistré 190 millions d’entrées en 2026, leur meilleur résultat depuis 2020. Un motif de satisfaction pour le président du Centre national de la cinématographie et de l’image animé qui redoute néanmoins, dans un entretien au « Monde », un « hiver culturel » lié à la montée en puissance des plateformes numériques et de l’intelligence artificielle."
+    "title": "Un apéro avec Anna Roy, sage-femme : « Une chose dont je suis fière, c’est d’avoir contribué à faire reconnaître ma profession à sa juste valeur »",
+    "link": "https://www.lemonde.fr/m-perso/article/2026/12/30/un-apero-avec-anna-roy-sage-femme-une-chose-dont-je-suis-fiere-c-est-d-avoir-contribue-a-faire-reconnaitre-ma-profession-a-sa-juste-valeur_6826620_4497916.html",
+    "date": "Wed, 30 Dec 2026 18:00:06 +0100",
+    "summary": "Chaque semaine, « L’Epoque » paie son coup. Chroniqueuse de l’émission « La Maison des maternelles », sur France Télévisions, la maïeuticienne est l’autrice de plusieurs ouvrages, dont le dernier, « Stop », est consacré à la charge mentale des femmes."
   },
   {
-    "id": "2a9570ff1eae4b8bcf8508d530c2ca87",
+    "id": "0963731348738ee633c748f687822b99",
     "source": "Le Monde",
-    "title": "« Les ménages aisés continuent d’accumuler du patrimoine après leur retraite »",
-    "link": "https://www.lemonde.fr/idees/article/2026/12/30/les-menages-aises-continuent-d-accumuler-du-patrimoine-apres-leur-retraite_6826578_3232.html",
-    "date": "Wed, 30 Dec 2026 12:00:04 +0100",
-    "summary": "Comment transférer de grands logements aux jeunes ménages ?  L’économiste Pierre-Cyrille Hautcœur analyse, dans sa chronique au « Monde », le choix du gouvernement d’autoriser un don de liquidités à hauteur de 100 000 euros sans taxation, une décision favorable aux plus aisés."
+    "title": "Luca de Meo, DG de Kering, filmé en traitant ses clients importants de « vaches » à lait, la famille Pinault lui renouvelle sa confiance",
+    "link": "https://www.lemonde.fr/economie/article/2026/12/30/luca-de-meo-dit-que-kering-trait-comme-des-vaches-certains-de-ses-clients-la-famille-pinault-lui-renouvelle-sa-confiance_6826601_3234.html",
+    "date": "Wed, 30 Dec 2026 15:22:34 +0100",
+    "summary": "Dans une vidéo d’une réunion interne publiée sur Instagram par un ancien responsable du groupe, le dirigeant italien compare des clients importants du groupe de luxe à des « vaches » à lait et les qualifie de « fous »."
   },
   {
-    "id": "e1c7f0990d4907f34014b4d8cde1ef48",
+    "id": "920c6a9992c8c07862c2511228cd2f8f",
     "source": "Le Monde",
-    "title": "Un suspect interpellé après l’assassinat de José Menconi, figure du banditisme et « Roi de l’évasion », à Cannes, en plein centre-ville",
-    "link": "https://www.lemonde.fr/disparitions/article/2026/12/30/jose-menconi-figure-du-banditisme-et-roi-de-l-evasion-abattu-dans-le-centre-de-cannes-un-suspect-interpelle_6826483_3382.html",
-    "date": "Wed, 30 Dec 2026 05:00:02 +0100",
-    "summary": "Le sexagénaire à l’abondante chevelure poivre et sel, proche de la bande criminelle de La Brise de mer, a été tué par balles, mardi, au volant de sa voiture."
+    "title": "La bataille des « personnalités préférées » des Français",
+    "link": "https://www.lemonde.fr/economie/article/2026/12/30/presse-la-bataille-des-personnalites-preferees_6826632_3234.html",
+    "date": "Wed, 30 Dec 2026 19:00:08 +0100",
+    "summary": "L’institut de sondage IFOP, pionnier depuis 1988, mais aussi l’institut CSA et Ipsos BVA proposent chacun leur propre classement, avec une méthodologie qui laisse place à l’intervention éditoriale des médias qui les commandent."
   },
   {
-    "id": "604074114738db88c957ba9e0ac5ede9",
+    "id": "6d0d3c0fd0563404addf920b5f433123",
     "source": "Le Monde",
-    "title": "L’Arménie choisit le groupe français Egis pour concevoir la « Trump Route », un couloir commercial prévu pour contourner la Russie et l’Iran",
-    "link": "https://www.lemonde.fr/international/article/2026/12/30/l-armenie-choisit-un-groupe-francais-pour-concevoir-la-trump-route-un-couloir-commercial-prevu-pour-contourner-la-russie-et-l-iran_6826580_3210.html",
-    "date": "Wed, 30 Dec 2026 12:23:06 +0100",
-    "summary": "Soutenue par Washington, cette voie vise également à relier l’Azerbaïdjan à son enclave du Nakhitchevan, ce qu’Erevan avait longtemps refusé mais accepte depuis la signature d’un accord avec Bakou."
+    "title": "« J’aperçois une toute petite boule de poils jaune entre mes poules » : le jour où David a pleuré de joie",
+    "link": "https://www.lemonde.fr/intimites/article/2026/12/30/j-apercois-une-toute-petite-boule-de-poils-jaune-entre-mes-poules-le-jour-ou-david-a-pleure-de-joie_6826622_6190330.html",
+    "date": "Wed, 30 Dec 2026 18:00:12 +0100",
+    "summary": "« Larmes heureuses ». Dans l’enfance ou à l’âge adulte, un petit bonheur du quotidien ou une joie plus profonde les a submergés. David, 47 ans, enseignant à Vendres, dans l’Hérault, se souvient d’une naissance inespérée dans son poulailler."
   },
   {
-    "id": "73453d0022dba2c91144ceffa881d344",
+    "id": "1154f7e094e4d081a4f1fa017128071f",
     "source": "Le Monde",
-    "title": "Le combat de Pascal Jacob pour l’accès aux soins des personnes vivant avec un handicap",
-    "link": "https://www.lemonde.fr/societe/article/2026/12/30/le-combat-de-pascal-jacob-pour-l-acces-aux-soins-des-personnes-vivant-avec-un-handicap_6826579_3224.html",
-    "date": "Wed, 30 Dec 2026 12:15:10 +0100",
-    "summary": "Le président de l’association Handidactique est l’initiateur de la charte Romain Jacob, du nom de son fils décédé, pour améliorer et garantir l’accessibilité des personnes en situation de handicap dans le secteur de la santé. Il est également à l’origine du baromètre Handifaction, qui mesure l’accès réel aux soins de ces patients."
+    "title": "« 9 temples vers le ciel » : en Thaïlande, un voyage familial presque ordinaire au cœur du sacré",
+    "link": "https://www.lemonde.fr/culture/article/2026/12/29/9-temples-vers-le-ciel-en-thailande-un-voyage-familial-presque-ordinaire-au-c-ur-du-sacre_6826291_3246.html",
+    "date": "Tue, 29 Dec 2026 19:00:02 +0100",
+    "summary": "Révélation du Festival de Cannes 2026, le premier long-métrage de Sompot Chidgasornpongse embarque toute une famille dans un pèlerinage offrant un formidable champ d’observation de la société thaïlandaise."
   },
   {
-    "id": "7d17086f7dddb9845fa38203d9544f60",
+    "id": "eb1063e3529fe5dffa158e9ebb0f84ce",
     "source": "Le Monde",
-    "title": "Savez-vous ce qui émet un peu ou beaucoup de CO₂ : prendre l’avion, manger de la viande ou utiliser un sèche-linge pendant un an ?",
-    "link": "https://www.lemonde.fr/les-decodeurs/article/2025/02/17/savez-vous-ce-qui-emet-un-peu-ou-beaucoup-de-co-prendre-l-avion-manger-de-la-viande-ou-utiliser-un-seche-linge-pendant-un-an_6145983_4355771.html",
-    "date": "Mon, 17 Feb 2025 10:10:11 +0100",
-    "summary": "Alimentation, transports, logement, chauffage, achats d’équipement ou du quotidien… Testez vos connaissances des ordres de grandeur avec notre quiz."
+    "title": "Judith Elkan-Hervé, gardienne de la mémoire du photographe Lucien Hervé : « Il s’intéressait à l’architecture en tant que projet politique, philosophique »",
+    "link": "https://www.lemonde.fr/culture/article/2026/12/30/judith-elkan-herve-gardienne-de-la-memoire-du-photographe-lucien-herve-il-s-interessait-a-l-architecture-en-tant-que-projet-politique-philosophique_6826621_3246.html",
+    "date": "Wed, 30 Dec 2026 18:00:09 +0100",
+    "summary": "La veuve centenaire de l’artiste continue de se mobiliser afin que, à travers le monde, des expositions montrent le travail de son mari. Une rétrospective lui est consacrée au Pavillon populaire de Montpellier."
   },
   {
-    "id": "182b4b05f8b088bd27c245c7e1da8828",
+    "id": "9235f94ab58f3daba88cc607c41d363c",
     "source": "Libération",
-    "title": "«On apprend beaucoup de choses sur l’être humain» : ni juges, ni shérifs, les conciliateurs de justice, ces experts de la résolution amiable",
-    "link": "https://www.liberation.fr/societe/on-apprend-beaucoup-de-choses-sur-letre-humain-ni-juges-ni-sherifs-les-conciliateurs-de-justice-ces-experts-de-la-resolution-amiable-20261230_KZUZKJUXJZBZPPXO6VTVDJ764Q/",
-    "date": "Wed, 30 Dec 2026 13:00:00 +0000",
-    "summary": "Sollicités pour les litiges inférieurs à 5 000 euros de manière obligatoire depuis 2023, ces bénévoles cherchent des compromis pour les petits conflits du quotidien liés à la consommation, l’habitation ou encore le voisinage. Rencontre avec l’un d’eux, Gérard Cuzin, qui officie en Savoie."
+    "title": "«Mort aux Arabes» : en Israël, les partis arabes demandent une enquête à la Fifa après des chants racistes lors d’un match de foot",
+    "link": "https://www.liberation.fr/international/moyen-orient/mort-aux-arabes-en-israel-les-partis-arabes-demandent-une-enquete-a-la-fifa-apres-des-chants-racistes-lors-dun-match-de-foot-20261230_QRTZF57JUFD4RPFBWV5XKSQ6CY/",
+    "date": "Wed, 30 Dec 2026 20:21:26 +0000",
+    "summary": "Des chants racistes auraient été proférés par les supporteurs du Beitar Jerusalem lors d’une rencontre mardi contre une ville à majorité arabe du nord du pays. Le club est réputé proche de l’extrême droite."
   },
   {
-    "id": "f3d0211e51ecd3cc8a06714d3e9c233d",
+    "id": "e9f040cbeceec139a5cb078033afb526",
     "source": "Libération",
-    "title": "Cyberattaques : Lecornu prévient qu’il va falloir «accepter des interruptions temporaires» de services de l’Etat",
-    "link": "https://www.liberation.fr/economie/economie-numerique/cyberattaques-lecornu-previent-quil-va-falloir-accepter-des-interruptions-temporaires-de-services-de-letat-20261230_EMFJOWPNRJBW7FERBW25ARW2UE/",
-    "date": "Wed, 30 Dec 2026 12:58:59 +0000",
-    "summary": "Face à la «vague de cyberattaques d’une ampleur sans précédent» subie par la France, le Premier ministre défend une stratégie consistant à désactiver les services numériques touchés afin d’éviter une propagation des dysfonctionnements."
+    "title": "Gruyère de Floride ou munster du Texas : la France remontée contre une loi des Etats-Unis sur la libre appellation des fromages",
+    "link": "https://www.liberation.fr/environnement/agriculture/gruyere-de-floride-ou-munster-du-texas-la-france-remontee-contre-une-loi-des-etats-unis-sur-la-libre-appellation-des-fromages-20261230_EOPZKSYZAZASXCGWJ3N3DLJQJA/",
+    "date": "Wed, 30 Dec 2026 20:09:23 +0000",
+    "summary": "La ministre de l’Agriculture a dénoncé ce mercredi 30 décembre une «offensive claire» de Washington sur les marchés des pays tiers après l’adoption récente du Farm Bill, rappelant que la protection des indications géographiques constituait une «ligne rouge» pour la France."
   },
   {
-    "id": "95a214166b49e4cce4f875a55dd52156",
+    "id": "31909d308f99d4cf84b49a6b6ffbec8e",
     "source": "Libération",
-    "title": "Alain Jérôme, le présentateur emblématique des «Dossiers de l’écran», est mort",
-    "link": "https://www.liberation.fr/economie/medias/alain-jerome-le-presentateur-emblematique-des-dossiers-de-lecran-est-mort-20261230_UAHTAO63JBAWVB7U3QFHBIZP7Q/",
-    "date": "Wed, 30 Dec 2026 12:46:31 +0000",
-    "summary": "Le journaliste est mort le 29 décembre à 90 ans. Il était surtout connu pour avoir animé, pendant vingt ans, cette émission de débats devenue culte."
+    "title": "Affaire des actions Hermès : fin des procédures judiciaires entre LVMH et l’hériter Nicolas Puech",
+    "link": "https://www.liberation.fr/societe/police-justice/affaire-des-actions-hermes-fin-des-procedures-judiciaires-entre-lvmh-et-lheriter-nicolas-puech-20261230_PCBRE4KM5JDKHMW6OUHBZCBRHI/",
+    "date": "Wed, 30 Dec 2026 19:41:03 +0000",
+    "summary": "L’arrière-petit-fils du fondateur du sellier de luxe réclamait plus de 14 milliards d’euros au groupe de Bernard Arnault. Une enquête pénale est menée en parallèle sur la disparition de six millions de titres."
   },
   {
-    "id": "dbde23a44c638059e0b3a976728f26dc",
+    "id": "d5599e7a59e970f5bab39d3f464bc66f",
     "source": "Libération",
-    "title": "Cyberattaque : le site de l’Assemblée nationale visé, des données personnelles de députés potentiellement dans la nature",
-    "link": "https://www.liberation.fr/politique/le-site-de-lassemblee-nationale-vise-par-une-cyberattaque-quelques-jours-apres-celui-du-fisc-20261230_TQNMMS76YNBXLEQ7VF7ZRQTOKU/",
-    "date": "Wed, 30 Dec 2026 12:36:00 +0000",
-    "summary": "Selon le site spécialisé FrenchBreaches, le piratage est revendiqué par le même hacker qui s’en est pris au fisc – via le service cadastral – dans la nuit du 23 au 24 décembre. Une enquête a été ouverte par la section cybercriminalité du parquet de Paris."
+    "title": "Aux Etats-Unis, Snapchat accepte à son tour de restreindre l’accès des adolescents à son application",
+    "link": "https://www.liberation.fr/economie/economie-numerique/aux-etats-unis-snapchat-accepte-a-son-tour-de-restreindre-lacces-des-adolescents-a-son-application-20261230_44O6NRNKL5CD7OHKJAWLLWLHSM/",
+    "date": "Wed, 30 Dec 2026 19:28:55 +0000",
+    "summary": "Les moins de 18 ans ne pourront, par défaut, pas utiliser l’appli plus de 90 minutes par jour dans le pays et seront privés d’accès aux contenus entre minuit et 6 heures du matin. Un accord qui accentue la pression sur ses concurrents TikTok et YouTube."
   },
   {
-    "id": "2d51f5d2d23746e8c117379f47d3ef74",
+    "id": "dd897ecfa964fe6a2926b0d56c08c57d",
     "source": "Libération",
-    "title": "Départ de feu près d’une église de Lyon, la police sur la piste de deux incendiaires",
-    "link": "https://www.liberation.fr/societe/police-justice/depart-de-feu-pres-dune-eglise-de-lyon-la-police-sur-la-piste-de-deux-incendiaires-20261230_FONTZ7XB2JAPPPACKJ4ACFJ7QU/",
-    "date": "Wed, 30 Dec 2026 11:39:56 +0000",
-    "summary": "Plusieurs témoins ont rapporté avoir vu deux personnes mettre le feu au local poubelle attenant à l’église Notre-Dame de Bellecombe, mardi 29 décembre au soir. Aucun élément de revendication n’a été retrouvé à ce stade."
+    "title": "Suspension des allocations chômage aux fraudeurs : un risque de «mise sous pression des personnes en recherche d’emploi»",
+    "link": "https://www.liberation.fr/economie/social/suspension-des-allocations-chomage-aux-fraudeurs-un-risque-de-mise-sous-pression-des-personnes-en-recherche-demploi-20261230_3DULTRARWBA2NABXDQV3LP4VXQ/",
+    "date": "Wed, 30 Dec 2026 19:21:17 +0000",
+    "summary": "Depuis ce mercredi 30 décembre, les demandeurs d’emploi peuvent voir leurs allocations chômage être interrompues en cas «d’indices sérieux» de fraude ou d’infraction. Une mesure critiquée, même si France Travail assure que la majorité des chômeurs n’y verront aucun changement."
   },
   {
-    "id": "b6c32dd63163ee0a85a0ce297b7da752",
+    "id": "a34e90725f89471cff83c05f9ce9bb0f",
     "source": "Libération",
-    "title": "En 2026, la fréquentation des cinémas a connu sa meilleure année depuis 2019",
-    "link": "https://www.liberation.fr/culture/cinema/en-2026-la-frequentation-des-cinemas-a-connu-sa-meilleure-annee-depuis-2019-20261230_TGNVJCPKQBBW5POYE3UB4TYDBU/",
-    "date": "Wed, 30 Dec 2026 11:35:45 +0000",
-    "summary": "En progression de 18,9 % par rapport à 2025, la fréquentation des salles en France a bénéficié d’une année de forte reprise, avec 190 millions de spectateurs au rendez-vous."
+    "title": "Budget de la Sécu : le Conseil constitutionnel valide l’essentiel du texte mais retoque la «taxe lapin»",
+    "link": "https://www.liberation.fr/societe/sante/budget-de-la-secu-le-conseil-constitutionnel-valide-lessentiel-du-texte-mais-retoque-la-taxe-lapin-20261230_LT4LTC2RMBAL5NC6UQ43JQC3VQ/",
+    "date": "Wed, 30 Dec 2026 19:18:21 +0000",
+    "summary": "Les sages ont rendu, ce mercredi 30 décembre, leur décision sur le projet de financement de la Sécurité sociale (PLFSS) pour 2027. L’essentiel des mesures a été jugé conforme, loin des attentes de la gauche qui avait saisi l’institution. Mais les pénalités financières en cas de rendez-vous médicaux manqués sont censurées."
   },
   {
-    "id": "a4c6fbd6e342400c85c811457b477a7c",
+    "id": "a85308dd3b6bc5ef88eddcbac4a73c28",
     "source": "Libération",
-    "title": "Vatican : l’archevêque de Rabat démissionne après des accusations de violences sexuelles",
-    "link": "https://www.liberation.fr/societe/religions/vatican-larcheveque-de-rabat-demissionne-apres-des-accusations-de-violences-sexuelles-20261230_2HYTGPKJOZEODLR6ZNTNMD6FZM/",
-    "date": "Wed, 30 Dec 2026 11:34:16 +0000",
-    "summary": "Le cardinal espagnol Cristóbal López Romero, 74 ans, est accusé par au moins cinq femmes de violences sexuelles et de comportements inappropriés."
+    "title": "Tempête Eric : trains supprimés en Normandie et en Bretagne, vent jusqu’à 130 km/h et pluies abondantes au menu du réveillon",
+    "link": "https://www.liberation.fr/environnement/climat/tempete-eric-vent-pluie-et-neige-au-menu-du-reveillon-20261230_QC7BSFLAJ5HLVASDFJDBNIUFNA/",
+    "date": "Wed, 30 Dec 2026 19:16:13 +0000",
+    "summary": "Une dépression est attendue à partir du 1er janvier par Météo France, qui anticipe de fortes rafales de vent sur une large partie du territoire métropolitain, et de grandes quantités de neige en altitude. Le trafic des TER sera aussi perturbé."
   },
   {
-    "id": "74bdee3c1ba26a4d1286e32f84538265",
+    "id": "6ba23bc749efaa7d99f8ce74b8f02373",
     "source": "Libération",
-    "title": "Après avoir menacé de partir à son arrivée sur M6, Karine Le Marchand s’affiche rabibochée avec Cyril Hanouna",
-    "link": "https://www.liberation.fr/culture/apres-avoir-menace-de-partir-a-son-arrivee-sur-m6-karine-le-marchand-saffiche-rabibochee-avec-cyril-hanouna-20261230_B27LFUCSAFCGXKYSID7USAD53Y/",
-    "date": "Wed, 30 Dec 2026 11:27:06 +0000",
-    "summary": "Les deux présentateurs, en tête du classement 2026 des personnalités préférées des Français et qui vont prochainement partager l’animation d’une émission, expliquent s’être réconciliés dans un entretien paru ce mercredi 30 décembre dans «TV Magazine»."
+    "title": "Didier Lallement, le «boucher des gilets jaunes», nommé «expert en sécurité publique» dans la commission de qualification des émeutes",
+    "link": "https://www.liberation.fr/societe/police-justice/didier-lallement-nomme-expert-en-securite-publique-dans-la-nouvelle-commission-de-qualification-des-emeutes-20261230_NZI4SYBM65AWXPDMONTYPRQ7WE/",
+    "date": "Wed, 30 Dec 2026 19:14:45 +0000",
+    "summary": "L’ancien préfet de police de Paris avait été largement critiqué pour ses méthodes de maintien de l’ordre lors des manifestations de 2018. La justice avait demandé en décembre 2025 que sa responsabilité pénale soit examinée dans la mutilation d’un manifestant."
   },
   {
-    "id": "0cbe4a17006bc0faec4f39d180e524f6",
+    "id": "3c7559f67b100c2ee7da25f966e6368b",
     "source": "Libération",
-    "title": "Clint Eastwood, l’hérétique, par Jean-Baptiste Thoret",
-    "link": "https://www.liberation.fr/idees-et-debats/tribunes/clint-eastwood-lheretique-par-jean-baptiste-thoret-20261230_YOFQSB6PQ5EPNBB3XJVJ3AG3ME/",
-    "date": "Wed, 30 Dec 2026 11:04:10 +0000",
-    "summary": "De film en film, le réalisateur américain a décapé les questions fondatrices, de la violence nationale, de la communauté, de la figure du héros, en les débarrassant de leur religiosité, rappelle l’historien du cinéma."
+    "title": "Protection de l’enfance : dans le Morbihan, le jeune Denzel restera chez sa tante",
+    "link": "https://www.liberation.fr/societe/familles/protection-de-lenfance-dans-le-morbihan-le-jeune-denzel-restera-chez-sa-tante-20261230_62LUV3R7I5HFHP3SVD6I3RWSPM/",
+    "date": "Wed, 30 Dec 2026 19:11:29 +0000",
+    "summary": "La juge pour enfants de Lorient a décidé, ce mercredi 30 décembre, que le garçon de 9 ans, retiré à ses parents après un signalement de violences au sein de son foyer, resterait chez sa tante sous supervision de l’aide sociale à l’enfance. L’affaire avait provoqué la colère des gens du voyage locaux."
   },
   {
-    "id": "aafd044bffee89251e4607ac4b31ff03",
+    "id": "4f4a99c94176ae67b9a4310adb669f8d",
     "source": "Libération",
-    "title": "Les conventions citoyennes, des laboratoires pour apprendre à décider ensemble",
-    "link": "https://www.liberation.fr/idees-et-debats/convention-citoyenne-decider-ensemble-ca-sapprend-20261230_KMKPLLM7PRCMTDXL6GKYS4IVSI/",
-    "date": "Wed, 30 Dec 2026 11:00:00 +0000",
-    "summary": "Depuis sept ans, en France, les conventions citoyennes réinventent les manières de prendre des décisions collectives. Un renouveau démocratique qui attend d’être mieux pris en compte par les pouvoirs législatifs et exécutifs."
+    "title": "Budget 2027 : le Conseil constitutionnel valide l’essentiel du budget de l’Etat, dont la contestée fiscalisation des indemnités de licenciement",
+    "link": "https://www.liberation.fr/economie/budget-2027-le-conseil-constitutionnel-valide-lessentiel-du-budget-de-letat-dont-la-contestee-fiscalisation-des-indemnites-de-licenciement-20261230_ODBMNAHS4JGLRKWY3FZMZMMGB4/",
+    "date": "Wed, 30 Dec 2026 19:10:07 +0000",
+    "summary": "L’institution, qui avait été saisie de sept recours sur le PLF, notamment sur la rétroactivité de la fiscalisation des indemnités de rupture de contrats de travail, a validé ces mesures dans sa décision rendue ce mercredi 30 décembre."
   },
   {
-    "id": "90d89f5cbdc7a9a10c2e8c75272f97fb",
+    "id": "13eff6db7b48dcf0dfb399b46ba15231",
     "source": "Libération",
-    "title": "Trêve du nouvel an attendue ce soir, au moins dix morts dans la région russe de Koursk, Kyiv attaqué… L’actu de la guerre en Ukraine ce mercredi 30 décembre",
-    "link": "https://www.liberation.fr/international/europe/guerre-en-ukraine-kyiv-attaque-quelques-heures-avant-la-treve-du-nouvel-an-20261230_5WR2ZULIDVFEZGRIFEJ4SMT2SM/",
-    "date": "Wed, 30 Dec 2026 10:58:44 +0000",
-    "summary": "L’essentiel des informations du jour sur la guerre entre la Russie et l’Ukraine."
+    "title": "Valence : un père de famille tué lors de tirs visant «l’intimidation de la population», sur fond de narcotrafic",
+    "link": "https://www.liberation.fr/societe/police-justice/valence-un-pere-de-famille-tue-lors-de-tirs-visant-lintimidation-de-la-population-sur-fond-de-narcotrafic-20261230_VNR2GOYCZJFYXFJKDEBX6M6DGE/",
+    "date": "Wed, 30 Dec 2026 18:06:22 +0000",
+    "summary": "Trois hommes âgés de 18 à 21 ans vont être présentés à un juge d’instruction ce mercredi 30 décembre en vue de leur mise en examen, notamment pour meurtre en bande organisée. Le parquet a requis leur placement en détention provisoire."
   },
   {
-    "id": "2e5d465c20c9f8e3fadf3bd4455bb29c",
+    "id": "bcb10429333f0878e27deb4a2bdddb55",
     "source": "Libération",
-    "title": "Victor Wembanyama haut en couture : le basketteur cité parmi les célébrités les mieux habillées du monde",
-    "link": "https://www.liberation.fr/lifestyle/mode/victor-wembanyama-haut-en-couture-le-basketteur-cite-parmi-les-celebrites-les-mieux-habillees-du-monde-20261230_ZTMKSYC7QNE33PRZKSG5ZUSB5A/",
-    "date": "Wed, 30 Dec 2026 10:30:00 +0000",
-    "summary": "Consacré par la presse américaine, le joueur français des San Antonio Spurs impose sa dégaine singulière et s’affirme comme l’un des nouveaux visages de la mode masculine."
+    "title": "Une «perte de chance» : à Nice, la fermeture d’un service de réanimation pédiatrique suscite la colère et l’inquiétude des soignants",
+    "link": "https://www.liberation.fr/societe/sante/une-perte-de-chance-a-nice-la-fermeture-dun-service-de-reanimation-pediatrique-suscite-la-colere-et-linquietude-des-soignants-20261230_D7TAMTR7RFDPDMDKM5X7W7L24E/",
+    "date": "Wed, 30 Dec 2026 18:00:47 +0000",
+    "summary": "Faute de personnel, l’Agence régionale de santé a fermé la réanimation de l’hôpital de la fondation Lenval jusqu’au 6 janvier. Les enfants pesant entre 10 et 40 kilos nécessitant des soins critiques doivent être transférés à Marseille, à une heure en hélicoptère, le double en ambulance."
   },
   {
-    "id": "7c1093fe3c538af31de686939118cbd6",
+    "id": "9abefac1792d949d7fff7c54e2bc2482",
     "source": "Libération",
-    "title": "Pour les 20 ans de la saison 4 de «The Wire», une séance photo perturbée par les plaintes d’une New-Yorkaise",
-    "link": "https://www.liberation.fr/culture/pour-les-20-ans-de-la-saison-4-de-the-wire-une-seance-photo-perturbee-par-les-plaintes-dune-new-yorkaise-20261230_WOVELTPP3BDH3LVKPYLCO6CWZY/",
-    "date": "Wed, 30 Dec 2026 10:12:49 +0000",
-    "summary": "Quatre acteurs stars de la série américaine ont été ciblés début novembre par des propos racistes d’une habitante alors qu’ils prenaient la pause dans les rues de Harlem pour le magazine «Variety»."
+    "title": "En Gironde, un «supermarché inversé» pour réduire l’enfouissement des déchets",
+    "link": "https://www.liberation.fr/societe/en-gironde-un-supermarche-inverse-pour-reduire-lenfouissement-des-dechets-20261230_LCRZNFUOANE3XGIEH2F6TMCLB4/",
+    "date": "Wed, 30 Dec 2026 17:52:46 +0000",
+    "summary": "Près de Libourne, le Smicval market expérimente depuis dix ans une déchetterie nouvelle génération où chacun peut aussi bien déposer les objets dont il souhaite se débarrasser que repartir gratuitement avec ceux dont d’autres n’ont plus l’utilité."
   },
   {
-    "id": "f386afe24264c917bc60d0ec9e5c99b3",
+    "id": "66ccee0f9cef93ff6d032264f77aad7c",
     "source": "Libération",
-    "title": "Vœux du président : imaginons plutôt les «avœux» d’Emmanuel Macron",
-    "link": "https://www.liberation.fr/politique/voeux-du-president-imaginons-plutot-les-avoeux-demmanuel-macron-20261230_6W74I23MBBELFJ25SVJRKJREIQ/",
-    "date": "Wed, 30 Dec 2026 10:02:22 +0000",
-    "summary": "Le chef de l’Etat doit prononcer, jeudi 31 décembre au soir, sa dernière allocution de fin d’année. Notre chroniqueur l’a devancé."
+    "title": "Deux tiers du contenu de nos poubelles ménagères ne devraient pas s’y trouver : ces déchets à mieux aiguiller",
+    "link": "https://www.liberation.fr/economie/deux-tiers-de-nos-poubelles-noires-ne-devraient-pas-sy-trouver-ces-dechets-a-mieux-aiguiller-20261230_QHTMENEOBFBATF5XPNINGIKGRI/",
+    "date": "Wed, 30 Dec 2026 17:43:48 +0000",
+    "summary": "Malgré les efforts, le volume des «poubelles noires» diminue trop lentement et chaque Français jette en moyenne chaque année 223,5 kg de déchets. Acheter moins, réparer, reconditionner… Nos pistes pour moins jeter."
   },
   {
-    "id": "e9b19b9a126e91ef63e41dc9ef39e7b0",
+    "id": "12475dcdc67abd624a99081206c2f13f",
     "source": "Libération",
-    "title": "Les morts marquantes de l’année 2026 : Ginette Kolinka, Dolly Parton, Edgar Morin, Catherine Ringer, Clint Eastwood…",
-    "link": "https://www.liberation.fr/plus/numeros-speciaux/les-morts-marquantes-de-lannee-2026-ginette-kolinka-dolly-parton-edgar-morin-catherine-ringer-20261230_5F7UTHZYJBH2BLYW3RHMRVETNA/",
-    "date": "Wed, 30 Dec 2026 10:00:00 +0000",
-    "summary": "Hommage aux disparus de l’année croisés et retrouvés alors qu’on battait le pavé d’une manifestation parisienne."
+    "title": "Libé des solutions : réemploi, seconde main, lutte antigaspi… N’en jetez plus !",
+    "link": "https://www.liberation.fr/idees-et-debats/editorial/libe-des-solutions-reemploi-seconde-main-lutte-antigaspi-nen-jetez-plus-20261230_IQLF62O6HRGPLN573YVCEMW77M/",
+    "date": "Wed, 30 Dec 2026 17:42:26 +0000",
+    "summary": "Les différentes initiatives que raconte ce numéro spécial, notamment pour réduire nos déchets, sont un formidable gisement d’innovation sociale et économique."
   },
   {
-    "id": "36bd7fe5991f56700d669c016a191283",
-    "source": "BFMTV",
-    "title": "Condamné dans l'affaire du chantage à la sextape, l'ex-maire de Saint-Étienne Gaël Perdriau remis en liberté sous contrôle judiciaire",
-    "link": "https://www.bfmtv.com/police-justice/condamne-dans-l-affaire-du-chantage-a-la-sextape-l-ex-maire-de-saint-etienne-gael-perdriau-remis-en-liberte-sous-controle-judiciaire_AN-202612300331.html",
-    "date": "Wed, 30 Dec 2026 13:14:45 GMT",
-    "summary": "L'ancien édile de Saint-Étienne, accusé avec plusieurs complices d'avoir organisé un chantage à la sextape contre son premier adjoint Gilles Artigues, a été condamné en appel à quatre ans de prison ferme en septembre dernier. Il obtient ce mercredi 30 décembre sa remise en liberté sous contrôle judiciaire.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/gsKbzAQi0PQr6HPTdtPkxJxpXOM=/0x106:2048x1258/800x0/images/L-ancien-maire-de-Saint-Etienne-Gael-Perdriau-entre-au-palais-de-justice-a-l-occasion-de-son-proces-en-appel-dans-l-affaire-de-chantage-a-la-sextape-devant-la-Cour-d-appel-de-Lyon-le-8-juin-2026-2302754.jpg\" />"
+    "id": "005756d4c4216de0427e1d42aa8f3fe1",
+    "source": "Reporterre",
+    "title": "« Une crise d'une rare violence » : les huîtres de l'étang de Thau interdites à la récolte et à la vente",
+    "link": "https://reporterre.net/Une-crise-d-une-rare-violence-les-huitres-de-l-Etang-de-Thau-interdites-a-la-recolte-et-a",
+    "date": "2026-12-30T17:25:51Z",
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/huitres_thau_estellepereira-10-e982f.jpg?1798651552\" width=\"700\" />\n<p>La récolte de coquillages est interdite sur l'étang de Thau, dans l'Hérault, en raison d'une microalgue toxique. Face aux pollutions à répétition, les ostréiculteurs alertent sur la dégradation de l'eau. <br class=\"autobr\" />\nLoupian et Sète (Hérault), reportage <br class=\"autobr\" />\nEn cette matinée de décembre, l'étang de Thau est étrangement vide. À l'horizon, les tables d'élevage d'huîtres se dressent sans aucune barge pour venir les récolter. Sur le port de Loupian, dans l'un des mas qui longent la lagune de 7 500 hectares, (…)</p>\n\n            <a href=\"https://reporterre.net/Une-crise-d-une-rare-violence-les-huitres-de-l-Etang-de-Thau-interdites-a-la-recolte-et-a?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Reportage\" rel=\"directory\">Reportage</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Quotidien\" rel=\"tag\">Quotidien</a>\n            , \n                <a href=\"https://reporterre.net/Peche\" rel=\"tag\">Pêche</a>"
   },
   {
-    "id": "ac8b637bea155c8f510a2d90de55b569",
-    "source": "BFMTV",
-    "title": "Quatre personnes \"déjà connues\" de la police écrouées dans l'Orne pour avoir provoqué un accident en étant cagoulés et armés",
-    "link": "https://www.bfmtv.com/lyon/faits-divers/quatre-personnes-deja-connues-de-la-police-ecrouees-dans-l-orne-pour-avoir-provoque-un-accident-en-etant-cagoules-et-armes_AD-202612300329.html",
-    "date": "Wed, 30 Dec 2026 13:04:56 GMT",
-    "summary": "La procureure de la République d'Alençon, dans l'Orne, a annoncé, ce mercredi 30 décembre, que quatre personnes avaient été mises en examen et écrouées après un accident de la route mi-décembre.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/6WnPp2I03xHRXs1jUs_ZhmC0KHw=/0x106:2048x1258/800x0/images/Une-voiture-de-la-police-nationale-a-Ifs-Calvados-le-14-mai-2024-1865277.jpg\" />"
+    "id": "5acf5551f72175329a49daaf2a7f47d1",
+    "source": "Reporterre",
+    "title": "« El Niño Godzilla » sème inondations et sécheresses à travers le monde",
+    "link": "https://reporterre.net/El-Nino-Godzilla-seme-inondations-et-secheresses-a-travers-le-monde",
+    "date": "2026-12-30T14:44:04Z",
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261218__e2vt4au__v1__highres__paraguayclimateweatherfloodelnino-e622c.jpg?1798648745\" width=\"700\" />\n<p>Pluies diluviennes combinées aux grandes sécheresses, jusqu'aux épidémies de dengue : de l'Amérique du Sud à l'Afrique en passant par l'Asie, le phénomène météorologique El Niño, amplifié par le réchauffement climatique, emporte beaucoup sur son passage. <br class=\"autobr\" /> Une fin d'année noircie par El Niño. Le 22 décembre, 35 mineurs ont été piégés dans une mine d'or en Bolivie. Le même jour, le Pérou déplorait la mort d'au moins 23 personnes ensevelies dans une coulée de boue sur une route des Andes. (…)</p>\n\n            <a href=\"https://reporterre.net/El-Nino-Godzilla-seme-inondations-et-secheresses-a-travers-le-monde?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Autres-infos\" rel=\"directory\">Info</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Climat-18\" rel=\"tag\">Climat </a>"
   },
   {
-    "id": "0c007c107120256c32b55997ced12d40",
-    "source": "BFMTV",
-    "title": "Vague de piratages: \"C'est la réputation qui anime les hackeurs\", explique Baptiste Robert, expert en cybersécurité",
-    "link": "https://www.bfmtv.com/tech/video-vague-de-piratages-c-est-la-reputation-qui-anime-les-hackeurs-explique-baptiste-robert-expert-en-cybersecurite_VN-202612300328.html",
-    "date": "Wed, 30 Dec 2026 13:01:42 GMT",
-    "summary": "Le Premier ministre, Sébastien Lecornu, a évoqué mercredi \"une vague de cyberattaques d'une ampleur et d'une intensité sans précédent\", après celle qui a frappé l'Assemblée nationale dans la nuit, promettant d'\"accélérer\" la sécurisation des systèmes informatiques de l'État. \"Nous allons encore accélérer\", a-t-il annoncé sur X, ajoutant que, dès janvier, il fixerait \"à chaque ministre ses priorités en matière de cybersécurité\".<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/einxM1LUj-3VxBOwUZsMrxO65dc=/0x0:1280x720/800x0/images/Vague-de-piratages-C-est-la-reputation-qui-anime-les-hackeurs-explique-Baptiste-Robert-expert-en-cybersecurite-2408729.jpg\" />"
+    "id": "5c82d47d93d7e7a456c90072ab59131f",
+    "source": "Reporterre",
+    "title": "Laurent Gaudé, écrivain : « C'est l'époque qui pousse à l'engagement »",
+    "link": "https://reporterre.net/Laurent-Gaude-C-est-l-epoque-qui-pousse-a-l-engagement",
+    "date": "2026-12-30T14:10:34Z",
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/202612068_reporterre_laurent_gaude_016-642e1.jpg?1798648745\" width=\"700\" />\n<p>Et si la réponse au chaos écologique était la lutte armée<small class=\"fine d-inline\"> </small>? L'écrivain Laurent Gaudé, auteur du roman dystopique «<small class=\"fine d-inline\"> </small>Chien 51<small class=\"fine d-inline\"> </small>», explore cette possibilité dans son dernier livre «<small class=\"fine d-inline\"> </small>Au nom des arbres<small class=\"fine d-inline\"> </small>». «<small class=\"fine d-inline\"> </small>La question écologique est l'un des soucis majeurs de l'humanité et pousse à l'engagement<small class=\"fine d-inline\"> </small>», affirme-t-il. <br class=\"autobr\" /> Laurent Gaudé est un auteur prolifique et talentueux. Dans Chien 51 et Zem, il décrivait une dystopie très convaincante et ouvrant un avenir de résistance. Dans Au nom des arbres (éd. (…)</p>\n\n            <a href=\"https://reporterre.net/Laurent-Gaude-C-est-l-epoque-qui-pousse-a-l-engagement?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Entretien-19\" rel=\"directory\">Entretien</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Grands-entretiens\" rel=\"tag\">Le Monde d'après</a>"
   },
   {
-    "id": "7e18f203bba4236d683732ac611b315b",
-    "source": "BFMTV",
-    "title": "Luca de Meo qualifie ses 23 clients les plus fortunés de \"vaches qu'on trait jusqu'à l'épuisement\", la famille Pinault renouvelle sa \"confiance\" au dirigeant de Kering (Gucci, Yves Saint Laurent...)",
-    "link": "https://www.bfmtv.com/economie/entreprises/luca-de-meo-qualifie-ses-23-clients-les-plus-fortunes-de-vaches-qu-on-trait-jusqu-a-l-epuisement-la-famille-pinault-renouvelle-sa-confiance-au-dirigeant-de-kering-gucci-yves-saint-laurent_AD-202612300327.html",
-    "date": "Wed, 30 Dec 2026 12:59:33 GMT",
-    "summary": "Le directeur général de Kering, Luca de Meo, garde la confiance de la famille Pinault, assure un porte-parole de cette dernière à l'AFP. Le groupe français, qui détient des grandes marques de luxe comme Gucci ou Yves Saint Laurent, est dans la tourmente depuis la publication d'une vidéo où Luca de Meo qualifie certains clients de \"vaches à lait\". Des propos sortis de leur contexte, assure le groupe présidé par François-Henri Pinault.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/HXrFs77Fr8AF0h8jm8vslb2aYDg=/0x0:2048x1152/800x0/images/Luca-de-Meo-Francois-Henri-Pinault-2135443.jpg\" />"
+    "id": "3f9325e22152b70938a2f2999bd99c19",
+    "source": "Reporterre",
+    "title": "« Il n'est plus possible de faire des actions comme autrefois » : comment Extinction Rebellion réinvente sa lutte",
+    "link": "https://reporterre.net/Il-n-est-plus-possible-de-faire-des-actions-comme-autrefois-comment-Extinction-Rebellion-reinvente-sa-lutte",
+    "date": "2026-12-21T06:10:00Z",
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/xr2026-45bf6.jpg?1798648746\" width=\"700\" />\n<p>Extinction Rebellion reprend des couleurs après plusieurs années de creux. Nouveaux membres, formations, soutien et participation à différentes luttes : l'organisation se réinvente pour peser sur l'avenir. <br class=\"autobr\" />\nParis, reportage <br class=\"autobr\" />\nC'est un local militant caché au fond d'une impasse du 12<sup class=\"typo_exposants\">e</sup> arrondissement parisien. Ses murs sont remplis d'étagères grimpant jusqu'au plafond, débordant de livres, de sacs, de tracts et d'autres bricoles servant aux manifestations. Partout, des autocollants et des (…)</p>\n\n            <a href=\"https://reporterre.net/Il-n-est-plus-possible-de-faire-des-actions-comme-autrefois-comment-Extinction-Rebellion-reinvente-sa-lutte?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Reportage\" rel=\"directory\">Reportage</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Luttes\" rel=\"tag\">Luttes</a>"
   },
   {
-    "id": "351bb5129bbe7ffca67f587d5aa30d6e",
-    "source": "BFMTV",
-    "title": "Une enquête ouverte après un incendie près d'une église à Lyon",
-    "link": "https://www.bfmtv.com/lyon/faits-divers/une-enquete-ouverte-apres-un-incendie-pres-d-une-eglise-a-lyon_AD-202612300325.html",
-    "date": "Wed, 30 Dec 2026 12:58:20 GMT",
-    "summary": "Une enquête a été ouverte après un incendie, ce mardi 29 décembre, près d'une église dans le 6e arrondissement de Lyon (Rhône). Le feu a pu être maîtrisé rapidement et aucune personne n'a été blessée. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/3GTiZqbp8lzVoHnCxK_UjckqcbQ=/0x180:1920x1260/800x0/images/Un-incendie-a-touche-une-eglise-a-Lyon-mardi-29-decembre-2408720.jpg\" />"
+    "id": "d5780ab963f6b8cc6941714692392125",
+    "source": "Reporterre",
+    "title": "« Un acte de résistance » : Ils créent une sécurité sociale de l'alimentation pour permettre à tous de bien manger",
+    "link": "https://reporterre.net/Un-acte-de-resistance-Ils-creent-une-securite-sociale-de-l-alimentation-pour-permettre-a-tous-de-bien-manger",
+    "date": "2026-12-21T06:05:00Z",
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/261203_rptr_caisse_alsacienne_de_l_alimentation-5-61f0a.jpg?1798648746\" width=\"700\" />\n<p>La Caisse alsacienne de l'alimentation est financée uniquement par des cotisations. En autogestion, elle rembourse jusqu'à 150 euros de courses par mois à ses membres. Le bien manger pour tous<small class=\"fine d-inline\"> </small>! <br class=\"autobr\" />\nStrasbourg (Bas-Rhin), reportage <br class=\"autobr\" />\nSacoche de vélo fleurie sous le bras, Juliette Staraselski déambule dans les rayons de la Biocoop du Neudorf en scrutant les étiquettes. «<small class=\"fine d-inline\"> </small>D'où vient ce chocolat<small class=\"fine d-inline\"> </small>? J'évite ceux d'Amérique du Sud car il y a davantage de cadmium dans les sols<small class=\"fine d-inline\"> </small>», explique-t-elle (…)</p>\n\n            <a href=\"https://reporterre.net/Un-acte-de-resistance-Ils-creent-une-securite-sociale-de-l-alimentation-pour-permettre-a-tous-de-bien-manger?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Reportage\" rel=\"directory\">Reportage</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Alimentation\" rel=\"tag\">Alimentation</a>\n            , \n                <a href=\"https://reporterre.net/Alternatives\" rel=\"tag\">Alternatives</a>\n            , \n                <a href=\"https://reporterre.net/Social\" rel=\"tag\">Social</a>"
   },
   {
-    "id": "006be1ab0f100849f35f312b83bc935e",
-    "source": "BFMTV",
-    "title": "Un dispositif fiscal, une extension du prêt à taux zéro et une légère baisse des prix immobiliers: pourquoi l'année 2027 pourrait redonner un peu d'air aux acheteurs (malgré des taux à 4% et des négociations parfois difficiles)",
-    "link": "https://www.bfmtv.com/immobilier/une-legere-baisse-des-prix-immobiliers-et-des-avantages-fiscaux-pourquoi-l-annee-2027-pourrait-redonner-un-peu-d-air-aux-acheteurs-malgre-des-taux-a-4-et-des-negociations-parfois-difficiles_AN-202612300323.html",
-    "date": "Wed, 30 Dec 2026 12:46:23 GMT",
-    "summary": "Alors que l'accès au crédit immobilier se resserre en cette fin d'année, à quoi faut-il s'attendre dans les prochains mois dans le secteur immobilier? Les prix amorcent une légère baisse, mais cette dernière reste à confirmer.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/nTPFHQtqES4CuAmbyfTHNiVCP0E=/0x109:2048x1261/800x0/images/Pouvoir-d-achat-immobilier-1187493.jpg\" />"
+    "id": "71c1c6d5dcfdd26eb48aede8b49f961e",
+    "source": "Reporterre",
+    "title": "Pourquoi la lutte contre le racisme est une lutte écologiste",
+    "link": "https://reporterre.net/Pourquoi-la-lutte-contre-le-racisme-est-une-lutte-ecologiste",
+    "date": "2026-12-21T06:00:00Z",
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/autochtone_climat_repoterre-2-1f189.jpg?1798648746\" width=\"700\" />\n<p>Dans une série d'articles, Reporterre décortique de grandes questions de l'écologie politique. Ici : pourquoi la lutte écologiste et la lutte contre le racisme sont intimement liées. <br class=\"autobr\" /> «<small class=\"fine d-inline\"> </small>Nous sommes nombreux<span>·</span>ses à avoir découvert la mission de notre génération : travailler à un projet écologiste où l'égale dignité humaine est à la fois le centre et l'horizon<small class=\"fine d-inline\"> </small>», écrit Fatima Ouassak dans l'introduction de Terre et Libertés (éd. Les liens qui libèrent, 2025). Les autrices et auteurs de ce (…)</p>\n\n            <a href=\"https://reporterre.net/Pourquoi-la-lutte-contre-le-racisme-est-une-lutte-ecologiste?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/idee\" rel=\"directory\">Idée</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Luttes\" rel=\"tag\">Luttes</a>\n            , \n                <a href=\"https://reporterre.net/Antiracisme\" rel=\"tag\">Antiracisme</a>"
   },
   {
-    "id": "f30cdcfc2b4aee8299cdbd9efe5baa5b",
-    "source": "BFMTV",
-    "title": "Joël Dicker, Mélissa Da Costa, Jean-Baptiste Andrea... Quels sont les ouvrages les plus attendus de la rentrée littéraire de janvier?",
-    "link": "https://www.bfmtv.com/culture/livres-bd/joel-dicker-melissa-da-costa-jean-baptiste-andrea-quels-sont-les-ouvrages-les-plus-attendus-de-la-rentree-litteraire-de-janvier_AD-202612300322.html",
-    "date": "Wed, 30 Dec 2026 12:46:03 GMT",
-    "summary": "La rentrée littéraire d'hiver débutera le 6 janvier avec 566 titres, dont 365 romans français qui sont attendus au cours des premiers mois de 2027.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/-NUV5LLCvAljtTp60jqIuP0z2Vo=/2x48:898x552/800x0/images/-328191.jpg\" />"
+    "id": "33e1618f6f6708426fb13f317591d488",
+    "source": "Reporterre",
+    "title": "Fini le « made in China » : ils se lancent dans les jeux de société écolos et français",
+    "link": "https://reporterre.net/Fini-le-made-in-China-ils-se-lancent-dans-les-jeux-de-societe-ecolos-et-francais",
+    "date": "2026-12-20T06:00:00Z",
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/261210-19-0866c.jpg?1798648746\" width=\"700\" />\n<p>En France, 70 jeux de société sont vendus par minute. Un succès, qui cache une réalité moins reluisante : l'immense majorité de ces boîtes sont fabriquées en Chine. Les éditeurs français et vraiment écolos font encore figure de pionniers. <br class=\"autobr\" />\n⁣Montpellier (Hérault), reportage <br class=\"autobr\" />\n«<small class=\"fine d-inline\"> </small>Je te défie sur la longévité<small class=\"fine d-inline\"> </small>!<small class=\"fine d-inline\"> </small>» Sur la carte d'Honorine, un axolotl — une petite salamandre rosée dotée de trois branchies plumeuses — affiche une espérance de vie de 6 ans. Pas suffisant pour l'emporter face aux 36 (…)</p>\n\n            <a href=\"https://reporterre.net/Fini-le-made-in-China-ils-se-lancent-dans-les-jeux-de-societe-ecolos-et-francais?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Alternative\" rel=\"directory\">Alternative</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Quotidien\" rel=\"tag\">Quotidien</a>\n            , \n                <a href=\"https://reporterre.net/Noel\" rel=\"tag\">Fêtes de fin d'année</a>"
   },
   {
-    "id": "75f5086a393930b3a9e820bf6604aa5b",
-    "source": "BFMTV",
-    "title": "Mort d'Alain Jérôme, figure emblématique de l'émission \"Les Dossiers de l'écran\"",
-    "link": "https://www.bfmtv.com/people/medias-tv/mort-d-alain-jerome-figure-emblematique-de-l-emission-les-dossiers-de-l-ecran_AN-202612300321.html",
-    "date": "Wed, 30 Dec 2026 12:37:26 GMT",
-    "summary": "Le journaliste et présentateur de télévision, notamment célèbre pour avoir été aux commandes de l'émission \"Les Dossiers de l'écran\", est mort ce mardi 29 décembre à Paris, à l'âge de 90 ans.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/X7B42KPU5WFYs_77brp3xMlNrBI=/0x107:2048x1259/800x0/images/Alain-Jerome-2408724.jpg\" />"
+    "id": "22f57fcf13334a7cc7d311a9675218f3",
+    "source": "Reporterre",
+    "title": "Que deviennent les glaciers disparus ? Trois documentaires pour comprendre (et garder espoir)",
+    "link": "https://reporterre.net/Que-deviennent-les-glaciers-disparus-Trois-documentaires-pour-comprendre-et-garder-espoir",
+    "date": "2026-12-19T06:10:00Z",
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/glaciervdef-2311f.png?1798648746\" width=\"700\" />\n<p>Après la fonte des glaces, émergent de tous nouveaux écosystèmes dont les scientifiques se délectent et qu'il faut protéger. Trois documentaires qui nous permettent de contempler la problématique de (très) près. <br class=\"autobr\" /> Doucement mais sûrement, l'ensemble des glaciers de la planète fond à cause du réchauffement climatique, causé par une partie de l'humanité. Leur disparition a déjà des conséquences catastrophiques en France, comme l'a montré l'effondrement du village de la Bérarde (Isère) en (…)</p>\n\n            <a href=\"https://reporterre.net/Que-deviennent-les-glaciers-disparus-Trois-documentaires-pour-comprendre-et-garder-espoir?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Autres-infos\" rel=\"directory\">Info</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Climat-18\" rel=\"tag\">Climat </a>"
   },
   {
-    "id": "9d3e2b863b22b23bd4b913f809426c4c",
-    "source": "BFMTV",
-    "title": "DIRECT. Frappes américaines à Cuba: le président Diaz-Canel affirme que les drones cubains \"à aucun moment\" n'ont représenté une menace",
-    "link": "https://www.bfmtv.com/international/amerique-latine/direct-frappes-americaines-sur-cuba-donald-trump-assure-que-les-etats-unis-menent-des-discussions-extremement-bonnes-avec-le-regime_LN-202612300043.html",
-    "date": "Wed, 30 Dec 2026 05:36:29 GMT",
-    "summary": "Deux jours après l'attaque du port de La Havane par les États-Unis sur des sites qualifiés de militaires par Washington, une partie des vols a repris avec l'île. Selon Donald Trump, Marco Rubio échange \"quotidiennement\", voire \"une fois par heure\", à des responsables cubains.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/QIidHLv9UNBPyUI5gWNdgMk4G9I=/0x40:768x472/800x0/images/Photo-de-l-Agence-cubaine-de-presse-ACN-du-president-cubain-Miguel-Diaz-Canel-a-La-Havane-le-18-avril-2021-1009791.jpg\" />"
+    "id": "9c609eb2c1ae8097e41a49ad37e91d82",
+    "source": "Reporterre",
+    "title": "Pour cohabiter avec l'ours, ils plantent des arbres fruitiers",
+    "link": "https://reporterre.net/Pour-cohabiter-avec-l-ours-ils-plantent-des-arbres-fruitiers",
+    "date": "2026-12-19T06:05:00Z",
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/14-aberlioz-2026-11-27-ae201.jpg?1798648746\" width=\"700\" />\n<p>En Ariège, des bénévoles de l'association Ferus plantent des arbres fruitiers pour tenter de construire une cohabitation plus apaisée entre l'ours, majoritairement végétarien, et les éleveurs. <br class=\"autobr\" />\nLe Couserans (Ariège), reportage <br class=\"autobr\" />\nIl faut grimper jusqu'au col d'Ayens, à près de 1 000 mètres d'altitude, pour rejoindre le petit groupe. La dernière partie du chemin, extrêmement boueuse, n'est accessible qu'en 4x4. À l'arrière du véhicule, une remorque chargée de jeunes arbres fruitiers, de (…)</p>\n\n            <a href=\"https://reporterre.net/Pour-cohabiter-avec-l-ours-ils-plantent-des-arbres-fruitiers?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Reportage\" rel=\"directory\">Reportage</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Animaux\" rel=\"tag\">Animaux</a>\n            , \n                <a href=\"https://reporterre.net/Agriculture\" rel=\"tag\">Agriculture</a>"
   },
   {
-    "id": "3539bcbb9b8cefb959af398cb60d20fc",
-    "source": "BFMTV",
-    "title": "Diógenes, le gardien de Santos porté disparu, a été retrouvé mort après un terrible accident de bateau",
-    "link": "https://rmcsport.bfmtv.com/football/diogenes-le-gardien-de-santos-porte-disparu-a-ete-retrouve-mort_AV-202612300319.html",
-    "date": "Wed, 30 Dec 2026 12:33:52 GMT",
-    "summary": "Diógenes, le gardien de Santos porté disparu en mer depuis mardi, a été retrouvé mort, ce mercredi après la reprise des recherches dans la matinée.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/k-GK4fluBFTr7Be6J_3t5jAoNQY=/0x4:2048x1156/800x0/images/Diogenes-lors-du-match-Vitoria-Santos-2-3-championnat-le-29-novembre-2026-2408723.jpg\" />"
+    "id": "fb61da0da81f25f4d5bcfdc9884573e7",
+    "source": "Reporterre",
+    "title": "« Près de 9 jeunes sur 10 n'iront plus manifester » : la répression aura-t-elle raison du mouvement lycéen ?",
+    "link": "https://reporterre.net/Pres-de-9-jeunes-sur-10-n-iront-plus-manifester-la-repression-aura-t-elle-raison-du-mouvement-lyceen-article",
+    "date": "2026-12-19T06:00:00Z",
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"525\" src=\"https://reporterre.net/local/cache-vignettes/L700xH525/afp__20261117__hl_lcanguilhem_3393049__v1__highres__franceyellowvestsprotestblockeds-588e9.jpg?1798648746\" width=\"700\" />\n<p>Les appels à battre le pavé fleurissent sur les murs et en ligne ce samedi 19 décembre. Mais combien, parmi les milliers de jeunes passés par la garde à vue ou les conseils de discipline cet automne, oseront y retourner<small class=\"fine d-inline\"> </small>? <br class=\"autobr\" /> Deux pages, quelques paragraphes et une avalanche de chiffres. Dans un courrier daté du 2 décembre, adressé à Michael O'Flaherty, commissaire aux droits de l'homme du Conseil de l'Europe, le garde des Sceaux, Gérald Darmanin, livre un bilan judiciaire des mobilisations (…)</p>\n\n            <a href=\"https://reporterre.net/Pres-de-9-jeunes-sur-10-n-iront-plus-manifester-la-repression-aura-t-elle-raison-du-mouvement-lyceen-article?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Autres-infos\" rel=\"directory\">Info</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Luttes\" rel=\"tag\">Luttes</a>\n            , \n                <a href=\"https://reporterre.net/Politique\" rel=\"tag\">Politique</a>\n            , \n                <a href=\"https://reporterre.net/Justice\" rel=\"tag\">Justice</a>"
   },
   {
-    "id": "5ed0df969047f6463a55f26667cff6e1",
-    "source": "BFMTV",
-    "title": "Un corps carbonisé retrouvé par un riverain sur un terrain de basket à Marseille",
-    "link": "https://www.bfmtv.com/marseille/faits-divers/un-corps-carbonise-retrouve-par-un-riverain-sur-un-terrain-de-basket-a-marseille_AN-202612300318.html",
-    "date": "Wed, 30 Dec 2026 12:32:16 GMT",
-    "summary": "Un riverain a découvert, ce mercredi 30 décembre, un corps carbonisé sur un terrain de basket, dans le 11e arrondissement de Marseille.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/Bx840f0O69Wx-vNx47BXrod0MoM=/4x21:996x579/800x0/images/-189855.jpg\" />"
+    "id": "fc81170dbb2d22dac8da990037b735a3",
+    "source": "Reporterre",
+    "title": "Les 7 coups fourrés du budget 2027 qui vont plomber l'écologie",
+    "link": "https://reporterre.net/Les-7-coups-fourres-du-budget-2027",
+    "date": "2026-12-18T16:57:27Z",
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261218__hl_xbouzas_3425116__v1__highres__francepoliticsnationalassemblynoconf-d8aee.jpg?1798648746\" width=\"700\" />\n<p>Après des mois d'atermoiements, le budget 2027 devrait être définitivement adopté. Subventions à l'avion, taxe sous couvert de «<small class=\"fine d-inline\"> </small>verdissement<small class=\"fine d-inline\"> </small>», baisses de crédits pesant sur l'écologie… Il dissimule de nombreux reculs. <br class=\"autobr\" /> Le rejet probable des deux motions de censure déposées par La France insoumise (<span class=\"caps\">LFI</span>) et le Parti socialiste (<span class=\"caps\">PS</span>), le 18 décembre, sonne le coup de sifflet final du marathon budgétaire entamé à l'été. L'exercice, placé d'emblée sous le signe de la rigueur budgétaire, a été (…)</p>\n\n            <a href=\"https://reporterre.net/Les-7-coups-fourres-du-budget-2027?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Autres-infos\" rel=\"directory\">Info</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Economie\" rel=\"tag\">Économie</a>\n            , \n                <a href=\"https://reporterre.net/Politique\" rel=\"tag\">Politique</a>"
   },
   {
-    "id": "ec061704116fb8456a25d9c583894eb2",
-    "source": "BFMTV",
-    "title": "\"Je suis vraiment très choqué\": le maire de Plérin dénonce la profanation d'une église de sa commune",
-    "link": "https://www.bfmtv.com/societe/video-je-suis-vraiment-tres-choque-le-maire-de-plerin-denonce-la-profanation-d-une-eglise-de-sa-commune_VN-202612300320.html",
-    "date": "Wed, 30 Dec 2026 12:32:01 GMT",
-    "summary": "Des actes de profanation dans une église bretonne. Trois personnes ont pénétré dans l'église Saint-Pierre de Plérin dans les Côtes-d'Armor pour commettre des dégradations, a appris BFMTV auprès d'une source policière.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/_DXsjDuwIJSpUEoxm5nikS9tR80=/0x0:1280x720/800x0/images/Je-suis-vraiment-tres-choque-le-maire-de-Plerin-denonce-la-profanation-d-une-eglise-de-sa-commune-2408725.jpg\" />"
+    "id": "b5e84ddf70aa582b8de2eb256316f430",
+    "source": "Reporterre",
+    "title": "La consommation mondiale de charbon atteint un record en 2026",
+    "link": "https://reporterre.net/La-consommation-mondiale-de-charbon-atteint-un-record-en-2026",
+    "date": "2026-12-18T16:34:13Z",
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261105__d6km466__v1__highres__turkeyenviromentclimatecoalenergy_1_-e90d1.jpg?1798648746\" width=\"700\" />\n<p>La consommation de charbon a atteint un nouveau record en 2026 pour la sixième année consécutive, a annoncé l'Agence internationale de l'énergie (<span class=\"caps\">AIE</span>). Cette hausse est due à la guerre au Moyen-Orient. Cette énergie fossile très polluante, qui émet le plus de gaz à effet de serre, devrait atteindre un record de 8,9 milliards de tonnes cette année, une hausse de 0,7<small class=\"fine d-inline\"> </small>% selon le rapport de l'<span class=\"caps\">AIE</span>. <br class=\"autobr\" />\nD'après l'agence rattachée à l'Organisation de coopération et de développement économiques (…)</p>\n\n            <a href=\"https://reporterre.net/La-consommation-mondiale-de-charbon-atteint-un-record-en-2026?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Breves-20\" rel=\"directory\">En bref</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Energie\" rel=\"tag\">Énergie</a>"
   },
   {
-    "id": "f40de5b21d49921e358a616d964593ea",
-    "source": "BFMTV",
-    "title": "\"La France fait face à une vague de cyberattaques sans précédent\": le Premier ministre prévient qu'il faudra \"accepter des interruptions temporaires\" de sites gouvernementaux et va accélérer dans la cybersécurité",
-    "link": "https://www.bfmtv.com/tech/cybersecurite/la-france-fait-face-a-une-vague-de-cyberattaques-sans-precedent-le-premier-ministre-previent-qu-il-faudra-accepter-des-interruptions-temporaires-de-sites-gouvernementaux-et-va-accelerer-dans-la-cybersecurite_AV-202612300317.html",
-    "date": "Wed, 30 Dec 2026 12:26:41 GMT",
-    "summary": "Dans un message publié sur le réseau social X, Sébastien Lecornu a fait part de son intention d'accélérer dans la sécurisation des systèmes à l'heure où les cyberattaques contre la France explosent et que l'intelligence artificielle est un atout de taille pour les hackers.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/ZVUE2g0Qa9yiddwORIPzdJQBZpY=/0x40:768x472/800x0/images/Le-Premier-ministre-Sebastien-Lecornu-s-exprime-devant-les-medias-lors-d-une-conference-de-presse-organisee-a-l-hotel-de-Matignon-a-Paris-le-9-novembre-2026-2383210.jpg\" />"
+    "id": "fbc96b9a18a6714e378f5bce9acdc652",
+    "source": "Reporterre",
+    "title": "« Il a tenté » : le départ d'António Guterres laisse l'Onu sans boussole pour le climat",
+    "link": "https://reporterre.net/Avec-le-depart-d-Antonio-Guterres-l-ONU-perd-sa-boussole-dans-la-bataille-climatique",
+    "date": "2026-12-18T15:37:34Z",
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261216__e2q46j6__v1__highres__usundiplomacyguterres_1_-82888.jpg?1798648746\" width=\"700\" />\n<p>Malgré ses positions fortes sur l'urgence climatique et la fin des énergies fossiles, António Guterres quitte la tête des Nations unies sur un constat d'échec. Dix ans après son arrivée, le multilatéralisme climatique est à bout de souffle. <br class=\"autobr\" /> Il part «<small class=\"fine d-inline\"> </small>sans se faire aucune illusion sur l'état du monde<small class=\"fine d-inline\"> </small>». Le discours d'adieu d'António Guterres devant l'Assemblée générale de l'Organisation des Nations unies (<span class=\"caps\">ONU</span>) le 14 décembre ressemblait davantage à un constat d'impuissance. <br class=\"autobr\" />\nAprès dix ans (…)</p>\n\n            <a href=\"https://reporterre.net/Avec-le-depart-d-Antonio-Guterres-l-ONU-perd-sa-boussole-dans-la-bataille-climatique?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Autres-infos\" rel=\"directory\">Info</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Politique\" rel=\"tag\">Politique</a>"
   },
   {
-    "id": "8587f121e32d51c53de1ea09af1c18f6",
-    "source": "BFMTV",
-    "title": "Face à une vague de cyberattaques \"sans précédent\", Sébastien Lecornu veut \"accélérer\" en matière de cybersécurité",
-    "link": "https://www.bfmtv.com/politique/video-face-a-une-vague-de-cyberattaques-sans-precedent-sebastien-lecornu-veut-accelerer-en-matiere-de-cybersecurite_VN-202612300316.html",
-    "date": "Wed, 30 Dec 2026 12:13:04 GMT",
-    "summary": "Le Premier ministre, Sébastien Lecornu, a évoqué mercredi \"une vague de cyberattaques d'une ampleur et d'une intensité sans précédent\", après celle qui a frappé l'Assemblée nationale dans la nuit, promettant d'\"accélérer\" la sécurisation des systèmes informatiques de l'État.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/eZRM-vl7WI8W-kSYcZ0ERF1Fnbc=/0x0:1280x720/800x0/images/Face-a-une-vague-de-cyberattaques-sans-precedent-Sebastien-Lecornu-veut-accelerer-en-matiere-de-cybersecurite-2408722.jpg\" />"
+    "id": "17159e539c5ec8e641b0d9723bf53ce5",
+    "source": "Reporterre",
+    "title": "Le Conseil constitutionnel valide la loi d'usage d'armes par les forces de l'État",
+    "link": "https://reporterre.net/Le-Conseil-constitutionnel-valide-la-loi-d-usage-d-armes-par-les-forces-de-l-Etat",
+    "date": "2026-12-18T12:11:48Z",
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261116__hl_fscheiber_3391425__v1__highres__francesecuritypolicenationale_1_-0e911.jpg?1798648746\" width=\"700\" />\n<p>Le Conseil constitutionnel a validé, le 17 décembre, la loi contestée instaurant une présomption d'usage légal des armes par les forces de l'État, que les parlementaires de gauche avaient qualifiée de «<small class=\"fine d-inline\"> </small>permis de tuer<small class=\"fine d-inline\"> </small>». Adopté définitivement le 20 novembre, le texte avait été déféré au Conseil constitutionnel par la gauche. <br class=\"autobr\" />\nLes Sages l'ont validé en soulignant deux réserves. La première est que la personne contestant le tir doit seulement présenter un faisceau d'indices laissant penser (…)</p>\n\n            <a href=\"https://reporterre.net/Le-Conseil-constitutionnel-valide-la-loi-d-usage-d-armes-par-les-forces-de-l-Etat?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Breves-20\" rel=\"directory\">En bref</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Politique\" rel=\"tag\">Politique</a>"
   },
   {
-    "id": "4fbd7c5c251cb437b92894dbc1c9668c",
+    "id": "424458ad5a467924c33fa9d1a3566238",
+    "source": "Reporterre",
+    "title": "Les députés autorisent la location de passoires thermiques en cas de rénovation",
+    "link": "https://reporterre.net/Les-deputes-autorisent-la-location-de-passoires-thermiques-en-cas-de-renovation",
+    "date": "2026-12-18T10:54:58Z",
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/afp__20230723__hl_mcohen_2116953__v1__highres__franceillustrationvendee_1_-2-bd41d.jpg?1798648747\" width=\"700\" />\n<p>La saga de la location des passoires thermiques se poursuit. Le 16 décembre, les députés ont adopté en nouvelle lecture, par 239 voix contre 54, le projet de loi de relance et de décentralisation du logement. L'interdiction de louer des passoires thermiques est rétablie alors qu'elle avait été supprimée en première lecture à l'initiative du Rassemblement national (<span class=\"caps\">RN</span>). Mais les députés ont prévu de quoi s'en dispenser... <br class=\"autobr\" />\nEn novembre, une partie de la droite avait prêté main-forte à (…)</p>\n\n            <a href=\"https://reporterre.net/Les-deputes-autorisent-la-location-de-passoires-thermiques-en-cas-de-renovation?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Breves-20\" rel=\"directory\">En bref</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Politique\" rel=\"tag\">Politique</a>\n            , \n                <a href=\"https://reporterre.net/Habitat\" rel=\"tag\">Habitat et urbanisme</a>"
+  },
+  {
+    "id": "16b9c2e1b6ec4d28613d2909980870c1",
     "source": "BFMTV",
-    "title": "Le site internet de l'Assemblée nationale victime de défaçage",
-    "link": "https://www.bfmtv.com/tech/video-le-site-internet-de-l-assemblee-nationale-victime-de-defacage_VN-202612300311.html",
-    "date": "Wed, 30 Dec 2026 12:06:17 GMT",
-    "summary": "Depuis quelques heures, les sites web de l'Assemblée nationale et des élections législatives sont inaccessibles. Ils ont été débranchés à la suite d'un piratage au cours duquel leur apparence a été modifiée.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/xTGI_XP6WR4FVwptL3FoxSHrLp4=/0x0:1280x720/800x0/images/Le-site-internet-de-l-Assemblee-nationale-victime-de-defacage-2408721.jpg\" />"
+    "title": "Guillaume Kasbarian, soutien de David Lisnard: \"Nous condamnons le régime cubain qui est une dictature\"",
+    "link": "https://www.bfmtv.com/replay-emissions/100-mabrouk/video-guillaume-kasbarian-soutien-de-david-lisnard-nous-condamnons-le-regime-cubain-qui-est-une-dictature_VN-202612300512.html",
+    "date": "Wed, 30 Dec 2026 20:10:27 GMT",
+    "summary": "Guillaume Kasbarian, ancien ministre du Logement, député Ensemble pour la République et soutien de David Lisnard, était l'invité de 100% Mabrouk ce 30 décembre.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/idDMWus4O_lq9H40bhajPaWN9G0=/0x0:1280x720/800x0/images/Guillaume-Kasbarian-soutien-de-David-Lisnard-Nous-condamnons-le-regime-cubain-qui-est-une-dictature-2408883.jpg\" />"
+  },
+  {
+    "id": "a4956cb3a36289118a98d6544e0f4b2e",
+    "source": "BFMTV",
+    "title": "Présidentielle: \"L'école de la République n'est absolument pas remise en cause par le projet de David Lisnard\", soutient Guillaume Kasbarian, soutien du candidat",
+    "link": "https://www.bfmtv.com/replay-emissions/100-mabrouk/video-presidentielle-l-ecole-de-la-republique-n-est-absolument-pas-remise-en-cause-par-le-projet-de-david-lisnard-soutient-guillaume-kasbarian-soutien-du-candidat_VN-202612300508.html",
+    "date": "Wed, 30 Dec 2026 19:58:33 GMT",
+    "summary": "Guillaume Kasbarian, ancien ministre du Logement, député Ensemble pour la République et soutien de David Lisnard, était l'invité de 100% Mabrouk ce 30 décembre.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/kNyiSNw7bPss1Hbdt9T5zKl4PRQ=/0x0:1280x720/800x0/images/Presidentielle-L-ecole-de-la-Republique-n-est-absolument-pas-remise-en-cause-par-le-projet-de-David-Lisnard-soutient-Guillaume-Kasbarian-soutien-du-candidat-2408880.jpg\" />"
+  },
+  {
+    "id": "8ac5f6f3ee4e7f957bdae09c5378f0db",
+    "source": "BFMTV",
+    "title": "Un cargo victime d'une avarie au large des côtes de la Vendée, deux remorqueurs dépêchés sur place",
+    "link": "https://www.bfmtv.com/societe/un-cargo-victime-d-une-avarie-au-large-des-cotes-de-la-vendee-deux-remorqueurs-depeches-sur-place_AN-202612300505.html",
+    "date": "Wed, 30 Dec 2026 19:52:37 GMT",
+    "summary": "Victime d'une \"panne électrique générale\", le Vega Philippa, cargo de 89 mètres de long, a été contraint de mouiller à quelques kilomètres d'un parc éolien ce mercredi en fin de matinée.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/I--20da2lj4FxP3leJXcxSbVNuA=/0x40:768x472/800x0/images/Le-bateau-remorqueur-L-Abeille-Bretagne-attend-au-large-de-la-plage-du-Cap-de-l-Homy-ou-s-est-echoue-le-Miro-G-a-Lit-et-Mixe-dans-les-Landes-le-24-novembre-2026-2389742.jpg\" />"
+  },
+  {
+    "id": "e2db3fc6918005476d85879f515073d2",
+    "source": "BFMTV",
+    "title": "Audiovisuel public: \"Idéologiquement, la privatisation me va très bien mais de façon réaliste, personne ne veut acheter\", explique Guillaume Kasbarian, soutien de David Lisnard",
+    "link": "https://www.bfmtv.com/replay-emissions/100-mabrouk/video-audiovisuel-public-ideologiquement-la-privatisation-me-va-tres-bien-mais-de-facon-realiste-personne-ne-veut-acheter-explique-guillaume-kasbarian-soutien-de-david-lisnard_VN-202612300506.html",
+    "date": "Wed, 30 Dec 2026 19:52:33 GMT",
+    "summary": "Guillaume Kasbarian, ancien ministre du Logement, député Ensemble pour la République et soutien de David Lisnard, était l'invité de 100% Mabrouk ce 30 décembre.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/x6R0G3PwcZ8bsOMaT4cz7nOWrRg=/0x0:1280x720/800x0/images/Audiovisuel-public-Ideologiquement-la-privatisation-me-va-tres-bien-mais-de-facon-realiste-personne-ne-veut-acheter-explique-Guillaume-Kasbarian-soutien-de-David-Lisnard-2408878.jpg\" />"
+  },
+  {
+    "id": "22161ec60d4e34cd7232d70d89837584",
+    "source": "BFMTV",
+    "title": "L'héritier d'Hermès s'estimait dépossédé de 14 milliards d'euros d'actions: LVMH et Nicolas Puech ont conclu un accord mettant fin à leur litige",
+    "link": "https://www.bfmtv.com/economie/entreprises/l-heritier-d-hermes-s-estimait-depossede-de-14-milliards-d-euros-d-actions-lvmh-et-nicolas-puech-ont-conclu-un-accord-mettant-fin-a-leur-litige_AD-202612300504.html",
+    "date": "Wed, 30 Dec 2026 19:50:51 GMT",
+    "summary": "Après une médiation, l'héritier d'Hermès et LVMH annoncent mettre un terme au litige qui les opposait. Nicolas Puech avait assigné le géant du luxe et Bernard Arnault en leur réclamant plus de 14 milliards d'euros, considérant avoir été dépossédé de ses actions par son ancien gestionnaire de fortune au profit de LVMH.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/4x3kZMlLR-IyvrHQtE4EZ177kQw=/0x40:768x472/800x0/images/Le-numero-un-mondial-du-luxe-LVMH-tient-jeudi-son-assemblee-generale-dans-un-contexte-delicat-apres-avoir-ete-detrone-par-son-rival-Hermes-en-tant-que-premiere-capitalisation-boursiere-du-CAC-40-2067545.jpg\" />"
+  },
+  {
+    "id": "b3edfbd8f585e3fb3d57b0d2cf112f60",
+    "source": "BFMTV",
+    "title": "Présidentielle: \"David Lisnard est le candidat le plus clair sur la réforme des retraites\", affirme Guillaume Kasbarian, ancien ministre",
+    "link": "https://www.bfmtv.com/replay-emissions/100-mabrouk/video-presidentielle-david-lisnard-est-le-candidat-le-plus-clair-sur-la-reforme-des-retraites-affirme-guillaume-kasbarian-ancien-ministre_VN-202612300503.html",
+    "date": "Wed, 30 Dec 2026 19:47:30 GMT",
+    "summary": "Guillaume Kasbarian, ancien ministre du Logement, député Ensemble pour la République et soutien de David Lisnard, était l'invité de 100% Mabrouk ce 30 décembre.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/IdFA6EFXK1SweNXY3ef6w2QlHYw=/0x0:1280x720/800x0/images/Presidentielle-David-Lisnard-est-le-candidat-le-plus-clair-sur-la-reforme-des-retraites-affirme-Guillaume-Kasbarian-ancien-ministre-2408877.jpg\" />"
+  },
+  {
+    "id": "56539001550ad355a0b289464baa5130",
+    "source": "BFMTV",
+    "title": "\"L'ouverture du feu avait pour but l'intimidation\": trois jeunes placés en détention provisoire après la mort d'un homme à Valence",
+    "link": "https://www.bfmtv.com/police-justice/l-ouverture-du-feu-avait-pour-but-l-intimidation-trois-jeunes-places-en-detention-provisoire-apres-la-mort-d-un-homme-a-valence_AD-202612300501.html",
+    "date": "Wed, 30 Dec 2026 19:44:56 GMT",
+    "summary": "Les suspects ont été mis en examen et placés en détention provisoire comme requis par le parquet dans le cadre d'une information judiciaire ouverte notamment pour meurtre en bande organisée et association de malfaiteurs criminelle.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/ih6x6srvIl9pVPkFpe-dtb8tP14=/0x192:2048x1344/800x0/images/Un-officier-de-police-a-Ajaccio-en-Corse-le-25-juin-2026-2334676.jpg\" />"
+  },
+  {
+    "id": "0aba18d605fde026ef3c7d4b6508fdfa",
+    "source": "BFMTV",
+    "title": "\"Je ne fixe pas de frontière, je dis ce que David Lisnard a toujours dit\": Guillaume Kasbarian revient sur ses propos où il excluait un rapprochement avec Sarah Knafo",
+    "link": "https://www.bfmtv.com/replay-emissions/100-mabrouk/video-je-ne-fixe-pas-de-frontiere-je-dis-ce-que-david-lisnard-a-toujours-dit-guillaume-kasbarian-revient-sur-ses-propos-ou-il-excluait-un-rapprochement-avec-sarah-knafo_VN-202612300499.html",
+    "date": "Wed, 30 Dec 2026 19:41:14 GMT",
+    "summary": "L'ancien ministre et soutien du candidat à la présidentielle David Lisnard, Guillaume Kasbarian s'est exprimé sur un éventuel rapprochement avec Sarah Knafo. S'il reconnaît des convergences en termes d\"idées libérales\", il pointe une \"ligne rouge\" politique. Invité de BFMTV, il s'est exprimé sur ses propos.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/UFq6k1LiGJmrl9DvnHIy-WS80tk=/0x0:1280x720/800x0/images/Je-ne-fixe-pas-de-frontiere-je-dis-ce-que-David-Lisnard-a-toujours-dit-Guillaume-Kasbarian-revient-sur-ses-propos-ou-il-excluait-un-rapprochement-avec-Sarah-Knafo-2408872.jpg\" />"
+  },
+  {
+    "id": "a57709f79edced603078b6738d8fceb0",
+    "source": "BFMTV",
+    "title": "Bientôt du \"Munster\" ou du \"Gruyère\" made in USA ? La ministre de l'Agriculture dénonce une \"offensive claire\" des États-Unis sur les appellations alimentaires",
+    "link": "https://www.bfmtv.com/economie/entreprises/agriculture/bientot-du-munster-ou-du-gruyere-made-in-usa-la-ministre-de-l-agriculture-denonce-une-offensive-claire-des-etats-unis-sur-les-appellations-alimentaires_AD-202612300489.html",
+    "date": "Wed, 30 Dec 2026 19:29:27 GMT",
+    "summary": "Une nouvelle loi américaine, promulguée le 23 décembre, prévoit la libre utilisation sur les marchés non européens de dizaines de noms de fromages français, italiens ou encore de bières allemandes. Annie Genevard veut mobiliser ses homologues européens sur le sujet. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/I94xG0Uf83eTNut1QEie2yJ6iRs=/0x40:768x472/800x0/images/La-ministre-de-l-Agriculture-Annie-Genevard-le-12-novembre-2026-a-Paris-2382872.jpg\" />"
+  },
+  {
+    "id": "69605bbdb6bbed34e73c95b3fcb6e211",
+    "source": "BFMTV",
+    "title": "États-Unis: confondu par son ADN, un suspect arrêté 56 ans après le meurtre d’une adolescente",
+    "link": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-etats-unis-confondu-par-son-adn-un-suspect-arrete-56-ans-apres-le-meurtre-d-une-adolescente_VN-202612300488.html",
+    "date": "Wed, 30 Dec 2026 19:25:57 GMT",
+    "summary": "Le 26 février 1970, Marilee Burt, une pom-pom girl de 15 ans, est vue pour la dernière fois en pleine discussion avec un véhicule à l’arrêt alors qu’elle rentrait chez elle à pied après un match de basket-ball à Littleton. Le lendemain, l’adolescente est retrouvée nue dans le canyon de Deer Creek. L’autopsie révèle qu’elle a été agressée sexuellement puis étranglée. Pendant 56 ans, ce meurtre n’a pu être résolu, jusqu’à récemment grâce à la génétique.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/3DhBQS-bUKOEEvM5C0LhQaiy4UM=/0x0:1280x720/800x0/images/Etats-Unis-confondu-par-son-ADN-un-suspect-arrete-56-ans-apres-le-meurtre-d-une-adolescente-2408865.jpg\" />"
+  },
+  {
+    "id": "00aa0c3be6c8341a9059c4dfbe6bb1e2",
+    "source": "BFMTV",
+    "title": "Disparition de Luka: quelque 250 personnes ont participé à la marche pour soutenir la famille du jeune alsacien à Strasbourg",
+    "link": "https://www.bfmtv.com/alsace/faits-divers/disparition-de-luka-quelque-250-personnes-ont-participe-a-la-marche-pour-soutenir-la-famille-du-jeune-alsacien-a-strasbourg_AD-202612300485.html",
+    "date": "Wed, 30 Dec 2026 19:23:01 GMT",
+    "summary": "Ce mercredi 30 décembre, 250 personnes ont participé à la marche pour soutenir la famille de Luka Gaugein, jeune alsacien disparu depuis le 11 décembre. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/9ISGMZscpgWsFBUz0A-d2aKyzTE=/0x40:768x472/800x0/images/Luka-2408842.jpg\" />"
+  },
+  {
+    "id": "80f9708ff27567c927bd9e978d609a16",
+    "source": "BFMTV",
+    "title": "Au moins 4.400 personnes ont été signalées mortes ou disparues sur les routes maritimes migratoires en 2026",
+    "link": "https://www.bfmtv.com/international/au-moins-4-400-personnes-ont-ete-signalees-mortes-ou-disparues-sur-les-routes-maritimes-migratoires-en-2026_AD-202612300481.html",
+    "date": "Wed, 30 Dec 2026 19:15:56 GMT",
+    "summary": "Le Haut-Commissariat des Nations unies pour les réfugiés a fait état d'au moins 4.400 personnes signalées mortes ou disparues cette année, l'équivalent de près de 90 personnes par semaine.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/LuaJhE55hokW6rBCqcPWMAYIm84=/0x40:768x472/800x0/images/Tentative-de-traversee-de-la-Manche-par-des-migrants-au-large-de-Merville-Franceville-Plage-dans-le-nord-ouest-de-la-France-le-21-septembre-2026-2359403.jpg\" />"
+  },
+  {
+    "id": "de7bb3fe85687532f9e5dedbe9f12ef5",
+    "source": "BFMTV",
+    "title": "\"Un prétexte fallacieux destiné à justifier une agression armée illégale\": pourquoi Mike Waltz qualifie Cuba de \"capitale du communisme\"",
+    "link": "https://www.bfmtv.com/international/amerique-nord/etats-unis/un-pretexte-fallacieux-destine-a-justifier-une-agression-armee-illegale-pourquoi-mike-waltz-qualifie-cuba-de-capitale-du-communisme_AN-202612300478.html",
+    "date": "Wed, 30 Dec 2026 18:54:41 GMT",
+    "summary": "INTERVIEW. Lors d'une réunion d'urgence du Conseil de sécurité des Nations Unies après les frappes américaines sur Cuba, l'ambassadeur des États-Unis a cité un rapport désignant l'île comme \"capitale du communisme\". Salim Lamrani, professeur des universités en histoire de l’Amérique latine et spécialiste des relations entre les États-Unis et Cuba, décrypte cette rhétorique offensive de Washington.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/FinAiZVqFo1W3NuZtfzj-HvjqWs=/0x77:2048x1229/800x0/images/Mike-Waltz-brandit-un-exemplaire-d-un-rapport-du-Departement-d-Etat-americain-2408770.jpg\" />"
+  },
+  {
+    "id": "1d096e7880a3a246e1020e89346018f2",
+    "source": "BFMTV",
+    "title": "Emmanuel Macron publie une vidéo rétrospective de l'année 2026 sur ses réseaux sociaux",
+    "link": "https://www.bfmtv.com/politique/video-emmanuel-macron-publie-une-video-retrospective-de-l-annee-2026-sur-ses-reseaux-sociaux_VN-202612300477.html",
+    "date": "Wed, 30 Dec 2026 18:50:09 GMT",
+    "summary": "Aide à mourir, Iran, Ukraine, Notre-Dame... Emmanuel Macron publie une vidéo rétrospective de l'année 2026 sur ses réseaux sociaux<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/F4dGZ1UernZhMWf7vSQLo_dJ-Z8=/0x0:1280x720/800x0/images/Emmanuel-Macron-publie-une-video-retrospective-de-l-annee-2026-sur-ses-reseaux-sociaux-2408858.jpg\" />"
+  },
+  {
+    "id": "ac27eec314c3bf7bb6d8242a81d2fc49",
+    "source": "BFMTV",
+    "title": "Feu vert pour le gouvernement: le Conseil constitutionnel valide l'essentiel des budgets 2027 de l'État et de la Sécurité sociale",
+    "link": "https://www.bfmtv.com/economie/economie-social/finances-publiques/le-conseil-constitutionnel-valide-l-essentiel-des-budgets-de-l-etat-et-de-la-securite-sociale_AN-202612300467.html",
+    "date": "Wed, 30 Dec 2026 18:28:31 GMT",
+    "summary": "S'ils ont censuré la \"taxe lapin\", les Sages ont confirmé la constitutionnalité des mesures les plus controversées, comme le durcissement de la fiscalité des indemnités de licenciement. Les décisions du Conseil constitutionnel ouvrent la voie à une promulgation des budgets d'ici la fin de l'année. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/euMJkXtTcyI0IuB4HE_QPt24G6M=/0x0:768x432/800x0/images/Le-ministre-de-l-Economie-Roland-Lescure-et-le-ministre-des-Comptes-publics-David-Amiel-a-Paris-le-1er-octobre-2026-2360349.jpg\" />"
   }
 ]
