@@ -1,5 +1,29 @@
 [
   {
+    "id": "73b43715d9e5d90ab6375fee401b6fe4",
+    "source": "Mediapart",
+    "title": "Dans l’Eure, des enfants handicapés privés d’école à la rentrée",
+    "link": "https://www.mediapart.fr/journal/france/311226/dans-l-eure-des-enfants-handicapes-prives-d-ecole-la-rentree",
+    "date": "Thu, 31 Dec 2026 15:37:05 +0100",
+    "summary": "À quelques jours de Noël, cinq familles ont appris que leur enfant n’irait pas en classe pendant trois semaines en janvier. Le rectorat invoque la détresse des élèves ou des violences graves. Il dément que 150 enfants soient concernés à terme, comme le craignent des associations."
+  },
+  {
+    "id": "c157d39effa7314c03ec938029d3aed5",
+    "source": "Mediapart",
+    "title": "Guerre en Ukraine: Alexeï Sakhnine, le très contesté opposant russe adoubé par LFI",
+    "link": "https://www.mediapart.fr/journal/international/311226/guerre-en-ukraine-alexei-sakhnine-le-tres-conteste-opposant-russe-adoube-par-lfi",
+    "date": "Thu, 31 Dec 2026 15:36:38 +0100",
+    "summary": "Pour démontrer son absence de complaisance avec Vladimir Poutine, La France insoumise met en avant Alexeï Sakhnine, opposant russe réfugié en France, qu’elle aide matériellement. Mais ses positions sur l’Ukraine, jugées proches de celles du Kremlin, lui valent la défiance de militants de gauche russes et ukrainiens."
+  },
+  {
+    "id": "2638959c68233dc8055063ac81771209",
+    "source": "Mediapart",
+    "title": "Les connexions russes de Teddy Riner",
+    "link": "https://www.mediapart.fr/journal/international/311226/les-connexions-russes-de-teddy-riner",
+    "date": "Thu, 31 Dec 2026 12:00:05 +0100",
+    "summary": "Le judoka, candidat à la présidentielle, a remis en cause l’aide française à l’Ukraine. Il entretient ou a entretenu des relations avec trois hommes qui ont été en contact avec le pouvoir russe. L’un d’eux, son mentor Marius Vizer, est un ami déclaré de Vladimir Poutine."
+  },
+  {
     "id": "c70887eb5d100b19a19491eb82d373df",
     "source": "Mediapart",
     "title": "À Cuba, une opposition plurielle mais affaiblie",
@@ -56,507 +80,483 @@
     "summary": "Ouverte en 2023, cette structure, unique dans les Hauts-de-France, héberge des femmes sans domicile et souffrant d’addictions, que les dispositifs classiques peinent à toucher. Pas d’horaires imposés ni de jugement: l’équipe cherche d’abord à les mettre à l’abri et à gagner leur confiance."
   },
   {
-    "id": "d60b3e61db8bdfbcba00e2c7e6a7fd1a",
-    "source": "Mediapart",
-    "title": "Le rêve d’une transition pacifique et démocratique pour Cuba",
-    "link": "https://www.mediapart.fr/journal/international/301226/le-reve-d-une-transition-pacifique-et-democratique-pour-cuba",
-    "date": "Wed, 30 Dec 2026 11:28:50 +0100",
-    "summary": "Jorge Masetti, dont le père, journaliste et guérilléro argentin, était proche de Fidel Castro et Che Guevara, a lutté pour la révolution cubaine avant de s’exiler en France. Renvoyant le régime à ses responsabilités, il espère un changement conduit par la société civile."
-  },
-  {
-    "id": "dbcdaf5c661f82aedee742ba670b9e39",
-    "source": "Mediapart",
-    "title": "À Miami, Donald Trump régale les anticastristes les plus radicaux",
-    "link": "https://www.mediapart.fr/journal/international/301226/miami-donald-trump-regale-les-anticastristes-les-plus-radicaux",
-    "date": "Wed, 30 Dec 2026 11:14:49 +0100",
-    "summary": "Le président des États-Unis s’appuie sur les partisans de la force contre Cuba au sein de l’importante communauté cubaine de Floride. Mais les aspirations de cette diaspora à l’égard de l’île sont plus nuancées."
-  },
-  {
-    "id": "95febebdb874c5828b2d1b49d556286c",
-    "source": "Mediapart",
-    "title": "Joseph Menconi, figure du grand banditisme corse, assassiné à Cannes",
-    "link": "https://www.mediapart.fr/journal/france/301226/joseph-menconi-figure-du-grand-banditisme-corse-assassine-cannes",
-    "date": "Wed, 30 Dec 2026 07:49:41 +0100",
-    "summary": "Joseph Menconi, figure du grand banditisme corse, a été abattu mardi 29 décembre au volant de sa voiture, à Cannes, dans un règlement de comptes qui a également fait un blessé, a-t-on appris auprès du procureur de Grasse, Éric Camous."
-  },
-  {
-    "id": "b917da498fd9eaa72a74091685b8423a",
+    "id": "8429d9f785fd5a7e5fa6e5907a72a15d",
     "source": "Le Monde",
-    "title": "« L’attaque américaine contre Cuba est une parfaite illustration de l’effondrement de l’ordre international et de l’hypocrisie de ses acteurs »",
-    "link": "https://www.lemonde.fr/idees/article/2026/12/31/l-attaque-americaine-contre-cuba-est-une-parfaite-illustration-de-l-effondrement-de-l-ordre-international-et-de-l-hypocrisie-de-ses-acteurs_6826785_3232.html",
-    "date": "Thu, 31 Dec 2026 05:30:15 +0100",
-    "summary": "Au lendemain des bombardements de La Havane, la crise s’est déplacée à l’ONU, où la Russie, la Chine et les Etats-Unis se sont livrés à un festival de duplicité. C’était la force contre le droit et c’est la force qui l’a emporté, explique Sylvie Kauffmann, chroniqueuse au « Monde »."
+    "title": "Chez les Cubains de Miami, l’espoir tenace d’une chute du castrisme : « J’ai voté pour Trump parce qu’il combat les communistes »",
+    "link": "https://www.lemonde.fr/international/article/2026/12/31/chez-les-cubains-de-miami-l-espoir-tenace-d-une-chute-du-castrisme-j-ai-vote-pour-trump-parce-qu-il-combat-les-communistes_6826989_3210.html",
+    "date": "Thu, 31 Dec 2026 15:00:06 +0100",
+    "summary": "Une partie de la diaspora cubaine a salué les frappes américaines sur le port de La Havane du 28 décembre, fidèle à son anticommunisme né du rejet de la révolution castriste. Mais derrière l’euphorie de ces exilés qui ne rêvent plus d’un retour au pays, les nouvelles générations, plus américanisées, privilégient une solution négociée."
   },
   {
-    "id": "5d1f527dac5eb46847c7576ed545076a",
+    "id": "c4cc762b15806b07befb192da43fa762",
     "source": "Le Monde",
-    "title": "« C’est presque de l’esclavage à rebours » : enquête sur les expulsions de migrants en Afrique par l’administration Trump",
-    "link": "https://www.lemonde.fr/afrique/article/2026/12/31/c-est-presque-de-l-esclavage-a-rebours-enquete-sur-les-expulsions-de-migrants-en-afrique-par-l-administration-trump_6826780_3212.html",
-    "date": "Thu, 31 Dec 2026 05:29:52 +0100",
-    "summary": "« Afrique, les expulsés de Trump » (1/4). En renvoyant des ressortissants étrangers vers des « pays tiers », Washington fabrique des clandestins d’Etat, privés de droits et dépouillés de leur identité. Objectif : décourager les candidats à l’immigration vers les Etats-Unis."
+    "title": "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul emploi-retraite...",
+    "link": "https://www.lemonde.fr/argent/article/2026/12/31/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657007.html",
+    "date": "Thu, 31 Dec 2026 16:00:00 +0100",
+    "summary": "La définition des impayés de loyer se durcit, une cellule de régularisation fiscale est ouverte par Bercy et certains soins médicaux seront moins remboursés."
   },
   {
-    "id": "2e7ce07bde06f97029751568568fff97",
+    "id": "f1331937d1ff7fae43587f8180ef59f3",
     "source": "Le Monde",
-    "title": "Le budget 2027 publié au « Journal officiel », au lendemain de la décision du Conseil constitutionnel",
-    "link": "https://www.lemonde.fr/politique/article/2026/12/31/le-budget-2027-publie-au-journal-officiel-une-premiere-a-cette-date-depuis-deux-ans_6826951_823448.html",
-    "date": "Thu, 31 Dec 2026 07:31:01 +0100",
-    "summary": "En 2024 et 2025, faute de budget voté à temps, le Parlement avait dû adopter en fin d’année une loi spéciale, et les lois de finances n’avaient été promulguées qu’en février 2025 et 2026."
+    "title": "Dans les Etats baltes, la menace russe soude de plus en plus les sociétés",
+    "link": "https://www.lemonde.fr/international/article/2026/12/31/dans-les-etats-baltes-la-menace-russe-soude-de-plus-en-plus-les-societes_6826783_3210.html",
+    "date": "Thu, 31 Dec 2026 05:30:04 +0100",
+    "summary": "« Les Baltes dans le viseur de Moscou » (2/3). La propagande active de Moscou vise surtout les russophones de Lettonie et d’Estonie et, dans une moindre mesure, ceux de Lituanie où ils sont moins nombreux, mais avec une efficacité limitée. Elle se révèle même souvent contre-productive."
   },
   {
-    "id": "ade8e70847c488979f7e5d87ff907219",
+    "id": "e205586cc8e22c8b0a03300ff8a83f1e",
     "source": "Le Monde",
-    "title": "A Ulanqab, dans la capitale chinoise des centres de données : « On ne parle plus que d’IA en ce moment »",
-    "link": "https://www.lemonde.fr/economie/article/2026/12/31/a-ulanqab-dans-la-capitale-chinoise-des-centres-de-donnees-on-ne-parle-plus-que-d-ia-en-ce-moment_6826846_3234.html",
-    "date": "Thu, 31 Dec 2026 06:00:09 +0100",
-    "summary": "Le climat, le prix de l’énergie et la faible distance de la capitale font de cette ville de Mongolie-Intérieure un lieu idéal pour la construction de data centers."
+    "title": "La tempête Eric va balayer une grande partie de la France, 63 départements placés en vigilance orange vendredi pour vent ou pluie-inondation",
+    "link": "https://www.lemonde.fr/planete/article/2026/12/31/la-tempete-eric-va-balayer-une-grande-partie-de-la-france-63-departements-places-en-vigilance-orange-vendredi-pour-vent-ou-pluie-inondation_6826948_3245.html",
+    "date": "Thu, 31 Dec 2026 17:30:55 +0100",
+    "summary": "Les premières rafales sont attendues pour vendredi « au lever du jour, sur l’ouest du pays », tandis que des pluies importantes devraient s’abattre sur le Sud-Ouest vers la mi-journée, selon Météo-France."
   },
   {
-    "id": "8eeb18853bfd9d3bd5c2a4a4be1e31ab",
+    "id": "1da4d5836fe896ff5078e81482a929b5",
     "source": "Le Monde",
-    "title": "Réveillon du Nouvel An : 93 000 membres des forces de sécurité mobilisés, annonce Laurent Nuñez",
-    "link": "https://www.lemonde.fr/politique/article/2026/12/31/reveillon-du-nouvel-an-93-000-membres-des-forces-de-securite-mobilises-annonce-laurent-nunez_6826956_823448.html",
-    "date": "Thu, 31 Dec 2026 09:18:49 +0100",
-    "summary": "Le ministre de l’intérieur a mis en garde, sur BFM-TV, les éventuels fauteurs de troubles : « Le dispositif policier est très opérationnel et sera très réactif. »"
+    "title": "France Titres : la plateforme suspendue à la suite d’un nouveau piratage, le ministère de l’intérieur enquête sur une fuite de données",
+    "link": "https://www.lemonde.fr/pixels/article/2026/12/31/france-titres-la-plateforme-suspendue-apres-avoir-ete-visee-par-un-nouveau-piratage-le-ministere-de-l-interieur-enquete-sur-une-fuite-de-donnees_6826994_4408996.html",
+    "date": "Thu, 31 Dec 2026 15:58:43 +0100",
+    "summary": "Dans un échantillon mis en ligne par le pirate présumé, « Le Monde » a pu constater la présence de photographies de cartes d’identité, ainsi que des possibles données personnelles de demandeurs de permis de conduire, dont des adresses postales, des dates de naissance, des noms, des prénoms, des numéros de téléphone et des e-mails."
   },
   {
-    "id": "9ee5b26a719086c84be85b7c510dc11e",
+    "id": "f324eb6e8089b7c4447502b31fbd77b4",
     "source": "Le Monde",
-    "title": "Tempête Eric : six départements placés en vigilance orange vendredi pour vent ou pluie-inondation",
-    "link": "https://www.lemonde.fr/planete/article/2026/12/31/tempete-eric-six-departements-places-en-vigilance-orange-vendredi-pour-vent-ou-pluie-et-inondations_6826948_3244.html",
-    "date": "Thu, 31 Dec 2026 06:55:40 +0100",
-    "summary": "Les premières rafales sont attendues pour vendredi « au lever du jour, sur l’ouest du pays » tandis que des pluies importantes devraient s’abattre sur le sud-ouest de la France vers la mi-journée, selon Météo-France."
+    "title": "« Le rouleau compresseur chinois poursuit sa folle destruction des capacités industrielles européennes »",
+    "link": "https://www.lemonde.fr/idees/article/2026/12/31/le-rouleau-compresseur-chinois-poursuit-sa-folle-destruction-des-capacites-industrielles-europeennes_6826972_3232.html",
+    "date": "Thu, 31 Dec 2026 12:00:08 +0100",
+    "summary": "Trois grands risques économiques se profilent pour 2027 : les dommages potentiellement générés par l’intelligence artificielle, la désindustrialisation intensifiée par la concurrence chinoise et la crise sociale alimentant les colères, souligne Marie Charrel, journaliste au « Monde », dans sa chronique."
   },
   {
-    "id": "0f82d183dd84a686872361e20c0b57d3",
+    "id": "7f4aa546581c301aca88bea9d45d40f8",
     "source": "Le Monde",
-    "title": "EN DIRECT, guerre en Ukraine : la trêve du Nouvel An, d’une durée de quarante-huit heures, est entrée en vigueur mercredi soir",
-    "link": "https://www.lemonde.fr/international/live/2026/12/31/en-direct-guerre-en-ukraine-la-treve-du-nouvel-an-d-une-duree-de-quarante-huit-heures-est-entree-en-vigueur-mercredi-soir_6825724_3210.html",
-    "date": "Thu, 31 Dec 2026 06:59:36 +0100",
-    "summary": "Il s’agit du deuxième des trois cessez-le-feu négociés sous l’égide des Etats-Unis pour les fêtes de fin d’année. Il couvre « l’entièreté du territoire ukrainien et les eaux de la mer Noire », selon l’état-major ukrainien."
+    "title": "EN DIRECT, guerre en Ukraine : l’armée ukrainienne a « repris [en 2026] le contrôle d’un territoire plus vaste qu’au cours des trois dernières années », affirme son commandant en chef",
+    "link": "https://www.lemonde.fr/international/live/2026/12/31/en-direct-guerre-en-ukraine-un-enfant-mort-a-kharkiv-apres-des-frappes-de-drones-russes-la-russie-accuse-kiev-d-avoir-viole-la-treve-du-nouvel-an-en-menant-plusieurs-centaines-d-attaques_6825724_3210.html",
+    "date": "Thu, 31 Dec 2026 15:16:18 +0100",
+    "summary": "« Vous avez contraint l’occupant à marquer le pas. Vous avez riposté plus fort », a déclaré Mykhaïlo Drapaty, jeudi, aux soldats ukrainiens dans son discours du Nouvel An. La Russie accuse Kiev d’avoir violé la trêve du Nouvel An alors qu’un enfant est mort à Kharkiv à la suite de frappes de drones russes."
   },
   {
-    "id": "19abbb58de9dd5a08cc1ce7c61e61719",
+    "id": "798324f21dc2868e47a91ecb0efbfd49",
     "source": "Le Monde",
-    "title": "En 2026, l’océan a connu des températures inédites, en intensité et en durée : « Le stress thermique s’est accumulé tout au long de l’année »",
-    "link": "https://www.lemonde.fr/planete/article/2026/12/31/en-2026-l-ocean-a-connu-des-temperatures-record-en-intensite-et-en-duree-le-stress-thermique-s-est-accumule-tout-au-long-de-l-annee_6826849_3244.html",
-    "date": "Thu, 31 Dec 2026 06:00:18 +0100",
-    "summary": "Reflets de la crise climatique et aggravées par le phénomène « super El Niño » en cours depuis mai, les anomalies de température à la surface de l’océan ont grimpé durant l’année, affectant à la fois les écosystèmes marins et les sociétés humaines."
+    "title": "Présidentielle 2027 : Marine Le Pen n’a toujours pas décroché d’emprunt bancaire pour financer sa campagne",
+    "link": "https://www.lemonde.fr/economie/article/2026/12/31/presidentielle-2027-marine-le-pen-n-a-toujours-pas-decroche-d-emprunt-bancaire-pour-financer-sa-campagne_6826981_3234.html",
+    "date": "Thu, 31 Dec 2026 14:00:02 +0100",
+    "summary": "Le trésorier du Rassemblement national, Kévin Pfeffer, vient d’envoyer un courrier à des dizaines de banques françaises pour solliciter un prêt. La situation pourrait contraindre la candidate à ajuster sa campagne et à décaler certains événements."
   },
   {
-    "id": "b428eaada84932c2822b6d0699128817",
+    "id": "b22553c3dbd6695bafd3a653d4b10f86",
     "source": "Le Monde",
-    "title": "La France à l’heure du déclassement : les scientifiques à la recherche d’un nouveau souffle",
-    "link": "https://www.lemonde.fr/sciences/article/2026/12/31/la-france-a-l-heure-du-declassement-les-scientifiques-a-la-recherche-d-un-nouveau-souffle_6826879_1650684.html",
-    "date": "Thu, 31 Dec 2026 06:09:24 +0100",
-    "summary": "« La peur du déclassement français » (6/10). En nombre d’articles publiés, la France a chuté de la sixième à la treizième place entre 2005 et 2024. Pour améliorer la situation, les spécialistes hésitent entre un approfondissement des réformes ou une augmentation des budgets."
+    "title": "Donald Trump signe une loi interdisant l’importation et la vente de voitures de plusieurs pays, dont la Chine, aux Etats-Unis pendant au moins quinze ans",
+    "link": "https://www.lemonde.fr/economie/article/2026/12/31/donald-trump-signe-une-loi-interdisant-l-importation-et-la-vente-de-voitures-de-plusieurs-pays-dont-la-chine-aux-etats-unis-pendant-au-moins-quinze-ans_6826993_3234.html",
+    "date": "Thu, 31 Dec 2026 15:37:45 +0100",
+    "summary": "Le projet de loi avait été adopté par le Congrès américain le 17 décembre, après le scandale impliquant le géant des semi-conducteurs Nvidia. Il fait suite à une réglementation de l’ex-président Joe Biden."
   },
   {
-    "id": "4dfc904dbadde0e1d102d3c94c3e8fa9",
+    "id": "24e555342b034ec94eb62a8e261cbd9c",
     "source": "Le Monde",
-    "title": "En Turquie, la chute d’un autocar de tourisme dans un ravin fait 23 morts et 25 blessés",
-    "link": "https://www.lemonde.fr/international/article/2026/12/31/en-turquie-la-chute-d-un-autocar-de-tourisme-dans-un-ravin-fait-23-morts-et-25-blesses_6826954_3210.html",
-    "date": "Thu, 31 Dec 2026 08:47:45 +0100",
-    "summary": "L’autocar, qui se rendait en Géorgie, tôt jeudi, pour célébrer le Nouvel An, a dérapé sur une route verglacée, quittant la chaussée."
+    "title": "Les étiquettes des bouteilles de champagne, première vitrine pour être « dans le rêve »",
+    "link": "https://www.lemonde.fr/m-styles/article/2026/12/31/les-etiquettes-des-bouteilles-de-champagne-premiere-vitrine-pour-etre-dans-le-reve_6827002_4497319.html",
+    "date": "Thu, 31 Dec 2026 17:00:05 +0100",
+    "summary": "Pour d’illustres maisons comme pour des marques plus récentes, les bouteilles sont bonnes à voir comme à boire. Tour d’horizon en images de 14 étiquettes qui ne manquent pas de tenue"
   },
   {
-    "id": "927e4b4a30786c87bfbf16eea26e61d4",
+    "id": "7d652e4d3bcd0f5bdb1be38ad1edf60e",
     "source": "Le Monde",
-    "title": "Mouvement lycéen : après les menaces de mort adressées à Nathanaël Combary, visage médiatique de la mobilisation, plusieurs enquêtes ouvertes",
-    "link": "https://www.lemonde.fr/societe/article/2026/12/30/mouvement-lyceen-apres-les-menaces-de-mort-adressees-a-nathanael-combary-visage-mediatique-de-la-mobilisation-plusieurs-enquetes-ouvertes_6826613_3224.html",
-    "date": "Wed, 30 Dec 2026 17:00:20 +0100",
-    "summary": "L’étudiant de 18 ans, ancien président de Renouveau lycéen, est devenu une figure des manifestations lycéennes. Courriers de menaces lui reprochant de se « gauchiser »,  cyberharcèlement, injures racistes et homophobes en ligne… Son cas est un exemple de la violence à laquelle ont été confrontés plusieurs leaders du mouvement de jeunesse."
+    "title": "Avalanche dans le Cachemire : au moins 65 personnes sont mortes, selon le ministre des sciences indien",
+    "link": "https://www.lemonde.fr/planete/article/2026/12/31/avalanche-dans-le-cachemire-au-moins-65-personnes-sont-mortes-selon-le-ministre-des-sciences-indien_6826978_3244.html",
+    "date": "Thu, 31 Dec 2026 12:46:59 +0100",
+    "summary": "L’avalanche aurait frappé un village dimanche, mais une coupure des communications a retardé la transmission aux autorités indiennes. Cette région himalayenne est en proie à une intense tempête hivernale, qui avait déjà causé 30 morts."
   },
   {
-    "id": "b0f528505cb6da8f511e49c0ac96230e",
+    "id": "4ff56c7fb7abe8fde9f0ab24617595f3",
     "source": "Le Monde",
-    "title": "A Gaza, le « cessez-le-feu » meurtrier perdure, malgré l’arrivée de Gadi Eisenkot à la tête du gouvernement israélien",
-    "link": "https://www.lemonde.fr/international/article/2026/12/30/a-gaza-le-cessez-le-feu-meurtrier-perdure-malgre-l-arrivee-de-gadi-eisenkot-a-la-tete-du-gouvernement-israelien_6826631_3210.html",
-    "date": "Wed, 30 Dec 2026 19:00:08 +0100",
-    "summary": "Les assassinats se poursuivent dans l’enclave palestinienne depuis l’investiture du successeur de Benyamin Nétanyahou, le 10 décembre. Plus de 75 000 Palestiniens y ont été tués depuis le 7 octobre 2023."
+    "title": "HappyVore, spécialiste des aliments à base de protéines végétales, passe sous le contrôle du volailler LDC",
+    "link": "https://www.lemonde.fr/economie/article/2026/12/31/happyvore-specialiste-des-aliments-a-base-de-proteines-vegetales-passe-sous-le-controle-du-volailler-ldc_6827001_3234.html",
+    "date": "Thu, 31 Dec 2026 16:53:04 +0100",
+    "summary": "Le leader français de la volaille a annoncé que la présidence d’HappyVore serait conservée par Guillaume Dubois, cofondateur de l’entreprise de produits végétariens, sans préciser le montant de l’opération."
   },
   {
-    "id": "bce737610980c83922ba7ca71bf86a60",
+    "id": "edf73693891f3870fee9b4a5d4984ee0",
     "source": "Le Monde",
-    "title": "Sabrina Roubache, ministre déléguée chargée de l’apprentissage, a présenté sa démission ; vers un remaniement du gouvernement au cours des prochaines semaines",
-    "link": "https://www.lemonde.fr/politique/article/2026/12/30/sabrina-roubache-ministre-deleguee-chargee-de-l-apprentissage-a-presente-sa-demission_6826644_823448.html",
-    "date": "Wed, 30 Dec 2026 23:15:19 +0100",
-    "summary": "Elle remercie, dans sa lettre de départ, le chef de l’Etat pour la « confiance » qu’il lui a accordée et annonce retourner « à la vie civile, à [son] métier de chef d’entreprise et à [sa] vie de maman »."
+    "title": "En Guyane, le centre hospitalier universitaire enfin opérationnel, mais déjà sous pression budgétaire",
+    "link": "https://www.lemonde.fr/societe/article/2026/12/31/en-guyane-le-centre-hospitalier-universitaire-enfin-operationnel-mais-deja-sous-pression-budgetaire_6826997_3224.html",
+    "date": "Thu, 31 Dec 2026 16:00:00 +0100",
+    "summary": "Dix-huit mois après la convention passée entre l’hôpital de Cayenne et l’université de Guyane, la fusion des trois établissements hospitaliers du territoire, vendredi 1ᵉʳ janvier, marque l’ultime étape de la création du CHU, entité réclamée de longue date pour renforcer l’offre locale de soins et réduire les nombreuses évacuations sanitaires."
   },
   {
-    "id": "d50c42ba0d0e23c4e5368a43aec87712",
+    "id": "c0acd50d292e4bd304cbc7f30fa8caea",
     "source": "Le Monde",
-    "title": "La Californie secouée par de violentes intempéries, qui contrarient déjà les célébrations du Nouvel An",
-    "link": "https://www.lemonde.fr/planete/article/2026/12/31/la-californie-secouee-par-de-violentes-intemperies-qui-contrarient-deja-les-celebrations-du-nouvel-an_6826714_3244.html",
-    "date": "Thu, 31 Dec 2026 04:20:19 +0100",
-    "summary": "Le risque de crues soudaines et d’inondations urbaines « à même de mettre des vies en danger » sera particulièrement élevé vendredi, ont précisé les services météorologiques américains."
+    "title": "Mouvement étudiant : « Le gouvernement veut contraindre les universités à un recours systématique à la police »",
+    "link": "https://www.lemonde.fr/idees/article/2026/12/31/mouvement-etudiant-le-gouvernement-opere-pour-que-les-universites-recourent-de-maniere-systematique-a-la-police_6826977_3232.html",
+    "date": "Thu, 31 Dec 2026 12:30:08 +0100",
+    "summary": "Un collectif d’universitaires, de représentants syndicaux et d’associations dénonce, dans une tribune au « Monde », la remise en question des franchises universitaires par l’exécutif et met en garde contre ses effets sur la liberté académique."
   },
   {
-    "id": "54f2c90bc7e0ea65c0f3802d7c243ac5",
+    "id": "6468f40c8d08eaf4ab73d94863d701cd",
     "source": "Le Monde",
-    "title": "Quand la maison de vente aux enchères adjuge une fausse Rolex",
-    "link": "https://www.lemonde.fr/argent/article/2026/12/31/quand-la-maison-de-vente-aux-encheres-adjuge-une-fausse-rolex_6826851_1657007.html",
-    "date": "Thu, 31 Dec 2026 06:00:39 +0100",
-    "summary": "L’acheteur obtient l’annulation de l’achat : le vendeur doit rendre le prix, et l’intermédiaire sa commission."
+    "title": "A Strasbourg, un homme interpellé après avoir crié « Allahou akbar ! » dans la cathédrale ; aucun objet dangereux découvert",
+    "link": "https://www.lemonde.fr/societe/article/2026/12/31/a-strasbourg-un-homme-interpelle-apres-avoir-crie-allahou-akbar-dans-la-cathedrale-aucun-objet-dangereux-decouvert_6827004_3224.html",
+    "date": "Thu, 31 Dec 2026 17:38:02 +0100",
+    "summary": "Selon une source policière au « Monde », cet homme, âgé de 51 ans, a déjà été hospitalisé pour des troubles psychiatriques. Il n’y a pas eu de blessés ni de découverte « d’objets dangereux » sur place."
   },
   {
-    "id": "63c742ae9f36783781473e1252b07bb3",
+    "id": "27fb7de554b4817f8a25fef199460332",
     "source": "Libération",
-    "title": "Cyberattaque : le site de traitement des permis de conduire suspendu préventivement, annonce Nuñez",
-    "link": "https://www.liberation.fr/economie/economie-numerique/cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-annonce-nunez-20261231_KFOHPSUN3FD2DJUTQVRUXDYWW4/",
-    "date": "Thu, 31 Dec 2026 08:40:31 +0000",
-    "summary": "Le ministre de l’Intérieur a annoncé ce jeudi 31 janvier que la suspension avait été décidée la veille au soir en raison d’une intrusion dans le système France Titres."
-  },
-  {
-    "id": "026e46c8c4d0f381ec4e5da4918b550e",
-    "source": "Libération",
-    "title": "Réveillon du nouvel an : 93 000 forces de l’ordre déployées et «aucune tolérance»",
-    "link": "https://www.liberation.fr/societe/police-justice/reveillon-du-nouvel-an-93-000-forces-de-lordre-deployees-et-aucune-tolerance-20261231_CSTT37FKL5HNRPEREXVSFNIDSI/",
-    "date": "Thu, 31 Dec 2026 08:27:37 +0000",
-    "summary": "Laurent Nuñez a dévoilé ce jeudi 31 décembre ses mesures pour la soirée du passage à la nouvelle année, prévoyant notamment de nombreux contrôles policiers dans les gares des grandes villes."
-  },
-  {
-    "id": "d4ad415ba54050c606d71a23ee78a79d",
-    "source": "Libération",
-    "title": "Le budget 2027 promulgué au «Journal officiel» ce jeudi",
-    "link": "https://www.liberation.fr/economie/le-budget-2027-promulgue-au-journal-officiel-ce-jeudi-20261231_G424DH7TBNBWNNIZE6T2LVBAPI/",
-    "date": "Thu, 31 Dec 2026 08:22:32 +0000",
-    "summary": "Au lendemain de l’avis du Conseil constitutionnel, la France se dote d’un budget pour le 1er janvier, une première depuis la dissolution d’Emmanuel Macron en 2024."
-  },
-  {
-    "id": "6b2e0d2a58dca61d54ac75e751124a59",
-    "source": "Libération",
-    "title": "Tempête Eric, derniers vœux de Macron, démission surprise d’une ministre, trêve en Ukraine… L’actu de ce jeudi 31 décembre au matin",
-    "link": "https://www.liberation.fr/politique/tempete-eric-derniers-voeux-de-macron-demission-surprise-dune-ministre-treve-en-ukraine-lactu-de-ce-jeudi-31-decembre-au-matin-20261231_DD3SECX4XZESRGORTQB2VKOXYI/",
-    "date": "Thu, 31 Dec 2026 08:02:16 +0000",
-    "summary": "La rédaction de «Libération» compile les principales infos du jour."
-  },
-  {
-    "id": "a52bf7877f27a54c38abe3ce5b6a5334",
-    "source": "Libération",
-    "title": "L’opposition cubaine, grande absente du dialogue entre Washington et La Havane",
-    "link": "https://www.liberation.fr/international/amerique/lopposition-cubaine-grande-absente-du-dialogue-entre-washington-et-la-havane-20261231_AGXQEWPQQNEOVEDSHFCNYXUAVI/",
-    "date": "Thu, 31 Dec 2026 07:55:57 +0000",
-    "summary": "Après l’attaque aérienne du lundi 28 décembre, le régime communiste a arrêté plusieurs contestataires sur l’île et les maintient au secret. Qu’ils résistent aux persécutions à Cuba ou qu’ils militent depuis l’exil, ils ne sont associés à aucune négociation."
-  },
-  {
-    "id": "d3f89977fb6bd42c0efebc003cb936bb",
-    "source": "Libération",
-    "title": "Démission surprise de la ministre Sabrina Roubache, proche du chef de l’Etat",
-    "link": "https://www.liberation.fr/politique/demission-surprise-de-la-ministre-sabrina-roubache-proche-du-chef-de-letat-20261231_5JKESKPPKNFBZC5XDGRBXMCZRM/",
-    "date": "Thu, 31 Dec 2026 07:55:52 +0000",
-    "summary": "La démission de cette Marseillaise fidèle d’Emmanuel Macron qui n’était «pas très à l’aise» avec la gestion de la crise des lycéens est «effective» à partir de ce jeudi 31 décembre."
+    "title": "Pour préserver sa coalition, Giorgia Meloni suspend temporairement ses livraisons d’armes à l’Ukraine",
+    "link": "https://www.liberation.fr/international/europe/pour-preserver-sa-coalition-giorgia-meloni-suspend-temporairement-ses-livraisons-darmes-a-lukraine-20261231_AOSHL4NRCJHVFN6EHQXC32FMDA/",
+    "date": "Thu, 31 Dec 2026 16:35:44 +0000",
+    "summary": "Afin d’apaiser les tensions que suscite l’aide militaire à Kyiv au sein de la coalition au pouvoir, le gouvernement italien a confirmé cette semaine le gel des envois d’armes à l’Ukraine jusqu’aux élections législatives qui doivent avoir lieu en 2027."
   },
   {
     "id": "a85308dd3b6bc5ef88eddcbac4a73c28",
     "source": "Libération",
-    "title": "Tempête Eric : six départements placés en vigilance orange et des trains supprimés en Normandie et en Bretagne vendredi",
+    "title": "Tempête Eric : 63 départements désormais placés en vigilance orange, des trains supprimés en Normandie et en Bretagne vendredi",
     "link": "https://www.liberation.fr/environnement/climat/tempete-eric-vent-pluie-et-neige-au-menu-du-reveillon-20261230_QC7BSFLAJ5HLVASDFJDBNIUFNA/",
-    "date": "Thu, 31 Dec 2026 07:52:20 +0000",
+    "date": "Thu, 31 Dec 2026 16:19:04 +0000",
     "summary": "Une dépression est attendue à partir du 1er janvier par Météo France, qui anticipe de fortes rafales de vent sur une large partie du territoire métropolitain, et de grandes quantités de neige en altitude. Le trafic des TER sera aussi perturbé."
   },
   {
-    "id": "9609076af9a7ff2af0a4cada86b9c4ac",
+    "id": "d068cf6bd712e703433069ef75c6643e",
     "source": "Libération",
-    "title": "EN IMAGES - A Paris, le BHV à travers les âges",
-    "link": "https://www.liberation.fr/economie/economie-numerique/en-images-a-paris-le-bhv-a-travers-les-ages-20261231_P5XEJJ7BMVCQHHUCSLTQQVDYEQ/",
-    "date": "Thu, 31 Dec 2026 07:00:00 +0000",
-    "summary": "Après sa fermeture définitive le 27 décembre, retour sur 170 ans d’histoire du grand magasin. Sur la célèbre rue de Rivoli, devant ses portes comme à l’intérieur, ces archives témoignent autant des bouleversements historiques du pays que de l’évolution des modes et des mœurs."
+    "title": "Tempête Eric : trains et RER supprimés, neige et verglas sur les routes… Les transports très perturbés ce vendredi 1er janvier",
+    "link": "https://www.liberation.fr/economie/transports/tempete-eric-trains-et-rer-supprimes-neige-et-verglas-sur-les-routes-les-transports-tres-perturbes-ce-vendredi-1er-janvier-20261231_NVBWQXUKH5BPJCZUUS7PI36EWI/",
+    "date": "Thu, 31 Dec 2026 16:14:12 +0000",
+    "summary": "En raison de vents violents et de fortes précipitations, automobilistes et usagers de la SNCF feront face à plusieurs difficultés ce vendredi, et peut-être jusqu’à samedi. «Libération» fait le point."
   },
   {
-    "id": "f0af4d8c25f51f558d644992e6fb6433",
+    "id": "ffd752e35d90663b6c063b98233822b7",
     "source": "Libération",
-    "title": "Une question de «crédibilité» : les procureurs poursuivent leur bataille pour une réforme de leur statut avant la présidentielle",
-    "link": "https://www.liberation.fr/societe/police-justice/une-question-de-credibilite-les-procureurs-poursuivent-leur-bataille-pour-une-reforme-de-leur-statut-avant-la-presidentielle-20261231_OIDH4K3RLRHN3BGRXZEKOISSUY/",
-    "date": "Thu, 31 Dec 2026 06:42:00 +0000",
-    "summary": "Façon de sanctuariser une relative indépendance, les procureurs demandent l’inscription dans la Constitution de la réforme de leur statut. Ils restent pour l’heure sans nouvelles."
+    "title": "Un caméraman d’Al-Jazeera tué par un drone au Soudan, en pleine escalade guerrière avec l’Ethiopie",
+    "link": "https://www.liberation.fr/international/afrique/un-cameraman-dal-jazeera-tue-par-un-drone-au-soudan-en-pleine-escalade-guerriere-avec-lethiopie-20261231_C5JYQJM2CBCSFPMOABBEXQN2KA/",
+    "date": "Thu, 31 Dec 2026 15:56:06 +0000",
+    "summary": "Al-Tayeb Hassan, 41 ans, a été tué dans la nuit de mercredi à ce jeudi 31 décembre dans une frappe sur son hôtel à Gedaref, où il était venu couvrir les conséquences des attaques des paramilitaires RSF le long de la frontière éthiopienne."
   },
   {
-    "id": "b29fdd000535bc56c5e8d802152cbf9e",
+    "id": "c20cfde166a5a2e14f610ba0a5f59d4d",
     "source": "Libération",
-    "title": "Vieux, sexe et match : «Je suis un grand timide et pas du genre à traîner en boîte de nuit»",
-    "link": "https://www.liberation.fr/lifestyle/intimites/vieux-sexe-et-match-je-suis-un-grand-timide-et-pas-du-genre-a-trainer-en-boite-de-nuit-20261231_LRJRT3Y4Y5GCRACVM7BUQ7SNRI/",
-    "date": "Thu, 31 Dec 2026 06:26:00 +0000",
-    "summary": "Pour une nuit ou pour le reste de leur vie, des seniors racontent leurs expériences sur les applis. Dans cet épisode, Philippe, 78 ans, nous raconte comment il a trouvé le match de sa vie."
+    "title": "Jusqu’à 21 % des loups présents en France pourront être tués en 2027, malgré une diminution des attaques de troupeaux",
+    "link": "https://www.liberation.fr/environnement/animaux/jusqua-21-des-loups-presents-en-france-pourront-etre-tues-en-2027-malgre-une-diminution-des-attaques-de-troupeaux-20261231_IYNJN4LSMZE3ZLP2JLKWF7SENU/",
+    "date": "Thu, 31 Dec 2026 15:43:36 +0000",
+    "summary": "285 loups pourront être abattus en France l’an prochain pour faire face notamment à une nette hausse de la population en 2026, selon un arrêté publié ce jeudi 31 décembre."
   },
   {
-    "id": "68d6cff16b11f8cee0bacb80f43bbb10",
+    "id": "710372003879447a4c0e8b587f598c5c",
     "source": "Libération",
-    "title": "«Tout le monde sait faire du vélo, sauf moi» : près de Nice, une école pour apprendre aux adultes à pédaler",
-    "link": "https://www.liberation.fr/economie/transports/tout-le-monde-sait-faire-du-velo-sauf-moi-pres-de-nice-une-ecole-pour-apprendre-aux-adultes-a-pedaler-20261231_5JOP5E72QBGXRHH4XGKGUHII3M/",
-    "date": "Thu, 31 Dec 2026 06:17:00 +0000",
-    "summary": "Faire du vélo, ça ne s’oublie pas. Sauf que Lina, Amel, Nesrine et Stéphanie n’ont jamais su. Agées de 23 à 70 ans, elles suivent un cours pour apprendre cette pratique, signe de mobilité douce, de balades en famille et de vent dans les cheveux."
+    "title": "Etats-Unis : Donald Trump fait interdire la vente de voitures chinoises pendant quinze ans",
+    "link": "https://www.liberation.fr/international/amerique/etats-unis-donald-trump-fait-interdire-la-vente-de-voitures-chinoises-pendant-quinze-ans-20261231_2RX3RO5K3VDIRCWU5UGR5DRDWY/",
+    "date": "Thu, 31 Dec 2026 15:25:44 +0000",
+    "summary": "Le président américain a signé ce jeudi 31 décembre une loi qui interdit l’importation, la fabrication et la vente de ces véhicules, provoquant le courroux de la Chine."
   },
   {
-    "id": "fa71f2fe025f01c8fabe43bfda36cde5",
+    "id": "a0cce6ef29a1ef633ebb7841951c98fd",
     "source": "Libération",
-    "title": "Avec Max, le chien du Vatican, boule de poils et soft power pour le pape Léon XIV",
-    "link": "https://www.liberation.fr/idees-et-debats/avec-max-le-chien-du-vatican-boule-de-poils-et-soft-power-pour-le-pape-leon-xiv-20261231_JYPPVOKGF5G3NKMMZB4WJQCT6Y/",
-    "date": "Thu, 31 Dec 2026 05:00:01 +0000",
-    "summary": "Très commentée, l’arrivée d’un chiot au Saint-Siège, annoncée mardi 29 décembre, confirme que l’animal de compagnie est un irrésistible accessoire d’humanisation du pouvoir."
+    "title": "Trêve du nouvel an déjà bafouée, enfant tué à Kharkiv, échange de prisonniers… L’actu de la guerre en Ukraine ce jeudi 31 décembre",
+    "link": "https://www.liberation.fr/international/europe/treve-du-nouvel-an-deja-bafouee-enfant-tue-a-kharkiv-echange-de-prisonniers-lactu-de-la-guerre-en-ukraine-ce-jeudi-31-decembre-20261231_2MTIRNM3AVGGJOZDP7JVTTURYM/",
+    "date": "Thu, 31 Dec 2026 15:15:00 +0000",
+    "summary": "L’essentiel des informations du jour sur la guerre entre la Russie et l’Ukraine."
   },
   {
-    "id": "9908ea29b0855d5d385ef9d5d8149667",
+    "id": "58c8241254630db5310742c1c8756329",
     "source": "Libération",
-    "title": "Avant le nouvel an, le gui entre au «Guinness des records» avec un code ADN 30 fois plus grand que celui de l’humain",
-    "link": "https://www.liberation.fr/sciences/avant-le-nouvel-an-le-gui-entre-au-guinness-des-records-avec-un-code-adn-30-fois-plus-grand-que-celui-de-lhumain-20261231_TCYVE4ZMQJFKBBI7TC3RTNL7ZQ/",
-    "date": "Thu, 31 Dec 2026 05:00:01 +0000",
-    "summary": "Chaque cellule de cet arbrisseau aux baies blanches, sous lequel la coutume veut que l’on s’embrasse lors du réveillon du 31 décembre, renferme environ 60 mètres d’ADN. Des chercheurs britanniques viennent de dévoiler tous les secrets de son génome."
+    "title": "A Strasbourg, la cathédrale évacuée après qu’un homme a crié «Allah akbar», le suspect interpellé",
+    "link": "https://www.liberation.fr/societe/a-strasbourg-la-cathedrale-evacuee-apres-quun-homme-a-crie-allah-akbar-le-suspect-interpelle-20261231_5BMVQSYOTRHUPAJEQY4HLJMWNE/",
+    "date": "Thu, 31 Dec 2026 14:48:41 +0000",
+    "summary": "Notre-Dame a été évacuée vers 14 h 30 ce jeudi. Un individu a été arrêté et le périmètre est désormais bouclé. Plus tôt dans la journée, un autre homme avait été interpellé pour les mêmes faits dans une autre église de la ville."
   },
   {
-    "id": "da00578e0d699b3187f3ef8d1f8df595",
+    "id": "6b9b7031b4166d8c33906fc593a73403",
     "source": "Libération",
-    "title": "Jeux vidéo : «GTA VI», «Esoteric Ebb», «Cairn»… Le top 10 de l’année 2026 de «Libé»",
-    "link": "https://www.liberation.fr/culture/jeux-video/jeux-video-gta-vi-esoteric-ebb-cairn-le-top-10-de-lannee-2026-de-libe-20261231_RW7LIVICQ5DBVFTVUH66UM3CQ4/",
-    "date": "Thu, 31 Dec 2026 05:00:01 +0000",
-    "summary": "Dans une industrie qui n’en finit plus de s’effondrer depuis 2022, en particulier en France, le millésime 2026 n’en reste pas moins exceptionnel en termes de création. Florilège de nos coups de cœur."
+    "title": "Après les frappes sur Cuba, Taiwan s’inquiète",
+    "link": "https://www.liberation.fr/international/asie-pacifique/apres-les-frappes-sur-cuba-taiwan-sinquiete-20261231_UQSGJRRXJFDZ5IT7NOS7S6ZFTQ/",
+    "date": "Thu, 31 Dec 2026 13:35:18 +0000",
+    "summary": "Les bombardements américains sur La Havane, décidés au mépris du droit international, ont offert à la Chine un précédent pour justifier une éventuelle attaque sur Taipei. D’autant qu’au même moment, Donald Trump donne des signes de lâchage de l’île démocratique."
   },
   {
-    "id": "cfe8de33533e166c4591c5217ebab5c9",
+    "id": "97b0a8f42f77a53701030897011d4c26",
     "source": "Libération",
-    "title": "Mélanie Van de Velde, grande brûlée, raconte sa vie après l’incendie de Crans-Montana : «J’avais peur d’effrayer ma fille avec mes cicatrices»",
-    "link": "https://www.liberation.fr/societe/un-an-apres-lincendie-de-crans-montana-melanie-van-de-velde-grande-brulee-raconte-sa-nouvelle-vie-javais-peur-deffrayer-ma-fille-avec-mes-cicatrices-20261231_MY5X4CV5HVDENC6QAXQWN7YC2Y/",
-    "date": "Thu, 31 Dec 2026 05:00:01 +0000",
-    "summary": "La Française de 33 ans, qui habite toujours dans la station suisse, vit au rythme des rendez-vous médicaux, le visage enfoui en permanence dans un masque compressif. Epaulée par sa famille, elle poursuit son «marathon» de soins."
+    "title": "Les polars préférés de «Libération» en 2026 : «l’Anniversaire», «A la grâce des fous», «White River»…",
+    "link": "https://www.liberation.fr/culture/livres/les-polars-preferes-de-liberation-en-2026-lanniversaire-a-la-grace-des-fous-white-river-20261231_QRG4VI2ROND25BOTN3NFPLY7FQ/",
+    "date": "Thu, 31 Dec 2026 13:17:40 +0000",
+    "summary": "Les journalistes de «Libé» ont sélectionné les livres noirs les plus marquants de l’année, tant pleins de suspense historique que d’aventures autour du monde."
   },
   {
-    "id": "60ab9f25ce4366e786b92450f006f3e3",
+    "id": "547f2c6f9d731a8a033ad5323121496d",
+    "source": "Libération",
+    "title": "IA : comment dépasser le populisme technocritique qui vient ?",
+    "link": "https://www.liberation.fr/idees-et-debats/tribunes/ia-comment-depasser-le-populisme-technocritique-qui-vient-20261231_754E27Z3URCIFAR3YBQYIYRQIA/",
+    "date": "Thu, 31 Dec 2026 13:15:53 +0000",
+    "summary": "Les colères vis-à-vis de l’omniprésence croissante de l’intelligence artificielle se multiplient. Reste à transformer ce mouvement en projet d’émancipation collective, propre à assurer notre souveraineté cognitive à long terme, alerte l’avocat Charles Culioli."
+  },
+  {
+    "id": "2af3ab0d3c3b51fdf79756d303d5fb08",
+    "source": "Libération",
+    "title": "Trump préside une réunion consacrée à de nouvelles frappes en Iran, Téhéran réplique en prévenant que «toute la région doit faire attention»",
+    "link": "https://www.liberation.fr/international/moyen-orient/trump-preside-une-reunion-consacree-a-de-nouvelles-frappes-en-iran-teheran-replique-en-prevenant-que-toute-la-region-doit-faire-attention-20261231_I4N3SJMAI5GDJDZJ6WKFRM4K7M/",
+    "date": "Thu, 31 Dec 2026 12:25:10 +0000",
+    "summary": "Le régime iranien se dit prêt à riposter à «toute nouvelle agression» américaine ou israélienne après la publication d’informations sur une réunion en Floride pour éventuellement préparer de nouvelles frappes."
+  },
+  {
+    "id": "1a447fdeee1c76180773912fd7da8826",
+    "source": "Libération",
+    "title": "Fermeture du BHV : Ian Brossat demande «la réquisition provisoire» du bâtiment «pour y faire de l’hébergement d’urgence»",
+    "link": "https://www.liberation.fr/societe/logement/fermeture-du-bhv-ian-brossat-demande-la-requisition-provisoire-du-batiment-pour-y-faire-de-lhebergement-durgence-20261231_NL2YWVIVORBAVHMYVDZ2SXJ2PY/",
+    "date": "Thu, 31 Dec 2026 12:03:12 +0000",
+    "summary": "Après la fermeture du grand magasin parisien dimanche, le sénateur et conseiller municipal communiste a estimé ce jeudi 31 décembre sur France Info que la préfecture devrait prendre cette mesure, en attendant la réouverture d’un nouveau commerce."
+  },
+  {
+    "id": "a01638c9d3b7d268da0d2ca432622c9b",
+    "source": "Libération",
+    "title": "Frappes américaines sur La Havane : le président cubain affirme que son pays ne compte pas «s’agenouiller devant l’empire»",
+    "link": "https://www.liberation.fr/international/amerique/frappes-americaines-sur-la-havane-le-president-cubain-affirme-que-son-pays-ne-compte-pas-sagenouiller-devant-lempire-20261231_KQKE7AUFYVEHJAAXIKNSSKEXRU/",
+    "date": "Thu, 31 Dec 2026 11:54:06 +0000",
+    "summary": "Mercredi 30 décembre au soir, Miguel Díaz-Canel a réaffirmé sa résistance aux attaques américaines. La veille, Donald Trump disait pourtant mener des «discussions extrêmement bonnes» avec le régime."
+  },
+  {
+    "id": "a4c6fbd6e342400c85c811457b477a7c",
+    "source": "Libération",
+    "title": "Vatican : visé par des accusations de violences sexuelles, l’archevêque de Rabat demande «pardon» après avoir démissionné",
+    "link": "https://www.liberation.fr/societe/religions/vatican-larcheveque-de-rabat-demissionne-apres-des-accusations-de-violences-sexuelles-20261230_2HYTGPKJOZEODLR6ZNTNMD6FZM/",
+    "date": "Thu, 31 Dec 2026 11:32:42 +0000",
+    "summary": "Le cardinal espagnol Cristóbal López Romero, 74 ans, est accusé par au moins cinq femmes de violences sexuelles et de comportements inappropriés. Il a présenté ses excuses dans une lettre adressée au diocèse marocain, au lendemain de sa démission."
+  },
+  {
+    "id": "4386069356f5739679474877013e7761",
     "source": "Reporterre",
-    "title": "« Le poisson des riches est nourri par celui des pauvres » : comment l'élevage de bars et de daurades vendus en France vide les océans du Sénégal",
-    "link": "https://reporterre.net/Le-poisson-des-riches-est-nourri-par-celui-des-pauvres-comment-l-elevage-de-bars-et-de",
-    "date": "2026-12-31T06:00:00Z",
-    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/surpeche_final2-9a500.jpg?1798696801\" width=\"700\" />\n<p>Reporterre et DeSmog révèlent que des bars et des daurades que nous consommons en France ont été nourris à la farine de poisson. Ce produit contribue à l'érosion de la vie marine et au chômage au Sénégal. <br class=\"autobr\" /> Cet article est publié en partenariat avec DeSmog. <br class=\"autobr\" />\nMariné aux agrumes, en sashimi, en croûte de sel… Prisés pour leur chair blanche et leur goût délicat, le bar et la daurade seront au menu des fêtes de fin d'année. Ces poissons en vogue proviennent majoritairement d'élevages, en (…)</p>\n\n            <a href=\"https://reporterre.net/Le-poisson-des-riches-est-nourri-par-celui-des-pauvres-comment-l-elevage-de-bars-et-de?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Enquete\" rel=\"directory\">Enquête</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Peche\" rel=\"tag\">Pêche</a>"
+    "title": "« On a appelé notre première fille “Soline” » : Max et Axel, un amour né dans la lutte contre les mégabassines",
+    "link": "https://reporterre.net/On-a-appele-notre-premiere-fille-Soline-Max-et-Axel-un-amour-ne-dans-la-lutte-contre-les",
+    "date": "2026-12-31T15:43:44Z",
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/bassine_v4-b91b3.jpg?1798731826\" width=\"700\" />\n<p>Reporterre raconte des histoires d'amour et d'amitié qui se sont épanouies grâce à des luttes écologistes. Aujourd'hui, Axel et Max, qui ont depuis deux enfants, détaillent leur rencontre lors d'une manifestation contre les mégabassines. <br class=\"autobr\" /> Reporterre raconte une histoire d'amour née d'une lutte pour l'eau. Axel et Max se sont rencontrés au sein du collectif Bassines non merci, dans le Marais poitevin. À 43 ans, Max avait travaillé plusieurs années dans l'humanitaire à l'étranger avant de (…)</p>\n\n            <a href=\"https://reporterre.net/On-a-appele-notre-premiere-fille-Soline-Max-et-Axel-un-amour-ne-dans-la-lutte-contre-les?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Portrait-158\" rel=\"directory\">Portrait</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Luttes\" rel=\"tag\">Luttes</a>"
   },
   {
-    "id": "005756d4c4216de0427e1d42aa8f3fe1",
+    "id": "f14cdac0502026f188e8fc2909412d6d",
     "source": "Reporterre",
-    "title": "« Une crise d'une rare violence » : les huîtres de l'étang de Thau interdites à la récolte et à la vente",
-    "link": "https://reporterre.net/Une-crise-d-une-rare-violence-les-huitres-de-l-Etang-de-Thau-interdites-a-la-recolte-et-a",
-    "date": "2026-12-30T17:25:51Z",
-    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/huitres_thau_estellepereira-10-e982f.jpg?1798651552\" width=\"700\" />\n<p>La récolte de coquillages est interdite sur l'étang de Thau, dans l'Hérault, en raison d'une microalgue toxique. Face aux pollutions à répétition, les ostréiculteurs alertent sur la dégradation de l'eau. <br class=\"autobr\" />\nLoupian et Sète (Hérault), reportage <br class=\"autobr\" />\nEn cette matinée de décembre, l'étang de Thau est étrangement vide. À l'horizon, les tables d'élevage d'huîtres se dressent sans aucune barge pour venir les récolter. Sur le port de Loupian, dans l'un des mas qui longent la lagune de 7 500 hectares, (…)</p>\n\n            <a href=\"https://reporterre.net/Une-crise-d-une-rare-violence-les-huitres-de-l-Etang-de-Thau-interdites-a-la-recolte-et-a?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Reportage\" rel=\"directory\">Reportage</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Quotidien\" rel=\"tag\">Quotidien</a>\n            , \n                <a href=\"https://reporterre.net/Peche\" rel=\"tag\">Pêche</a>"
+    "title": "« Pourquoi adorons-nous le loup d'Intermarché alors que nous abattons ceux de nos montagnes ? »",
+    "link": "https://reporterre.net/Pourquoi-adorons-nous-le-loup-d-Intermarche-alors-que-nous-abattons-ceux-de-nos-montagnes",
+    "date": "2026-12-31T15:40:24Z",
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/loup_intermarche-f6522.png?1798731629\" width=\"700\" />\n<p>Pour la seconde année consécutive, Intermarché a promu dans une publicité un loup végétarien. Un vrai «<small class=\"fine d-inline\"> </small>conte de Noël<small class=\"fine d-inline\"> </small>» avec des fondements historiques et sociétaux, prévient l'autrice de cette tribune. <br class=\"autobr\" /> Irina Andryushchenko-Basquin est psychologue et chercheuse en approche systémique. Elle anime le site Wolf & Human. <br class=\"autobr\" />\nIl cuisine des légumes, il partage, il ne mange plus personne. Le loup d'Intermarché a conquis le public en renonçant à ce qui fait de lui un loup, la prédation. Le (…)</p>\n\n            <a href=\"https://reporterre.net/Pourquoi-adorons-nous-le-loup-d-Intermarche-alors-que-nous-abattons-ceux-de-nos-montagnes?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Tribune-15\" rel=\"directory\">Tribune</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Chasse\" rel=\"tag\">Chasse</a>"
   },
   {
-    "id": "5acf5551f72175329a49daaf2a7f47d1",
+    "id": "17f1905fc197b15389df93e52c065a88",
     "source": "Reporterre",
-    "title": "« El Niño Godzilla » sème inondations et sécheresses à travers le monde",
-    "link": "https://reporterre.net/El-Nino-Godzilla-seme-inondations-et-secheresses-a-travers-le-monde",
-    "date": "2026-12-30T14:44:04Z",
-    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261218__e2vt4au__v1__highres__paraguayclimateweatherfloodelnino-e622c.jpg?1798648745\" width=\"700\" />\n<p>Pluies diluviennes combinées aux grandes sécheresses, jusqu'aux épidémies de dengue : de l'Amérique du Sud à l'Afrique en passant par l'Asie, le phénomène météorologique El Niño, amplifié par le réchauffement climatique, emporte beaucoup sur son passage. <br class=\"autobr\" /> Une fin d'année noircie par El Niño. Le 22 décembre, 35 mineurs ont été piégés dans une mine d'or en Bolivie. Le même jour, le Pérou déplorait la mort d'au moins 23 personnes ensevelies dans une coulée de boue sur une route des Andes. (…)</p>\n\n            <a href=\"https://reporterre.net/El-Nino-Godzilla-seme-inondations-et-secheresses-a-travers-le-monde?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Autres-infos\" rel=\"directory\">Info</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Climat-18\" rel=\"tag\">Climat </a>"
+    "title": "« Nous n'abandonnons pas notre révolution » : en Syrie, les Kurdes du Rojava continuent de défendre leurs acquis féministes et écologistes",
+    "link": "https://reporterre.net/Nous-n-abandonnons-pas-notre-revolution-en-Syrie-les-Kurdes-du-Rojava-continuent-de",
+    "date": "2026-12-31T15:35:41Z",
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/pernot-30a2d.jpg?1798731344\" width=\"700\" />\n<p>Depuis la prise du pouvoir du nouveau gouvernement sur les régions à majorité kurde en Syrie, les associations féministes et écologistes craignent le retour du conservatisme. Malgré l'inflation galopante et les tensions, elles continuent de porter les idéaux du Rojava. <br class=\"autobr\" />\nQamichli (Syrie), reportage <br class=\"autobr\" />\nAssises dans la cour ensoleillée de leur caserne, des combattantes aux tresses nouées escaladent le mur d'enceinte pour décrocher un drapeau vert siglé de jaune avant de le brandir fièrement (…)</p>\n\n            <a href=\"https://reporterre.net/Nous-n-abandonnons-pas-notre-revolution-en-Syrie-les-Kurdes-du-Rojava-continuent-de?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Autres-infos\" rel=\"directory\">Info</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/International\" rel=\"tag\">Monde</a>"
   },
   {
-    "id": "5c82d47d93d7e7a456c90072ab59131f",
+    "id": "59f264927dc10dec8261de58ac957f50",
     "source": "Reporterre",
-    "title": "Laurent Gaudé, écrivain : « C'est l'époque qui pousse à l'engagement »",
-    "link": "https://reporterre.net/Laurent-Gaude-C-est-l-epoque-qui-pousse-a-l-engagement",
-    "date": "2026-12-30T14:10:34Z",
-    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/202612068_reporterre_laurent_gaude_016-642e1.jpg?1798648745\" width=\"700\" />\n<p>Et si la réponse au chaos écologique était la lutte armée<small class=\"fine d-inline\"> </small>? L'écrivain Laurent Gaudé, auteur du roman dystopique «<small class=\"fine d-inline\"> </small>Chien 51<small class=\"fine d-inline\"> </small>», explore cette possibilité dans son dernier livre «<small class=\"fine d-inline\"> </small>Au nom des arbres<small class=\"fine d-inline\"> </small>». «<small class=\"fine d-inline\"> </small>La question écologique est l'un des soucis majeurs de l'humanité et pousse à l'engagement<small class=\"fine d-inline\"> </small>», affirme-t-il. <br class=\"autobr\" /> Laurent Gaudé est un auteur prolifique et talentueux. Dans Chien 51 et Zem, il décrivait une dystopie très convaincante et ouvrant un avenir de résistance. Dans Au nom des arbres (éd. (…)</p>\n\n            <a href=\"https://reporterre.net/Laurent-Gaude-C-est-l-epoque-qui-pousse-a-l-engagement?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Entretien-19\" rel=\"directory\">Entretien</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Grands-entretiens\" rel=\"tag\">Le Monde d'après</a>"
+    "title": "« La fin du mythe » : l'illusion de toute-puissance de la Californie rattrapée par un El Niño « sans précédent »",
+    "link": "https://reporterre.net/La-fin-du-mythe-l-illusion-de-toute-puissance-de-la-Californie-rattrapee-par-un-El-Nino",
+    "date": "2026-12-31T15:34:36Z",
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261225__aa_26122026_3099142__v1__highres__kingtidehugewavesinpacificacaliforn_1_-a6716.jpg?1798731282\" width=\"700\" />\n<p>Dans une Californie trop urbanisée, le phénomène El Niño, d'une puissance exceptionnelle, fait planer le risque d'inondations dévastatrices. <br class=\"autobr\" />\nSan Antonio (États-Unis), correspondance <br class=\"autobr\" />\nRarement El Niño, aussi appelé «<small class=\"fine d-inline\"> </small>l'enfant terrible<small class=\"fine d-inline\"> </small>» du climat, a été aussi scruté, modélisé et anticipé. Ce phénomène climatique naturel, caractérisé par un réchauffement inhabituel des eaux de surface du Pacifique équatorial, inquiète particulièrement en Californie, car il favorise les hivers pluvieux et (…)</p>\n\n            <a href=\"https://reporterre.net/La-fin-du-mythe-l-illusion-de-toute-puissance-de-la-Californie-rattrapee-par-un-El-Nino?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Autres-infos\" rel=\"directory\">Info</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Climat-18\" rel=\"tag\">Climat </a>\n            , \n                <a href=\"https://reporterre.net/International\" rel=\"tag\">Monde</a>"
   },
   {
-    "id": "3f9325e22152b70938a2f2999bd99c19",
+    "id": "5f2405c05e4aa14e408dcb57e4d06a3c",
     "source": "Reporterre",
-    "title": "« Il n'est plus possible de faire des actions comme autrefois » : comment Extinction Rebellion réinvente sa lutte",
-    "link": "https://reporterre.net/Il-n-est-plus-possible-de-faire-des-actions-comme-autrefois-comment-Extinction-Rebellion-reinvente-sa-lutte",
-    "date": "2026-12-21T06:10:00Z",
-    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/xr2026-45bf6.jpg?1798648746\" width=\"700\" />\n<p>Extinction Rebellion reprend des couleurs après plusieurs années de creux. Nouveaux membres, formations, soutien et participation à différentes luttes : l'organisation se réinvente pour peser sur l'avenir. <br class=\"autobr\" />\nParis, reportage <br class=\"autobr\" />\nC'est un local militant caché au fond d'une impasse du 12<sup class=\"typo_exposants\">e</sup> arrondissement parisien. Ses murs sont remplis d'étagères grimpant jusqu'au plafond, débordant de livres, de sacs, de tracts et d'autres bricoles servant aux manifestations. Partout, des autocollants et des (…)</p>\n\n            <a href=\"https://reporterre.net/Il-n-est-plus-possible-de-faire-des-actions-comme-autrefois-comment-Extinction-Rebellion-reinvente-sa-lutte?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Reportage\" rel=\"directory\">Reportage</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Luttes\" rel=\"tag\">Luttes</a>"
+    "title": "« Il n'y a plus rien à Cuba » : le pays du bio fragilisé par l'offensive de Trump",
+    "link": "https://reporterre.net/Il-n-y-a-plus-rien-a-Cuba-le-pays-du-bio-fragilise-par-l-offensive-de-Trump",
+    "date": "2026-12-31T15:30:51Z",
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/afp__20260716__b8fx7g9__v1__highres__cubaussanctionsenergyagriculturetraction_1_-d1612.jpg?1798731059\" width=\"700\" />\n<p>Le développement de l'agriculture biologique à Cuba à partir des années 1990 suite à l'embargo imposé par les États-Unis, sans possibilité d'importer des pesticides, est mis à mal par le durcissement de la situation. La population en pâtit. <br class=\"autobr\" /> Au sein des familles cubaines, assurément au menu des discussions lors des fêtes de fin d'année, les attaques historiques du président des États-Unis Donald Trump sur le port de La Havane, le 28 décembre. En revanche, point de viande ni de légumes (…)</p>\n\n            <a href=\"https://reporterre.net/Il-n-y-a-plus-rien-a-Cuba-le-pays-du-bio-fragilise-par-l-offensive-de-Trump?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Autres-infos\" rel=\"directory\">Info</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Agriculture\" rel=\"tag\">Agriculture</a>\n            , \n                <a href=\"https://reporterre.net/International\" rel=\"tag\">Monde</a>\n            , \n                <a href=\"https://reporterre.net/Alimentation\" rel=\"tag\">Alimentation</a>"
   },
   {
-    "id": "d5780ab963f6b8cc6941714692392125",
+    "id": "752cba7f3ff5eb92c53a196a21192727",
     "source": "Reporterre",
-    "title": "« Un acte de résistance » : Ils créent une sécurité sociale de l'alimentation pour permettre à tous de bien manger",
-    "link": "https://reporterre.net/Un-acte-de-resistance-Ils-creent-une-securite-sociale-de-l-alimentation-pour-permettre-a-tous-de-bien-manger",
-    "date": "2026-12-21T06:05:00Z",
-    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/261203_rptr_caisse_alsacienne_de_l_alimentation-5-61f0a.jpg?1798648746\" width=\"700\" />\n<p>La Caisse alsacienne de l'alimentation est financée uniquement par des cotisations. En autogestion, elle rembourse jusqu'à 150 euros de courses par mois à ses membres. Le bien manger pour tous<small class=\"fine d-inline\"> </small>! <br class=\"autobr\" />\nStrasbourg (Bas-Rhin), reportage <br class=\"autobr\" />\nSacoche de vélo fleurie sous le bras, Juliette Staraselski déambule dans les rayons de la Biocoop du Neudorf en scrutant les étiquettes. «<small class=\"fine d-inline\"> </small>D'où vient ce chocolat<small class=\"fine d-inline\"> </small>? J'évite ceux d'Amérique du Sud car il y a davantage de cadmium dans les sols<small class=\"fine d-inline\"> </small>», explique-t-elle (…)</p>\n\n            <a href=\"https://reporterre.net/Un-acte-de-resistance-Ils-creent-une-securite-sociale-de-l-alimentation-pour-permettre-a-tous-de-bien-manger?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Reportage\" rel=\"directory\">Reportage</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Alimentation\" rel=\"tag\">Alimentation</a>\n            , \n                <a href=\"https://reporterre.net/Alternatives\" rel=\"tag\">Alternatives</a>\n            , \n                <a href=\"https://reporterre.net/Social\" rel=\"tag\">Social</a>"
+    "title": "« L'État s'attaque aux petits producteurs » : Bercy veut résilier 222 000 contrats d'électricité solaire et signer l'arrêt de mort du photovoltaïque",
+    "link": "https://reporterre.net/L-Etat-s-attaque-aux-petits-producteurs-Bercy-veut-resilier-222-000-contrats-d",
+    "date": "2026-12-31T15:24:26Z",
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/afp__20240820__hl_jffort_2490419__v1__highres__franceinstallationofphotovoltaicpanel-243f6.jpg?1798730668\" width=\"700\" />\n<p>Après avoir encouragé des centaines de milliers de Français à couvrir leurs toitures de panneaux photovoltaïques, l'État va résilier leurs contrats d'achat d'électricité avant terme. Trop coûteux et trop généreux : des défauts dont l'État porte pourtant la responsabilité. <br class=\"autobr\" /> Non content de relancer le nucléaire en France dans les grandes largeurs, le gouvernement prend plaisir à occire la filière solaire. Dans la loi de finances pour 2027, adoptée le 18 décembre grâce à un énième recours au (…)</p>\n\n            <a href=\"https://reporterre.net/L-Etat-s-attaque-aux-petits-producteurs-Bercy-veut-resilier-222-000-contrats-d?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Autres-infos\" rel=\"directory\">Info</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Energie\" rel=\"tag\">Énergie</a>"
   },
   {
-    "id": "71c1c6d5dcfdd26eb48aede8b49f961e",
+    "id": "f5cb00559dda7ca9362ad2650f0dffdd",
     "source": "Reporterre",
-    "title": "Pourquoi la lutte contre le racisme est une lutte écologiste",
-    "link": "https://reporterre.net/Pourquoi-la-lutte-contre-le-racisme-est-une-lutte-ecologiste",
-    "date": "2026-12-21T06:00:00Z",
-    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/autochtone_climat_repoterre-2-1f189.jpg?1798648746\" width=\"700\" />\n<p>Dans une série d'articles, Reporterre décortique de grandes questions de l'écologie politique. Ici : pourquoi la lutte écologiste et la lutte contre le racisme sont intimement liées. <br class=\"autobr\" /> «<small class=\"fine d-inline\"> </small>Nous sommes nombreux<span>·</span>ses à avoir découvert la mission de notre génération : travailler à un projet écologiste où l'égale dignité humaine est à la fois le centre et l'horizon<small class=\"fine d-inline\"> </small>», écrit Fatima Ouassak dans l'introduction de Terre et Libertés (éd. Les liens qui libèrent, 2025). Les autrices et auteurs de ce (…)</p>\n\n            <a href=\"https://reporterre.net/Pourquoi-la-lutte-contre-le-racisme-est-une-lutte-ecologiste?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/idee\" rel=\"directory\">Idée</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Luttes\" rel=\"tag\">Luttes</a>\n            , \n                <a href=\"https://reporterre.net/Antiracisme\" rel=\"tag\">Antiracisme</a>"
+    "title": "« C'est difficile d'être en couple avec quelqu'un qui n'est pas militant » : Margaux et Lou, un amour né dans la désobéissance civile",
+    "link": "https://reporterre.net/C-est-difficile-d-etre-en-couple-avec-quelqu-un-qui-n-est-pas-militant-Margaux-et-Lou-un",
+    "date": "2026-12-31T15:15:35Z",
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/serie-bbad6.jpg?1798730139\" width=\"700\" />\n<p>Reporterre raconte des histoires d'amour et d'amitié qui se sont épanouies grâce à des luttes écologistes. Aujourd'hui, la rencontre de Margaux et Lou, deux membres d'Extinction Rebellion. <br class=\"autobr\" /> Aujourd'hui, Reporterre part à la rencontre de Margaux et Lou, deux membres d'Extinction Rebellion (<span class=\"caps\">XR</span>). La première, 36 ans, brune aux cheveux longs, fait partie de ce mouvement international de désobéissance civile depuis 2019. Elle y coordonne les actions et la logistique. Elle a autrefois travaillé (…)</p>\n\n            <a href=\"https://reporterre.net/C-est-difficile-d-etre-en-couple-avec-quelqu-un-qui-n-est-pas-militant-Margaux-et-Lou-un?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Autres-infos\" rel=\"directory\">Info</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Luttes\" rel=\"tag\">Luttes</a>"
   },
   {
-    "id": "33e1618f6f6708426fb13f317591d488",
+    "id": "9e63e46e6ed48f900d61a17cc4662c21",
     "source": "Reporterre",
-    "title": "Fini le « made in China » : ils se lancent dans les jeux de société écolos et français",
-    "link": "https://reporterre.net/Fini-le-made-in-China-ils-se-lancent-dans-les-jeux-de-societe-ecolos-et-francais",
-    "date": "2026-12-20T06:00:00Z",
-    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/261210-19-0866c.jpg?1798648746\" width=\"700\" />\n<p>En France, 70 jeux de société sont vendus par minute. Un succès, qui cache une réalité moins reluisante : l'immense majorité de ces boîtes sont fabriquées en Chine. Les éditeurs français et vraiment écolos font encore figure de pionniers. <br class=\"autobr\" />\n⁣Montpellier (Hérault), reportage <br class=\"autobr\" />\n«<small class=\"fine d-inline\"> </small>Je te défie sur la longévité<small class=\"fine d-inline\"> </small>!<small class=\"fine d-inline\"> </small>» Sur la carte d'Honorine, un axolotl — une petite salamandre rosée dotée de trois branchies plumeuses — affiche une espérance de vie de 6 ans. Pas suffisant pour l'emporter face aux 36 (…)</p>\n\n            <a href=\"https://reporterre.net/Fini-le-made-in-China-ils-se-lancent-dans-les-jeux-de-societe-ecolos-et-francais?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Alternative\" rel=\"directory\">Alternative</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Quotidien\" rel=\"tag\">Quotidien</a>\n            , \n                <a href=\"https://reporterre.net/Noel\" rel=\"tag\">Fêtes de fin d'année</a>"
+    "title": "« Paris nous prend pour sa poubelle » : une banlieue rejette massivement le plus grand incinérateur de France",
+    "link": "https://reporterre.net/Paris-nous-prend-pour-sa-poubelle-une-banlieue-rejette-massivement-le-plus-grand",
+    "date": "2026-12-31T15:06:17Z",
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/myriam_goujjane_co-presidente_d_acid_vitry_a_mobilisee_les_vitriots_contre_thermo-sur-seine._c_remi-kenzo_pages___reporterre-d009e.jpg?1798729579\" width=\"700\" />\n<p>À Vitry-sur-Seine, une majorité écrasante de votants s'est opposés au plus grand incinérateur de France. Cette victoire donne de l'espoir à la coalition contre cette filière, accusée de renforcer la pollution et les inégalités. <br class=\"autobr\" /> «<small class=\"fine d-inline\"> </small>L'injustice environnementale fera tomber Thermo-Sur-Seine<small class=\"fine d-inline\"> </small>», prédit François Vasquez. Depuis Montpellier, il observe avec attention ce qui se passe plus au nord, dans la banlieue parisienne, espérant un effet domino. Comme lui, l'ensemble des activistes (…)</p>\n\n            <a href=\"https://reporterre.net/Paris-nous-prend-pour-sa-poubelle-une-banlieue-rejette-massivement-le-plus-grand?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Enquete\" rel=\"directory\">Enquête</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Pollutions\" rel=\"tag\">Pollutions</a>\n            , \n                <a href=\"https://reporterre.net/Sante\" rel=\"tag\">Santé</a>"
   },
   {
-    "id": "22f57fcf13334a7cc7d311a9675218f3",
+    "id": "c6cee084d89e3c3a111229e5e35993f1",
     "source": "Reporterre",
-    "title": "Que deviennent les glaciers disparus ? Trois documentaires pour comprendre (et garder espoir)",
-    "link": "https://reporterre.net/Que-deviennent-les-glaciers-disparus-Trois-documentaires-pour-comprendre-et-garder-espoir",
-    "date": "2026-12-19T06:10:00Z",
-    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/glaciervdef-2311f.png?1798648746\" width=\"700\" />\n<p>Après la fonte des glaces, émergent de tous nouveaux écosystèmes dont les scientifiques se délectent et qu'il faut protéger. Trois documentaires qui nous permettent de contempler la problématique de (très) près. <br class=\"autobr\" /> Doucement mais sûrement, l'ensemble des glaciers de la planète fond à cause du réchauffement climatique, causé par une partie de l'humanité. Leur disparition a déjà des conséquences catastrophiques en France, comme l'a montré l'effondrement du village de la Bérarde (Isère) en (…)</p>\n\n            <a href=\"https://reporterre.net/Que-deviennent-les-glaciers-disparus-Trois-documentaires-pour-comprendre-et-garder-espoir?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Autres-infos\" rel=\"directory\">Info</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Climat-18\" rel=\"tag\">Climat </a>"
+    "title": "« C'est du bio qui n'en est pas » : 9 produits importés placés sous surveillance renforcée",
+    "link": "https://reporterre.net/C-est-du-bio-qui-n-en-est-pas-9-produits-importes-places-sous-surveillance-renforcee",
+    "date": "2026-12-31T14:33:05Z",
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"466\" src=\"https://reporterre.net/local/cache-vignettes/L700xH466/biofraude-2-c20a1.jpg?1798727594\" width=\"700\" />\n<p>La Commission européenne a annoncé un renforcement des contrôles sur les produits bio où ont été repérés de nombreux manquements. Ceux-ci proviennent notamment du Pérou et de Chine. Ces fraudes ne sont toutefois pas une raison de se détourner du bio. <br class=\"autobr\" /> Peut-on continuer à acheter les yeux fermés du thé bio chinois et des bananes bio du Pérou<small class=\"fine d-inline\"> </small>? La question se pose, alors que la Commission européenne a placé ces aliments sur une liste de produits bio «<small class=\"fine d-inline\"> </small>à haut risque<small class=\"fine d-inline\"> </small>», pour lesquels elle (…)</p>\n\n            <a href=\"https://reporterre.net/C-est-du-bio-qui-n-en-est-pas-9-produits-importes-places-sous-surveillance-renforcee?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Autres-infos\" rel=\"directory\">Info</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Agriculture\" rel=\"tag\">Agriculture</a>\n            , \n                <a href=\"https://reporterre.net/Alimentation\" rel=\"tag\">Alimentation</a>"
   },
   {
-    "id": "9c609eb2c1ae8097e41a49ad37e91d82",
+    "id": "970272b7a614260870682a8612dcfab4",
     "source": "Reporterre",
-    "title": "Pour cohabiter avec l'ours, ils plantent des arbres fruitiers",
-    "link": "https://reporterre.net/Pour-cohabiter-avec-l-ours-ils-plantent-des-arbres-fruitiers",
-    "date": "2026-12-19T06:05:00Z",
-    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/14-aberlioz-2026-11-27-ae201.jpg?1798648746\" width=\"700\" />\n<p>En Ariège, des bénévoles de l'association Ferus plantent des arbres fruitiers pour tenter de construire une cohabitation plus apaisée entre l'ours, majoritairement végétarien, et les éleveurs. <br class=\"autobr\" />\nLe Couserans (Ariège), reportage <br class=\"autobr\" />\nIl faut grimper jusqu'au col d'Ayens, à près de 1 000 mètres d'altitude, pour rejoindre le petit groupe. La dernière partie du chemin, extrêmement boueuse, n'est accessible qu'en 4x4. À l'arrière du véhicule, une remorque chargée de jeunes arbres fruitiers, de (…)</p>\n\n            <a href=\"https://reporterre.net/Pour-cohabiter-avec-l-ours-ils-plantent-des-arbres-fruitiers?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Reportage\" rel=\"directory\">Reportage</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Animaux\" rel=\"tag\">Animaux</a>\n            , \n                <a href=\"https://reporterre.net/Agriculture\" rel=\"tag\">Agriculture</a>"
+    "title": "« Un site stratégique pour la France » : cette usine d'armement veut s'agrandir en dépit d'alertes écologiques",
+    "link": "https://reporterre.net/Un-site-strategique-pour-la-France-cette-usine-d-armement-veut-s-agrandir-en-depit-d",
+    "date": "2026-12-31T14:18:07Z",
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/phoo-c9cb3.jpg?1798726692\" width=\"700\" />\n<p>Dans le Finistère, une usine de poudre pour munitions veut augmenter sa production au nom de la souveraineté militaire. Au risque de réchauffer et de polluer la rivière où elle prélève son eau et malgré de multiples alertes écologiques. <br class=\"autobr\" />\nPont-de-Buis-lès-Quimerch (Finistère), reportage <br class=\"autobr\" />\nAu fond du vallon de la petite commune de 3 663 habitants de Pont-de-Buis-lès-Quimerch, la rivière Douffine retrouve un peu de flot. «<small class=\"fine d-inline\"> </small>Cet été, elle était réduite à ça de large<small class=\"fine d-inline\"> </small>!<small class=\"fine d-inline\"> </small>» raconte Nicolas Forray, (…)</p>\n\n            <a href=\"https://reporterre.net/Un-site-strategique-pour-la-France-cette-usine-d-armement-veut-s-agrandir-en-depit-d?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Autres-infos\" rel=\"directory\">Info</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Pollutions\" rel=\"tag\">Pollutions</a>\n            , \n                <a href=\"https://reporterre.net/Armee\" rel=\"tag\">Guerres et Armées</a>"
   },
   {
-    "id": "fb61da0da81f25f4d5bcfdc9884573e7",
+    "id": "2ea95dc6f4d818b92ed37db315526a3c",
     "source": "Reporterre",
-    "title": "« Près de 9 jeunes sur 10 n'iront plus manifester » : la répression aura-t-elle raison du mouvement lycéen ?",
-    "link": "https://reporterre.net/Pres-de-9-jeunes-sur-10-n-iront-plus-manifester-la-repression-aura-t-elle-raison-du-mouvement-lyceen-article",
-    "date": "2026-12-19T06:00:00Z",
-    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"525\" src=\"https://reporterre.net/local/cache-vignettes/L700xH525/afp__20261117__hl_lcanguilhem_3393049__v1__highres__franceyellowvestsprotestblockeds-588e9.jpg?1798648746\" width=\"700\" />\n<p>Les appels à battre le pavé fleurissent sur les murs et en ligne ce samedi 19 décembre. Mais combien, parmi les milliers de jeunes passés par la garde à vue ou les conseils de discipline cet automne, oseront y retourner<small class=\"fine d-inline\"> </small>? <br class=\"autobr\" /> Deux pages, quelques paragraphes et une avalanche de chiffres. Dans un courrier daté du 2 décembre, adressé à Michael O'Flaherty, commissaire aux droits de l'homme du Conseil de l'Europe, le garde des Sceaux, Gérald Darmanin, livre un bilan judiciaire des mobilisations (…)</p>\n\n            <a href=\"https://reporterre.net/Pres-de-9-jeunes-sur-10-n-iront-plus-manifester-la-repression-aura-t-elle-raison-du-mouvement-lyceen-article?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Autres-infos\" rel=\"directory\">Info</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Luttes\" rel=\"tag\">Luttes</a>\n            , \n                <a href=\"https://reporterre.net/Politique\" rel=\"tag\">Politique</a>\n            , \n                <a href=\"https://reporterre.net/Justice\" rel=\"tag\">Justice</a>"
+    "title": "« L'Europe célèbre les oiseaux sur ses billets mais fragilise les politiques qui les protègent »",
+    "link": "https://reporterre.net/L-Europe-celebre-les-oiseaux-sur-ses-billets-mais-fragilise-les-politiques-qui-les",
+    "date": "2026-12-31T13:56:15Z",
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/oiseaux-74f46.jpg?1798725378\" width=\"700\" />\n<p>Au grand dam de l'extrême droite, les oiseaux du Vieux Continent ont été choisis comme mascotte de nouveaux billets en euros. Reste pour l'Union Européenne à agir pour protéger leurs écosystèmes. <br class=\"autobr\" /> Pour 385 euros, vous pourrez bientôt vous offrir une petite collection ornithologique. Un tichodrome échelette, un martin-pêcheur, un guêpier d'Europe, une cigogne blanche, une avocette élégante et un fou de Bassan. Le tout sans jumelles, sans se lever aux aurores, ni se geler les miches dans un (…)</p>\n\n            <a href=\"https://reporterre.net/L-Europe-celebre-les-oiseaux-sur-ses-billets-mais-fragilise-les-politiques-qui-les?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Autres-infos\" rel=\"directory\">Info</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Nature\" rel=\"tag\">Nature</a>\n            , \n                <a href=\"https://reporterre.net/Europe\" rel=\"tag\">Europe</a>"
   },
   {
-    "id": "fc81170dbb2d22dac8da990037b735a3",
+    "id": "6ef895ad226112a468df82808f976785",
     "source": "Reporterre",
-    "title": "Les 7 coups fourrés du budget 2027 qui vont plomber l'écologie",
-    "link": "https://reporterre.net/Les-7-coups-fourres-du-budget-2027",
-    "date": "2026-12-18T16:57:27Z",
-    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261218__hl_xbouzas_3425116__v1__highres__francepoliticsnationalassemblynoconf-d8aee.jpg?1798648746\" width=\"700\" />\n<p>Après des mois d'atermoiements, le budget 2027 devrait être définitivement adopté. Subventions à l'avion, taxe sous couvert de «<small class=\"fine d-inline\"> </small>verdissement<small class=\"fine d-inline\"> </small>», baisses de crédits pesant sur l'écologie… Il dissimule de nombreux reculs. <br class=\"autobr\" /> Le rejet probable des deux motions de censure déposées par La France insoumise (<span class=\"caps\">LFI</span>) et le Parti socialiste (<span class=\"caps\">PS</span>), le 18 décembre, sonne le coup de sifflet final du marathon budgétaire entamé à l'été. L'exercice, placé d'emblée sous le signe de la rigueur budgétaire, a été (…)</p>\n\n            <a href=\"https://reporterre.net/Les-7-coups-fourres-du-budget-2027?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Autres-infos\" rel=\"directory\">Info</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Economie\" rel=\"tag\">Économie</a>\n            , \n                <a href=\"https://reporterre.net/Politique\" rel=\"tag\">Politique</a>"
+    "title": "Le Conseil constitutionnel valide une meilleure indemnisation des victimes d'essais nucléaires",
+    "link": "https://reporterre.net/Le-Conseil-constitutionnel-valide-une-meilleure-indemnisation-des-victimes-d-essais-nucleaires",
+    "date": "2026-12-31T13:51:10Z",
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/afp__20140630__par7920288__v3__highres__francepolynesiaautonomycelebrations_2_-0c436.jpg?1798725072\" width=\"700\" />\n<p>C'est une victoire à l'arraché pour les victimes des essais nucléaires français en Algérie et en Polynésie. Le Conseil constitutionnel a validé, le 30 décembre, l'essentiel de la loi élargissant leur indemnisation. A notamment été confirmé le principe d'une présomption irréfragable d'exposition à la radioactivité pour les personnes ayant séjourné dans certaines zones et à certaines périodes. Une disposition particulièrement contestée par le gouvernement, qui avait saisi le Conseil le 11 (…)</p>\n\n            <a href=\"https://reporterre.net/Le-Conseil-constitutionnel-valide-une-meilleure-indemnisation-des-victimes-d-essais-nucleaires?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Breves-20\" rel=\"directory\">En bref</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Nucleaire\" rel=\"tag\">Nucléaire</a>"
   },
   {
-    "id": "b5e84ddf70aa582b8de2eb256316f430",
+    "id": "9b26389785eddf79fe1aafe9bf868bf9",
     "source": "Reporterre",
-    "title": "La consommation mondiale de charbon atteint un record en 2026",
-    "link": "https://reporterre.net/La-consommation-mondiale-de-charbon-atteint-un-record-en-2026",
-    "date": "2026-12-18T16:34:13Z",
-    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261105__d6km466__v1__highres__turkeyenviromentclimatecoalenergy_1_-e90d1.jpg?1798648746\" width=\"700\" />\n<p>La consommation de charbon a atteint un nouveau record en 2026 pour la sixième année consécutive, a annoncé l'Agence internationale de l'énergie (<span class=\"caps\">AIE</span>). Cette hausse est due à la guerre au Moyen-Orient. Cette énergie fossile très polluante, qui émet le plus de gaz à effet de serre, devrait atteindre un record de 8,9 milliards de tonnes cette année, une hausse de 0,7<small class=\"fine d-inline\"> </small>% selon le rapport de l'<span class=\"caps\">AIE</span>. <br class=\"autobr\" />\nD'après l'agence rattachée à l'Organisation de coopération et de développement économiques (…)</p>\n\n            <a href=\"https://reporterre.net/La-consommation-mondiale-de-charbon-atteint-un-record-en-2026?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Breves-20\" rel=\"directory\">En bref</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Energie\" rel=\"tag\">Énergie</a>"
+    "title": "Trains supprimés, des vents jusqu'à 130 km/h : 56 départements en vigilance orange en raison de la tempête Éric",
+    "link": "https://reporterre.net/Trains-supprimes-des-vents-jusqu-a-130-km-h-56-departements-en-vigilance-orange-en-raison",
+    "date": "2026-12-31T13:38:56Z",
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261220__e33l4nx__v1__highres__franceweather_1_-83af0.jpg?1798724336\" width=\"700\" />\n<p>Après un hiver pour l'instant extrêmement doux, une grande partie de la France sera balayée par la tempête Éric, vendredi 1<sup class=\"typo_exposants\">er</sup> janvier. Météo-France a placé 56 départements en vigilance orange en raison des vents violents attendus ou des risques de fortes pluies et d'inondations. <br class=\"autobr\" />\nPour cette première tempête hivernale de l'année, des rafales de vent devraient atteindre 100 à 120 km/h sur les côtes et jusqu'à 130 km/h entre la Bretagne et le Cotentin. Dans les terres, le vent soufflera autour (…)</p>\n\n            <a href=\"https://reporterre.net/Trains-supprimes-des-vents-jusqu-a-130-km-h-56-departements-en-vigilance-orange-en-raison?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Breves-20\" rel=\"directory\">En bref</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Climat-18\" rel=\"tag\">Climat </a>"
   },
   {
-    "id": "fbc96b9a18a6714e378f5bce9acdc652",
+    "id": "2b72e96f0e8765a7588a893ae5b489a2",
     "source": "Reporterre",
-    "title": "« Il a tenté » : le départ d'António Guterres laisse l'Onu sans boussole pour le climat",
-    "link": "https://reporterre.net/Avec-le-depart-d-Antonio-Guterres-l-ONU-perd-sa-boussole-dans-la-bataille-climatique",
-    "date": "2026-12-18T15:37:34Z",
-    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261216__e2q46j6__v1__highres__usundiplomacyguterres_1_-82888.jpg?1798648746\" width=\"700\" />\n<p>Malgré ses positions fortes sur l'urgence climatique et la fin des énergies fossiles, António Guterres quitte la tête des Nations unies sur un constat d'échec. Dix ans après son arrivée, le multilatéralisme climatique est à bout de souffle. <br class=\"autobr\" /> Il part «<small class=\"fine d-inline\"> </small>sans se faire aucune illusion sur l'état du monde<small class=\"fine d-inline\"> </small>». Le discours d'adieu d'António Guterres devant l'Assemblée générale de l'Organisation des Nations unies (<span class=\"caps\">ONU</span>) le 14 décembre ressemblait davantage à un constat d'impuissance. <br class=\"autobr\" />\nAprès dix ans (…)</p>\n\n            <a href=\"https://reporterre.net/Avec-le-depart-d-Antonio-Guterres-l-ONU-perd-sa-boussole-dans-la-bataille-climatique?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Autres-infos\" rel=\"directory\">Info</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Politique\" rel=\"tag\">Politique</a>"
+    "title": "Ce qui va augmenter en 2027",
+    "link": "https://reporterre.net/Gaz-eau-billets-de-train-Comment-le-cout-de-la-vie-va-augmenter-en-2027",
+    "date": "2026-12-31T11:05:07Z",
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261216__hl_aboureau_3422672__v1__highres__francelyonsupermarketstoresconfluen_resized-b9e53.jpg?1798715110\" width=\"700\" />\n<p>Eau, péages, billets de train... De nombreuses hausses sont attendues pour le 1<sup class=\"typo_exposants\">er</sup> janvier, risquant d'alourdir fortement la facture pour les familles. Reporterre a sorti sa calculette. <br class=\"autobr\" /> Bonne année, bonne santé, et, surtout, bon courage<small class=\"fine d-inline\"> </small>! En additionnant les augmentations attendues en ce début d'année, un ménage pourrait débourser entre 300 et 600 euros supplémentaires en 2027. À consommation constante. Sans avoir pris une douche de plus, parcouru 1 kilomètre supplémentaire ou ajouté le (…)</p>\n\n            <a href=\"https://reporterre.net/Gaz-eau-billets-de-train-Comment-le-cout-de-la-vie-va-augmenter-en-2027?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Autres-infos\" rel=\"directory\">Info</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Quotidien\" rel=\"tag\">Quotidien</a>"
   },
   {
-    "id": "17159e539c5ec8e641b0d9723bf53ce5",
+    "id": "ca986d6b7b15ec5717110e7ef1b4cb2e",
     "source": "Reporterre",
-    "title": "Le Conseil constitutionnel valide la loi d'usage d'armes par les forces de l'État",
-    "link": "https://reporterre.net/Le-Conseil-constitutionnel-valide-la-loi-d-usage-d-armes-par-les-forces-de-l-Etat",
-    "date": "2026-12-18T12:11:48Z",
-    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261116__hl_fscheiber_3391425__v1__highres__francesecuritypolicenationale_1_-0e911.jpg?1798648746\" width=\"700\" />\n<p>Le Conseil constitutionnel a validé, le 17 décembre, la loi contestée instaurant une présomption d'usage légal des armes par les forces de l'État, que les parlementaires de gauche avaient qualifiée de «<small class=\"fine d-inline\"> </small>permis de tuer<small class=\"fine d-inline\"> </small>». Adopté définitivement le 20 novembre, le texte avait été déféré au Conseil constitutionnel par la gauche. <br class=\"autobr\" />\nLes Sages l'ont validé en soulignant deux réserves. La première est que la personne contestant le tir doit seulement présenter un faisceau d'indices laissant penser (…)</p>\n\n            <a href=\"https://reporterre.net/Le-Conseil-constitutionnel-valide-la-loi-d-usage-d-armes-par-les-forces-de-l-Etat?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Breves-20\" rel=\"directory\">En bref</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Politique\" rel=\"tag\">Politique</a>"
+    "title": "Christophe Cassou, climatologue : « Nous sommes attaqués parce que notre message dérange, mais il faut résister »",
+    "link": "https://reporterre.net/Christophe-Cassou-climatologue-Nous-sommes-attaques-parce-que-notre-message-derange-mais",
+    "date": "2026-12-31T10:28:54Z",
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/christope_casou_005-207cb.jpg?1798712939\" width=\"700\" />\n<p>Nous avons atteint «<small class=\"fine d-inline\"> </small>des limites quasiment infranchissables<small class=\"fine d-inline\"> </small>», alerte le climatologue Christophe Cassou. Il dresse son bilan de 2026, une année marquée par la désinformation sur le climat, et l'absence de remise en cause d'un modèle économique «<small class=\"fine d-inline\"> </small>complètement fou<small class=\"fine d-inline\"> </small>». <br class=\"autobr\" /> En 2026, le chaos climatique a été plus visible que jamais en France. En hiver, le pays a d'abord été touché par des inondations dévastatrices, avant de connaître l'été de tous les records (sécheresses, canicules et incendies (…)</p>\n\n            <a href=\"https://reporterre.net/Christophe-Cassou-climatologue-Nous-sommes-attaques-parce-que-notre-message-derange-mais?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Entretien-19\" rel=\"directory\">Entretien</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Climat-18\" rel=\"tag\">Climat </a>"
   },
   {
-    "id": "8f70f0c45c0f294887c5bdaeba32191a",
+    "id": "d9298c151f635184b36a4447b62fba3c",
     "source": "BFMTV",
-    "title": "DIRECT. Réveillon du Nouvel An 2027: la CRS 8 déployée à Paris et Angers pour la Saint-Sylvestre (info BFMTV)",
-    "link": "https://www.bfmtv.com/societe/direct-nouvel-an-le-monde-s-apprete-a-celebrer-le-reveillon-du-1er-janvier_LN-202612310125.html",
-    "date": "Thu, 31 Dec 2026 07:14:25 GMT",
-    "summary": "Lorsqu'il sera 11h en France, l'archipel des Kiribati, situé au milieu du Pacifique, sera le premier pays à célébrer le Nouvel An. À Paris, le passage à la nouvelle année sera accompagné d'un mapping projeté sur l'Arc de Triomphe et le traditionnel feu d'artifice sera tiré à minuit.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/LtAIkfn2MCxtm72_UF2OQ4wPaGY=/0x20:768x452/800x0/images/Un-membre-de-la-CRS-8-en-patrouille-dans-le-quartier-de-Pissevin-a-Nimes-le-22-aout-2023-dans-le-Gard-1694229.jpg\" />"
+    "title": "INFO BFMTV. \"Nous sommes actuellement infiltrés dans deux grands ministères\": les révélations du hacker 0xRuby, qui revendique plusieurs cyberattaques",
+    "link": "https://www.bfmtv.com/tech/cybersecurite/info-bfmtv-nous-sommes-actuellement-infiltres-dans-deux-grands-ministeres-les-revelations-du-hacker-0x-ruby-qui-revendique-plusieurs-cyberattaques_AN-202612310395.html",
+    "date": "Thu, 31 Dec 2026 16:51:12 GMT",
+    "summary": "Après avoir revendiqué plusieurs cyberattaques visant notamment l’Assemblée nationale, le cadastre et Parcoursup, celui qui se présente comme le pirate informatique 0xRuby affirme à BFMTV avoir accès aux systèmes informatiques de deux ministères français. Il revendique une cinquantaine de piratages encore non révélés.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/nwlB_cK-Uawjpy8QBU3Hg4-njmU=/5x56:1669x992/800x0/images/Cyberattaque-du-site-de-l-Assemblee-nationale-le-30-decembre-2026-2408553.jpg\" />"
   },
   {
-    "id": "fed5c6dd85012927d38b1ffa436f0514",
+    "id": "e30b7e0804e981dd3426c0a449cfa9fa",
     "source": "BFMTV",
-    "title": "Des \"demi-vérités et de purs mensonges\": après les révélations du New York Times, Elon Musk minimise l'utilisation de l'IA d'Anthropic pour entraîner Grok",
-    "link": "https://www.bfmtv.com/tech/intelligence-artificielle/des-demi-verites-et-de-purs-mensonges-apres-les-revelations-du-new-york-times-elon-musk-minimise-l-utilisation-de-l-ia-d-anthropic-pour-entrainer-grok_AD-202612310226.html",
-    "date": "Thu, 31 Dec 2026 08:42:00 GMT",
-    "summary": "D'après le New York Times, les ingénieurs de SpaceX ont utilisé les modèles d'IA d'Anthropic pour améliorer Grok pendant plus d'un an, contournant des blocages successifs. Après ces révélations, Elon Musk a assuré avoir pris lui-même cette décision de couper l'accès.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/kNvBfMDAJs2kg9sz1R184Mof_5k=/0x106:2048x1258/800x0/images/Elon-Musk-2361350.jpg\" />"
+    "title": "Marschall Truchot : La ministre des Armées en direct sur BFMTV - 31/12",
+    "link": "https://www.bfmtv.com/replay-emissions/bfm-story/video-marschall-truchot-la-ministre-des-armees-en-direct-sur-bfmtv-31-12_VN-202612310396.html",
+    "date": "Thu, 31 Dec 2026 16:47:32 GMT",
+    "summary": "Marschall Truchot, du lundi au jeudi de 17h à 18h45 avec Olivier Truchot & Alain Marschall. Deux heures pour faire un tour complet de l’actualité en présence d’invités pour expliquer et débattre sur les grands sujets qui ont marqué la journée.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/h6mNzMuZL0xQzUG3hK13ve75K50=/0x0:1280x720/800x0/images/Marschall-Truchot-La-ministre-des-Armees-en-direct-sur-BFMTV-31-12-2409217.jpg\" />"
   },
   {
-    "id": "0bbcf21627f244e321877b3a6153018c",
+    "id": "e6898af6c5bb7790a3137022d53c06a1",
     "source": "BFMTV",
-    "title": "Nouvel an: \"Nous avons besoin de sécurité et d'accompagnement\", affirme Bernard Cohen-Hadad, président de \"Les Entrepreneurs Paris\"",
-    "link": "https://www.bfmtv.com/economie/video-nouvel-an-nous-avons-besoin-de-securite-et-d-accompagnement-affirme-bernard-cohen-hadad-president-de-les-entrepreneurs-paris_VN-202612310227.html",
-    "date": "Thu, 31 Dec 2026 08:40:39 GMT",
-    "summary": "\"Un gros dispositif policier supérieur à celui de l'année dernière\" sera déployé pour la nuit de la Saint-Sylvestre, promet le ministre de l'Intérieur Laurent Nuñez sur BFMTV, qui assure ne pas craindre de débordements. \"93.000 membres des forces de l'ordre\" seront mobilisés, contre 90.000 l'an dernier, précise le ministre. \"En nombre de forces mobiles, on était à 65 l'année dernière, on est monté à 82.\"<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/pJjkM4K2CmoCX1va2HP8u2yKGxw=/0x0:1280x720/800x0/images/Nouvel-an-Nous-avons-besoin-de-securite-et-d-accompagnement-affirme-Bernard-Cohen-Hadad-president-de-Les-Entrepreneurs-Paris-2409068.jpg\" />"
+    "title": "Vietnam: un homme arrêté pour avoir diffusé des vidéos soutenant les frappes américaines sur Cuba",
+    "link": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-vietnam-un-homme-arrete-pour-avoir-diffuse-des-videos-soutenant-les-frappes-americaines-sur-cuba_VN-202612310391.html",
+    "date": "Thu, 31 Dec 2026 16:43:28 GMT",
+    "summary": "Visionnée plus de 4 millions de fois, cette série de vidéos publiées par Nguyen Van Tan sur Facebook a rapidement fait réagir les autorités vietnamiennes. Dedans, il explique que les frappes américaines \"ne constituent pas forcément une mauvaise nouvelle pour le peuple cubain\" entre autres. Résultat: il a été arrêté ce jeudi pour “diffusion illégale d’informations sur les réseaux informatiques et de télécommunications”. Il encourt jusqu'à 38.000 euros d’amende et sept ans d'emprisonnement. Selon la police de Hô Chi Minh-Ville, ces vidéos ont eu “un impact négatif sur les relations extérieures du Vietnam, notamment sur ses liens avec Cuba ”.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/j4EhLEbMsZbNp0PxmYj19KOmerM=/0x0:1280x720/800x0/images/Vietnam-un-homme-arrete-pour-avoir-diffuse-des-videos-soutenant-les-frappes-americaines-sur-Cuba-2409213.jpg\" />"
   },
   {
-    "id": "d409654c6a4993bab2e1394d0cdda9ae",
+    "id": "b99c1b2b3aa2f5da090446787bc71244",
     "source": "BFMTV",
-    "title": "INFO RMC. \"Une transparence sécuritaire\": bientôt un panneau \"label\" devant les bars et boîtes de nuit",
-    "link": "https://rmc.bfmtv.com/actualites/economie/travail/info-rmc-une-transparence-securitaire-bientot-un-panneau-label-devant-les-bars-et-boites-de-nuit_AV-202612310204.html",
-    "date": "Thu, 31 Dec 2026 08:07:15 GMT",
-    "summary": "Pour promouvoir une meilleure information du public et une plus grande responsabilisation des exploitants, l'Union des métiers et des industries de l'hôtellerie (Umih) annonce sur RMC une expérimentation d'affichage en façade dans quatre départements. L'objectif, permettre aux établissements volontaires d'afficher leur classement réglementaire, la nature de l'activité exercée et la date de leur dernier contrôle par une commission de sécurité.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/UD9SWwPB2Y_6dcB3R3B3kHiZJUM=/7x19:711x415/800x0/images/Une-piste-de-danse-de-la-boite-de-nuit-Macumba-dans-le-Nord-2018824.jpg\" />"
+    "title": "Guerre en Ukraine: \"Il y a une capacité de résilience de l'Ukraine qui est admirable\", affirme Catherine Vautrin, ministre des Armées",
+    "link": "https://www.bfmtv.com/politique/video-guerre-en-ukraine-il-y-a-une-capacite-de-resilience-de-l-ukraine-qui-est-admirable-affirme-catherine-vautrin-ministre-des-armees_VN-202612310392.html",
+    "date": "Thu, 31 Dec 2026 16:42:35 GMT",
+    "summary": "Emmanuel Macron adresse, pour la dernière fois en tant que président de la République, ce jeudi 31 décembre, ses derniers vœux aux Français pour l'année 2027. L'occasion de défendre son bilan mais aussi de se projeter dans le futur pour le chef de l'État.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/StVG8Pp-lrI1oKwLH-608yMYjKc=/0x0:1280x720/800x0/images/Guerre-en-Ukraine-Il-y-a-une-capacite-de-resilience-de-l-Ukraine-qui-est-admirable-affirme-Catherine-Vautrin-ministre-des-Armees-2409214.jpg\" />"
   },
   {
-    "id": "febbfe965fe83d0abe39b0db846e8a9d",
+    "id": "8f9270ab8c8f723ab29c41a6c766724c",
     "source": "BFMTV",
-    "title": "\"Nous avons eu une intrusion dans le système de France Titres\": le site de traitement des permis de conduire suspendu préventivement après une suspicion de cyberattaque",
-    "link": "https://www.bfmtv.com/tech/cybersecurite/nous-avons-eu-une-intrusion-dans-le-systeme-de-france-titres-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-apres-une-suspicion-de-cyberattaque_AD-202612310225.html",
-    "date": "Thu, 31 Dec 2026 08:38:30 GMT",
-    "summary": "Le ministre de l'Intérieur Laurent  Nuñez a annoncé une suspension temporaire du site de traitement des demandes de permis de contenus \"le temps de faire les vérifications nécessaires\". <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/37dfmRBT_yQVbegrpX4S2PfEQDo=/0x28:2048x1180/800x0/images/France-Veranne-20-avril-2026-Une-cyberattaque-a-ete-lancee-ce-lundi-20-avril-2026-a-l-Agence-nationale-des-documents-securises-l-ANTS-2273909.jpg\" />"
+    "title": "Marschall Truchot : Derniers vœux de Macron, l'heure du bilan - 31/12",
+    "link": "https://www.bfmtv.com/replay-emissions/bfm-story/video-marschall-truchot-derniers-v-ux-de-macron-l-heure-du-bilan-31-12_VN-202612310394.html",
+    "date": "Thu, 31 Dec 2026 16:41:51 GMT",
+    "summary": "Marschall Truchot, du lundi au jeudi de 17h à 18h45 avec Olivier Truchot & Alain Marschall. Deux heures pour faire un tour complet de l’actualité en présence d’invités pour expliquer et débattre sur les grands sujets qui ont marqué la journée.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/TD1dDgver0RPTUgVKYmVuUsvBhM=/0x0:1280x720/800x0/images/Marschall-Truchot-Derniers-voeux-de-Macron-l-heure-du-bilan-31-12-2409216.jpg\" />"
   },
   {
-    "id": "3145c74d51df530e58fabdcf847caa33",
+    "id": "d2cf5546f051114ea57dd10d40219cb2",
     "source": "BFMTV",
-    "title": "Le groupe chinois avait annoncé un investissement de 200 millions d’euros et 500 embauches : resté vide depuis sa construction, le site de Huaweï en Alsace finalement mis en vente",
-    "link": "https://www.bfmtv.com/economie/entreprises/le-groupe-chinois-avait-annonce-un-investissement-de-200-millions-d-euros-et-500-embauches-reste-vide-depuis-sa-construction-le-site-de-huawei-en-alsace-finalement-mis-en-vente_AD-202612310224.html",
-    "date": "Thu, 31 Dec 2026 08:37:13 GMT",
-    "summary": "En 2020, Huawei promettait un investissement d'au moins 200 millions d'euros, une production annuelle évaluée à un milliard, et 500 emplois d'ici trois ans. Le groupe chinois a finalement décider de jeter l'éponge face aux nombreux obstacles imposés par les pays européens. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/7E_suW14XhoCaePv9JyW_03jPqY=/4x3:1252x705/800x0/images/-476294.jpg\" />"
+    "title": "Un homme non-armé interpellé après avoir crié \"Allah Akbar\" dans la cathédrale de Strasbourg, l’édifice évacué",
+    "link": "https://www.bfmtv.com/police-justice/un-homme-non-arme-interpelle-apres-avoir-crie-allah-akbar-dans-la-cathedrale-de-strasbourg-l-edifice-evacue_AN-202612310355.html",
+    "date": "Thu, 31 Dec 2026 14:19:38 GMT",
+    "summary": "Ce jeudi 31 décembre, un homme non armé a été interpellé après avoir crié \"Allah Akbar\" dans la cathédrale de Strasbourg.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/RbUY55GAglQDjkBMqpfDOTXH_Cg=/0x105:2048x1257/800x0/images/Strasbourg-un-homme-s-immole-par-le-feu-devant-la-cathedrale-1168141.jpg\" />"
   },
   {
-    "id": "5db0fe1cca41a017b5d83117eba3e64f",
+    "id": "7b09ca7fe78f4c2d0d798de9b834586e",
     "source": "BFMTV",
-    "title": "L'IA rend les cyberattaques de plus en plus fréquentes",
-    "link": "https://www.bfmtv.com/economie/replay-emissions/good-morning-business/video-l-ia-rend-les-cyberattaques-de-plus-en-plus-frequentes_VN-202612310222.html",
-    "date": "Thu, 31 Dec 2026 08:32:18 GMT",
-    "summary": "Sylvain Duranton, directeur de BCG X, alerte sur le manque de préparation des entreprises : \"moins de 20% ont des initiatives structurées et financées contre ces attaques\" déplore-t-il.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/FkDi_EC4uz0ec2C4ceipA5gziOI=/0x0:1280x720/800x0/images/L-IA-rend-les-cyberattaques-de-plus-en-plus-frequentes-2409065.jpg\" />"
+    "title": "Frappes sur Cuba: \"Le droit international doit être respecté\", affirme Catherine Vautrin, ministre des Armées",
+    "link": "https://www.bfmtv.com/politique/video-frappes-sur-cuba-le-droit-international-doit-etre-respecte-affirme-catherine-vautrin-ministre-des-armees_VN-202612310390.html",
+    "date": "Thu, 31 Dec 2026 16:37:39 GMT",
+    "summary": "Emmanuel Macron adresse, pour la dernière fois en tant que président de la République, ce jeudi 31 décembre, ses derniers vœux aux Français pour l'année 2027. L'occasion de défendre son bilan mais aussi de se projeter dans le futur pour le chef de l'État.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/B6aEd0yLhvhpFiGbSviV_8OifiA=/0x0:1280x720/800x0/images/Frappes-sur-Cuba-Le-droit-international-doit-etre-respecte-affirme-Catherine-Vautrin-ministre-des-Armees-2409211.jpg\" />"
   },
   {
-    "id": "31db18b7987052d5ee1e1816b0a7e6db",
+    "id": "6f9a2a3f362be4af9a9b65ea6b5247fb",
     "source": "BFMTV",
-    "title": "Nouvel an: Laurent Nuñez évoque \"93.000\" forces de l'ordre mobilisées pour le réveillon",
-    "link": "https://www.bfmtv.com/politique/elections/presidentielle/video-nouvel-an-laurent-nunez-evoque-93-000-forces-de-l-ordre-mobilisees-pour-le-reveillon_VN-202612310223.html",
-    "date": "Thu, 31 Dec 2026 08:28:51 GMT",
-    "summary": "Laurent Nuñez, ministre de l'Intérieur, était l'invité du Face à Face ce jeudi 31 décembre.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/rMT7E4qPuLDj5QOeiiOTqalyYOA=/0x0:1280x720/800x0/images/Nouvel-an-Laurent-Nunez-evoque-93-000-forces-de-l-ordre-mobilisees-pour-le-reveillon-2409066.jpg\" />"
+    "title": "DIRECT. \"Que 2027 soit une année de changement\": Fabien Roussel présente ses vœux",
+    "link": "https://www.bfmtv.com/politique/elections/presidentielle/direct-nouvel-an-2027-emmanuel-macron-presente-ses-derniers-v-ux-aux-francais-a-l-elysee_LN-202612310284.html",
+    "date": "Thu, 31 Dec 2026 10:58:51 GMT",
+    "summary": "Emmanuel Macron adresse, pour la dernière fois en tant que président de la République, ce jeudi 31 décembre, ses derniers vœux aux Français pour l'année 2027. L'occasion de défendre son bilan mais aussi de se projeter dans le futur pour le chef de l'État.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/L5CFm8Or2YNpzaQWOnwz0Ll5uFw=/0x106:2048x1258/800x0/images/Fabien-Roussel-participe-a-un-debat-sur-le-logement-organise-par-la-Federation-nationale-de-l-immobilier-FNAIM-au-Palais-des-congres-a-Paris-le-8-decembre-2026-2398062.jpg\" />"
   },
   {
-    "id": "1d1c17b195b15f3afa6d7fe1f72e59e7",
+    "id": "181af14e6ed271e1f1667059f26190ff",
     "source": "BFMTV",
-    "title": "Tempête Éric: \"J'ai pris un arrêté pour interdire la baignade sur tout le littoral pendant 24 heures\", indique le maire de Perros-Guirec",
-    "link": "https://www.bfmtv.com/meteo/video-tempete-eric-j-ai-pris-un-arrete-pour-interdire-la-baignade-sur-tout-le-littoral-pendant-24-heures-indique-le-maire-de-perros-guirec_VN-202612310218.html",
-    "date": "Thu, 31 Dec 2026 08:28:33 GMT",
-    "summary": "Au moins six départements sont placés en vigilance orange vent et pluie-inondation ce vendredi 1er janvier en raison de l'arrivée de la tempête Éric sur le territoire.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/8xnpVMpVb3Jfhjxh-uZ4qhObVr8=/0x0:1280x720/800x0/images/Tempete-Eric-J-ai-pris-un-arrete-pour-interdire-la-baignade-sur-tout-le-littoral-pendant-24-heures-indique-le-maire-de-Perros-Guirec-2409062.jpg\" />"
+    "title": "Derniers vœux d'Emmanuel Macron: \"Son bilan intérieur est évidemment mauvais\", estime Philippe Brun, député non-inscrit de l'Eure",
+    "link": "https://www.bfmtv.com/politique/video-derniers-v-ux-d-emmanuel-macron-son-bilan-interieur-est-evidemment-mauvais-estime-philippe-brun-depute-non-inscrit-de-l-eure_VN-202612310387.html",
+    "date": "Thu, 31 Dec 2026 16:29:00 GMT",
+    "summary": "Emmanuel Macron adresse, pour la dernière fois en tant que président de la République, ce jeudi 31 décembre, ses derniers vœux aux Français pour l'année 2027. L'occasion de défendre son bilan mais aussi de se projeter dans le futur pour le chef de l'État.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/0sTTfSpn6qAtGe0r6KZx_-IchiM=/0x0:1280x720/800x0/images/Derniers-voeux-d-Emmanuel-Macron-Son-bilan-interieur-est-evidemment-mauvais-estime-Philippe-Brun-depute-non-inscrit-de-l-Eure-2409209.jpg\" />"
   },
   {
-    "id": "16a9ec8a692c0c7b88a75325d9e33028",
+    "id": "52c85a96356ce3f884c2a165ebdca59b",
     "source": "BFMTV",
-    "title": "\"Sacrée belle mission\", \"sur un fil en permanence\", \"une fin dramatique\": la Finul racontée par des Casques bleus français à l’heure de son départ du Liban",
-    "link": "https://www.bfmtv.com/international/moyen-orient/liban/sacree-belle-mission-sur-un-fil-en-permanence-une-fin-dramatique-la-finul-racontee-par-des-casques-bleus-francais-a-l-heure-de-son-depart-du-liban_GN-202612310003.html",
-    "date": "Thu, 31 Dec 2026 08:28:00 GMT",
-    "summary": "La mission de maintien de la paix de l'ONU s'apprête à se retirer du Liban, son mandat prenant fin ce 31 décembre, après 48 ans de présence. D’anciens Casques bleus français racontent à BFM leurs souvenirs et leurs sentiments face à cette page qui se tourne, alors que la paix n’est toujours pas revenue au pays du Cèdre.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/PpIyI0grJ2PBkAiNqifXis3HfnQ=/0x106:2048x1258/800x0/images/Des-membres-du-bataillon-francais-de-la-mission-de-maintien-de-la-paix-de-la-FINUL-dans-leur-base-situee-dans-le-village-de-Deir-Kifa-au-sud-du-Liban-le-31-decembre-2024-2403448.jpg\" />"
+    "title": "Le géant du poulet LDC (Le Gaulois, Loué, Maitre Coq) prend le contrôle du spécialiste des substituts végétaux Happyvore",
+    "link": "https://www.bfmtv.com/economie/entreprises/le-geant-du-poulet-ldc-le-gaulois-loue-maitre-coq-prend-le-controle-du-specialiste-des-substituts-vegetaux-happyvore_AD-202612310384.html",
+    "date": "Thu, 31 Dec 2026 16:22:51 GMT",
+    "summary": "Le groupe LDC, spécialiste de la volaille et des produits traiteur, a annoncé ce jeudi la prise de contrôle de la société française HappyVore qui fabrique et commercialise des aliments à base de protéines végétales.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/iq3TcbMvPsXDkO9Xm1CZxbHX9tY=/4x33:1252x735/800x0/images/Des-chipo-vegetales-dans-l-usine-Happyvore-de-Chevilly-le-17-mai-2023-1814515.jpg\" />"
   },
   {
-    "id": "b211606ecb93a591b1a9d6e4bbe9f872",
+    "id": "b8b699930011b2393574266951e2d8c4",
     "source": "BFMTV",
-    "title": "Gironde : les grands travaux d'évacuation des pins brûlés débutent",
-    "link": "https://www.bfmtv.com/economie/replay-emissions/good-morning-business/video-gironde-les-grands-travaux-d-evacuation-des-pins-brules-debutent_VN-202612310216.html",
-    "date": "Thu, 31 Dec 2026 08:22:49 GMT",
-    "summary": "L'Office national des forêts lance une course contre la montre pour évacuer les pins détruits par le mégafeu de cet été, le plus vaste incendie en France depuis 1949.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/RP2iuEHwAVwOFwjlHqBGTeHxFJw=/0x0:1280x720/800x0/images/Gironde-les-grands-travaux-d-evacuation-des-pins-brules-debutent-2409060.jpg\" />"
+    "title": "L'Italie suspend ses livraisons d'armes à l'Ukraine jusqu'aux élections législatives de 2027",
+    "link": "https://www.bfmtv.com/international/europe/italie/video-l-italie-suspend-ses-livraisons-d-armes-a-l-ukraine-jusqu-aux-elections-legislatives-de-2027_VN-202612310383.html",
+    "date": "Thu, 31 Dec 2026 16:20:56 GMT",
+    "summary": "Mardi 29 décembre 2026, le Conseil des ministres italien a bien renouvelé, comme chaque année depuis 2022, le décret cadre autorisant l'envoi d'aides civiles et militaires à l'Ukraine pour 2027. Mais pour préserver l'unité de sa coalition, la présidente du Conseil Giorgia Meloni a accepté un compromis avec la Ligue (extrême droite) de Matteo Salvini: aucune nouvelle arme ne sera livrée à Kiev avant les élections législatives, pressenties au printemps ou à l'automne 2027.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/EKVeIjdHie2ku8edb0lMZfVZoQ8=/0x0:1280x720/800x0/images/L-Italie-suspend-ses-livraisons-d-armes-a-l-Ukraine-jusqu-aux-elections-legislatives-de-2027-2409204.jpg\" />"
   },
   {
-    "id": "28e18c27db738d3b30511830a989fea3",
+    "id": "aa36152a0088ff20de9cc6520dac93bd",
     "source": "BFMTV",
-    "title": "Cinéma : les films français boostent les entrées en 2026",
-    "link": "https://www.bfmtv.com/economie/replay-emissions/good-morning-business/video-cinema-les-films-francais-boostent-les-entrees-en-2026_VN-202612310215.html",
-    "date": "Thu, 31 Dec 2026 08:18:39 GMT",
-    "summary": "Les cinémas français retrouvent leur fréquentation d'avant le Covid, avec 190 millions d'entrées en 2026. Un résultat notamment porté par le cinéma français, qui représente 40% des billets vendus.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/ZYdwgq0PZpB_XByeeIkHeS3_5K4=/0x0:1280x720/800x0/images/Cinema-les-films-francais-boostent-les-entrees-en-2026-2409058.jpg\" />"
+    "title": "\"Pirates des Caraïbes 6\": Johnny Depp serait en pourparlers pour retrouver son rôle de Jack Sparrow",
+    "link": "https://www.bfmtv.com/culture/cinema-series/pirates-des-caraibes-6-johnny-depp-serait-en-pourparlers-pour-retrouver-son-role-de-jack-sparrow_AN-202612310381.html",
+    "date": "Thu, 31 Dec 2026 16:15:28 GMT",
+    "summary": "Dix ans après le dernier volet, l'acteur américain pourrait renouer avec la célèbre franchise, aux côtés notamment de Margot Robbie.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/N87MqZbkPiCx3Fai8QhCuPQoHqU=/4x67:1252x769/800x0/images/-464096.jpg\" />"
   },
   {
-    "id": "df3ca1d9ed7d560519b6d5841786b059",
+    "id": "a3c6c3fdc3054434a819b5fab9459581",
     "source": "BFMTV",
-    "title": "Nouvel an: Laurent Nuñez annonce \"93.000\" forces de l'ordre mobilisées pour  le réveillon",
-    "link": "https://www.bfmtv.com/politique/video-nouvel-an-laurent-nunez-annonce-93-000-forces-de-l-ordre-mobilisees-pour-le-reveillon_VN-202612310213.html",
-    "date": "Thu, 31 Dec 2026 08:17:35 GMT",
-    "summary": "\"Un gros dispositif policier supérieur à celui de l'année dernière\" sera déployé pour la nuit de la Saint-Sylvestre, promet le ministre de l'Intérieur Laurent Nuñez sur BFMTV, qui assure ne pas craindre de débordements. \"93.000 membres des forces de l'ordre\" seront mobilisés, contre 90.000 l'an dernier, précise le ministre. \"En nombre de forces mobiles, on était à 65 l'année dernière, on est monté à 82.\"<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/kNc60BclzKydFckWBl23-Xfu2n0=/0x0:1280x720/800x0/images/Nouvel-an-Laurent-Nunez-annonce-93-000-forces-de-l-ordre-mobilisees-pour-le-reveillon-2409057.jpg\" />"
+    "title": "Frappes américaines sur Cuba: arrêté après l'attaque menée par les États-Unis, l'opposant au régime cubain Manuel Cuesta a été libéré",
+    "link": "https://www.bfmtv.com/international/amerique-latine/frappes-americaines-sur-cuba-arrete-apres-l-attaque-menee-par-les-etats-unis-l-opposant-au-regime-cubain-manuel-cuesta-a-ete-libere_AD-202612310380.html",
+    "date": "Thu, 31 Dec 2026 16:15:17 GMT",
+    "summary": "Selon le Conseil pour la transition démocratique à Cuba (CTDC). Manuel Cuesta a été libéré mercredi \"après avoir passé 57 heures détenu dans une cellule\" de commissariat. Sa libération a été assortie d'une mesure d'assignation à résidence.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/E9FIcSAllpcMOVdKdylhdfRTfcA=/0x103:2048x1255/800x0/images/Le-chef-de-l-opposition-cubaine-Manuel-Cuesta-Morua-pose-pour-une-photo-lors-d-un-entretien-avec-l-AFP-a-La-Havane-le-26-septembre-2023-2408499.jpg\" />"
   },
   {
-    "id": "3ef97cd6a54b99895b0778590e36442e",
+    "id": "bb677b881804637498449d959d6c2666",
     "source": "BFMTV",
-    "title": "Tempête Éric: le trafic ferroviaire fortement perturbé",
-    "link": "https://www.bfmtv.com/meteo/video-tempete-eric-le-trafic-ferroviaire-fortement-perturbe_VN-202612310210.html",
-    "date": "Thu, 31 Dec 2026 08:12:59 GMT",
-    "summary": "Au moins six départements sont placés en vigilance orange vent et pluie-inondation ce vendredi 1er janvier en raison de l'arrivée de la tempête Éric sur le territoire.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/IfaIsrb4GM_2F_XHbKET6osSaSg=/0x0:1280x720/800x0/images/Tempete-Eric-le-trafic-ferroviaire-fortement-perturbe-2409056.jpg\" />"
+    "title": "Marschall Truchot : tempête demain, 44 millions de Français concernés - 31/12",
+    "link": "https://www.bfmtv.com/replay-emissions/bfm-story/video-marschall-truchot-tempete-demain-44-millions-de-francais-concernes-31-12_VN-202612310382.html",
+    "date": "Thu, 31 Dec 2026 16:14:21 GMT",
+    "summary": "Marschall Truchot, du lundi au jeudi de 17h à 18h45 avec Olivier Truchot & Alain Marschall. Deux heures pour faire un tour complet de l’actualité en présence d’invités pour expliquer et débattre sur les grands sujets qui ont marqué la journée.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/7e6rtxh9cfHxX4Dv7-RSSFdLuj0=/0x0:1280x720/800x0/images/Marschall-Truchot-tempete-demain-44-millions-de-Francais-concernes-31-12-2409201.jpg\" />"
   },
   {
-    "id": "60ec701182b96caaf02d9e670ef47dbc",
+    "id": "3cbea4c785a9f1e28c9dc34767823f05",
     "source": "BFMTV",
-    "title": "Ski : les dameuses électriques entrent en piste",
-    "link": "https://www.bfmtv.com/economie/replay-emissions/good-morning-business/video-ski-les-dameuses-electriques-entrent-en-piste_VN-202612310209.html",
-    "date": "Thu, 31 Dec 2026 08:12:22 GMT",
-    "summary": "Les dameuses ont été remises en marche il y a une semaine à La Plagne. De nouvelles machines 100% électriques qui vont permettre de réduire l'empreinte carbone des domaines skiables.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/n9odKsvZ91dTpuKn_MNGJADRAsc=/0x0:1280x720/800x0/images/Ski-les-dameuses-electriques-entrent-en-piste-2409055.jpg\" />"
+    "title": "\"You Can See Everything\": le documentaire événement sur Elizabeth Holmes recense près de 45.000 entrées en une journée",
+    "link": "https://www.bfmtv.com/culture/cinema-series/you-can-see-everything-le-documentaire-evenement-sur-elizabeth-holmes-recense-pres-de-45-000-entrees-en-une-journee_AV-202612310376.html",
+    "date": "Thu, 31 Dec 2026 16:05:23 GMT",
+    "summary": "Le film phénomène, qui vient de débarquer ce mercredi 30 décembre dans 199 salles françaises, signe un démarrage très prometteur lors de sa première journée.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/j9a0B2P9k2zN0lcRWBM8A0B0knw=/7x4:2039x1147/800x0/images/You-Can-See-Everything-2407978.jpg\" />"
   }
 ]
