@@ -1,5 +1,21 @@
 [
   {
+    "id": "7ee1368f851bbe087b323ce11969fd86",
+    "source": "Mediapart",
+    "title": "Dix ans de macronisme ont profondément affaibli les syndicats",
+    "link": "https://www.mediapart.fr/journal/economie-et-social/010127/dix-ans-de-macronisme-ont-profondement-affaibli-les-syndicats",
+    "date": "Fri, 01 Jan 2027 11:57:17 +0100",
+    "summary": "À peine arrivé au pouvoir, Emmanuel Macron entérine une transformation profonde du dialogue social en entreprise avec les ordonnances travail. Le début de dix années de politiques qui ont affaibli les syndicats, et par conséquent celui des salariés, dans les entreprises comme au niveau national."
+  },
+  {
+    "id": "ad1a7f263356efec9aa6c051780a88bd",
+    "source": "Mediapart",
+    "title": "Pour la nouvelle année, Cuba espère «un changement, oui, mais pas la guerre»",
+    "link": "https://www.mediapart.fr/journal/international/010127/pour-la-nouvelle-annee-cuba-espere-un-changement-oui-mais-pas-la-guerre",
+    "date": "Fri, 01 Jan 2027 11:40:40 +0100",
+    "summary": "Quelques jours après les bombardements états-uniens sur La Havane, l’attente d’un avenir meilleur est sur toutes les lèvres. Fêtant modestement la nouvelle année, des habitants rencontrés dans la capitale cubaine et alentour témoignent de leurs espoirs et de leurs difficultés."
+  },
+  {
     "id": "25ca5740cb2c986b0d8523d20ec91bc2",
     "source": "Mediapart",
     "title": "Les derniers vœux d’Emmanuel Macron: l’illusion d’un bilan",
@@ -64,260 +80,260 @@
     "summary": "Les fonds de pension ont largement alimenté la bulle de l’IA. Aujourd’hui, ils prennent peur, et la finance est prête à invoquer la défense des retraités pour obtenir l’aide de la puissance publique. Gouvernements et autorités monétaires risquent d’être, une nouvelle fois, pris au piège."
   },
   {
-    "id": "b399fd2b6b30f98b1590fae9a02437a9",
-    "source": "Mediapart",
-    "title": "Féminicides: l’indifférence mortifère de la macronie",
-    "link": "https://www.mediapart.fr/journal/france/301226/feminicides-l-indifference-mortifere-de-la-macronie",
-    "date": "Wed, 30 Dec 2026 19:03:57 +0100",
-    "summary": "L’année 2026 s’achève sur un nouveau bilan désastreux en matière de violences envers les femmes. Les féminicides se succèdent et l’exécutif ne réagit que si on l’interroge, même quand les défaillances de la justice sont manifestes, comme dans le cas de Christine Hamel, tuée par son ex-conjoint."
-  },
-  {
-    "id": "5e8cae60302fd91cbf1a77e7539c97c9",
-    "source": "Mediapart",
-    "title": "«Trop facile»: l’Assemblée nationale piratée en quelques minutes",
-    "link": "https://www.mediapart.fr/journal/politique/301226/trop-facile-l-assemblee-nationale-piratee-en-quelques-minutes",
-    "date": "Wed, 30 Dec 2026 19:01:12 +0100",
-    "summary": "Un même hacker a revendiqué le piratage, dans la nuit de mardi à mercredi, des sites de l’Assemblée nationale et d’elections-legislatives.fr, après celui du cadastre, confirmé lundi par Bercy. Sébastien Lecornu promet que le gouvernement va «accélérer» sur la cybersécurité."
-  },
-  {
-    "id": "1c14859593a5d48c6a5ea0b703213d07",
+    "id": "acd3907d6f09effe6b95e6e9057e8214",
     "source": "Le Monde",
-    "title": "A l’occasion de ses derniers vœux, Emmanuel Macron défend son bilan et loue « l’esprit de résistance »",
-    "link": "https://www.lemonde.fr/politique/article/2027/01/01/a-l-occasion-de-ses-derniers-v-ux-emmanuel-macron-defend-son-bilan-et-loue-l-esprit-de-resistance_6827077_823448.html",
-    "date": "Fri, 01 Jan 2027 00:41:17 +0100",
-    "summary": "Le chef de l’Etat a prononcé jeudi soir ses derniers vœux depuis l’Elysée. Il s’est attaché à défendre longuement son action politique, tout en admettant n’avoir « pas tout réussi ». Et a promis fidélité à la France et aux Français."
+    "title": "EN DIRECT, tempête Eric : les Landes et la Gironde en vigilance rouge pour pluie et inondation ; des rafales jusqu’à 140 km/h enregistrées sur la pointe bretonne",
+    "link": "https://www.lemonde.fr/planete/live/2027/01/01/tempete-eric-68-departements-places-en-vigilance-orange-de-forts-vents-commencent-a-balayer-le-pays_6827295_3244.html",
+    "date": "Fri, 01 Jan 2027 10:36:41 +0100",
+    "summary": "La tempête, qui affectera plus des deux tiers de la France hexagonale à partir de vendredi matin, cause déjà de fortes rafales de vent. Les cumuls de pluie pourraient atteindre entre 70 et 100 millimètres par endroits. Soixante-six autres départements sont placés en vigilance orange."
   },
   {
-    "id": "e205586cc8e22c8b0a03300ff8a83f1e",
+    "id": "033d3168805075cd6b2d9ae2b99ae0d8",
     "source": "Le Monde",
-    "title": "La tempête Eric va balayer une grande partie de la France, 63 départements placés en vigilance orange vendredi pour vent ou pluie-inondation",
-    "link": "https://www.lemonde.fr/planete/article/2026/12/31/la-tempete-eric-va-balayer-une-grande-partie-de-la-france-63-departements-places-en-vigilance-orange-vendredi-pour-vent-ou-pluie-inondation_6826948_3245.html",
-    "date": "Thu, 31 Dec 2026 17:30:55 +0100",
-    "summary": "Les premières rafales sont attendues pour vendredi « au lever du jour, sur l’ouest du pays », tandis que des pluies importantes devraient s’abattre sur le Sud-Ouest vers la mi-journée, selon Météo-France."
+    "title": "Secrétaire général de l’ONU, une mission impossible à la tête d’une institution « paralysée »",
+    "link": "https://www.lemonde.fr/international/article/2027/01/01/secretaire-general-de-l-onu-une-mission-impossible-a-la-tete-d-une-institution-paralysee_6827302_3210.html",
+    "date": "Fri, 01 Jan 2027 12:30:06 +0100",
+    "summary": "« ONU, le multilatéralisme en crise » (1/5). Le mandat d’Antonio Guterres s’est achevé le 31 décembre 2026, sans que l’Assemblée générale des Nations unies, et de surcroît le Conseil de sécurité, parviennent à se mettre d’accord sur le nom de son successeur. Un symbole de l’impasse dans laquelle se trouve l’organisation."
   },
   {
-    "id": "471308c0d04503d5076f258dff3708f4",
+    "id": "c2773fdf3983153d8642398dabfb2148",
     "source": "Le Monde",
-    "title": "La France à l’heure du déclassement : l’objectif « irréaliste » de la réindustrialisation",
-    "link": "https://www.lemonde.fr/economie/article/2026/12/31/la-france-a-l-heure-du-declassement-l-objectif-irrealiste-de-la-reindustrialisation_6826979_3234.html",
-    "date": "Thu, 31 Dec 2026 14:00:05 +0100",
-    "summary": "« La peur du déclassement français » (7/10). La désindustrialisation en France, qui s’était arrêtée pendant une décennie, a repris depuis trois ans. En Europe, elle touche maintenant jusqu’à l’Allemagne. Et les objectifs de réindustrialisation de la Commission européenne semblent hors de portée."
+    "title": "Union européenne : la machine se grippe, sur fond de montée de l’euroscepticisme",
+    "link": "https://www.lemonde.fr/international/article/2027/01/01/union-europeenne-la-machine-se-grippe-sur-fond-de-montee-de-l-euroscepticisme_6827282_3210.html",
+    "date": "Fri, 01 Jan 2027 08:00:09 +0100",
+    "summary": "Alors que des élections sont prévues dans sept Etats membres cette année, et que les partis populistes sont hauts dans les sondages, l’Union européenne a de plus en plus de mal à prendre des décisions politiques."
   },
   {
-    "id": "d900a6e3db6fed9da39c7b901e072dbe",
+    "id": "95bace2b30c3d96f83c0868ae5e1d3dd",
     "source": "Le Monde",
-    "title": "En Russie, le déclin de la population met à mal les rêves impérialistes de Vladimir Poutine",
-    "link": "https://www.lemonde.fr/international/article/2026/12/31/en-russie-le-declin-de-la-population-met-a-mal-les-reves-imperialistes-de-vladimir-poutine_6826992_3210.html",
-    "date": "Thu, 31 Dec 2026 15:30:09 +0100",
-    "summary": "Malgré des données démographiques tenues secrètes et les mesures pour encourager les femmes à devenir mères, la baisse de la natalité se poursuit en Russie. En parallèle, le pouvoir s’efforce de dissimuler la surmortalité masculine liée à la guerre en Ukraine."
+    "title": "En 2026, Tesla et les marques chinoises ont profité de la bascule du marché automobile français vers les voitures électriques",
+    "link": "https://www.lemonde.fr/economie/article/2027/01/01/en-2026-tesla-et-les-marques-chinoises-ont-profite-de-la-bascule-du-marche-automobile-francais-vers-les-voitures-electriques_6827303_3234.html",
+    "date": "Fri, 01 Jan 2027 12:45:03 +0100",
+    "summary": "Les ventes de voitures électriques représentent désormais près d’un modèle sur deux. Les constructeurs chinois vont accélérer leurs implantations d’usines en 2027 face aux quotas d’importations sur leurs voitures hybrides."
   },
   {
-    "id": "4e13b1e23c55b205a380850b3293234a",
+    "id": "6b381102400496c590c832af912f553b",
     "source": "Le Monde",
-    "title": "« La belle aventure » du bathyscaphe, ce sous-marin qui fut le premier explorateur des abysses, bientôt restauré à Toulon",
-    "link": "https://www.lemonde.fr/sciences/article/2026/12/31/la-belle-aventure-du-bathyscaphe-ce-sous-marin-qui-fut-le-premier-explorateur-des-abysses-bientot-restaure-a-toulon_6826945_1650684.html",
-    "date": "Thu, 31 Dec 2026 06:30:02 +0100",
-    "summary": "Le « FNRS-III », fleuron des missions sous-marines françaises du milieu du XXᵉ siècle, qui rouille aujourd’hui dans la cité du Var, va faire peau neuve d’ici au printemps 2027. Retour sur l’histoire de cette invention qui a permis aux hommes, dont le naturaliste Théodore Monod ou le commandant Cousteau, de découvrir, pour la première fois, la vie à plus de 4 000 mètres de profondeur."
+    "title": "Des crues à la sécheresse, le grand écart hydrologique de la France en 2026 : « Trouver de si forts contrastes est impossible sans changement climatique »",
+    "link": "https://www.lemonde.fr/planete/article/2027/01/01/des-crues-a-la-secheresse-le-grand-ecart-hydrologique-de-la-france-en-2026-trouver-de-si-forts-contrastes-est-impossible-sans-changement-climatique_6827286_3244.html",
+    "date": "Fri, 01 Jan 2027 09:00:02 +0100",
+    "summary": "Après un hiver 2025-2026 marqué par des inondations d’ampleur, la France a subi une sécheresse longue et intense. Un revirement lourd de conséquences pour les terres agricoles et pour les habitations soumises aux mouvements de terrain."
   },
   {
-    "id": "39c50ff2d4033d05467d33da0f9e64c6",
+    "id": "58adad93b65f73ed4f52658c2a74f722",
     "source": "Le Monde",
-    "title": "« Faire des “dates” en fin de mois, c’est compliqué » : quand les galères financières freinent les jeunes dans leurs rencontres amoureuses",
-    "link": "https://www.lemonde.fr/campus/article/2026/12/31/faire-des-dates-en-fin-de-mois-c-est-complique-quand-les-galeres-financieres-freinent-les-jeunes-dans-leurs-rencontres-amoureuses_6827003_4401467.html",
-    "date": "Thu, 31 Dec 2026 17:30:08 +0100",
-    "summary": "Partager des verres dans un bar, aller au cinéma ou au restaurant… les premiers rendez-vous impliquent de dépenser de l’argent. Un coût parfois lourd à supporter pour des étudiants et jeunes actifs, qui doivent jongler avec un budget contraint, d’autant plus en cette période de fêtes de fin d’année."
+    "title": "Quand l’US Open invite des influenceurs pour faire du tournoi un « Disneyland du tennis »",
+    "link": "https://www.lemonde.fr/sport/article/2027/01/01/quand-l-us-open-invite-des-influenceurs-pour-faire-du-tournoi-un-disneyland-du-tennis_6827294_3242.html",
+    "date": "Fri, 01 Jan 2027 10:30:09 +0100",
+    "summary": "« Le sport sous influence » (4/6). En intégrant des créateurs de contenu dans son dispositif de communication, le Grand Chelem américain a provoqué l’ire des joueurs, dérangés par des comportements parfois peu respectueux. Il n’entend pourtant pas faire marche arrière."
   },
   {
     "id": "a2d8fe401793044eb28fa68661b68e0e",
     "source": "Le Monde",
-    "title": "Cyberattaques en série contre les services publics : le gouvernement annonce une réunion de crise lundi",
+    "title": "Cyberattaques en série contre les services publics : le gouvernement annonce une réunion de crise lundi",
     "link": "https://www.lemonde.fr/pixels/article/2027/01/01/cyberattaques-en-serie-contre-les-services-publics-le-gouvernement-annonce-une-reunion-de-crise-lundi_6827110_4408996.html",
-    "date": "Fri, 01 Jan 2027 02:32:30 +0100",
+    "date": "Fri, 01 Jan 2027 02:32:27 +0100",
     "summary": "En réaction à ces intrusions répétées, qui peuvent mener à des vols de données personnelles, l’exécutif a décidé d’interrompre certains services numériques, « le temps de corriger les failles et d’empêcher la propagation de l’attaque »."
   },
   {
-    "id": "42a5e84c561a83c75cdd183eb9bbb870",
+    "id": "a3ad6e4223fa9b0350cb181a9ae34715",
     "source": "Le Monde",
-    "title": "Les Bulgares et les Roumains se voient comme des « citoyens européens de seconde zone », vingt ans après leur entrée dans l’UE",
-    "link": "https://www.lemonde.fr/international/article/2026/12/31/les-bulgares-et-les-roumains-se-voient-comme-des-citoyens-europeens-de-seconde-zone-vingt-ans-apres-leur-entree-dans-l-ue_6826852_3210.html",
-    "date": "Thu, 31 Dec 2026 06:00:07 +0100",
-    "summary": "Membres de l’Union européenne depuis 2007, la Bulgarie et la Roumanie sont confrontées à l’euroscepticisme grandissant de leur population. A l’image de ce qu’éprouvent les habitants de Roussé et de Giurgiu, deux villes frontalières au bord du Danube, situées dans des régions en difficulté."
+    "title": "Féminicides : un nombre qui reste stable en 2026, les associations réclament de nouveaux moyens",
+    "link": "https://www.lemonde.fr/societe/article/2027/01/01/feminicides-un-nombre-qui-stagne-en-2026-les-associations-reclament-de-nouveaux-moyens_6827290_3224.html",
+    "date": "Fri, 01 Jan 2027 10:00:05 +0100",
+    "summary": "Au 31 décembre 2026, le collectif Féminicides par compagnon ou ex comptait 91 meurtres de femmes dans le cadre conjugal depuis le début de l’année. Stable par rapport aux deux années précédentes, ce nombre provisoire traduit l’essoufflement des politiques publiques mises en place en 2019."
   },
   {
-    "id": "51d767d70368fb5586f5e0e58ecf0911",
+    "id": "80803e194e69640766fc4fb10e8c1da5",
     "source": "Le Monde",
-    "title": "Taxation des indemnités de rupture des contrats de travail : Sébastien Lecornu demande aux impôts de faire « preuve de bienveillance »",
-    "link": "https://www.lemonde.fr/politique/article/2026/12/31/taxation-des-indemnites-de-rupture-des-contrats-de-travail-sebastien-lecornu-demande-aux-impots-de-faire-preuve-de-bienveillance_6827011_823448.html",
-    "date": "Thu, 31 Dec 2026 19:01:20 +0100",
-    "summary": "En cas de difficultés financières, les contribuables ayant perçu une indemnité de licenciement ou de rupture conventionnelle pourront étaler le paiement du surplus d’impôt qui leur sera appliqué rétroactivement dans le cadre du budget 2027, a annoncé Matignon, jeudi 31 décembre."
+    "title": "EN DIRECT, guerre en Ukraine : des attaques de drones et des bombardements malgré la trêve du Nouvel An instaurée avec la Russie",
+    "link": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-des-attaques-de-drones-et-des-bombardements-malgre-la-treve-du-nouvel-an-instauree-avec-la-russie_6825724_3210.html",
+    "date": "Fri, 01 Jan 2027 11:19:12 +0100",
+    "summary": "Six civils ont été tués depuis le début de la trêve en raison de violations commises par la Russie, a affirmé l’armée ukrainienne vendredi matin."
   },
   {
-    "id": "798324f21dc2868e47a91ecb0efbfd49",
+    "id": "792f5f037907e452e15d55a9a58a69f3",
     "source": "Le Monde",
-    "title": "Présidentielle 2027 : Marine Le Pen n’a toujours pas décroché d’emprunt bancaire pour financer sa campagne",
-    "link": "https://www.lemonde.fr/economie/article/2026/12/31/presidentielle-2027-marine-le-pen-n-a-toujours-pas-decroche-d-emprunt-bancaire-pour-financer-sa-campagne_6826981_3234.html",
-    "date": "Thu, 31 Dec 2026 14:00:02 +0100",
-    "summary": "Le trésorier du Rassemblement national, Kévin Pfeffer, vient d’envoyer un courrier à des dizaines de banques françaises pour solliciter un prêt. La situation pourrait contraindre la candidate à ajuster sa campagne et à décaler certains événements."
+    "title": "« Dans le cas de J. K. Rowling comme dans celui de Clint Eastwood, le public acclame leur œuvre et se fiche de leurs mots polémiques »",
+    "link": "https://www.lemonde.fr/idees/article/2027/01/01/dans-le-cas-de-j-k-rowling-comme-dans-celui-de-clint-eastwood-le-public-acclame-leur-uvre-et-se-fiche-de-leurs-mots-polemiques_6827283_3232.html",
+    "date": "Fri, 01 Jan 2027 08:00:12 +0100",
+    "summary": "Les polémiques autour de l’autrice de la saga « Harry Potter » et les prises de position de l’acteur de « L’Inspecteur Harry » n’ont pas empêché le succès de la nouvelle série autour du jeune sorcier ou les louanges qui ont suivi la mort du cinéaste américain, observe Michel Guerrin, rédacteur en chef au « Monde », dans sa chronique."
   },
   {
-    "id": "2e2c56b40b4d87544951e9fa40188a17",
+    "id": "54140165b4e035e39bec67556f61afc8",
     "source": "Le Monde",
-    "title": "Washington augmente les droits de douane sur les voitures provenant du Canada, Ottawa dénonce des mesures « injustifiées »",
-    "link": "https://www.lemonde.fr/international/article/2027/01/01/washington-augmente-les-droits-de-douane-sur-les-voitures-provenant-du-canada-ottawa-denonce-des-mesures-injustifiees_6827143_3210.html",
-    "date": "Fri, 01 Jan 2027 02:56:56 +0100",
-    "summary": "Un autre décret présidentiel met en place un taux réduit à 10 % pour les constructeurs qui entameraient des démarches pour augmenter ou créer des capacités de production aux Etats-Unis, avant la fin de l’année 2027."
+    "title": "L’Iran dément toute aide militaire à Cuba, contrairement à ce qu’ont affirmé les Etats-Unis",
+    "link": "https://www.lemonde.fr/international/article/2027/01/01/l-iran-dement-toute-aide-militaire-a-cuba-contrairement-a-ce-qu-ont-affirme-les-etats-unis_6827298_3210.html",
+    "date": "Fri, 01 Jan 2027 11:33:35 +0100",
+    "summary": "Dans son communiqué justifiant l’attaque, la Maison Blanche avait affirmé que Cuba était devenue une base pour les « adversaires étrangers » des Etats-Unis, tout près des côtes américaines."
   },
   {
-    "id": "508b39eb3e26d4edd50a5e264f64bdae",
+    "id": "4d29eefa146d523ce7f36ffa27fb2123",
     "source": "Le Monde",
-    "title": "En Irak, Bagdad accentue la pression sur les milices pro-iraniennes pour reprendre leur contrôle",
-    "link": "https://www.lemonde.fr/international/article/2026/12/31/en-irak-bagdad-accentue-la-pression-sur-les-milices-pro-iraniennes-pour-reprendre-leur-controle_6827009_3210.html",
-    "date": "Thu, 31 Dec 2026 18:30:03 +0100",
-    "summary": "Fort du soutien de Washington, le premier ministre irakien, Ali Al-Zaidi, multiplie les mesures visant à reprendre le contrôle des factions armées chiites. Les résistances au désarmement de ces groupes, profondément ancrés dans l’appareil étatique, restent néanmoins fortes."
+    "title": "Que va-t-il se passer en 2027 ? Le calendrier des événements (prévisibles) de l’année",
+    "link": "https://www.lemonde.fr/les-envies-du-monde/article/2027/01/01/que-va-t-il-se-passer-en-2027-le-calendrier-des-evenements-previsibles-de-l-annee_6827209_6024727.html",
+    "date": "Fri, 01 Jan 2027 06:00:06 +0100",
+    "summary": "« Le Monde » a sélectionné 33 événements qui se dérouleront en 2027, en France ou à l’étranger, de la politique au sport, en passant par les grands procès."
   },
   {
-    "id": "b22553c3dbd6695bafd3a653d4b10f86",
+    "id": "4a6a565fb569853218f511480c982b96",
     "source": "Le Monde",
-    "title": "Donald Trump signe une loi interdisant l’importation et la vente de voitures de plusieurs pays, dont la Chine, aux Etats-Unis pendant au moins quinze ans",
-    "link": "https://www.lemonde.fr/economie/article/2026/12/31/donald-trump-signe-une-loi-interdisant-l-importation-et-la-vente-de-voitures-de-plusieurs-pays-dont-la-chine-aux-etats-unis-pendant-au-moins-quinze-ans_6826993_3234.html",
-    "date": "Thu, 31 Dec 2026 15:37:45 +0100",
-    "summary": "Le projet de loi avait été adopté par le Congrès américain le 17 décembre, après le scandale impliquant le géant des semi-conducteurs Nvidia. Il fait suite à une réglementation de l’ex-président Joe Biden."
+    "title": "A Montataire, dans l’Oise, plus de 20 blessés dont six graves après l’explosion d’un feu de joie pour le réveillon du Nouvel An",
+    "link": "https://www.lemonde.fr/societe/article/2027/01/01/a-montataire-dans-l-oise-plus-de-vingt-blesses-dont-six-graves-apres-l-explosion-d-un-feu-de-joie-pour-le-reveillon-du-nouvel-an_6827278_3224.html",
+    "date": "Fri, 01 Jan 2027 07:24:06 +0100",
+    "summary": "D’importants moyens de secours ont été déployés : plus d’une centaine de pompiers, une centaine de policiers, dont une compagnie de CRS, ainsi que deux hélicoptères médicalisés du Samu."
   },
   {
-    "id": "c9a41779d87131d99d7c3b9e89716dc2",
+    "id": "be3697af3cf6bd8ae515f63d2b2699d8",
     "source": "Le Monde",
-    "title": "RDC : Kinshasa et le groupe armé antigouvernemental FRN s’accordent sur une trêve d’un mois",
-    "link": "https://www.lemonde.fr/international/article/2026/12/31/rdc-kinshasa-et-le-groupe-arme-antigouvernemental-frn-s-accordent-sur-une-treve-d-un-mois_6827044_3210.html",
-    "date": "Thu, 31 Dec 2026 23:54:56 +0100",
-    "summary": "Les deux parties ont annoncé le début, le 31 décembre au soir, d’une « pause humanitaire » prévoyant l’interruption des hostilités « sur tous les fronts actifs »."
+    "title": "A Crans-Montana, un an après le drame, une cérémonie officielle organisée pour rendre hommage aux victimes : « Vous avez droit à la justice »",
+    "link": "https://www.lemonde.fr/international/article/2027/01/01/a-crans-montana-un-an-apres-le-drame-les-proches-des-victimes-se-sont-recueillis-durant-la-nuit-avant-une-ceremonie-officielle-vendredi_6827281_3210.html",
+    "date": "Fri, 01 Jan 2027 07:50:26 +0100",
+    "summary": "Quelques heures avant cette cérémonie officielle, durant la nuit de la Saint-Sylvestre, des proches des victimes se sont réunis sous la neige devant le bar, dont la façade a été transformée en mémorial provisoire par les autorités locales."
   },
   {
-    "id": "1bb72d230e2a2e3af1fa9995c0efb7a3",
+    "id": "44ed12fd2a5896f58f99a8f7216b3964",
     "source": "Le Monde",
-    "title": "« Un plaisir gustatif m’envahit dès la première bouchée de canard Apicius, je ne peux pas cacher mon émotion » : le jour où Patrice a pleuré de joie",
-    "link": "https://www.lemonde.fr/intimites/article/2026/12/31/un-plaisir-gustatif-m-envahit-des-la-premiere-bouchee-de-canard-apicius-je-ne-peux-pas-cacher-mon-emotion-le-jour-ou-patrice-a-pleure-de-joie_6827007_6190330.html",
-    "date": "Thu, 31 Dec 2026 18:00:14 +0100",
-    "summary": "« Larmes heureuses ». Dans l’enfance ou à l’âge adulte, un petit bonheur du quotidien ou une joie plus profonde les a submergés. Patrice Merville, 77 ans, avocat à la retraite à Paris, revient sur la fois où il a pu déguster ce plat dans un restaurant trois étoiles."
+    "title": "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul emploi-retraite...",
+    "link": "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657008.html",
+    "date": "Fri, 01 Jan 2027 08:18:57 +0100",
+    "summary": "La définition des impayés de loyer se durcit, une cellule de régularisation fiscale est ouverte par Bercy et certains soins médicaux seront moins remboursés."
   },
   {
-    "id": "7a1a539b9bf4ddcb682ae510fd55e962",
+    "id": "962b0fcdb33b7f8646de72243756d1d0",
     "source": "Libération",
-    "title": "Pour ses ultimes vœux, Macron voit une France «plus forte», mais admet n’avoir «pas tout réussi»",
-    "link": "https://www.liberation.fr/politique/elections/en-dix-ans-nous-avons-change-de-monde-souligne-emmanuel-macron-pour-ses-ultimes-voeux-de-president-20261231_5BWUNDSFQNABHFH6ZSHCYXBYUQ/",
-    "date": "Thu, 31 Dec 2026 20:30:22 +0000",
-    "summary": "Entre souvenirs et perspectives, le chef de l’Etat s’est prévalu de plusieurs réformes, a mis en garde contre le racisme et a déclaré sa «fidélité» aux Français."
+    "title": "Gaza : quinze morts dont deux enfants dans des frappes israéliennes",
+    "link": "https://www.liberation.fr/international/moyen-orient/gaza-13-morts-dont-deux-enfants-dans-des-frappes-israeliennes-20270101_KRAQQJMUXVFRPPNBBT5SZXA6IM/",
+    "date": "Fri, 01 Jan 2027 11:35:42 +0000",
+    "summary": "Plus de 1 800 Gazaouis ont été tués depuis la trêve entre Israël et le Hamas conclue en octobre 2025."
   },
   {
-    "id": "f96b772621219a9a5ea1c4c0a6055b54",
+    "id": "61d375f15ee802199734a5d943fbe2d8",
     "source": "Libération",
-    "title": "Quatre enquêtes ouvertes après des menaces de mort contre une figure du mouvement lycéen",
-    "link": "https://www.liberation.fr/societe/police-justice/quatre-enquetes-ouvertes-apres-des-menaces-de-mort-contre-une-figure-du-mouvement-lyceen-20261231_42WVENXRUFAGNJYMDEYEDU2CEE/",
-    "date": "Thu, 31 Dec 2026 18:26:25 +0000",
-    "summary": "Nathanaël Combary, représentant de Renouveau lycéen, a déposé cinq plaintes depuis l’automne. Visé par des intimidations à caractère raciste et homophobe, il dit avoir notamment découvert des douilles et une balle devant son domicile."
+    "title": "Hommage aux victimes de l’incendie de Crans-Montana un an après le drame : trouver «la force de continuer à avancer»",
+    "link": "https://www.liberation.fr/international/europe/hommage-aux-victimes-de-lincendie-de-crans-montana-un-an-apres-le-drame-trouver-la-force-de-continuer-a-avancer-20270101_AHGTIFRLYZGGXEIUBDUAPVNZXU/",
+    "date": "Fri, 01 Jan 2027 11:30:18 +0000",
+    "summary": "Lors d’une cérémonie poignante, quelque 500 personnes – familles de victimes, blessés, responsables politiques et diplomates – ont commémoré la tragédie qui a tué 41 personnes."
   },
   {
-    "id": "63c742ae9f36783781473e1252b07bb3",
+    "id": "dd07049eef845c8018aab8fa9b44367d",
     "source": "Libération",
-    "title": "Cyberattaques : après plusieurs fuites, les sites du ministère de l’Intérieur normalement ouverts au public seront fermés pendant trois jours",
-    "link": "https://www.liberation.fr/economie/economie-numerique/cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-annonce-nunez-20261231_KFOHPSUN3FD2DJUTQVRUXDYWW4/",
-    "date": "Thu, 31 Dec 2026 18:11:52 +0000",
-    "summary": "Un pirate informatique, qui revendique sa quatrième attaque contre des institutions françaises en une semaine, affirme avoir dérobé 70 000 scans de cartes d’identité et de passeports ce jeudi. Des vérifications sont en cours, selon Laurent Nuñez."
+    "title": "EN DIRECT – Tempête Eric : 52 000 foyers privés d’électricité, des vents à 140 km/h...",
+    "link": "https://www.liberation.fr/environnement/climat/en-direct-tempete-eric-la-france-balayee-par-des-vents-violents-63-departements-en-vigilance-orange-20270101_TNEGPWYGIRBS7AGXCLPGTWGPJA/",
+    "date": "Fri, 01 Jan 2027 11:22:06 +0000",
+    "summary": "De puissantes rafales ont été enregistrées ce vendredi 1er janvier sur les côtes bretonnes et normandes. D’importantes perturbations sont à prévoir dans les transports, alors que le gouvernement appelle à limiter les déplacements."
   },
   {
-    "id": "529cbb1bcad7e30b06e701c9629f6305",
+    "id": "8cc057748546b59f4ba5e005f9269459",
     "source": "Libération",
-    "title": "Blocages et manifestations des étudiants : à Paris, les rassemblements interdits près des lycées et universités lors de la rentrée",
-    "link": "https://www.liberation.fr/societe/education/blocages-et-manifestations-des-etudiants-a-paris-les-rassemblements-interdits-pres-des-lycees-et-universites-lors-de-la-rentree-20261231_LAZW777MT5B7HFYRLRVLPE2GKY/",
-    "date": "Thu, 31 Dec 2026 17:49:10 +0000",
-    "summary": "La préfecture de police de Paris a interdit «tout rassemblement non déclaré à proximité» de 20 lycées et 15 sites universitaires de la capitale, dès le lundi 4 janvier, date de la rentrée, et jusqu’au vendredi inclus, selon deux arrêtés publiés jeudi."
+    "title": "«Eros le douxamer» : Anne Carson en plein glukupikron",
+    "link": "https://www.liberation.fr/culture/livres/eros-le-douxamer-anne-carson-en-plein-glukupikron-20270101_6IQX23L5FVGNDM3U4ENHZPEI6A/",
+    "date": "Fri, 01 Jan 2027 11:10:31 +0000",
+    "summary": "Le dernier livre traduit de la lauréate du Nobel 2026 est un essai sur l’amour."
   },
   {
-    "id": "58c8241254630db5310742c1c8756329",
+    "id": "10db3cc68f4cf7dc4010913de53d53e7",
     "source": "Libération",
-    "title": "A Strasbourg, la cathédrale évacuée après qu’un homme a crié «Allah akbar», le suspect interpellé",
-    "link": "https://www.liberation.fr/societe/a-strasbourg-la-cathedrale-evacuee-apres-quun-homme-a-crie-allah-akbar-le-suspect-interpelle-20261231_5BMVQSYOTRHUPAJEQY4HLJMWNE/",
-    "date": "Thu, 31 Dec 2026 17:40:10 +0000",
-    "summary": "Plus tôt dans la journée, un autre homme avait été interpellé pour les mêmes faits dans une autre église de la ville. «On ne connaît pas les profils et de ce que j’en sais on n’était pas sur des actes terroristes», a déclaré Laurent Nuñez."
+    "title": "A la Cinémathèque française, les outrances hypnotiques de Robert Aldrich",
+    "link": "https://www.liberation.fr/culture/a-la-cinematheque-francaise-les-outrances-hypnotiques-de-robert-aldrich-20270101_VJKIF3KURFDZ5H6BOA5JYTMSHE/",
+    "date": "Fri, 01 Jan 2027 10:36:45 +0000",
+    "summary": "L’institution consacre une riche rétrospective au cinéaste américain, capable d’adopter les codes des studios hollywoodiens pour les désosser avec son audace et son style bulldozer."
   },
   {
-    "id": "b3088d9c6f9910bfa913002dd7271838",
+    "id": "997e2e0a2cde549a41df6df736036989",
     "source": "Libération",
-    "title": "Gaza : Israël donne jusqu’au 15 avril pour désarmer le Hamas, avant de se laisser le droit «d’agir par tous les moyens nécessaires»",
-    "link": "https://www.liberation.fr/international/moyen-orient/gaza-israel-donne-jusquau-15-avril-pour-desarmer-le-hamas-avant-de-se-laisser-le-droit-dagir-par-tous-les-moyens-necessaires-20261231_4LQY66AAJVHVTE2OIJ6XO446YQ/",
-    "date": "Thu, 31 Dec 2026 17:26:09 +0000",
-    "summary": "Le nouveau ministre israélien de la Défense, Avigdor Liberman, a prévenu ce jeudi 31 décembre que l’Etat hébreu serait «en droit d’agir» militairement si le Conseil de paix, créé par Donald Trump, ne parvenait pas à remplir cet objectif."
+    "title": "Cuba peut «surmonter tous les obstacles», affirme Raúl Castro dans son premier message depuis la frappe américaine",
+    "link": "https://www.liberation.fr/international/amerique/cuba-peut-surmonter-tous-les-obstacles-affirme-raul-castro-dans-son-premier-message-depuis-la-frappe-americaine-20270101_ULX5WL6KTNDUXGY3DGSGUOHDDQ/",
+    "date": "Fri, 01 Jan 2027 10:36:09 +0000",
+    "summary": "De son côté, Donald Trump a estimé que la famille Castro devait quitter l’île. Le président américain a déclaré que son pays menait des «discussions extrêmement bonnes» avec des dirigeants cubains. Ce que dément le gouvernement de l’île."
   },
   {
-    "id": "a52bf7877f27a54c38abe3ce5b6a5334",
+    "id": "f8b2fbc509817a88b4f7b94d79beadd3",
     "source": "Libération",
-    "title": "L’opposition cubaine, grande absente du dialogue entre Washington et La Havane",
-    "link": "https://www.liberation.fr/international/amerique/lopposition-cubaine-grande-absente-du-dialogue-entre-washington-et-la-havane-20261231_AGXQEWPQQNEOVEDSHFCNYXUAVI/",
-    "date": "Thu, 31 Dec 2026 17:18:55 +0000",
-    "summary": "Après l’attaque aérienne du lundi 28 décembre, le régime communiste a arrêté plusieurs contestataires sur l’île et les maintient au secret. Qu’ils résistent aux persécutions à Cuba ou qu’ils militent depuis l’exil, ils ne sont associés à aucune négociation."
+    "title": "Fiscalisation des indemnités de fin de contrat : on ne taxe pas la réparation d’une injustice",
+    "link": "https://www.liberation.fr/idees-et-debats/tribunes/fiscalisation-des-indemnites-de-fin-de-contrat-on-ne-taxe-pas-la-reparation-dune-injustice-20270101_UGWNNIBBTREP5I6KD7XZR4OFLU/",
+    "date": "Fri, 01 Jan 2027 10:17:34 +0000",
+    "summary": "En taxant les indemnités de rupture dès les sommes versées en 2026, l’Etat fait payer aux salariés les lenteurs de sa propre justice. Il pourrait bien devoir les rembourser, analyse Pierre-François Rousseau, avocat au barreau de Paris."
   },
   {
-    "id": "6ef3cad9886cda0309fdfb48d915c465",
+    "id": "35703dcf2360df28d427a3db3b2760cb",
     "source": "Libération",
-    "title": "Derniers vœux de Macron, cathédrale de Strasbourg évacuée, la tempête Eric arrive… L’actu de ce jeudi 31 décembre",
-    "link": "https://www.liberation.fr/international/europe/derniers-voeux-de-macron-cathedrale-de-strasbourg-evacuee-la-tempete-eric-arrive-lactu-de-ce-jeudi-31-decembre-20261231_NI6OIXNT6RFGBCMXUIUF3VDJMM/",
-    "date": "Thu, 31 Dec 2026 17:01:09 +0000",
-    "summary": "La rédaction de «Libération» récapitule les principales actualités du jour."
+    "title": "Boissons sans alcool : Orane Vanheule, sommelière à tous les degrés",
+    "link": "https://www.liberation.fr/lifestyle/gastronomie/boissons-sans-alcool-orane-vanheule-sommeliere-a-tous-les-degres-20270101_MODXC3EBDJBKVPLGPFNKPH3FK4/",
+    "date": "Fri, 01 Jan 2027 09:00:00 +0000",
+    "summary": "Infusions, kéfirs, kombuchas… A l’Auberge du Vert Mont, dans le Nord, l’autodidacte tout juste récompensée par le Gault & Millau crée des breuvages maison et locaux, en écho au menu du chef étoilé Florent Ladeyn."
   },
   {
-    "id": "e5a90742c6464c29ea8d159ce5dc393f",
+    "id": "37cec8ba28e8505dedbe66cd4a965c6c",
     "source": "Libération",
-    "title": "«Flupyradifurone» et «acétamipride» : retenez le nom de ces pesticides interdits, vous risquez d’en avaler dans vos mets et boissons sucrées en 2027",
-    "link": "https://www.liberation.fr/environnement/pollution/flupyradifurone-et-acetamipride-retenez-le-nom-de-ces-pesticides-interdits-vous-risquez-den-avaler-dans-vos-mets-et-boissons-sucrees-en-2027-20261231_JDNK4JA6CNFQJA2GVCMUQ4RCIY/",
-    "date": "Thu, 31 Dec 2026 16:57:57 +0000",
-    "summary": "Malgré la colère citoyenne, l’exécutif pousse pour que des dérogations soient accordées à ces insecticides toxiques pour les cultures de betteraves à sucre et dans certains vergers. Quitte à s’affranchir d’une garantie constitutionnelle."
+    "title": "«Plusieurs villages ont été coupés du monde» : une avalanche dans le Cachemire indien fait 31 morts et 26 disparus",
+    "link": "https://www.liberation.fr/international/asie-pacifique/avalanche-dans-le-cachemire-indien-le-bilan-passe-a-31-morts-et-26-disparus-20270101_EW6MMK7HIBBI5LCFL77ERY57AA/",
+    "date": "Fri, 01 Jan 2027 08:58:02 +0000",
+    "summary": "La région connaît depuis le 25 décembre sa pire tempête hivernale du dernier demi-siècle, avec des chutes de neige et des précipitations record. En raison d’une coupure des moyens de communication, les autorités n’ont été informées que quelques jours plus tard de cette catastrophe."
   },
   {
-    "id": "896c2a4f5652b68e86d50969105e5936",
+    "id": "d8fb52a365daf6dd320e80b5cddeb318",
     "source": "Libération",
-    "title": "Luxe : traiter ses gros clients de «vaches à lait» n’est certes pas sympa, mais c’est honnête",
-    "link": "https://www.liberation.fr/lifestyle/mode/luxe-traiter-ses-gros-clients-de-vaches-a-lait-nest-certes-pas-sympa-mais-cest-honnete-20261231_V7EGCRIVKRHHHAXQYXCDEJZTKI/",
-    "date": "Thu, 31 Dec 2026 16:55:59 +0000",
-    "summary": "Le directeur général de Kering, Luca de Meo, a dû s’excuser de propos tenus en interne. Malvenue, cette bourde dit néanmoins une réalité, dans un contexte de crise et de prix toujours plus stratosphériques."
+    "title": "Six civils ukrainiens tués par des frappes russes malgré la trêve du nouvel an",
+    "link": "https://www.liberation.fr/international/europe/six-civils-ukrainiens-tues-par-des-frappes-russes-malgre-la-treve-du-nouvel-an-20270101_W3Y56554PRC4PNXUOOIH4KHMQI/",
+    "date": "Fri, 01 Jan 2027 08:26:17 +0000",
+    "summary": "L’état-major ukrainien a recensé plus de 4 600 attaques de drones et près de 1 000 bombardements russes depuis le début du fragile cessez-le-feu de 48 heures, traditionnel de la fin de l’année."
   },
   {
-    "id": "4e339d6fc81fa684e1fbb9e3e9abec09",
+    "id": "814d733c2e543cd7430fe451b4f8f751",
     "source": "Libération",
-    "title": "Gaza : accusés d’utiliser des Palestiniens comme boucliers humains, trois officiers israéliens ont été entendus par les autorités",
-    "link": "https://www.liberation.fr/international/moyen-orient/israel-accuses-dutiliser-des-palestiniens-comme-boucliers-humains-a-gaza-trois-officiers-israeliens-ont-ete-entendus-par-les-autorites-20261231_GLKXZFJ5SJAETMFQ5KDXYN5Q5I/",
-    "date": "Thu, 31 Dec 2026 16:51:45 +0000",
-    "summary": "Ces hommes sont suspectés d’avoir imposé à des Gazaouis d’entrer en éclaireur dans des bâtiments potentiellement piégés par le Hamas. Illégale, cette pratique est dénoncée par le quotidien israélien Haaretz depuis plusieurs années."
+    "title": "Oise : un feu de nouvel an explose, six blessés graves, des immeubles endommagés",
+    "link": "https://www.liberation.fr/societe/ville/oise-un-feu-de-nouvel-an-explose-six-blesses-graves-des-immeubles-endommages-20270101_2QYL5OVVIJF4NJPTULHLBYOCWY/",
+    "date": "Fri, 01 Jan 2027 07:38:24 +0000",
+    "summary": "Sans reconnaissance officielle, le «feu de joie» est une tradition depuis une quarantaine d’années dans la commune de Montataire, près de Creil. L’explosion survenue dans la nuit du 31 décembre au 1er janvier a eu lieu au milieu de quatre bâtiments."
   },
   {
-    "id": "d9aa33ccc071c824ba988e30b81762db",
+    "id": "710372003879447a4c0e8b587f598c5c",
     "source": "Libération",
-    "title": "Budget, Ukraine, élections… La Lituanie hérite d’une présidence décisive pour l’avenir de l’Europe",
-    "link": "https://www.liberation.fr/international/europe/budget-ukraine-elections-la-lituanie-herite-dune-presidence-decisive-pour-lavenir-de-leurope-20261231_4I2HMXP6QFBEDNZQQ7RATYFXHQ/",
-    "date": "Thu, 31 Dec 2026 16:47:04 +0000",
-    "summary": "A partir de ce vendredi 1er janvier, le pays balte assure la présidence tournante du Conseil de l’UE. Un semestre qui s’annonce délicat, entre dossiers sensibles et échéances électorales."
+    "title": "Etats-Unis : Donald Trump fait interdire la vente de voitures chinoises pendant quinze ans, Pékin annonce «une riposte»",
+    "link": "https://www.liberation.fr/international/amerique/etats-unis-donald-trump-fait-interdire-la-vente-de-voitures-chinoises-pendant-quinze-ans-20261231_2RX3RO5K3VDIRCWU5UGR5DRDWY/",
+    "date": "Fri, 01 Jan 2027 07:19:57 +0000",
+    "summary": "Le président américain a signé ce jeudi 31 décembre une loi qui interdit l’importation, la fabrication et la vente de ces véhicules, provoquant le courroux de la Chine."
   },
   {
-    "id": "27fb7de554b4817f8a25fef199460332",
+    "id": "5a2171d43d600df07dad1ef01d829e60",
     "source": "Libération",
-    "title": "Pour préserver sa coalition, Giorgia Meloni suspend temporairement ses livraisons d’armes à l’Ukraine",
-    "link": "https://www.liberation.fr/international/europe/pour-preserver-sa-coalition-giorgia-meloni-suspend-temporairement-ses-livraisons-darmes-a-lukraine-20261231_AOSHL4NRCJHVFN6EHQXC32FMDA/",
-    "date": "Thu, 31 Dec 2026 16:35:44 +0000",
-    "summary": "Afin d’apaiser les tensions que suscite l’aide militaire à Kyiv au sein de la coalition au pouvoir, le gouvernement italien a confirmé cette semaine le gel des envois d’armes à l’Ukraine jusqu’aux élections législatives qui doivent avoir lieu en 2027."
+    "title": "Une histoire des classes populaires à hauteur de femmes et d’hommes",
+    "link": "https://www.liberation.fr/idees-et-debats/une-histoire-des-classes-populaires-a-hauteur-de-femmes-et-dhommes-20270101_RUFLV64BKNGPBHX2KORXPWL2BE/",
+    "date": "Fri, 01 Jan 2027 07:00:00 +0000",
+    "summary": "Dans «Au jour le jour», six chercheuses rebattent les idées reçues sur les classes populaires depuis le XIXe siècle en s’intéressant aux pratiques quotidiennes : la fête, la contestation, le travail ou le sexe."
   },
   {
-    "id": "a85308dd3b6bc5ef88eddcbac4a73c28",
+    "id": "9290ef51fd9ea7fa7e600af5b26cc013",
     "source": "Libération",
-    "title": "Tempête Eric : 63 départements désormais placés en vigilance orange, des trains supprimés en Normandie et en Bretagne vendredi",
-    "link": "https://www.liberation.fr/environnement/climat/tempete-eric-vent-pluie-et-neige-au-menu-du-reveillon-20261230_QC7BSFLAJ5HLVASDFJDBNIUFNA/",
-    "date": "Thu, 31 Dec 2026 16:19:04 +0000",
-    "summary": "Une dépression est attendue à partir du 1er janvier par Météo France, qui anticipe de fortes rafales de vent sur une large partie du territoire métropolitain, et de grandes quantités de neige en altitude. Le trafic des TER sera aussi perturbé."
+    "title": "Ce jeu vidéo qui a changé ma vie : «J’essaie de lui faire comprendre que je suis amoureuse mais en vain»",
+    "link": "https://www.liberation.fr/lifestyle/hightech/ce-jeu-video-qui-a-change-ma-vie-jessaie-de-lui-faire-comprendre-que-je-suis-amoureuse-mais-en-vain-20270101_YSDFAP62A5BQ7L423G5VTTOXLM/",
+    "date": "Fri, 01 Jan 2027 06:36:00 +0000",
+    "summary": "Dans le sixième épisode de notre série, Marc et Carole se souviennent de «Ragnarök Online», ce jeu qui leur a réservé bien plus que quelques quêtes."
   },
   {
-    "id": "d068cf6bd712e703433069ef75c6643e",
+    "id": "953c76bc11445112f509548e6c75874d",
     "source": "Libération",
-    "title": "Tempête Eric : trains et RER supprimés, neige et verglas sur les routes… Les transports très perturbés ce vendredi 1er janvier",
-    "link": "https://www.liberation.fr/economie/transports/tempete-eric-trains-et-rer-supprimes-neige-et-verglas-sur-les-routes-les-transports-tres-perturbes-ce-vendredi-1er-janvier-20261231_NVBWQXUKH5BPJCZUUS7PI36EWI/",
-    "date": "Thu, 31 Dec 2026 16:14:12 +0000",
-    "summary": "En raison de vents violents et de fortes précipitations, automobilistes et usagers de la SNCF feront face à plusieurs difficultés ce vendredi, et peut-être jusqu’à samedi. «Libération» fait le point."
+    "title": "Dégel du permafrost dans les Pyrénées : «Il y a un risque imminent de fracturation et de chutes de blocs rocheux»",
+    "link": "https://www.liberation.fr/environnement/climat/degel-du-permafrost-dans-les-pyrenees-il-y-a-un-risque-imminent-de-fracturation-et-de-chutes-de-blocs-rocheux-20270101_KYBVEUMK7BHQPO44K6GEOQNRTI/",
+    "date": "Fri, 01 Jan 2027 06:12:00 +0000",
+    "summary": "Omniprésents en Sibérie, ces sols gelés toute l’année existent aussi dans les Pyrénées, mais le dégel de ce «ciment des montagnes» peut multiplier les risques de chutes de blocs rocheux, avertit Muriel Gasc, membre d’une équipe de chercheurs qui étudient le phénomène."
+  },
+  {
+    "id": "4902bf3ccaa51279de26fa8b793603c5",
+    "source": "Reporterre",
+    "title": "« Si on ne s'aimait pas autant, on n'en serait pas là » : Lilith et Chacha, à deux contre le chlordécone",
+    "link": "https://reporterre.net/Si-on-ne-s-aimait-pas-autant-on-n-en-serait-pas-la-Lilith-et-Chacha-a-deux-contre-le",
+    "date": "2027-01-01T06:05:00Z",
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/lilith_-f7717.jpg?1798783503\" width=\"700\" />\n<p>Reporterre raconte des histoires d'amour et d'amitié qui se sont épanouies grâce à des luttes écologistes. Aujourd'hui, Lilith et Chacha : au départ, un simple prêt de clé entre voisins, jusqu'à marcher un mois ensemble et combattre l'empoisonnement des Antilles au chlordécone. <br class=\"autobr\" /> Reporterre raconte une histoire d'amour qui n'est pas née dans une lutte, mais que le chlordécone a transformée. Lilith, 39 ans, et Chacha, 41 ans, se sont rencontrés comme voisins à Vitry-sur-Seine. Depuis, ils (…)</p>\n\n            <a href=\"https://reporterre.net/Si-on-ne-s-aimait-pas-autant-on-n-en-serait-pas-la-Lilith-et-Chacha-a-deux-contre-le?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Autres-infos\" rel=\"directory\">Info</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Pesticides\" rel=\"tag\">Pesticides</a>\n            , \n                <a href=\"https://reporterre.net/Luttes\" rel=\"tag\">Luttes</a>\n            , \n                <a href=\"https://reporterre.net/Antiracisme\" rel=\"tag\">Antiracisme</a>"
+  },
+  {
+    "id": "33de6abc872145ea1e2f283743a9cd07",
+    "source": "Reporterre",
+    "title": "« On ne passera pas l'année » : le cri d'alarme de ce labo citoyen qui traque les pollutions",
+    "link": "https://reporterre.net/On-ne-passera-pas-l-annee-le-cri-d-alarme-de-ce-labo-citoyen-qui-traque-les-pollutions",
+    "date": "2027-01-01T06:00:00Z",
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/fosurmer-0f4ce.jpg?1798783202\" width=\"700\" />\n<p>Cet institut qui implique les citoyens dans la recherche sur les pollutions environnementales a perdu 300 000 euros de subventions. Un coup dur, voire un coup d'arrêt, alors que son fonctionnement a inspiré des centres de science participative dans toute la France. <br class=\"autobr\" />\nFos-sur-Mer (Bouches-du-Rhône), reportage <br class=\"autobr\" />\nIl vient de coordonner une étude qui a démontré la contamination de travailleurs industriels aux polluants dits éternels. En 2018, il a alerté sur des concentrations anormalement (…)</p>\n\n            <a href=\"https://reporterre.net/On-ne-passera-pas-l-annee-le-cri-d-alarme-de-ce-labo-citoyen-qui-traque-les-pollutions?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Reportage\" rel=\"directory\">Reportage</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Luttes\" rel=\"tag\">Luttes</a>\n            , \n                <a href=\"https://reporterre.net/Science-et-citoyens\" rel=\"tag\">Science et citoyens</a>\n            , \n                <a href=\"https://reporterre.net/Sciences\" rel=\"tag\">Sciences</a>"
   },
   {
     "id": "9decd3dee5dfc12d6c4ccb7a9bc8632c",
@@ -424,139 +440,123 @@
     "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/oiseaux-74f46.jpg?1798725378\" width=\"700\" />\n<p>Au grand dam de l'extrême droite, les oiseaux du Vieux Continent ont été choisis comme mascotte de nouveaux billets en euros. Reste pour l'Union Européenne à agir pour protéger leurs écosystèmes. <br class=\"autobr\" /> Pour 385 euros, vous pourrez bientôt vous offrir une petite collection ornithologique. Un tichodrome échelette, un martin-pêcheur, un guêpier d'Europe, une cigogne blanche, une avocette élégante et un fou de Bassan. Le tout sans jumelles, sans se lever aux aurores, ni se geler les miches dans un (…)</p>\n\n            <a href=\"https://reporterre.net/L-Europe-celebre-les-oiseaux-sur-ses-billets-mais-fragilise-les-politiques-qui-les?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Autres-infos\" rel=\"directory\">Info</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Nature\" rel=\"tag\">Nature</a>\n            , \n                <a href=\"https://reporterre.net/Europe\" rel=\"tag\">Europe</a>"
   },
   {
-    "id": "6ef895ad226112a468df82808f976785",
-    "source": "Reporterre",
-    "title": "Le Conseil constitutionnel valide une meilleure indemnisation des victimes d'essais nucléaires",
-    "link": "https://reporterre.net/Le-Conseil-constitutionnel-valide-une-meilleure-indemnisation-des-victimes-d-essais-nucleaires",
-    "date": "2026-12-31T13:51:10Z",
-    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/afp__20140630__par7920288__v3__highres__francepolynesiaautonomycelebrations_2_-0c436.jpg?1798725072\" width=\"700\" />\n<p>C'est une victoire à l'arraché pour les victimes des essais nucléaires français en Algérie et en Polynésie. Le Conseil constitutionnel a validé, le 30 décembre, l'essentiel de la loi élargissant leur indemnisation. A notamment été confirmé le principe d'une présomption irréfragable d'exposition à la radioactivité pour les personnes ayant séjourné dans certaines zones et à certaines périodes. Une disposition particulièrement contestée par le gouvernement, qui avait saisi le Conseil le 11 (…)</p>\n\n            <a href=\"https://reporterre.net/Le-Conseil-constitutionnel-valide-une-meilleure-indemnisation-des-victimes-d-essais-nucleaires?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Breves-20\" rel=\"directory\">En bref</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Nucleaire\" rel=\"tag\">Nucléaire</a>"
-  },
-  {
-    "id": "9b26389785eddf79fe1aafe9bf868bf9",
-    "source": "Reporterre",
-    "title": "Trains supprimés, des vents jusqu'à 130 km/h : 56 départements en vigilance orange en raison de la tempête Éric",
-    "link": "https://reporterre.net/Trains-supprimes-des-vents-jusqu-a-130-km-h-56-departements-en-vigilance-orange-en-raison",
-    "date": "2026-12-31T13:38:56Z",
-    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261220__e33l4nx__v1__highres__franceweather_1_-83af0.jpg?1798724336\" width=\"700\" />\n<p>Après un hiver pour l'instant extrêmement doux, une grande partie de la France sera balayée par la tempête Éric, vendredi 1<sup class=\"typo_exposants\">er</sup> janvier. Météo-France a placé 56 départements en vigilance orange en raison des vents violents attendus ou des risques de fortes pluies et d'inondations. <br class=\"autobr\" />\nPour cette première tempête hivernale de l'année, des rafales de vent devraient atteindre 100 à 120 km/h sur les côtes et jusqu'à 130 km/h entre la Bretagne et le Cotentin. Dans les terres, le vent soufflera autour (…)</p>\n\n            <a href=\"https://reporterre.net/Trains-supprimes-des-vents-jusqu-a-130-km-h-56-departements-en-vigilance-orange-en-raison?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Breves-20\" rel=\"directory\">En bref</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Climat-18\" rel=\"tag\">Climat </a>"
-  },
-  {
-    "id": "2a4c2b8e30d9677d60294ae33e1a5931",
+    "id": "3b0e18ef17fd10084863a925cc53fff3",
     "source": "BFMTV",
-    "title": "Il est minuit ! BFMTV vous souhaite une bonne année 2027",
-    "link": "https://www.bfmtv.com/societe/video-il-est-minuit-bfmtv-vous-souhaite-une-bonne-annee-2027_VN-202612310522.html",
-    "date": "Thu, 31 Dec 2026 23:03:22 GMT",
-    "summary": "À 14h en France, Sydney est passé en 2027, devenant ainsi le premier pays à célébrer le Nouvel An. À Paris, le passage à la nouvelle année sera accompagné d'un mapping projeté sur l'Arc de Triomphe et le traditionnel feu d'artifice sera tiré à minuit.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/UpPPhpsypubQG6j6UvbFokRU7OQ=/0x0:1280x720/800x0/images/Il-est-minuit-BFMTV-vous-souhaite-une-bonne-annee-2027-2409308.jpg\" />"
+    "title": "DIRECT. Tempête Éric: 52.000 foyers privés d’électricité, la Bretagne et les Pays-de-la-Loire particulièrement touchés",
+    "link": "https://www.bfmtv.com/meteo/intemperies/direct-la-tempete-eric-balaye-la-france-64-departements-places-en-vigilance-orange-vent-pluie-inondation-ou-neige-verglas_LN-202701010071.html",
+    "date": "Fri, 01 Jan 2027 05:52:46 GMT",
+    "summary": "La tempête Éric arrive en France ce vendredi 1er janvier, obligeant Météo-France à placer 66 départements en vigilance orange vent, pluie-inondation et neige-verglas dans la journée. Les Landes et la Gironde seront en vigilance rouge pluie à 18h. Les forts cumuls de neige aggravent également le risque d'avalanche en montagne.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/0ebo7QQ3GtJ-YmVEUvp5tL4L2ZY=/0x40:768x472/800x0/images/Un-employe-d-Enedis-repare-des-lignes-electriques-endommagees-par-des-rafales-de-vent-a-Cousolre-pres-de-Maubeuge-dans-le-Nord-le-17-fevrier-2026-2237090.jpg\" />"
   },
   {
-    "id": "8f70f0c45c0f294887c5bdaeba32191a",
+    "id": "0a2808b5df1e47bddbde0a1a72769ed3",
     "source": "BFMTV",
-    "title": "Réveillon du Nouvel An: il est minuit, l’année 2026 est terminée, bienvenue en 2027",
-    "link": "https://www.bfmtv.com/societe/direct-nouvel-an-le-monde-s-apprete-a-celebrer-le-reveillon-du-1er-janvier_LN-202612310125.html",
-    "date": "Thu, 31 Dec 2026 07:14:25 GMT",
-    "summary": "À 14h en France, Sydney est passé en 2027, devenant ainsi le premier pays à célébrer le Nouvel An. À Paris, le passage à la nouvelle année sera accompagné d'un mapping projeté sur l'Arc de Triomphe et le traditionnel feu d'artifice sera tiré à minuit.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/t_okjvpywAeJgT-TQhAShmVTnj4=/0x106:2048x1258/800x0/images/Nouvel-An-Ukraine-2409304.jpg\" />"
+    "title": "Fin des montagnes russes et gros dossier mercato: les enjeux du début d'année de l'AS Monaco",
+    "link": "https://rmcsport.bfmtv.com/football/ligue-1/fin-des-montagnes-russes-et-gros-dossier-mercato-les-enjeux-du-debut-d-annee-de-l-as-monaco_AV-202701010214.html",
+    "date": "Fri, 01 Jan 2027 11:52:54 GMT",
+    "summary": "Après une année 2026 marquée par une succession de coups d’éclat et de passages à vide, l’AS Monaco aborde 2027 avec une priorité: retrouver de la régularité. Un vœu formulé par Filipe Luis, qui espère garder Lamine Camara et obtenir enfin un ailier droit cet hiver.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/3MJ3Z6bXPqYLDyhPColBKXj9WBM=/0x140:2048x1292/800x0/images/Filipe-LUIS-avec-Monaco-le-27-08-2026-2361251.jpg\" />"
   },
   {
-    "id": "42f932e8975cea44e8c0f1eb644af30e",
+    "id": "b21ca8289cc0060885fe49f506769d68",
     "source": "BFMTV",
-    "title": "Tempête Éric, la \"bombe météo\" va balayer la France - 31/12",
-    "link": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-tempete-eric-la-bombe-meteo-va-balayer-la-france-31-12_VN-202612310523.html",
-    "date": "Thu, 31 Dec 2026 23:00:01 GMT",
-    "summary": "Chaque soir, Julie Hammett vous accompagne de 21h à 00h dans BFM Grand Soir.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/6jAgx6aN0a0VZnZzp3AuJKjnGBw=/0x0:1280x720/800x0/images/Tempete-Eric-la-bombe-meteo-va-balayer-la-France-31-12-2409309.jpg\" />"
+    "title": "Louie Pérez, le cofondateur de Los Lobos, auteur du tube \"La Bamba\", est mort à 73 ans",
+    "link": "https://www.bfmtv.com/people/hommage/louie-perez-le-cofondateur-de-los-lobos-auteur-du-tube-la-bamba-est-mort-a-73-ans_AN-202701010212.html",
+    "date": "Fri, 01 Jan 2027 11:51:30 GMT",
+    "summary": "Le parolier et multi-instrumentiste d'origine du groupe de rock latino Los Lobos, couronné de succès avec l'iconique \"La Bamba\", est décédé ce 31 décembre des suites d'un AVC. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/KTGkeCVNhl0ivgPCXWCYpkc8Gg0=/0x34:2048x1186/800x0/images/Louie-Perez-2409438.jpg\" />"
   },
   {
-    "id": "8cd6b91548cf32db8818e6eb493bf8db",
+    "id": "43da3f4246f6850deb6a8fdea25e1ead",
     "source": "BFMTV",
-    "title": "\"C'est ma première fois à Paris, je suis arrivée à 19h\" : Parisiens et touristes sont venus nombreux pour assister au feu d'artifice du réveillon",
-    "link": "https://www.bfmtv.com/societe/video-c-est-ma-premiere-fois-a-paris-je-suis-arrivee-a-19h-parisiens-et-touristes-sont-venus-nombreux-pour-assister-au-feu-d-artifice-du-reveillon_VN-202612310520.html",
-    "date": "Thu, 31 Dec 2026 22:54:03 GMT",
-    "summary": "À 14h en France, Sydney est passé en 2027, devenant ainsi le premier pays à célébrer le Nouvel An. À Paris, le passage à la nouvelle année sera accompagné d'un mapping projeté sur l'Arc de Triomphe et le traditionnel feu d'artifice sera tiré à minuit.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/seCUB-mCw6hwIZmvHZYqxiENeO4=/0x0:1280x720/800x0/images/C-est-ma-premiere-fois-a-Paris-je-suis-arrivee-a-19h-Parisiens-et-touristes-sont-venus-nombreux-pour-assister-au-feu-d-artifice-du-reveillon-2409307.jpg\" />"
+    "title": "Tempête Éric: le maire de La Baule fait état de \"chutes d'arbres nombreuses\" sur la commune",
+    "link": "https://www.bfmtv.com/meteo/video-tempete-eric-le-maire-de-la-baule-fait-etat-de-chutes-d-arbres-nombreuses-sur-la-commune_VN-202701010213.html",
+    "date": "Fri, 01 Jan 2027 11:51:05 GMT",
+    "summary": "La tempête Éric frappe le pays. La France débute l'année 2027 en étant secouée, des côtes à l'intérieur des terres, par de fortes rafales de vent ce vendredi 1er janvier.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/tidF5HqzswFmvUCtxgaVtgmc2RQ=/0x0:1280x720/800x0/images/Tempete-Eric-le-maire-de-La-Baule-fait-etat-de-chutes-d-arbres-nombreuses-sur-la-commune-2409452.jpg\" />"
   },
   {
-    "id": "c074ea5469b82c691390dd710c083979",
+    "id": "3cf46b46928de70b273a5bf3e840955e",
     "source": "BFMTV",
-    "title": "Volodymyr Zelensky affirme que l'Ukraine est une \"lionne blessée\" qui \"se bat et l'emportera\" contre la \"poule russe\"",
-    "link": "https://www.bfmtv.com/international/europe/ukraine/volodymyr-zelensky-affirme-que-l-ukraine-est-une-lionne-blessee-qui-se-bat-et-l-emportera-contre-la-poule-russe_AD-202612310516.html",
-    "date": "Thu, 31 Dec 2026 22:42:26 GMT",
-    "summary": "Ce jeudi, dans son discours pour le Nouvel An, Le président ukrainien a appelé ses compatriotes à  \"croire en nos propres forces et faire preuve de fermeté\". \"C’est la garantie que l’Ukraine l’emportera\", a-t-il estimé.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/OpBVaPTu5PrIoNfvnonIdhPsvek=/0x0:2048x1152/800x0/images/Volodymyr-Zelensky-2348726.jpg\" />"
+    "title": "INFO BFMTV. Corps retrouvé carbonisé à Marseille: la victime est un adolescent de 15 ans",
+    "link": "https://www.bfmtv.com/police-justice/info-bfmtv-corps-retrouve-carbonise-a-marseille-la-victime-est-un-adolescent-de-15-ans_AN-202701010209.html",
+    "date": "Fri, 01 Jan 2027 11:28:55 GMT",
+    "summary": "Un riverain a découvert, ce mercredi 30 décembre, un corps carbonisé sur un terrain de basket, dans le 11e arrondissement de Marseille. La victime est un adolescent âgé de 15 ans.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/T-8A9htMV2ZlJI-a6NWWBE3LcMA=/0x106:2048x1258/800x0/images/Police-2386070.jpg\" />"
   },
   {
-    "id": "179469458b2413968dc51a4ac7762968",
+    "id": "5c95eda9c38cea0665233130d4663f6c",
     "source": "BFMTV",
-    "title": "Tempête Éric: plusieurs communes de Gironde prennent des mesures face aux conditions météorologiques",
-    "link": "https://www.bfmtv.com/meteo/video-tempete-eric-plusieurs-communes-de-gironde-prennent-des-mesures-face-aux-conditions-meteorologiques_VN-202612310517.html",
-    "date": "Thu, 31 Dec 2026 22:41:57 GMT",
-    "summary": "La tempête Éric, décrite par Météo-France comme une “bombe météorologique”, va s’abattre ce vendredi sur une partie importante du pays, en particulier la moitié nord et la façade Atlantique.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/xgZqO9MBWmoZzBD3cvde_hMgQz0=/0x0:1280x720/800x0/images/Tempete-Eric-plusieurs-communes-de-Gironde-prennent-des-mesures-face-aux-conditions-meteorologiques-2409305.jpg\" />"
+    "title": "Tempête Éric: la commune de Saint-Malo exposée à de fortes rafales de vent",
+    "link": "https://www.bfmtv.com/meteo/video-tempete-eric-la-commune-de-saint-malo-exposee-a-de-fortes-rafales-de-vent_VN-202701010208.html",
+    "date": "Fri, 01 Jan 2027 11:26:20 GMT",
+    "summary": "La tempête Éric a commencé à balayer la France vendredi matin accompagnée de vents violents avec des rafales atteignant jusqu'à 130 km/h sur les côtes Ouest, de fortes précipitations et de neige, 68 départements étant placés en vigilance orange par Météo-France.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/bF3uqRedyBHir058BD3gmOkbBNs=/0x0:1280x720/800x0/images/Tempete-Eric-la-commune-de-Saint-Malo-exposee-a-de-fortes-rafales-de-vent-2409447.jpg\" />"
   },
   {
-    "id": "4e4ca4c2dfd146855c7405cf1f4503cd",
+    "id": "1b016a37dc3b0f2e77cc5ad7dc1180c2",
     "source": "BFMTV",
-    "title": "Sébastien Lecornu en Guyane pour le réveillon - 31/12",
-    "link": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-sebastien-lecornu-en-guyane-pour-le-reveillon-31-12_VN-202612310514.html",
-    "date": "Thu, 31 Dec 2026 22:18:21 GMT",
-    "summary": "Chaque soir, Julie Hammett vous accompagne de 21h à 00h dans BFM Grand Soir.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/_WffDJKw34uGI6uR-Xw_VR-fw_o=/0x0:1280x720/800x0/images/Sebastien-Lecornu-en-Guyane-pour-le-reveillon-31-12-2409302.jpg\" />"
+    "title": "Tempête Éric: les Landes et la Gironde placés en vigilance rouge pluie-inondation à partir de 18h",
+    "link": "https://www.bfmtv.com/meteo/video-tempete-eric-les-landes-et-la-gironde-places-en-vigilance-rouge-pluie-inondation-a-partir-de-18h_VN-202701010207.html",
+    "date": "Fri, 01 Jan 2027 11:23:00 GMT",
+    "summary": "Les Landes et la Gironde basculeront en vigilance rouge pluie-inondation à 18h. Météo-France s'attend à des cumuls de pluie de 100 à 120 millimètres, voire 150 millimètres par endroits, entre aujourd'hui et demain sur le Nord des Landes et le sud de la Gironde. Cela correspond à six semaines de pluie en 24 à 36 heures. La vigilance rouge restera activée jusqu'à 8h demain matin.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/-tAJtJkNLf8hgSz5wEHotQ_nih8=/0x0:1280x720/800x0/images/Tempete-Eric-les-Landes-et-la-Gironde-places-en-vigilance-rouge-pluie-inondation-a-partir-de-18h-2409446.jpg\" />"
   },
   {
-    "id": "8b6763842427d7dca29824232cd62f8c",
+    "id": "67602100c25202115e8496fe72c08aa2",
     "source": "BFMTV",
-    "title": "Dix ans au pouvoir : Macron défend son bilan - 31/12",
-    "link": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-dix-ans-au-pouvoir-macron-defend-son-bilan-31-12_VN-202612310515.html",
-    "date": "Thu, 31 Dec 2026 22:16:32 GMT",
-    "summary": "Julie Hammett vous accompagne de 21h à 00h dans BFM Grand Soir.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/6ZDdEHqqrSCz9VCvdEEkdYFKePY=/0x0:1280x720/800x0/images/Dix-ans-au-pouvoir-Macron-defend-son-bilan-31-12-2409303.jpg\" />"
+    "title": "\"On gagne 20 ou 30 dollars et, quand on va à l'épicerie, tout y passe\": un an après la capture de Nicolas Maduro par les forces américaines, les Vénézuéliens attendent toujours la fin de la crise économique",
+    "link": "https://www.bfmtv.com/economie/international/on-gagne-20-ou-30-dollars-et-quand-on-va-a-l-epicerie-tout-y-passe-un-an-apres-la-capture-de-nicolas-maduro-par-les-forces-americaines-les-venezueliens-attendent-toujours-la-fin-de-la-crise-economique_AD-202701010206.html",
+    "date": "Fri, 01 Jan 2027 11:21:30 GMT",
+    "summary": "Dans la nuit du 2 au 3 janvier 2026, les forces américaines enlevaient le président vénézuélien, Nicolas Maduro lors d'une spectaculaire opération militaire. Dans le pays, un an plus tard, les habitants assurent n'avoir toujours pas d'amélioraton de leur situation économique.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/bF2_I0qL1ytgT03M6WBAIfUvJpc=/7x91:2039x1234/800x0/images/Venezuela-dollar-2282847.jpg\" />"
   },
   {
-    "id": "37a00e61cdb0dc85ce9dfea9872340ea",
+    "id": "e7157169e7bf9aeb201d1640412a91a4",
     "source": "BFMTV",
-    "title": "Tempête Éric : début de l'épisode prévu à partir de 6h du matin ce vendredi 1er janvier",
-    "link": "https://www.bfmtv.com/meteo/video-tempete-eric-debut-de-l-episode-prevu-a-partir-de-6h-du-matin-ce-vendredi-1er-janvier_VN-202612310513.html",
-    "date": "Thu, 31 Dec 2026 22:15:56 GMT",
-    "summary": "La tempête Éric, décrite par Météo-France comme une “bombe météorologique”, va s’abattre ce vendredi sur une partie importante du pays, en particulier la moitié nord et la façade Atlantique.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/dNdWS-uAQoyH1uZXkEfpsDo3J2E=/0x0:1280x720/800x0/images/Tempete-Eric-debut-de-l-episode-prevu-a-partir-de-6h-du-matin-ce-vendredi-1er-janvier-2409301.jpg\" />"
+    "title": "\"Message d'espoir\", témoignages, chanson... Les moments forts de la cérémonie en hommage aux victimes de l'incendie de Crans Montana",
+    "link": "https://www.bfmtv.com/international/europe/suisse/message-d-espoir-temoignages-chanson-les-moments-forts-de-la-ceremonie-en-hommage-aux-victimes-de-l-incendie-de-crans-montana_AV-202701010203.html",
+    "date": "Fri, 01 Jan 2027 11:17:18 GMT",
+    "summary": "La salle polyvalente de Grône a accueilli ce vendredi près de 500 personnes venues assister à la cérémonie de commémoration du drame de Crans-Montana. Cet événement qui a duré 1h20 a été marqué par la parole des familles de victimes endeuillées qui un après le drame, sont en quête de paix intérieure et de vérité.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/X691Jw2uTTgV_n-6BK70NhLrH18=/20x2:1508x839/800x0/images/La-mere-de-Cyane-et-d-autres-parents-ayant-perdu-un-enfant-a-Crans-Montana-lisent-un-texte-le-1er-janvier-2027-pour-les-commemorations-2409436.jpg\" />"
   },
   {
-    "id": "8a92c9270ab958a58f640ccd498394db",
+    "id": "3d4a940f9d640a1d35fbef5f129fa67c",
     "source": "BFMTV",
-    "title": "Les prisons françaises battent un nouveau record de surpopulation carcérale avec 91.606 détenus au 1er décembre",
-    "link": "https://www.bfmtv.com/societe/les-prisons-francaises-battent-un-nouveau-record-de-surpopulation-carcerale-avec-91-606-detenus-au-1er-decembre_AD-202612310506.html",
-    "date": "Thu, 31 Dec 2026 22:05:14 GMT",
-    "summary": "Au 1er décembre, les prisons françaises ont battu un nouveau record de surpopulation carcérale avec 91.606 détenus pour 63.481 places. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/9e50mC2Y0ULOlQJ-FXO2FA7K8lY=/0x0:1920x1080/800x0/images/Photo-d-illustration-d-une-prison-en-France-2345568.jpg\" />"
+    "title": "Blessés graves, fenêtres soufflées... Ce que l'on sait de l'explosion lors d'un feu de joie allumé pour le Nouvel An dans l'Oise",
+    "link": "https://www.bfmtv.com/police-justice/blesses-graves-fenetres-soufflees-ce-que-l-on-sait-de-l-explosion-lors-d-un-feu-de-joie-allume-pour-le-nouvel-an-dans-l-oise_AV-202701010174.html",
+    "date": "Fri, 01 Jan 2027 09:39:28 GMT",
+    "summary": "Peu avant minuit, une violente explosion a retenti à Montataire, près de Creil (Oise), lors de l'allumage d'un feu de joie. Une vingtaine de personnes ont été blessées.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/8QoH2ZXU-pXCkdkTzGRCisSvEv8=/0x0:1600x900/800x0/images/Plusieurs-personnes-ont-ete-blessees-dans-une-explosion-lors-d-un-feu-de-joie-dans-la-nuit-de-la-Saint-Sylvestre-dans-l-Oise-2409402.jpg\" />"
   },
   {
-    "id": "511569d8651dc911c305d6ef2b3c31ee",
+    "id": "e63ef0822df81f4b3dffa20b3f0167ac",
     "source": "BFMTV",
-    "title": "\"On va essayer de partir pas trop tard pour passer à travers cette tempête\": les habitants de Saint-Malo s'adaptent face à la tempête Éric",
-    "link": "https://www.bfmtv.com/meteo/video-on-va-essayer-de-partir-pas-trop-tard-pour-passer-a-travers-cette-tempete-les-habitants-de-saint-malo-s-adaptent-face-a-la-tempete-eric_VN-202612310508.html",
-    "date": "Thu, 31 Dec 2026 22:01:34 GMT",
-    "summary": "La tempête Éric, décrite par Météo-France comme une \"bombe météorologique\", va s'abattre ce vendredi sur une partie importante du pays, en particulier la moitié nord et la façade Atlantique.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/7O02BuNN1RJitruk2H2x1oWNJYI=/0x0:1280x720/800x0/images/On-va-essayer-de-partir-pas-trop-tard-pour-passer-a-travers-cette-tempete-les-habitants-de-Saint-Malo-s-adaptent-face-a-la-tempete-Eric-2409298.jpg\" />"
+    "title": "Tempête Éric: des promeneurs au Conquet (Finistère) malgré les appels à la prudence",
+    "link": "https://www.bfmtv.com/meteo/video-tempete-eric-des-promeneurs-au-conquet-finistere-malgre-les-appels-a-la-prudence_VN-202701010204.html",
+    "date": "Fri, 01 Jan 2027 11:16:05 GMT",
+    "summary": "La tempête Éric a commencé à balayer la France vendredi matin accompagnée de vents violents avec des rafales atteignant jusqu'à 130 km/h sur les côtes Ouest, de fortes précipitations et de neige, 68 départements étant placés en vigilance orange par Météo-France.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/KsmgioPJxXyB99glTJ2OG6Au2gM=/0x0:1280x720/800x0/images/Tempete-Eric-des-promeneurs-au-Conquet-Finistere-malgre-les-appels-a-la-prudence-2409444.jpg\" />"
   },
   {
-    "id": "107096414080f6579a442e27da60ff87",
+    "id": "33d7a0a8c52497488fe8b7af0f49f63b",
     "source": "BFMTV",
-    "title": "Après le vote du budget, le Premier ministre Sébastien Lecornu en déplacement en Guyane pour le réveillon",
-    "link": "https://www.bfmtv.com/politique/video-apres-le-vote-du-budget-le-premier-ministre-sebastien-lecornu-en-deplacement-en-guyane-pour-le-reveillon_VN-202612310504.html",
-    "date": "Thu, 31 Dec 2026 21:58:24 GMT",
-    "summary": "Le Premier ministre Sébastien Lecornu est ce jeudi 31 décembre en Guyane, département frontalier du Brésil, enclavé et confronté à une forte insécurité, où il passera le réveillon du Nouvel an auprès des militaires et gendarmes qui luttent contre l'orpaillage illégal et d'autres agents mobilisés ce soir-là.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/CY2cAC6AugW03bEd0ZuuFMawLm8=/0x0:1280x720/800x0/images/Apres-le-vote-du-budget-le-Premier-ministre-Sebastien-Lecornu-en-deplacement-en-Guyane-pour-le-reveillon-2409297.jpg\" />"
+    "title": "Crans-Montana: \"Nous sommes arrivés à 12, nous sommes ressortis à 6\", témoigne Charlotte, rescapée",
+    "link": "https://www.bfmtv.com/international/video-crans-montana-nous-sommes-arrives-a-12-nous-sommes-ressortis-a-6-temoigne-charlotte-rescapee_VN-202701010201.html",
+    "date": "Fri, 01 Jan 2027 11:09:21 GMT",
+    "summary": "Un an jour pour jour après l'incendie qui s'est déclaré au sous-sol du bar Le Constellation à Crans-Montana en Suisse, dans lequel 41 personnes ont perdu la vie et 115 autres ont été blessées, familles des victimes, rescapés et habitants rendent hommage aux disparus.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/6DIat81Zj0t2Rs0Q51_qmcXlp_g=/0x0:1280x720/800x0/images/Crans-Montana-Nous-sommes-arrives-a-12-nous-sommes-ressortis-a-6-temoigne-Charlotte-rescapee-2409443.jpg\" />"
   },
   {
-    "id": "95f8c39c3c5eb7b7a86ac6b531c6a406",
+    "id": "cab2334d4dcfa0d1e3f23150be3e12e0",
     "source": "BFMTV",
-    "title": "Valence: Thierry, père de famille, tué au hasard par un commando recruté pour \"intimider la population\"",
-    "link": "https://www.bfmtv.com/police-justice/valence-thierry-pere-de-famille-tue-au-hasard-par-un-commando-recrute-pour-intimider-la-population_AN-202612310499.html",
-    "date": "Thu, 31 Dec 2026 21:41:23 GMT",
-    "summary": "Un homme a été tué par balle dimanche 27 décembre, dans le quartier sensible de Fontbarlettes, à Valence, dans la Drôme. Selon le parquet, cette fusillade avait pour seul but d'\"intimider la population notablement ciblée par le narcotrafic\".<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/ih6x6srvIl9pVPkFpe-dtb8tP14=/0x192:2048x1344/800x0/images/Un-officier-de-police-a-Ajaccio-en-Corse-le-25-juin-2026-2334676.jpg\" />"
+    "title": "Tempête Éric: des rafales à plus de 130km/h à Saint-Malo",
+    "link": "https://www.bfmtv.com/meteo/video-tempete-eric-des-rafales-a-plus-de-130km-h-a-saint-malo_VN-202701010197.html",
+    "date": "Fri, 01 Jan 2027 11:02:01 GMT",
+    "summary": "La tempête Éric frappe le pays. La France débute l'année 2027 en étant secouée, des côtes à l'intérieur des terres, par de fortes rafales de vent ce vendredi 1er janvier.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/zv94bQY0URM81SuKkENbZxVWl3w=/0x0:1280x720/800x0/images/Tempete-Eric-des-rafales-a-plus-de-130km-h-a-Saint-Malo-2409439.jpg\" />"
   },
   {
-    "id": "fc050d1762e7a8dc85c34b92af76b27a",
+    "id": "21fb0de6f9cd0e870202249978443aac",
     "source": "BFMTV",
-    "title": "Trump : patienter pour mieux frapper Cuba ? - 31/12",
-    "link": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-trump-patienter-pour-mieux-frapper-cuba-31-12_VN-202612310500.html",
-    "date": "Thu, 31 Dec 2026 21:29:51 GMT",
-    "summary": "Julie Hammett vous accompagne de 21h à 00h dans BFM Grand Soir.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/CfWz7MMrNc3U0gehkot6C9snzIA=/0x0:1280x720/800x0/images/Trump-patienter-pour-mieux-frapper-Cuba-31-12-2409294.jpg\" />"
+    "title": "Crans-Montana: la cérémonie d'hommage aux victimes un an après les faits",
+    "link": "https://www.bfmtv.com/international/europe/suisse/video-crans-montana-la-ceremonie-d-hommage-aux-victimes-un-an-apres-les-faits_VN-202701010205.html",
+    "date": "Fri, 01 Jan 2027 11:01:04 GMT",
+    "summary": "Un an jour pour jour après l'incendie qui s'est déclaré au sous-sol du bar Le Constellation à Crans-Montana en Suisse, dans lequel 41 personnes ont perdu la vie et 115 autres ont été blessées, familles des victimes, rescapés et habitants rendent hommage aux disparus.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/sw2jrbCsnwX0ag_3MtGMXoVB9Ao=/0x0:1280x720/800x0/images/Crans-Montana-la-ceremonie-d-hommage-aux-victimes-un-an-apres-les-faits-2409445.jpg\" />"
   },
   {
-    "id": "6f9a2a3f362be4af9a9b65ea6b5247fb",
+    "id": "e3a4311f03be3fd90bac1af6c150b03c",
     "source": "BFMTV",
-    "title": "Jean-Luc Mélenchon “en avait marre avant même” le début des voeux d’Emmanuel Macron",
-    "link": "https://www.bfmtv.com/politique/elections/presidentielle/direct-nouvel-an-2027-emmanuel-macron-presente-ses-derniers-v-ux-aux-francais-a-l-elysee_LN-202612310284.html",
-    "date": "Thu, 31 Dec 2026 10:58:51 GMT",
-    "summary": "Emmanuel Macron a adressé, pour la dernière fois en tant que président de la République, ce jeudi 31 décembre, ses derniers vœux aux Français pour l'année 2027. L'occasion de défendre son bilan mais aussi d'appeler les Français à garder \"confiance en la France\".<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/wUQRUZmtxbbNmahJe6zMUJegyL4=/0x40:768x472/800x0/images/Le-candidat-LFI-a-la-presidentielle-Jean-Luc-Melenchon-fait-un-discours-lors-de-Assises-economiques-de-la-mer-a-Montpellier-le-25-novembre-2026-2399873.jpg\" />"
+    "title": "Lana Del Rey annonce la sortie de deux nouveaux albums, \"Stove\" et \"You've Got a Friend\", pour le printemps",
+    "link": "https://www.bfmtv.com/culture/musique/lana-del-rey-annonce-la-sortie-de-deux-nouveaux-albums-stove-et-you-ve-got-a-friend-pour-le-printemps_AN-202701010193.html",
+    "date": "Fri, 01 Jan 2027 10:51:08 GMT",
+    "summary": "Quatre ans après son dernier disque, la plus mélancolique des divas américaines sortira les albums \"Stove\" et \"You've Got a Friend\" le 16 avril 2027.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/178Arv2sDecElBBworE__dh_-lQ=/0x0:1440x810/800x0/images/Lana-Del-Rey-Chanle-1923647.jpg\" />"
   }
 ]
