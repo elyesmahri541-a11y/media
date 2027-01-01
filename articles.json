@@ -80,12 +80,12 @@
     "summary": "Un même hacker a revendiqué le piratage, dans la nuit de mardi à mercredi, des sites de l’Assemblée nationale et d’elections-legislatives.fr, après celui du cadastre, confirmé lundi par Bercy. Sébastien Lecornu promet que le gouvernement va «accélérer» sur la cybersécurité."
   },
   {
-    "id": "9762108106a8302bfe60aeeed51aaa05",
+    "id": "1c14859593a5d48c6a5ea0b703213d07",
     "source": "Le Monde",
-    "title": "EN DIRECT, Nouvel An 2027 | Emmanuel Macron reconnaît, lors de ses derniers vœux aux Français, qu’il n’a « pas tout réussi » en dix ans, et estime que « l’histoire jugera » son bilan",
-    "link": "https://www.lemonde.fr/les-envies-du-monde/live/2026/12/31/en-direct-nouvel-an-2027-emmanuel-macron-reconnait-lors-de-ses-derniers-voeux-aux-francais-n-avoir-pas-tout-reussi-en-dix-ans-et-estime-que-l-histoire-jugera-son-bilan_6826987_6024727.html",
-    "date": "Thu, 31 Dec 2026 20:09:43 +0100",
-    "summary": "« Il y a des fonctions qui cessent, mais des fidélités qui restent », a aussi déclaré le chef de l’Etat avant la prochaine élection, à laquelle il ne peut se présenter."
+    "title": "A l’occasion de ses derniers vœux, Emmanuel Macron défend son bilan et loue « l’esprit de résistance »",
+    "link": "https://www.lemonde.fr/politique/article/2027/01/01/a-l-occasion-de-ses-derniers-v-ux-emmanuel-macron-defend-son-bilan-et-loue-l-esprit-de-resistance_6827077_823448.html",
+    "date": "Fri, 01 Jan 2027 00:41:17 +0100",
+    "summary": "Le chef de l’Etat a prononcé jeudi soir ses derniers vœux depuis l’Elysée. Il s’est attaché à défendre longuement son action politique, tout en admettant n’avoir « pas tout réussi ». Et a promis fidélité à la France et aux Français."
   },
   {
     "id": "e205586cc8e22c8b0a03300ff8a83f1e",
@@ -128,12 +128,12 @@
     "summary": "Partager des verres dans un bar, aller au cinéma ou au restaurant… les premiers rendez-vous impliquent de dépenser de l’argent. Un coût parfois lourd à supporter pour des étudiants et jeunes actifs, qui doivent jongler avec un budget contraint, d’autant plus en cette période de fêtes de fin d’année."
   },
   {
-    "id": "fe7306261b38598117afef34aa563bd3",
+    "id": "a2d8fe401793044eb28fa68661b68e0e",
     "source": "Le Monde",
-    "title": "Cyberattaque du site de l’Assemblée nationale : des données personnelles de visiteurs potentiellement compromises ; pas d’informations volées sur les députés",
-    "link": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaque-du-site-de-l-assemblee-nationale-des-donnees-personnelles-de-visiteurs-potentiellement-compromises-pas-d-informations-volees-sur-les-deputes_6827010_4408996.html",
-    "date": "Thu, 31 Dec 2026 18:50:22 +0100",
-    "summary": "Selon un communiqué de l’Assemblée, la plupart des données qui ont pu être extraites lors de la cyberattaque dans la nuit de mardi à mercredi « étaient déjà publiques ». Le site Internet devrait être à nouveau accessible « dans les plus brefs délais », selon l’institution."
+    "title": "Cyberattaques en série contre les services publics : le gouvernement annonce une réunion de crise lundi",
+    "link": "https://www.lemonde.fr/pixels/article/2027/01/01/cyberattaques-en-serie-contre-les-services-publics-le-gouvernement-annonce-une-reunion-de-crise-lundi_6827110_4408996.html",
+    "date": "Fri, 01 Jan 2027 02:32:30 +0100",
+    "summary": "En réaction à ces intrusions répétées, qui peuvent mener à des vols de données personnelles, l’exécutif a décidé d’interrompre certains services numériques, « le temps de corriger les failles et d’empêcher la propagation de l’attaque »."
   },
   {
     "id": "42a5e84c561a83c75cdd183eb9bbb870",
@@ -160,20 +160,20 @@
     "summary": "Le trésorier du Rassemblement national, Kévin Pfeffer, vient d’envoyer un courrier à des dizaines de banques françaises pour solliciter un prêt. La situation pourrait contraindre la candidate à ajuster sa campagne et à décaler certains événements."
   },
   {
+    "id": "2e2c56b40b4d87544951e9fa40188a17",
+    "source": "Le Monde",
+    "title": "Washington augmente les droits de douane sur les voitures provenant du Canada, Ottawa dénonce des mesures « injustifiées »",
+    "link": "https://www.lemonde.fr/international/article/2027/01/01/washington-augmente-les-droits-de-douane-sur-les-voitures-provenant-du-canada-ottawa-denonce-des-mesures-injustifiees_6827143_3210.html",
+    "date": "Fri, 01 Jan 2027 02:56:56 +0100",
+    "summary": "Un autre décret présidentiel met en place un taux réduit à 10 % pour les constructeurs qui entameraient des démarches pour augmenter ou créer des capacités de production aux Etats-Unis, avant la fin de l’année 2027."
+  },
+  {
     "id": "508b39eb3e26d4edd50a5e264f64bdae",
     "source": "Le Monde",
     "title": "En Irak, Bagdad accentue la pression sur les milices pro-iraniennes pour reprendre leur contrôle",
     "link": "https://www.lemonde.fr/international/article/2026/12/31/en-irak-bagdad-accentue-la-pression-sur-les-milices-pro-iraniennes-pour-reprendre-leur-controle_6827009_3210.html",
     "date": "Thu, 31 Dec 2026 18:30:03 +0100",
     "summary": "Fort du soutien de Washington, le premier ministre irakien, Ali Al-Zaidi, multiplie les mesures visant à reprendre le contrôle des factions armées chiites. Les résistances au désarmement de ces groupes, profondément ancrés dans l’appareil étatique, restent néanmoins fortes."
-  },
-  {
-    "id": "8429d9f785fd5a7e5fa6e5907a72a15d",
-    "source": "Le Monde",
-    "title": "Chez les Cubains de Miami, l’espoir tenace d’une chute du castrisme : « J’ai voté pour Trump parce qu’il combat les communistes »",
-    "link": "https://www.lemonde.fr/international/article/2026/12/31/chez-les-cubains-de-miami-l-espoir-tenace-d-une-chute-du-castrisme-j-ai-vote-pour-trump-parce-qu-il-combat-les-communistes_6826989_3210.html",
-    "date": "Thu, 31 Dec 2026 15:00:06 +0100",
-    "summary": "Une partie de la diaspora cubaine a salué les frappes américaines sur le port de La Havane du 28 décembre, fidèle à son anticommunisme né du rejet de la révolution castriste. Mais derrière l’euphorie de ces exilés qui ne rêvent plus d’un retour au pays, les nouvelles générations, plus américanisées, privilégient une solution négociée."
   },
   {
     "id": "b22553c3dbd6695bafd3a653d4b10f86",
@@ -184,20 +184,20 @@
     "summary": "Le projet de loi avait été adopté par le Congrès américain le 17 décembre, après le scandale impliquant le géant des semi-conducteurs Nvidia. Il fait suite à une réglementation de l’ex-président Joe Biden."
   },
   {
-    "id": "24e555342b034ec94eb62a8e261cbd9c",
+    "id": "c9a41779d87131d99d7c3b9e89716dc2",
     "source": "Le Monde",
-    "title": "Les étiquettes des bouteilles de champagne, première vitrine pour être « dans le rêve »",
-    "link": "https://www.lemonde.fr/m-styles/article/2026/12/31/les-etiquettes-des-bouteilles-de-champagne-premiere-vitrine-pour-etre-dans-le-reve_6827002_4497319.html",
-    "date": "Thu, 31 Dec 2026 17:00:05 +0100",
-    "summary": "Pour d’illustres maisons comme pour des marques plus récentes, les bouteilles sont bonnes à voir comme à boire. Tour d’horizon en images de 14 étiquettes qui ne manquent pas de tenue"
+    "title": "RDC : Kinshasa et le groupe armé antigouvernemental FRN s’accordent sur une trêve d’un mois",
+    "link": "https://www.lemonde.fr/international/article/2026/12/31/rdc-kinshasa-et-le-groupe-arme-antigouvernemental-frn-s-accordent-sur-une-treve-d-un-mois_6827044_3210.html",
+    "date": "Thu, 31 Dec 2026 23:54:56 +0100",
+    "summary": "Les deux parties ont annoncé le début, le 31 décembre au soir, d’une « pause humanitaire » prévoyant l’interruption des hostilités « sur tous les fronts actifs »."
   },
   {
-    "id": "6468f40c8d08eaf4ab73d94863d701cd",
+    "id": "1bb72d230e2a2e3af1fa9995c0efb7a3",
     "source": "Le Monde",
-    "title": "A Strasbourg, un homme interpellé après avoir crié « Allahou akbar ! » dans la cathédrale ; aucun objet dangereux découvert",
-    "link": "https://www.lemonde.fr/societe/article/2026/12/31/a-strasbourg-un-homme-interpelle-apres-avoir-crie-allahou-akbar-dans-la-cathedrale-aucun-objet-dangereux-decouvert_6827004_3224.html",
-    "date": "Thu, 31 Dec 2026 17:38:00 +0100",
-    "summary": "Selon une source policière au « Monde », cet homme, âgé de 51 ans, a déjà été hospitalisé pour des troubles psychiatriques. Laurent Nuñez a évoqué un fait « heureusement (…) sans conséquence »."
+    "title": "« Un plaisir gustatif m’envahit dès la première bouchée de canard Apicius, je ne peux pas cacher mon émotion » : le jour où Patrice a pleuré de joie",
+    "link": "https://www.lemonde.fr/intimites/article/2026/12/31/un-plaisir-gustatif-m-envahit-des-la-premiere-bouchee-de-canard-apicius-je-ne-peux-pas-cacher-mon-emotion-le-jour-ou-patrice-a-pleure-de-joie_6827007_6190330.html",
+    "date": "Thu, 31 Dec 2026 18:00:14 +0100",
+    "summary": "« Larmes heureuses ». Dans l’enfance ou à l’âge adulte, un petit bonheur du quotidien ou une joie plus profonde les a submergés. Patrice Merville, 77 ans, avocat à la retraite à Paris, revient sur la fois où il a pu déguster ce plat dans un restaurant trois étoiles."
   },
   {
     "id": "7a1a539b9bf4ddcb682ae510fd55e962",
@@ -440,12 +440,68 @@
     "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261220__e33l4nx__v1__highres__franceweather_1_-83af0.jpg?1798724336\" width=\"700\" />\n<p>Après un hiver pour l'instant extrêmement doux, une grande partie de la France sera balayée par la tempête Éric, vendredi 1<sup class=\"typo_exposants\">er</sup> janvier. Météo-France a placé 56 départements en vigilance orange en raison des vents violents attendus ou des risques de fortes pluies et d'inondations. <br class=\"autobr\" />\nPour cette première tempête hivernale de l'année, des rafales de vent devraient atteindre 100 à 120 km/h sur les côtes et jusqu'à 130 km/h entre la Bretagne et le Cotentin. Dans les terres, le vent soufflera autour (…)</p>\n\n            <a href=\"https://reporterre.net/Trains-supprimes-des-vents-jusqu-a-130-km-h-56-departements-en-vigilance-orange-en-raison?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Breves-20\" rel=\"directory\">En bref</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Climat-18\" rel=\"tag\">Climat </a>"
   },
   {
+    "id": "2a4c2b8e30d9677d60294ae33e1a5931",
+    "source": "BFMTV",
+    "title": "Il est minuit ! BFMTV vous souhaite une bonne année 2027",
+    "link": "https://www.bfmtv.com/societe/video-il-est-minuit-bfmtv-vous-souhaite-une-bonne-annee-2027_VN-202612310522.html",
+    "date": "Thu, 31 Dec 2026 23:03:22 GMT",
+    "summary": "À 14h en France, Sydney est passé en 2027, devenant ainsi le premier pays à célébrer le Nouvel An. À Paris, le passage à la nouvelle année sera accompagné d'un mapping projeté sur l'Arc de Triomphe et le traditionnel feu d'artifice sera tiré à minuit.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/UpPPhpsypubQG6j6UvbFokRU7OQ=/0x0:1280x720/800x0/images/Il-est-minuit-BFMTV-vous-souhaite-une-bonne-annee-2027-2409308.jpg\" />"
+  },
+  {
+    "id": "8f70f0c45c0f294887c5bdaeba32191a",
+    "source": "BFMTV",
+    "title": "Réveillon du Nouvel An: il est minuit, l’année 2026 est terminée, bienvenue en 2027",
+    "link": "https://www.bfmtv.com/societe/direct-nouvel-an-le-monde-s-apprete-a-celebrer-le-reveillon-du-1er-janvier_LN-202612310125.html",
+    "date": "Thu, 31 Dec 2026 07:14:25 GMT",
+    "summary": "À 14h en France, Sydney est passé en 2027, devenant ainsi le premier pays à célébrer le Nouvel An. À Paris, le passage à la nouvelle année sera accompagné d'un mapping projeté sur l'Arc de Triomphe et le traditionnel feu d'artifice sera tiré à minuit.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/t_okjvpywAeJgT-TQhAShmVTnj4=/0x106:2048x1258/800x0/images/Nouvel-An-Ukraine-2409304.jpg\" />"
+  },
+  {
+    "id": "42f932e8975cea44e8c0f1eb644af30e",
+    "source": "BFMTV",
+    "title": "Tempête Éric, la \"bombe météo\" va balayer la France - 31/12",
+    "link": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-tempete-eric-la-bombe-meteo-va-balayer-la-france-31-12_VN-202612310523.html",
+    "date": "Thu, 31 Dec 2026 23:00:01 GMT",
+    "summary": "Chaque soir, Julie Hammett vous accompagne de 21h à 00h dans BFM Grand Soir.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/6jAgx6aN0a0VZnZzp3AuJKjnGBw=/0x0:1280x720/800x0/images/Tempete-Eric-la-bombe-meteo-va-balayer-la-France-31-12-2409309.jpg\" />"
+  },
+  {
+    "id": "8cd6b91548cf32db8818e6eb493bf8db",
+    "source": "BFMTV",
+    "title": "\"C'est ma première fois à Paris, je suis arrivée à 19h\" : Parisiens et touristes sont venus nombreux pour assister au feu d'artifice du réveillon",
+    "link": "https://www.bfmtv.com/societe/video-c-est-ma-premiere-fois-a-paris-je-suis-arrivee-a-19h-parisiens-et-touristes-sont-venus-nombreux-pour-assister-au-feu-d-artifice-du-reveillon_VN-202612310520.html",
+    "date": "Thu, 31 Dec 2026 22:54:03 GMT",
+    "summary": "À 14h en France, Sydney est passé en 2027, devenant ainsi le premier pays à célébrer le Nouvel An. À Paris, le passage à la nouvelle année sera accompagné d'un mapping projeté sur l'Arc de Triomphe et le traditionnel feu d'artifice sera tiré à minuit.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/seCUB-mCw6hwIZmvHZYqxiENeO4=/0x0:1280x720/800x0/images/C-est-ma-premiere-fois-a-Paris-je-suis-arrivee-a-19h-Parisiens-et-touristes-sont-venus-nombreux-pour-assister-au-feu-d-artifice-du-reveillon-2409307.jpg\" />"
+  },
+  {
+    "id": "c074ea5469b82c691390dd710c083979",
+    "source": "BFMTV",
+    "title": "Volodymyr Zelensky affirme que l'Ukraine est une \"lionne blessée\" qui \"se bat et l'emportera\" contre la \"poule russe\"",
+    "link": "https://www.bfmtv.com/international/europe/ukraine/volodymyr-zelensky-affirme-que-l-ukraine-est-une-lionne-blessee-qui-se-bat-et-l-emportera-contre-la-poule-russe_AD-202612310516.html",
+    "date": "Thu, 31 Dec 2026 22:42:26 GMT",
+    "summary": "Ce jeudi, dans son discours pour le Nouvel An, Le président ukrainien a appelé ses compatriotes à  \"croire en nos propres forces et faire preuve de fermeté\". \"C’est la garantie que l’Ukraine l’emportera\", a-t-il estimé.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/OpBVaPTu5PrIoNfvnonIdhPsvek=/0x0:2048x1152/800x0/images/Volodymyr-Zelensky-2348726.jpg\" />"
+  },
+  {
+    "id": "179469458b2413968dc51a4ac7762968",
+    "source": "BFMTV",
+    "title": "Tempête Éric: plusieurs communes de Gironde prennent des mesures face aux conditions météorologiques",
+    "link": "https://www.bfmtv.com/meteo/video-tempete-eric-plusieurs-communes-de-gironde-prennent-des-mesures-face-aux-conditions-meteorologiques_VN-202612310517.html",
+    "date": "Thu, 31 Dec 2026 22:41:57 GMT",
+    "summary": "La tempête Éric, décrite par Météo-France comme une “bombe météorologique”, va s’abattre ce vendredi sur une partie importante du pays, en particulier la moitié nord et la façade Atlantique.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/xgZqO9MBWmoZzBD3cvde_hMgQz0=/0x0:1280x720/800x0/images/Tempete-Eric-plusieurs-communes-de-Gironde-prennent-des-mesures-face-aux-conditions-meteorologiques-2409305.jpg\" />"
+  },
+  {
     "id": "4e4ca4c2dfd146855c7405cf1f4503cd",
     "source": "BFMTV",
     "title": "Sébastien Lecornu en Guyane pour le réveillon - 31/12",
     "link": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-sebastien-lecornu-en-guyane-pour-le-reveillon-31-12_VN-202612310514.html",
     "date": "Thu, 31 Dec 2026 22:18:21 GMT",
     "summary": "Chaque soir, Julie Hammett vous accompagne de 21h à 00h dans BFM Grand Soir.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/_WffDJKw34uGI6uR-Xw_VR-fw_o=/0x0:1280x720/800x0/images/Sebastien-Lecornu-en-Guyane-pour-le-reveillon-31-12-2409302.jpg\" />"
+  },
+  {
+    "id": "8b6763842427d7dca29824232cd62f8c",
+    "source": "BFMTV",
+    "title": "Dix ans au pouvoir : Macron défend son bilan - 31/12",
+    "link": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-dix-ans-au-pouvoir-macron-defend-son-bilan-31-12_VN-202612310515.html",
+    "date": "Thu, 31 Dec 2026 22:16:32 GMT",
+    "summary": "Julie Hammett vous accompagne de 21h à 00h dans BFM Grand Soir.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/6ZDdEHqqrSCz9VCvdEEkdYFKePY=/0x0:1280x720/800x0/images/Dix-ans-au-pouvoir-Macron-defend-son-bilan-31-12-2409303.jpg\" />"
   },
   {
     "id": "37a00e61cdb0dc85ce9dfea9872340ea",
@@ -462,14 +518,6 @@
     "link": "https://www.bfmtv.com/societe/les-prisons-francaises-battent-un-nouveau-record-de-surpopulation-carcerale-avec-91-606-detenus-au-1er-decembre_AD-202612310506.html",
     "date": "Thu, 31 Dec 2026 22:05:14 GMT",
     "summary": "Au 1er décembre, les prisons françaises ont battu un nouveau record de surpopulation carcérale avec 91.606 détenus pour 63.481 places. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/9e50mC2Y0ULOlQJ-FXO2FA7K8lY=/0x0:1920x1080/800x0/images/Photo-d-illustration-d-une-prison-en-France-2345568.jpg\" />"
-  },
-  {
-    "id": "8f70f0c45c0f294887c5bdaeba32191a",
-    "source": "BFMTV",
-    "title": "DIRECT. Réveillon du Nouvel An: Pékin, Hong Kong et Taïwan fêtent le passage en 2027",
-    "link": "https://www.bfmtv.com/societe/direct-nouvel-an-le-monde-s-apprete-a-celebrer-le-reveillon-du-1er-janvier_LN-202612310125.html",
-    "date": "Thu, 31 Dec 2026 07:14:25 GMT",
-    "summary": "À 14h en France, Sydney est passé en 2027, devenant ainsi le premier pays à célébrer le Nouvel An. À Paris, le passage à la nouvelle année sera accompagné d'un mapping projeté sur l'Arc de Triomphe et le traditionnel feu d'artifice sera tiré à minuit.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/IzicRSW3jrYgIOeAUDAqsMmObcU=/0x0:1920x1080/800x0/images/Hong-Kong-fete-le-passage-en-2027-2409199.jpg\" />"
   },
   {
     "id": "511569d8651dc911c305d6ef2b3c31ee",
@@ -506,57 +554,9 @@
   {
     "id": "6f9a2a3f362be4af9a9b65ea6b5247fb",
     "source": "BFMTV",
-    "title": "DIRECT. Jean-Luc Mélenchon “en avait marre avant même” le début des voeux d’Emmanuel Macron",
+    "title": "Jean-Luc Mélenchon “en avait marre avant même” le début des voeux d’Emmanuel Macron",
     "link": "https://www.bfmtv.com/politique/elections/presidentielle/direct-nouvel-an-2027-emmanuel-macron-presente-ses-derniers-v-ux-aux-francais-a-l-elysee_LN-202612310284.html",
     "date": "Thu, 31 Dec 2026 10:58:51 GMT",
     "summary": "Emmanuel Macron a adressé, pour la dernière fois en tant que président de la République, ce jeudi 31 décembre, ses derniers vœux aux Français pour l'année 2027. L'occasion de défendre son bilan mais aussi d'appeler les Français à garder \"confiance en la France\".<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/wUQRUZmtxbbNmahJe6zMUJegyL4=/0x40:768x472/800x0/images/Le-candidat-LFI-a-la-presidentielle-Jean-Luc-Melenchon-fait-un-discours-lors-de-Assises-economiques-de-la-mer-a-Montpellier-le-25-novembre-2026-2399873.jpg\" />"
-  },
-  {
-    "id": "683b1a895eb3b964f482507e6b0bd50e",
-    "source": "BFMTV",
-    "title": "\"Ce soir j'ai vu un homme blessé parce qu'il n'a pas été toujours compris par les Français\", déclare Patrick Vignal, conseiller politique de Gabriel Attal, ancien député \"Renaissance\".",
-    "link": "https://www.bfmtv.com/politique/video-ce-soir-j-ai-vu-un-homme-blesse-parce-qu-il-n-a-pas-ete-toujours-compris-par-les-francais-declare-patrick-vignal-conseiller-politique-de-gabriel-attal-ancien-depute-renaissance_VN-202612310498.html",
-    "date": "Thu, 31 Dec 2026 21:24:07 GMT",
-    "summary": "Emmanuel Macron a adressé, pour la dernière fois en tant que président de la République, ce jeudi 31 décembre, ses derniers vœux aux Français pour l'année 2027. L'occasion de défendre son bilan mais aussi d'appeler les Français à garder \"confiance en la France\".<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/EX7cLvV4E4m4Jdj9fHKW7OzmFWU=/0x0:1280x720/800x0/images/Ce-soir-j-ai-vu-un-homme-blesse-parce-qu-il-n-a-pas-ete-toujours-compris-par-les-Francais-declare-Patrick-Vignal-conseiller-politique-de-Gabriel-Attal-ancien-depute-Renaissance-2409293.jpg\" />"
-  },
-  {
-    "id": "ae65cfd01e15d35e23bb07475a1675ba",
-    "source": "BFMTV",
-    "title": "Qu’est-ce que les \"mog battles\", cette nouvelle tendance virale chez les jeunes hommes britanniques?",
-    "link": "https://www.bfmtv.com/international/europe/angleterre/video-qu-est-ce-que-les-mog-battles-cette-nouvelle-tendance-virale-chez-les-jeunes-hommes-britanniques_VN-202612310497.html",
-    "date": "Thu, 31 Dec 2026 21:24:00 GMT",
-    "summary": "Une nouvelle tendance Tiktok qui descend dans la rue et alerte les autorités britanniques. En cette fin décembre 2026, des centaines d'adolescents et de jeunes hommes se rassemblent dans plusieurs centres-villes du Royaume-Uni (notamment à Liverpool, Birmingham, Plymouth, Belfast ou Exeter) pour participer à des \"mog battles\" (ou \"mog-offs\").<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/43kHB_CVAJiLuXYhBQoxJzYVy60=/0x0:1280x720/800x0/images/Qu-est-ce-que-les-mog-battles-cette-nouvelle-tendance-virale-chez-les-jeunes-hommes-britanniques-2409292.jpg\" />"
-  },
-  {
-    "id": "c72721dd1641ddb2d29ef6b43fe4da2d",
-    "source": "BFMTV",
-    "title": "Bousculade mortelle au Cameroun: Theodora soutient Tiakola et dénonce la désorganisation de certains concerts en Afrique",
-    "link": "https://www.bfmtv.com/culture/video-bousculade-mortelle-au-cameroun-theodora-soutient-tiakola-et-denonce-la-desorganisation-de-certains-concerts-en-afrique_VN-202612310494.html",
-    "date": "Thu, 31 Dec 2026 21:05:03 GMT",
-    "summary": "Ce mercredi 30 décembre 2026, quatre jours après la bousculade mortelle qui a fait 21 morts et 31 blessés avant un concert de Tiakola au stade militaire de Ngoa-Ekellé, au Cameroun, la chanteuse Theodora a pris la parole sur Instagram pour apporter son soutien à l'artiste.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/NmcWrPpO8pK4EwtNSn7TDLcK8ks=/0x0:1280x720/800x0/images/Bousculade-mortelle-au-Cameroun-Theodora-soutient-Tiakola-et-denonce-la-desorganisation-de-certains-concerts-en-Afrique-2409291.jpg\" />"
-  },
-  {
-    "id": "4029aba03108f6675e6e3df15856b99f",
-    "source": "BFMTV",
-    "title": "Frappes américaines à Cuba: un réveillon dans le flou à Miami",
-    "link": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-frappes-americaines-a-cuba-un-reveillon-dans-le-flou-a-miami_VN-202612310492.html",
-    "date": "Thu, 31 Dec 2026 21:02:51 GMT",
-    "summary": "Selon trois sources proches du dossier citées par CNN, une évaluation de la CIA a révélé que les drones artisanaux cubains ne pouvaient pas atteindre le territoire continental américain. Des renseignements qui remettent en question les justifications avancées par l'administration Trump concernant les frappes menées par les États-Unis sur Cuba.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/3_WumC-YosGvx4QR5QXGOiGahFc=/0x0:1280x720/800x0/images/Frappes-americaines-a-Cuba-un-reveillon-dans-le-flou-a-Miami-2409290.jpg\" />"
-  },
-  {
-    "id": "f1fb0067fecf79df145d6df704723fa7",
-    "source": "BFMTV",
-    "title": "\"On va être là pour te retrouver\": des enquêtes ouvertes après des menaces de mort contre Nathanaël Combary, figure du mouvement lycéen",
-    "link": "https://www.bfmtv.com/police-justice/on-va-etre-la-pour-te-retrouver-des-enquetes-ouvertes-apres-des-menaces-de-mort-contre-nathanael-combary-figure-du-mouvement-lyceen_AD-202612310485.html",
-    "date": "Thu, 31 Dec 2026 20:50:27 GMT",
-    "summary": "Nathanaël Combary, l'une des figures du mouvement lycéen, a indiqué avoir porté plainte à plusieurs reprises après des actes d'intimidation et des menaces de mort à connotation raciste et homophobe. Le parquet de Paris a annoncé l'ouverture de plusieurs enquêtes. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/O0zqIl7plSP7qhgiDlxEl3fCzkY=/0x107:2048x1259/800x0/images/Nathanael-Combary-2359457.jpg\" />"
-  },
-  {
-    "id": "4063031c70bd54861bcf05b9d070d3f3",
-    "source": "BFMTV",
-    "title": "Tempête Éric: Sébastien Lecornu appelle à \"la plus grande prudence\" et à \"limiter les déplacements dans les départements concernés\"",
-    "link": "https://www.bfmtv.com/politique/gouvernement/tempete-eric-sebastien-lecornu-appelle-a-la-plus-grande-prudence-et-a-limiter-les-deplacements-dans-les-departements-concernes_AN-202612310483.html",
-    "date": "Thu, 31 Dec 2026 20:36:35 GMT",
-    "summary": "Sur son compte X, le Premier ministre a assuré ce jeudi que \"le gouvernement suit attentivement l’évolution de la situation\" liée au passage à travers la France de la tempête Éric à partir de ce vendredi 1er janvier.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/0P0S8qlACJ9f2fJR6JidMFb8NP0=/0x40:768x472/800x0/images/Le-Premier-ministre-Sebastien-Lecornu-a-la-sortie-de-l-Elysee-a-Paris-le-10-septembre-2026-2348543.jpg\" />"
   }
 ]
