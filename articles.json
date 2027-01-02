@@ -1,5 +1,13 @@
 [
   {
+    "id": "903241044d01ad6fb2ccc7f9d38d14cd",
+    "source": "Mediapart",
+    "title": "Les États-Unis et Israël lancent de nouveaux bombardements massifs contre l’Iran",
+    "link": "https://www.mediapart.fr/journal/international/020127/les-etats-unis-et-israel-lancent-de-nouveaux-bombardements-massifs-contre-l-iran",
+    "date": "Sat, 02 Jan 2027 08:17:43 +0100",
+    "summary": "Quelques jours après avoir décidé de bombardements à Cuba, les États-Unis de Donald Trump ont lancé samedi une nouvelle série de bombardements d’envergure contre l’Iran. Une opération menée de concert avec Israël et son nouveau premier ministre Gadi Eisenkot."
+  },
+  {
     "id": "9743a6a78680ffb9209e56fb9fb2bb52",
     "source": "Mediapart",
     "title": "La tragique solitude des Ouïghours, avec Dilnur Reyhan",
@@ -72,28 +80,36 @@
     "summary": "Le mandat de la Force intérimaire des Nations unies au Liban prend fin jeudi 31 décembre 2026. Les Libanais du sud du pays se sentent inquiets et presque orphelins. Ils craignent les conséquences sécuritaires et économiques de ce retrait qui les laisse seuls face à Israël."
   },
   {
-    "id": "73b43715d9e5d90ab6375fee401b6fe4",
-    "source": "Mediapart",
-    "title": "Dans l’Eure, des enfants handicapés privés d’école à la rentrée",
-    "link": "https://www.mediapart.fr/journal/france/311226/dans-l-eure-des-enfants-handicapes-prives-d-ecole-la-rentree",
-    "date": "Thu, 31 Dec 2026 15:37:05 +0100",
-    "summary": "À quelques jours de Noël, cinq familles ont appris que leur enfant n’irait pas en classe pendant trois semaines en janvier. Le rectorat invoque la détresse des élèves ou des violences graves. Il dément que 150 enfants soient concernés à terme, comme le craignent des associations."
+    "id": "3a0640e8f8ac7bc315d3f28a0e311312",
+    "source": "Le Monde",
+    "title": "Les Etats-Unis et Israël lancent une nouvelle série de bombardements contre l’Iran",
+    "link": "https://www.lemonde.fr/international/article/2027/01/02/les-etats-unis-et-israel-lancent-une-nouvelle-serie-de-bombardements-contre-l-iran_6827459_3210.html",
+    "date": "Sat, 02 Jan 2027 06:54:45 +0100",
+    "summary": "Donald Trump a revendiqué dans un communiqué, vendredi, « une attaque combinant des missiles, des frappes aériennes et des drones, d’une ampleur rarement vue dans l’histoire militaire moderne ». Téhéran a répliqué avec des tirs visant l’Etat hébreu, ainsi que les Emirats arabes unis, le Koweït, Bahreïn et l’Arabie saoudite, qui abritent des bases américaines."
   },
   {
-    "id": "ec10a85829e4e9b8766a995a34f22898",
+    "id": "89f5f6ca37d70aa8ba21ccf386c587a0",
     "source": "Le Monde",
-    "title": "EN DIRECT, Iran : ​Donald Trump annonce que les Etats-Unis ont bombardé massivement l’Iran pour « éradiquer » les gardiens de la révolution ; Israël confirme une opération « conjointe »",
-    "link": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-iran-des-explosions-entendues-a-teheran-et-a-machhad-deuxieme-ville-du-pays_6827344_3210.html",
-    "date": "Fri, 01 Jan 2027 23:45:31 +0100",
-    "summary": "Selon l’armée israélienne, les frappes ont notamment visé des « commandants militaires » et des sites de défense antiaérienne. Dans un message publié sur Truth Social, le président américain évoque « la conduite de plus en plus audacieuse de l’Iran ces derniers mois », énumérant une série d’actes menaçants attribués à Téhéran."
+    "title": "EN DIRECT, tempête Eric : Météo France annonce la fin de la vigilance rouge en Gironde et dans les Landes ; 13 départements restent en orange",
+    "link": "https://www.lemonde.fr/planete/live/2027/01/02/en-direct-tempete-eric-vigilance-rouge-dans-les-landes-et-en-gironde-cinq-blesses-recenses-550-000-foyers-prives-d-electricite-en-france_6827295_3244.html",
+    "date": "Sat, 02 Jan 2027 08:12:02 +0100",
+    "summary": "Cinq blessés, routes et courant coupés, trains annulés ou retardés... La France a commencé l’année 2027 chahutée par la tempête Éric."
   },
   {
-    "id": "d9cd25e40919e3a80f954f9f571f6043",
+    "id": "c168f493d1b1a2912ebd7d1007f99337",
     "source": "Le Monde",
-    "title": "EN DIRECT, tempête Eric : 550 000 foyers privés d’électricité en France, le gouvernement appelle à « la plus grande prudence » dans les départements touchés",
-    "link": "https://www.lemonde.fr/planete/live/2027/01/01/en-direct-tempete-eric-550-000-foyers-prives-d-electricite-en-france-le-gouvernement-appelle-a-la-plus-grande-prudence-dans-les-departements-touches_6827295_3244.html",
-    "date": "Fri, 01 Jan 2027 23:24:04 +0100",
-    "summary": "Dix-sept départements sont placés en vigilance orange, voire rouge pour les Landes et la Gironde. Les vents forts sur les Alpes vont augmenter le risque d’avalanches."
+    "title": "Budget 2027 : la France sort de l’impasse budgétaire mais reste dans l’incertitude avant la présidentielle",
+    "link": "https://www.lemonde.fr/politique/article/2027/01/02/budget-2027-la-france-sort-de-l-impasse-budgetaire-mais-reste-dans-l-incertitude-avant-la-presidentielle_6827444_823448.html",
+    "date": "Sat, 02 Jan 2027 05:30:12 +0100",
+    "summary": "Le premier ministre, Sébastien Lecornu, est parvenu à faire passer son budget grâce à un compromis qui repose en partie sur sa rétractibilité, mais qui nuit également à sa crédibilité sur les marchés."
+  },
+  {
+    "id": "34a8cb8f2f558de1df618db66905721c",
+    "source": "Le Monde",
+    "title": "A Salindres, l’usine chimique Solvay, fermée en 2025, continue de polluer massivement les eaux aux PFAS",
+    "link": "https://www.lemonde.fr/planete/article/2027/01/02/a-salindres-l-usine-chimique-solvay-fermee-en-2025-continue-de-polluer-massivement-les-eaux-aux-pfas_6827446_3244.html",
+    "date": "Sat, 02 Jan 2027 06:00:11 +0100",
+    "summary": "Le géant de la chimie renâcle, pour des raisons de coût, à appliquer les mesures prescrites par l’Etat visant à mettre fin à ses rejets illégaux sur son site du Gard. Selon les informations du « Monde », des enquêtes ont été ouvertes par la justice."
   },
   {
     "id": "1b2578c1a4308d10ac32b407824bc4d0",
@@ -104,28 +120,12 @@
     "summary": "Au cours des trois derniers jours de l’année 2026, « Le Monde » a sillonné les rues de la capitale ukrainienne, en guerre depuis près de cinq ans. Rencontre avec des habitants d’une ville plongée dans le noir, à la suite des intenses bombardements russes qui ont précédé la trêve du Nouvel An."
   },
   {
-    "id": "32a6159bed213568b9b7ca319e06d8be",
+    "id": "b2aab41008d6e7486a096728398d65eb",
     "source": "Le Monde",
-    "title": "L’élection controversée d’Israël au conseil d’administration de l’Unicef",
-    "link": "https://www.lemonde.fr/international/article/2027/01/01/l-election-controversee-d-israel-au-conseil-d-administration-de-l-unicef_6827338_3210.html",
-    "date": "Fri, 01 Jan 2027 20:07:49 +0100",
-    "summary": "L’Etat hébreu siège, à partir du 1ᵉʳ janvier et pour une durée d’un an, au conseil d’administration de l’agence onusienne. Une participation qui suscite la polémique pour un pays dont les opérations militaires ont coûté la vie à plus de 22 050 enfants à Gaza depuis le massacre du 7-Octobre."
-  },
-  {
-    "id": "a8a718faebceccf2faf38a50b63ea150",
-    "source": "Le Monde",
-    "title": "Le Cachemire indien sous le choc des avalanches les plus meurtrières survenues en vingt ans",
-    "link": "https://www.lemonde.fr/planete/article/2027/01/01/le-cachemire-indien-sous-le-choc-des-avalanches-les-plus-meurtrieres-survenues-en-vingt-ans_6827335_3244.html",
-    "date": "Fri, 01 Jan 2027 19:19:16 +0100",
-    "summary": "Plusieurs villages isolés ont été frappés par une série d’avalanches ces derniers jours dans la vallée de Gurez, faisant au moins 72 morts. La région himalayenne connaît depuis le 25 décembre sa pire tempête hivernale depuis plus d’un demi-siècle."
-  },
-  {
-    "id": "3a1a2892f96855671c0c23a42fdb9b18",
-    "source": "Le Monde",
-    "title": "Un apéro avec Sabrina Ouazani : « Je me suis toujours battue pour sortir des cases »",
-    "link": "https://www.lemonde.fr/m-perso/article/2027/01/01/un-apero-avec-sabrina-ouazani-je-me-suis-toujours-battue-pour-sortir-des-cases_6827330_4497916.html",
-    "date": "Fri, 01 Jan 2027 18:00:06 +0100",
-    "summary": "Chaque semaine, « L’Epoque » paie son coup. L’actrice originaire de La Courneuve, en Seine-Saint-Denis, revient sur son riche parcours depuis le début de sa carrière, à 13 ans. La prochaine étape : une pièce, « Hier encore », au théâtre dès le 28 janvier."
+    "title": "Pourquoi les cours des cryptomonnaies ont plongé en 2026",
+    "link": "https://www.lemonde.fr/economie/article/2027/01/02/pourquoi-les-cours-des-cryptomonnaies-ont-plonge-en-2026_6827455_3234.html",
+    "date": "Sat, 02 Jan 2027 06:30:04 +0100",
+    "summary": "Inquiétudes autour du chiffrement cryptographique, échec de la dérégulation américaine, concurrence de l’intelligence artificielle et scandales de piratage ont fait chuter la valeur des jetons numériques. Alors même qu’ils n’avaient cessé de battre des records en 2025."
   },
   {
     "id": "28d632a8030c7ecc975c7ca05bad63a0",
@@ -136,28 +136,20 @@
     "summary": "« Il y avait entre 20 et 30 drones aériens, sur lesquels nous étions en train de travailler. Et pour les drones navals, autour de 50 », a affirmé le capitaine Lazaro Hernandez Gomez, directeur de l’entreprise militaire industrielle Granma."
   },
   {
+    "id": "c03afeec310478b7b822756501febbdd",
+    "source": "Le Monde",
+    "title": "Que faire, que voir, où aller ? L’agenda culturel et lifestyle à partir du 2 janvier",
+    "link": "https://www.lemonde.fr/m-styles/article/2027/01/02/que-faire-que-voir-ou-aller-l-agenda-culturel-et-lifestyle-a-partir-du-2-janvier_6827447_4497319.html",
+    "date": "Sat, 02 Jan 2027 06:00:12 +0100",
+    "summary": "Chaque samedi, « Le Goût du Monde » vous propose sa sélection de rendez-vous et d’adresses, à Paris et partout en France. Cette semaine, une boutique éphémère de l’enseigne de luxe Mytheresa à Courchevel, une exposition mêlant des œuvres textiles de l’artiste belge Edith Dekyndt et des pièces du couturier Cristóbal Balenciaga à Bruxelles ou encore un festial consacré aux boissons sans alcool à Paris."
+  },
+  {
     "id": "79995ea71f616ca10ff4b4ea8d7a7c78",
     "source": "Le Monde",
     "title": "« Devant les lions de la grotte Chauvet, bouleversé, je tombe accroupi » : le jour où Jamy a pleuré de joie",
     "link": "https://www.lemonde.fr/intimites/article/2027/01/01/devant-les-lions-de-la-grotte-chauvet-bouleverse-je-tombe-accroupi-le-jour-ou-jamy-a-pleure-de-joie_6827329_6190330.html",
     "date": "Fri, 01 Jan 2027 18:00:05 +0100",
     "summary": "« Larmes heureuses ». Dans l’enfance ou à l’âge adulte, un petit bonheur du quotidien ou une joie plus profonde les a submergés. Jamy Pruvot, 68 ans, illustrateur à La Ville-aux-Dames, en Indre-et-Loire, se rappelle son « choc émotionnel » face à des peintures préhistoriques."
-  },
-  {
-    "id": "5d768b6e2e693f7ca514ad230c3bf003",
-    "source": "Le Monde",
-    "title": "Entre spas pour chevaux et toboggan de mille mètres, la ville de Kisvarda est devenue l’emblème de la corruption jusqu’à l’absurde des années Orban en Hongrie",
-    "link": "https://www.lemonde.fr/international/article/2027/01/01/entre-spas-pour-chevaux-et-toboggan-de-mille-metres-la-ville-de-kisvarda-est-devenue-l-embleme-de-la-corruption-jusqu-a-l-absurde-des-annees-orban-en-hongrie_6827316_3211.html",
-    "date": "Fri, 01 Jan 2027 18:56:25 +0100",
-    "summary": "Une luxueuse maison de retraite sans retraités, des écuries sans chevaux, une académie de tennis délaissée… Les infrastructures de la ville en disent long sur un régime qui se serait servi de l’argent public et des subventions européennes pour construire des complexes sans usage et démesurés dans le but d’enrichir quelques personnes."
-  },
-  {
-    "id": "f23a19053da1fb16a3b2863186c3fccf",
-    "source": "Le Monde",
-    "title": "Les 15 photos de science les plus marquantes de l’année 2026",
-    "link": "https://www.lemonde.fr/sciences/article/2027/01/01/les-15-photos-de-science-les-plus-marquantes-de-l-annee-2026_6827331_1650684.html",
-    "date": "Fri, 01 Jan 2027 18:00:03 +0100",
-    "summary": "La rédaction Science & Médecine du « Monde » a retenu pour vous les clichés marquants qui ont jalonné une année riche dans de nombreux domaines scientifiques."
   },
   {
     "id": "98c5d7cee383deb518ae69c024ca2401",
@@ -168,36 +160,100 @@
     "summary": "« La peur du déclassement français » (8/10). L’impuissance de l’action publique s’est imposée dans le débat public jusqu’à devenir l’un des thèmes centraux de la campagne présidentielle de 2027. Mais si le constat fait consensus, encore faut-il interroger la réalité de cette défaillance supposée de l’Etat."
   },
   {
-    "id": "f814536460432fd12127b806c8b734a2",
+    "id": "5d768b6e2e693f7ca514ad230c3bf003",
     "source": "Le Monde",
-    "title": "Au Zimbabwe, le pari risqué de la transformation locale de lithium",
-    "link": "https://www.lemonde.fr/afrique/article/2027/01/01/au-zimbabwe-le-pari-risque-de-la-transformation-locale-de-lithium_6827319_3212.html",
-    "date": "Fri, 01 Jan 2027 16:58:04 +0100",
-    "summary": "L’embargo zimbabwéen sur les exportations de concentré de lithium entre en vigueur le 1ᵉʳ janvier. Alors qu’il est destiné à inciter les industriels à produire du sulfate de lithium, davantage valorisé, ces derniers, pour la plupart, n’en ont pas encore les moyens. Pour éviter l’impasse, l’Etat zimbabwéen devrait accorder des dérogations et taxer davantage les exportations."
+    "title": "Entre spas pour chevaux et toboggan de mille mètres, la ville de Kisvarda est devenue l’emblème de la corruption jusqu’à l’absurde des années Orban en Hongrie",
+    "link": "https://www.lemonde.fr/international/article/2027/01/01/entre-spas-pour-chevaux-et-toboggan-de-mille-metres-la-ville-de-kisvarda-est-devenue-l-embleme-de-la-corruption-jusqu-a-l-absurde-des-annees-orban-en-hongrie_6827316_3211.html",
+    "date": "Fri, 01 Jan 2027 18:56:25 +0100",
+    "summary": "Une luxueuse maison de retraite sans retraités, des écuries sans chevaux, une académie de tennis délaissée… Les infrastructures de la ville en disent long sur un régime qui se serait servi de l’argent public et des subventions européennes pour construire des complexes sans usage et démesurés dans le but d’enrichir quelques personnes."
   },
   {
-    "id": "5da2c1b4673bfcce8c4e96db3f3c2b93",
+    "id": "3a1a2892f96855671c0c23a42fdb9b18",
     "source": "Le Monde",
-    "title": "Louie Pérez, cofondateur du groupe Los Lobos et auteur du tube « La Bamba », est mort",
-    "link": "https://www.lemonde.fr/culture/article/2027/01/01/louie-perez-cofondateur-du-groupe-los-lobos-et-auteur-du-tube-la-bamba-est-mort_6827342_3246.html",
-    "date": "Fri, 01 Jan 2027 21:35:02 +0100",
-    "summary": "Los Lobos a atteint la célébrité mondiale à la fin des années 1980, notamment grâce à ce morceau, reprise entraînante d’une chanson traditionnelle mexicaine qui a fait danser plusieurs générations."
+    "title": "Un apéro avec Sabrina Ouazani : « Je me suis toujours battue pour sortir des cases »",
+    "link": "https://www.lemonde.fr/m-perso/article/2027/01/01/un-apero-avec-sabrina-ouazani-je-me-suis-toujours-battue-pour-sortir-des-cases_6827330_4497916.html",
+    "date": "Fri, 01 Jan 2027 18:00:06 +0100",
+    "summary": "Chaque semaine, « L’Epoque » paie son coup. L’actrice originaire de La Courneuve, en Seine-Saint-Denis, revient sur son riche parcours depuis le début de sa carrière, à 13 ans. La prochaine étape : une pièce, « Hier encore », au théâtre dès le 28 janvier."
   },
   {
-    "id": "3dbd6b865fffb8e3319abe079888a33b",
+    "id": "1a6a945f5f4905a9ed205c39de42b359",
     "source": "Le Monde",
-    "title": "Quiz : avez-vous bien suivi l’année sportive 2026 ?",
-    "link": "https://www.lemonde.fr/sport/article/2027/01/01/quiz-avez-vous-bien-suivi-l-annee-sportive-2026_6827323_3242.html",
-    "date": "Fri, 01 Jan 2027 17:00:14 +0100",
-    "summary": "Il n’y a pas que la Coupe du monde de football dans la vie. Trail, handball, lutte, badminton ou encore rugby, testez vos connaissances sur l’année sportive écoulée."
+    "title": "Nos conseils de documentaires à voir en replay : Mory Sacko, la « Justine » de Sade, Marcello Mastroianni…",
+    "link": "https://www.lemonde.fr/culture/article/2027/01/02/nos-conseils-de-documentaires-a-voir-en-replay-mory-sacko-la-justine-de-sade-marcello-mastroianni_6827441_3246.html",
+    "date": "Sat, 02 Jan 2027 05:00:12 +0100",
+    "summary": "La Matinale du Monde vous propose une sélection de programmes à (re)voir en différé. Aujourd’hui, notamment, une relecture post-#MeToo de l’œuvre du marquis de Sade."
   },
   {
-    "id": "b6a099195e3ee151fcd195b8ddbeff66",
+    "id": "a8a718faebceccf2faf38a50b63ea150",
     "source": "Le Monde",
-    "title": "Le réalisateur Romolo Guerrieri, artisan majeur du cinéma de genre italien, est mort",
-    "link": "https://www.lemonde.fr/disparitions/article/2027/01/01/le-realisateur-romolo-guerrieri-artisan-majeur-du-cinema-de-genre-italien-est-mort_6827339_3382.html",
-    "date": "Fri, 01 Jan 2027 20:41:31 +0100",
-    "summary": "Entre 1961 et 1984, le cinéaste romain avait signé plus d’une quinzaine de westerns, « giallo » et films policiers. Il s’est éteint le 31 décembre 2026, à l’âge de 95 ans."
+    "title": "Le Cachemire indien sous le choc des avalanches les plus meurtrières survenues en vingt ans",
+    "link": "https://www.lemonde.fr/planete/article/2027/01/01/le-cachemire-indien-sous-le-choc-des-avalanches-les-plus-meurtrieres-survenues-en-vingt-ans_6827335_3244.html",
+    "date": "Fri, 01 Jan 2027 19:19:16 +0100",
+    "summary": "Plusieurs villages isolés ont été frappés par une série d’avalanches ces derniers jours dans la vallée de Gurez, faisant au moins 72 morts. La région himalayenne connaît depuis le 25 décembre sa pire tempête hivernale depuis plus d’un demi-siècle."
+  },
+  {
+    "id": "32a6159bed213568b9b7ca319e06d8be",
+    "source": "Le Monde",
+    "title": "L’élection controversée d’Israël au conseil d’administration de l’Unicef",
+    "link": "https://www.lemonde.fr/international/article/2027/01/01/l-election-controversee-d-israel-au-conseil-d-administration-de-l-unicef_6827338_3210.html",
+    "date": "Fri, 01 Jan 2027 20:07:49 +0100",
+    "summary": "L’Etat hébreu siège, à partir du 1ᵉʳ janvier et pour une durée d’un an, au conseil d’administration de l’agence onusienne. Une participation qui suscite la polémique pour un pays dont les opérations militaires ont coûté la vie à plus de 22 050 enfants à Gaza depuis le massacre du 7-Octobre."
+  },
+  {
+    "id": "03a1163d90d5a7724e7ebee493490d37",
+    "source": "Libération",
+    "title": "«Le risque de cancer augmente dès un verre par jour» : pourquoi l’alcool est dangereux même à faible dose",
+    "link": "https://www.liberation.fr/societe/sante/le-risque-de-cancer-augmente-des-un-verre-par-jour-pourquoi-lalcool-est-dangereux-meme-a-faible-dose-20270102_OCIK3FLEJNDGZNL5E22YSXNAJI/",
+    "date": "Sat, 02 Jan 2027 07:30:00 +0000",
+    "summary": "La consommation de vin, de bière ou de spiritueux est appelée à baisser pendant le Dry January. Une campagne de prévention utile car l’alcool est responsable chaque année en France de plus de 20 000 nouveaux cas de cancers du sein, du foie, de la bouche ou du côlon."
+  },
+  {
+    "id": "e8a9a0c7c25c7eb629634911a9a94a0a",
+    "source": "Libération",
+    "title": "EN DIRECT – Guerre au Moyen-Orient : les Etats-Unis et Israël bombardent massivement l’Iran, Téhéran riposte",
+    "link": "https://www.liberation.fr/international/moyen-orient/en-direct-guerre-au-moyen-orient-les-etats-unis-et-israel-bombardent-massivement-liran-teheran-riposte-20270102_DTL4JDROVNC6LFHZ24DVZUKLXQ/",
+    "date": "Sat, 02 Jan 2027 07:20:03 +0000",
+    "summary": "Trump et Eisenkot ont lancé ce samedi 2 janvier une nouvelle série de bombardements d’envergure contre Téhéran. L’Iran, qui a riposté contre plusieurs pays de la région, promet de «mettre à genoux» ses ennemis."
+  },
+  {
+    "id": "099124ecd4c786b961fea4d23bdb79d8",
+    "source": "Libération",
+    "title": "2026, une année électrique pour les ventes de voitures",
+    "link": "https://www.liberation.fr/economie/transports/2026-une-annee-electrique-pour-les-ventes-de-voitures-20270102_LWGJVXH3ONDDFABKO2ZOUUXW6Q/",
+    "date": "Sat, 02 Jan 2027 07:00:00 +0000",
+    "summary": "En raison de la situation au Moyen-Orient et de l’explosion des prix du carburant, les véhicules 100 % électriques ont cartonné l’an dernier, représentant plus de la moitié des achats des particuliers en fin d’année. La dynamique pourrait affecter le résultat de la prochaine présidentielle."
+  },
+  {
+    "id": "112db626ed53bde6050aa2122ee2f46c",
+    "source": "Libération",
+    "title": "Dry January 2027 : le gouvernement toujours aux abonnés absents",
+    "link": "https://www.liberation.fr/lifestyle/gastronomie/dry-january-2027-le-gouvernement-toujours-aux-abonnes-absents-20270102_LXYFAYAA7FESHE5ALIK6AZ44AM/",
+    "date": "Sat, 02 Jan 2027 06:40:00 +0000",
+    "summary": "Cette année encore, la campagne qui appelle à faire une pause dans la consommation d’alcool ne bénéficie d’aucun soutien institutionnel. Faire de la prévention n’est pourtant pas incompatible avec un soutien à la filière viticole en crise."
+  },
+  {
+    "id": "150efba61aeecc7daa85941afe3b0da2",
+    "source": "Libération",
+    "title": "Comment les votes des députés démontrent qu’il existe bien, depuis 2024, une majorité à l’Assemblée",
+    "link": "https://www.liberation.fr/politique/comment-les-votes-des-deputes-demontrent-quil-existe-bien-depuis-2024-une-majorite-a-lassemblee-20270102_6PM6PXOCI5EITLSGI7PLX3ZZSQ/",
+    "date": "Sat, 02 Jan 2027 06:14:00 +0000",
+    "summary": "Si la vie de la Chambre basse est bien chaotique depuis la dissolution, la distribution des votes de ses membres, analysée par «Libération», montre une polarisation considérable entre d’un côté la gauche, et de l’autre, bien plus loin à droite, le bloc central et le RN."
+  },
+  {
+    "id": "c29b8d900a7474dccc341cf6d3bde981",
+    "source": "Libération",
+    "title": "Au Congrès, les démocrates prêts à sortir les griffes contre l’administration Trump",
+    "link": "https://www.liberation.fr/international/amerique/au-congres-les-democrates-prets-a-sortir-les-griffes-contre-ladministration-trump-20270102_7Q3QGABFPJDBTMYS26SPFKCX6Y/",
+    "date": "Sat, 02 Jan 2027 05:00:00 +0000",
+    "summary": "Forts de leur majorité dans les deux chambres, les démocrates préparent une vaste offensive parlementaire pour enquêter sur les conflits d’intérêts et les abus de pouvoir du gouvernement Maga. La Maison Blanche organise déjà sa riposte."
+  },
+  {
+    "id": "243276354463246a88da93f379f3cbd2",
+    "source": "Libération",
+    "title": "Les États-Unis et Israël ont à nouveau frappé l’Iran dans la nuit de vendredi à samedi",
+    "link": "https://www.liberation.fr/international/moyen-orient/les-etats-unis-et-israel-ont-a-nouveau-frappe-liran-dans-la-nuit-de-vendredi-a-samedi-20270102_JDKQYVSJYFAG3PU4LX7BPZWMSE/",
+    "date": "Sat, 02 Jan 2027 01:31:20 +0000",
+    "summary": "Donald Trump a confirmé que son pays avait ciblé Téhéran, qualifiant l’attaque de «rarement vue dans l’ère militaire moderne», et menaçant d’«anéantir» le secteur énergétique iranien en cas de riposte."
   },
   {
     "id": "4e881b19e4686a884d118218e993f976",
@@ -264,60 +320,28 @@
     "summary": "La région connaît depuis le 25 décembre sa pire tempête hivernale du dernier demi-siècle, avec des chutes de neige et des précipitations record. En raison d’une coupure des moyens de communication, les autorités n’ont été informées que quelques jours plus tard de cette catastrophe."
   },
   {
-    "id": "07f96e8f9373452d9296898bb0894963",
-    "source": "Libération",
-    "title": "En librairies : Claire Castillon, Frédérique Berthet, Antoine Hummel, Elisabeth Badinter...",
-    "link": "https://www.liberation.fr/culture/livres/en-librairies-claire-castillon-frederique-berthet-antoine-hummel-elisabeth-badinter-20270101_YPC43COATZBAJDK7G2MX4UXFQ4/",
-    "date": "Fri, 01 Jan 2027 17:47:24 +0000",
-    "summary": "Au menu cette semaine, des portraits de femmes, Satie, la Chine et le Vercors."
+    "id": "57b411f9e23540e48360100c20057a40",
+    "source": "Reporterre",
+    "title": "L'amitié, une « ressource contre le désastre ». Quatre livres pour explorer cette utopie concrète",
+    "link": "https://reporterre.net/L-amitie-une-ressource-contre-le-desastre-Quatre-livres-pour-explorer-cette-utopie",
+    "date": "2027-01-02T06:10:00Z",
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/amitie-c941f.jpg?1798870211\" width=\"700\" />\n<p>Le récit d'une rencontre inattendue dans le Cotentin, une enquête sur la puissance de l'amitié ou un plaidoyer pour en faire une question politique : notre sélection de livres sur ce sentiment émancipateur qui fascine de plus en plus. <br class=\"autobr\" /> Voici venue la nouvelle année. La fête est terminée, mais pourquoi ne pas décider de la poursuivre, avec les ami<span>·</span>es, au fil des mois<small class=\"fine d-inline\"> </small>? Heureux moments, qui n'ont rien d'anodin : selon plusieurs livres récents, l'amitié est essentielle pour vivre mieux, se (…)</p>\n\n            <a href=\"https://reporterre.net/L-amitie-une-ressource-contre-le-desastre-Quatre-livres-pour-explorer-cette-utopie?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Autres-infos\" rel=\"directory\">Info</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Selection-culturelle\" rel=\"tag\">Sélection culturelle</a>"
   },
   {
-    "id": "97de63ce99a5adc60c54b887be243e7a",
-    "source": "Libération",
-    "title": "Tempête Eric, morts à Gaza, explosion d’un feu de joie… L’actu de ce vendredi 1er janvier",
-    "link": "https://www.liberation.fr/international/europe/tempete-eric-morts-a-gaza-explosion-dun-feu-de-joie-lactu-de-ce-vendredi-1er-janvier-20270101_JCPWX4K3GNBFHGFIGUL4LECKOM/",
-    "date": "Fri, 01 Jan 2027 17:32:06 +0000",
-    "summary": "La rédaction de «Libération» récapitule les principales actualités de la journée de vendredi."
+    "id": "ebab72201b81dd22a0d8757f515a6d7b",
+    "source": "Reporterre",
+    "title": "Vivre à 15° C sans avoir froid : comment ces habitants parviennent à réduire leur facture énergétique",
+    "link": "https://reporterre.net/Vivre-a-15o-C-sans-avoir-froid-comment-ces-habitants-parviennent-a-reduire-leur-facture",
+    "date": "2027-01-02T06:05:00Z",
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/20261210_reporterre_slow_heat_0248-2-4a29c.jpg?1798869909\" width=\"700\" />\n<p>Plutôt que de réchauffer l'air de manière souvent inefficace, des volontaires se sont mis en quête d'une sobriété choisie plus que subie. <br class=\"autobr\" />\nBalzac (Charente), reportage <br class=\"autobr\" />\nQuelques bûches craquent dans sa cheminée à foyer ouvert. Un luxe que Dominique Lorent ne s'offre que lorsqu'il reçoit des invités. L'atmosphère devient plus chaleureuse autour de la table basse, mais pas beaucoup plus chaude. Le rendement énergétique de sa cheminée est trop faible pour chauffer une pièce, même si elle fait (…)</p>\n\n            <a href=\"https://reporterre.net/Vivre-a-15o-C-sans-avoir-froid-comment-ces-habitants-parviennent-a-reduire-leur-facture?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Reportage\" rel=\"directory\">Reportage</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Energie\" rel=\"tag\">Énergie</a>\n            , \n                <a href=\"https://reporterre.net/Alternatives\" rel=\"tag\">Alternatives</a>\n            , \n                <a href=\"https://reporterre.net/Social\" rel=\"tag\">Social</a>"
   },
   {
-    "id": "3d0386e44a4a19cf0ed5713e941ad473",
-    "source": "Libération",
-    "title": "Santé, salaire, immigration, relations internationales… Le plan de bataille des démocrates au Congrès",
-    "link": "https://www.liberation.fr/international/amerique/sante-salaire-immigration-relations-internationales-le-plan-de-bataille-des-democrates-au-congres-20270101_TR2WQUV76NGAJCKSPLU4ZOSFNI/",
-    "date": "Fri, 01 Jan 2027 17:31:50 +0000",
-    "summary": "Pressé par son aile gauche et contraint de composer avec Donald Trump, le parti veut faire du quotidien des Américains le moteur de son action politique. Un test grandeur nature pour préparer la reconquête de la Maison Blanche en 2028."
-  },
-  {
-    "id": "1d1acf717fffb366a0cc465bd6033e72",
-    "source": "Libération",
-    "title": "Bombardements des Etats-Unis sur La Havane : Cuba reconnaît la fabrication de drones «défensifs» dans les installations touchées",
-    "link": "https://www.liberation.fr/international/amerique/bombardements-des-etats-unis-sur-la-havane-cuba-reconnait-la-fabrication-de-drones-defensifs-dans-les-installations-touchees-20270101_5VHIQOAAFBCSHKIAYV2MO5LO3U/",
-    "date": "Fri, 01 Jan 2027 17:22:10 +0000",
-    "summary": "Lors d’une visite ouverte à la presse d’un entrepôt frappé par Washington, un militaire cubain a expliqué ce vendredi que son pays y fabriquait des engins «aériens» et «navals» à vocation uniquement «défensive»."
-  },
-  {
-    "id": "12bc596c5d03593678c6e62e57f7207a",
-    "source": "Libération",
-    "title": "Reculs de l’accès au soins : l’inventaire à la Prévert de l’assurance maladie",
-    "link": "https://www.liberation.fr/societe/sante/reculs-de-lacces-au-soins-linventaire-a-la-prevert-de-lassurance-maladie-20270101_S33656IUCZDYLMESMUQB7DCZHM/",
-    "date": "Fri, 01 Jan 2027 17:10:14 +0000",
-    "summary": "Christian Lehmann est médecin et écrivain. Pour «Libération», il tient la chronique d’une société touchée par les crises sanitaires et du service public."
-  },
-  {
-    "id": "7d935627e4f27f05a10b03ce1533c4d1",
-    "source": "Libération",
-    "title": "Piratage d’un site de voyeurs et d’un «Tinder pour nazis» : une Allemande déguisée en Power Ranger revendique des cyberattaques éthiques",
-    "link": "https://www.liberation.fr/economie/economie-numerique/piratage-dun-site-de-voyeurs-et-dun-tinder-pour-nazis-une-allemande-deguisee-en-power-ranger-revendique-des-cyberattaques-ethiques-20270101_SJECK7DFQNEIDPOESRXGYNU4UQ/",
-    "date": "Fri, 01 Jan 2027 16:57:00 +0000",
-    "summary": "Celle qui se fait appeler Martha Root a révélé mercredi avoir fait tomber une plateforme où s’échangeaient des vidéos volées de femmes. L’an passé, elle s’en était pris à des sites de suprémacistes blancs."
-  },
-  {
-    "id": "fed1cb3535b464ab83ea0f637bc25c8c",
-    "source": "Libération",
-    "title": "A l’aube d’une année cruciale, le président taïwanais tente une mise au point et des rappels à Donald Trump et Xi Jinping",
-    "link": "https://www.liberation.fr/international/asie-pacifique/a-laube-dune-annee-cruciale-le-president-taiwanais-tente-une-mise-au-point-et-des-rappels-a-donald-trump-et-xi-jinping-20270101_44HQOPVWJFF4XLJWCTOWZZAC44/",
-    "date": "Fri, 01 Jan 2027 16:40:24 +0000",
-    "summary": "Lors de son discours du nouvel an, ce vendredi 1er janvier, William Lai a souligné pourquoi la démocratie taïwanaise ne pouvait être assimilée à la Chine populaire et rappelé combien 2027 sera déterminante pour l’avenir de la région."
+    "id": "0f090a6e086b6e0ce3088cdec1655720",
+    "source": "Reporterre",
+    "title": "« Je n'ai pas osé lui dire au revoir » : Nelly et Fanny, l'amitié contre la fabrique des cancers",
+    "link": "https://reporterre.net/Je-n-ai-pas-ose-lui-dire-au-revoir-Nelly-et-Fanny-l-amitie-contre-la-fabrique-des-cancers",
+    "date": "2027-01-02T06:00:00Z",
+    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/assemblee_v2-2d282.jpg?1798869731\" width=\"700\" />\n<p>Reporterre raconte des histoires d'amour et d'amitié qui se sont épanouies grâce à des luttes écologistes. Aujourd'hui, Fanny, qui s'est battue avec Nelly pour qu'un registre national des cancers soit enfin créé en France, jusqu'à la mort de cette dernière. <br class=\"autobr\" /> Fanny — La première fois qu'on s'est vues, c'était en mars 2023, lors de la convention de l'association Jeune & Rose, qui réunit ses ambassadrices une fois par an, à Bordeaux. On était à la même table. Des professionnels (…)</p>\n\n            <a href=\"https://reporterre.net/Je-n-ai-pas-ose-lui-dire-au-revoir-Nelly-et-Fanny-l-amitie-contre-la-fabrique-des-cancers?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Autres-infos\" rel=\"directory\">Info</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Luttes\" rel=\"tag\">Luttes</a>\n            , \n                <a href=\"https://reporterre.net/Sante\" rel=\"tag\">Santé</a>"
   },
   {
     "id": "4902bf3ccaa51279de26fa8b793603c5",
@@ -416,147 +440,123 @@
     "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/myriam_goujjane_co-presidente_d_acid_vitry_a_mobilisee_les_vitriots_contre_thermo-sur-seine._c_remi-kenzo_pages___reporterre-d009e.jpg?1798729579\" width=\"700\" />\n<p>À Vitry-sur-Seine, une majorité écrasante de votants s'est opposés au plus grand incinérateur de France. Cette victoire donne de l'espoir à la coalition contre cette filière, accusée de renforcer la pollution et les inégalités. <br class=\"autobr\" /> «<small class=\"fine d-inline\"> </small>L'injustice environnementale fera tomber Thermo-Sur-Seine<small class=\"fine d-inline\"> </small>», prédit François Vasquez. Depuis Montpellier, il observe avec attention ce qui se passe plus au nord, dans la banlieue parisienne, espérant un effet domino. Comme lui, l'ensemble des activistes (…)</p>\n\n            <a href=\"https://reporterre.net/Paris-nous-prend-pour-sa-poubelle-une-banlieue-rejette-massivement-le-plus-grand?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Enquete\" rel=\"directory\">Enquête</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Pollutions\" rel=\"tag\">Pollutions</a>\n            , \n                <a href=\"https://reporterre.net/Sante\" rel=\"tag\">Santé</a>"
   },
   {
-    "id": "c6cee084d89e3c3a111229e5e35993f1",
-    "source": "Reporterre",
-    "title": "« C'est du bio qui n'en est pas » : 9 produits importés placés sous surveillance renforcée",
-    "link": "https://reporterre.net/C-est-du-bio-qui-n-en-est-pas-9-produits-importes-places-sous-surveillance-renforcee",
-    "date": "2026-12-31T14:33:05Z",
-    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"466\" src=\"https://reporterre.net/local/cache-vignettes/L700xH466/biofraude-2-c20a1.jpg?1798727594\" width=\"700\" />\n<p>La Commission européenne a annoncé un renforcement des contrôles sur les produits bio où ont été repérés de nombreux manquements. Ceux-ci proviennent notamment du Pérou et de Chine. Ces fraudes ne sont toutefois pas une raison de se détourner du bio. <br class=\"autobr\" /> Peut-on continuer à acheter les yeux fermés du thé bio chinois et des bananes bio du Pérou<small class=\"fine d-inline\"> </small>? La question se pose, alors que la Commission européenne a placé ces aliments sur une liste de produits bio «<small class=\"fine d-inline\"> </small>à haut risque<small class=\"fine d-inline\"> </small>», pour lesquels elle (…)</p>\n\n            <a href=\"https://reporterre.net/C-est-du-bio-qui-n-en-est-pas-9-produits-importes-places-sous-surveillance-renforcee?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Autres-infos\" rel=\"directory\">Info</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Agriculture\" rel=\"tag\">Agriculture</a>\n            , \n                <a href=\"https://reporterre.net/Alimentation\" rel=\"tag\">Alimentation</a>"
-  },
-  {
-    "id": "970272b7a614260870682a8612dcfab4",
-    "source": "Reporterre",
-    "title": "« Un site stratégique pour la France » : cette usine d'armement veut s'agrandir en dépit d'alertes écologiques",
-    "link": "https://reporterre.net/Un-site-strategique-pour-la-France-cette-usine-d-armement-veut-s-agrandir-en-depit-d",
-    "date": "2026-12-31T14:18:07Z",
-    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/phoo-c9cb3.jpg?1798726692\" width=\"700\" />\n<p>Dans le Finistère, une usine de poudre pour munitions veut augmenter sa production au nom de la souveraineté militaire. Au risque de réchauffer et de polluer la rivière où elle prélève son eau et malgré de multiples alertes écologiques. <br class=\"autobr\" />\nPont-de-Buis-lès-Quimerch (Finistère), reportage <br class=\"autobr\" />\nAu fond du vallon de la petite commune de 3 663 habitants de Pont-de-Buis-lès-Quimerch, la rivière Douffine retrouve un peu de flot. «<small class=\"fine d-inline\"> </small>Cet été, elle était réduite à ça de large<small class=\"fine d-inline\"> </small>!<small class=\"fine d-inline\"> </small>» raconte Nicolas Forray, (…)</p>\n\n            <a href=\"https://reporterre.net/Un-site-strategique-pour-la-France-cette-usine-d-armement-veut-s-agrandir-en-depit-d?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Autres-infos\" rel=\"directory\">Info</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Pollutions\" rel=\"tag\">Pollutions</a>\n            , \n                <a href=\"https://reporterre.net/Armee\" rel=\"tag\">Guerres et Armées</a>"
-  },
-  {
-    "id": "2ea95dc6f4d818b92ed37db315526a3c",
-    "source": "Reporterre",
-    "title": "Des oiseaux sur nos futurs billets : « Le symbole est beau, mais la réalité est préoccupante »",
-    "link": "https://reporterre.net/L-Europe-celebre-les-oiseaux-sur-ses-billets-mais-fragilise-les-politiques-qui-les",
-    "date": "2026-12-31T13:56:15Z",
-    "summary": "<img alt=\"\" class=\"spip_logo\" height=\"467\" src=\"https://reporterre.net/local/cache-vignettes/L700xH467/oiseaux-74f46.jpg?1798725378\" width=\"700\" />\n<p>Au grand dam de l'extrême droite, les oiseaux du Vieux Continent ont été choisis comme mascotte de nouveaux billets en euros. Reste pour l'Union Européenne à agir pour protéger leurs écosystèmes. <br class=\"autobr\" /> Pour 385 euros, vous pourrez bientôt vous offrir une petite collection ornithologique. Un tichodrome échelette, un martin-pêcheur, un guêpier d'Europe, une cigogne blanche, une avocette élégante et un fou de Bassan. Le tout sans jumelles, sans se lever aux aurores, ni se geler les miches dans un (…)</p>\n\n            <a href=\"https://reporterre.net/L-Europe-celebre-les-oiseaux-sur-ses-billets-mais-fragilise-les-politiques-qui-les?utm_source=RSS&amp;utm_medium=RSS\">Lire la suite</a>\n            \n            -\n                <a href=\"https://reporterre.net/Autres-infos\" rel=\"directory\">Info</a>\n            \n            \n            / \n                <a href=\"https://reporterre.net/Nature\" rel=\"tag\">Nature</a>\n            , \n                <a href=\"https://reporterre.net/Europe\" rel=\"tag\">Europe</a>"
-  },
-  {
-    "id": "713ca5f05083d006c94bc4f053e0783c",
+    "id": "c980160f4c7238e94e89386f13f974ea",
     "source": "BFMTV",
-    "title": "Guerre au Moyen-Orient : les États-Unis et Israël frappent l'Iran selon des médias américains",
-    "link": "https://www.bfmtv.com/international/moyen-orient/iran/video-guerre-au-moyen-orient-les-etats-unis-et-israel-frappent-l-iran-selon-des-medias-americains_VN-202701010387.html",
-    "date": "Fri, 01 Jan 2027 23:16:09 GMT",
-    "summary": "Selon plusieurs médias américains, dont le New York Post et Axios, il s’agit d’une opération des forces armées américaines et israéliennes. Ces frappes interviennent après une réunion entre Donald Trump et son équipe de sécurité nationale vendredi, moins de 48 heures avant l’investiture du nouveau Congrès à majorité démocrate - qui souhaite faire pression pour mettre fin à la guerre contre l’Iran.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/dss6atPdeVEAZijpXbzKXWAkMf4=/0x0:1280x720/800x0/images/Guerre-au-Moyen-Orient-les-Etats-Unis-et-Israel-frappent-l-Iran-selon-des-medias-americains-2409578.jpg\" />"
+    "title": "DIRECT. Guerre au Moyen-Orient: l'Iran promet à Israël une réponse \"sans précédent\" après les frappes et jure de \"mettre à genoux\" Donald Trump",
+    "link": "https://www.bfmtv.com/international/moyen-orient/iran/direct-guerre-en-iran-les-etats-unis-et-israel-lancent-de-nouveaux-bombardements-massifs-contre-l-iran_LN-202701020045.html",
+    "date": "Sat, 02 Jan 2027 05:01:38 GMT",
+    "summary": "Les États-Unis et Israël ont frappé l'Iran tôt samedi matin, avec des explosions entendues à Machhad, Téhéran et Ispahan. Donald Trump a confirmé l'opération, de même que l'armée israélienne. Les forces armées iraniennes ont rapidement riposté, indiquant avoir \"tiré sur des cibles\".<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/DgepDhhNu2baO6hmS9bGjKdguYQ=/0x106:2048x1258/800x0/images/Frappe-iranienne-sur-Israel-2409586.jpg\" />"
   },
   {
-    "id": "3b0e18ef17fd10084863a925cc53fff3",
+    "id": "4963c97582e694762b72db8cefccf4a6",
     "source": "BFMTV",
-    "title": "Tempête Éric: 17 départements maintenus en vigilance orange, deux toujours en rouge",
-    "link": "https://www.bfmtv.com/meteo/intemperies/direct-la-tempete-eric-balaye-la-france-64-departements-places-en-vigilance-orange-vent-pluie-inondation-ou-neige-verglas_LN-202701010071.html",
-    "date": "Fri, 01 Jan 2027 05:52:46 GMT",
-    "summary": "La tempête Éric arrive en France ce vendredi 1er janvier, obligeant Météo-France à placer 66 départements en vigilance orange vent, pluie-inondation et neige-verglas dans la journée. Les Landes et la Gironde sont en vigilance rouge pluie. Les forts cumuls de neige aggravent également le risque d'avalanche en montagne.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/qhRloh6cu3prx9LKI7icqYq7bLQ=/0x0:1920x1080/800x0/images/Les-images-des-fortes-vagues-le-1er-janvier-2026-lors-du-passage-de-la-tempete-Eric-dans-le-Finistere-2409424.jpg\" />"
+    "title": "Les routes paralysées dans les Alpes à cause de la neige",
+    "link": "https://www.bfmtv.com/meteo/neige/video-les-routes-paralysees-dans-les-alpes-a-cause-de-la-neige_VN-202701020081.html",
+    "date": "Sat, 02 Jan 2027 07:26:16 GMT",
+    "summary": "Arrivée en France vendredi, la tempête Éric continue de sévir ce samedi, avec notamment deux départements en vigilance rouge pluie-inondation: la Gironde et les Landes. 12 autres départements sont en vigilance orange crues, pluie-inondation, neige-verglas ou avalanches.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/XkHz5VeWFL90plU_MWSbB1UMmjs=/0x0:1280x720/800x0/images/Les-routes-paralysees-dans-les-Alpes-a-cause-de-la-neige-2409611.jpg\" />"
   },
   {
-    "id": "189943e81ea050e028b8820e24e75a37",
+    "id": "40bf414a13357dc93fdd58b41db92f68",
     "source": "BFMTV",
-    "title": "Tempête : 17 departement en orange, 2 en rouge – 01/01",
-    "link": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-tempete-17-departement-en-orange-2-en-rouge-01-01_VN-202701010386.html",
-    "date": "Fri, 01 Jan 2027 22:59:31 GMT",
-    "summary": "Chaque week-end, Julie Hammett  vous accompagne de 21h à 00h dans BFM Grand Soir.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/3PyjHC3STMtMo1Pu-YErinTjTFo=/0x0:1280x720/800x0/images/Tempete-17-departement-en-orange-2-en-rouge-01-01-2409576.jpg\" />"
+    "title": "Moyen-Orient: ce que l'on sait des frappes contre l'Iran lancées par Israël et les États-Unis",
+    "link": "https://www.bfmtv.com/international/moyen-orient/iran/video-moyen-orient-ce-que-l-on-sait-des-frappes-contre-l-iran-lancees-par-israel-et-les-etats-unis_VN-202701020079.html",
+    "date": "Sat, 02 Jan 2027 07:23:46 GMT",
+    "summary": "Les États-Unis et Israël ont frappé l'Iran tôt samedi matin, avec des explosions entendues à Machhad, Téhéran et Ispahan. Donald Trump a confirmé l'opération, de même que l'armée israélienne. Les forces armées iraniennes ont rapidement riposté, indiquant avoir \"tiré sur des cibles\".<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/A_1bHQBH8KwnLnibHwvR-bWNbN0=/0x0:1280x720/800x0/images/Moyen-Orient-ce-que-l-on-sait-des-frappes-contre-l-Iran-lancees-par-Israel-et-les-Etats-Unis-2409610.jpg\" />"
   },
   {
-    "id": "6f1ce81e944a8b24618bfe56d9e43883",
+    "id": "1720ba9eac2633763f7b2c01294784c8",
     "source": "BFMTV",
-    "title": "Guerre en Iran: les États-Unis et Israël ont mené des frappes contre plusieurs cibles du pays",
-    "link": "https://www.bfmtv.com/international/moyen-orient/iran/video-guerre-en-iran-les-etats-unis-et-israel-ont-mene-des-frappes-contre-plusieurs-cibles-du-pays_VN-202701010385.html",
-    "date": "Fri, 01 Jan 2027 22:58:51 GMT",
-    "summary": "Selon plusieurs médias américains, dont le New York Post et Axios, il s'agit d'une opération des forces armées américaines et israéliennes. Ces frappes interviennent après une réunion entre Donald Trump et son équipe de sécurité nationale vendredi, moins de 48 heures avant l'investiture du nouveau Congrès à majorité démocrate - qui souhaite faire pression pour mettre fin à la guerre contre l'Iran.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/oJT_N0l6bwCCtRVKxWC8mFogxgg=/0x0:1280x720/800x0/images/Guerre-en-Iran-les-Etats-Unis-et-Israel-ont-mene-des-frappes-contre-plusieurs-cibles-du-pays-2409575.jpg\" />"
+    "title": "Riposte iranienne: un mort et deux blessés dans la chute de débris à Dubaï",
+    "link": "https://www.bfmtv.com/international/moyen-orient/iran/video-riposte-iranienne-un-mort-et-deux-blesses-dans-la-chute-de-debris-a-dubai_VN-202701020078.html",
+    "date": "Sat, 02 Jan 2027 07:18:13 GMT",
+    "summary": "Un ressortissant indien a été tué et deux personnes ont été blessées à Dubaï par la chute sur un bâtiment de débris provenant d'une interception de la défense aérienne, annonce aujourd'hui l'agence de presse officielle des Émirats arabes unis WAM. L'Iran, attaqué par les États-Unis et Israël, avait annoncé plus tôt avoir visé à l'aide de missiles balistiques et de drones des cibles aux Émirats et dans d'autres pays de la région.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/G4behwP9gTyrojZrJzfLcHBLk28=/0x0:1280x720/800x0/images/Riposte-iranienne-un-mort-et-deux-blesses-dans-la-chute-de-debris-a-Dubai-2409609.jpg\" />"
   },
   {
-    "id": "90db503859f9149709ee14722dbccd84",
+    "id": "0704dc534858b636456996ca39cdd507",
     "source": "BFMTV",
-    "title": "Iran: des explosions entendues à Téhéran et à Machhad",
-    "link": "https://www.bfmtv.com/international/moyen-orient/iran/video-iran-des-explosions-entendues-a-teheran-et-a-machhad_VN-202701010383.html",
-    "date": "Fri, 01 Jan 2027 22:52:08 GMT",
-    "summary": "Une série d'explosions a été entendue dans le centre de Téhéran tôt samedi matin, le souffle des déflagrations faisant trembler les fenêtres des immeubles, a témoigné un journaliste de l'AFP. Trois explosions ont été entendues un peu plus tôt à Machhad, la deuxième ville d'Iran au nord-est du pays, selon l'agence officielle Irna<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/fC7wUjUKiEGDZY0YOj5ubGZDm9k=/0x0:1280x720/800x0/images/Iran-des-explosions-entendues-a-Teheran-et-a-Machhad-2409574.jpg\" />"
+    "title": "Moyen-Orient: retour sur 50 ans de relations conflictuelles entre les États-Unis et l'Iran",
+    "link": "https://www.bfmtv.com/international/moyen-orient/iran/video-moyen-orient-retour-sur-50-ans-de-relations-conflictuelles-entre-les-etats-unis-et-l-iran_VN-202701020065.html",
+    "date": "Sat, 02 Jan 2027 06:18:21 GMT",
+    "summary": "Les États-Unis et Israël ont frappé l'Iran tôt samedi matin, avec des explosions entendues à Machhad, Téhéran et Ispahan. Donald Trump a confirmé l'opération, de même que l'armée israélienne. Les forces armées iraniennes ont rapidement riposté, indiquant avoir \"tiré sur des cibles\".<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/4K0CQ1CDPIK0ypo1T1iIuYfCyBk=/0x0:1280x720/800x0/images/Moyen-Orient-retour-sur-50-ans-de-relations-conflictuelles-entre-les-Etats-Unis-et-l-Iran-2409601.jpg\" />"
   },
   {
-    "id": "110884feb9d5393c5c0b673550e86ba5",
+    "id": "e09ac25a988ad446bca12f0d62a6c699",
     "source": "BFMTV",
-    "title": "Guerre en Iran: les États-Unis et Israël ont mené des frappes contre plusieurs cibles du pays, des explosions entendues à Téhéran et Machhad",
-    "link": "https://www.bfmtv.com/international/moyen-orient/iran/guerre-en-iran-les-etats-unis-et-israel-ont-mene-des-frappes-contre-plusieurs-cibles-du-pays-des-explosions-entendues-a-teheran-et-machhad_AD-202701010380.html",
-    "date": "Fri, 01 Jan 2027 22:49:33 GMT",
-    "summary": "Trois explosions ont secoué samedi 2 janvier Machhad, deuxième ville d'Iran, située dans le nord-est du pays, selon un média d'État.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/p4-2JAFYMbt0yRpER5RKdWnCIng=/0x104:2048x1256/800x0/images/De-la-fumee-s-eleve-apres-les-frappes-americano-israeliennes-sur-Teheran-en-Iran-le-23-mars-2026-2257932.jpg\" />"
+    "title": "DIRECT. Tempête Éric: 13 départements désormais en vigilance orange, fin de la vigilance rouge en Gironde et dans les Landes",
+    "link": "https://www.bfmtv.com/meteo/intemperies/direct-tempete-eric-entre-500-et-700-chutes-d-arbres-sur-le-reseau-ferroviaire-la-circulation-routiere-egalement-perturbee_LN-202701020063.html",
+    "date": "Sat, 02 Jan 2027 06:18:02 GMT",
+    "summary": "Arrivée en France vendredi, la tempête Éric continue de sévir ce samedi, avec notamment deux départements en vigilance rouge pluie-inondation: la Gironde et les Landes. 12 autres départements sont en vigilance orange crues, pluie-inondation, neige-verglas ou avalanches. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/NLWEY6AUTZWt8IaNfE95GhGaKRI=/0x106:2048x1258/800x0/images/Un-arbre-sur-la-route-tempete-Eric-2409602.jpg\" />"
   },
   {
-    "id": "b87905b588bce2d7c56bb2812f8a8680",
+    "id": "c26a06fedf1b80a543d964183038521c",
     "source": "BFMTV",
-    "title": "Lille: les secrets de l’adaptation express d’Ayase Ueda, le monsieur tout-le-monde qui ne devrait pas être là",
-    "link": "https://rmcsport.bfmtv.com/football/clubs/losc-lille/lille-les-secrets-de-l-adaptation-express-d-ayase-ueda-le-monsieur-tout-le-monde-qui-ne-devrait-pas-etre-la_AN-202701020001.html",
-    "date": "Fri, 01 Jan 2027 22:48:57 GMT",
-    "summary": "Recruté par Lille à la fin du mercato estival, Ayase Ueda fait déjà l’unanimité chez les Dogues. Belle surprise du début de saison, l’attaquant japonais reste méconnu du grand public mais signe une adaptation remarquée dans le nord de la France et en Ligue 1. RMC Sport fait les présentations avec, notamment, l’aide de l’un de ceux qui connaissent le mieux le buteur de 28 ans: son agent Yohann Gainche.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/44pXpdoBbps9jugb8kRRX8megyc=/403x172:1747x928/800x0/images/Ayase-Ueda-signe-un-but-avec-Lille-en-Ligue-des-champions-contre-le-Bayern-Munich-le-25-novembre-2026-2404287.jpg\" />"
+    "title": "Moyen-Orient: les États-Unis et Israël lancent de nouveaux bombardements massifs contre l'Iran",
+    "link": "https://www.bfmtv.com/international/moyen-orient/iran/video-moyen-orient-les-etats-unis-et-israel-lancent-de-nouveaux-bombardements-massifs-contre-l-iran_VN-202701020064.html",
+    "date": "Sat, 02 Jan 2027 06:15:14 GMT",
+    "summary": "Les États-Unis et Israël ont frappé l'Iran tôt samedi matin, avec des explosions entendues à Machhad, Téhéran et Ispahan. Donald Trump a confirmé l'opération, de même que l'armée israélienne. Les forces armées iraniennes ont rapidement riposté, indiquant avoir \"tiré sur des cibles\".<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/jB2sXwtitrRh83aQqSsIUrHpULw=/0x0:1280x720/800x0/images/Moyen-Orient-les-Etats-Unis-et-Israel-lancent-de-nouveaux-bombardements-massifs-contre-l-Iran-2409600.jpg\" />"
   },
   {
-    "id": "1c302770eb00f5a3d58882086053ad0b",
+    "id": "81612e98612b676f718a49bde3a48a8e",
     "source": "BFMTV",
-    "title": "Tempête Éric : 12 millions de personnes concernées - 01/01",
-    "link": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-tempete-eric-12-millions-de-personnes-concernees-01-01_VN-202701010382.html",
-    "date": "Fri, 01 Jan 2027 22:36:43 GMT",
-    "summary": "Chaque week-end, Julie Hammett vous accompagne de 21h à 00h dans BFM Grand Soir.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/6brIB1FBtZE-SnX8BJf9YStF8Fo=/0x0:1280x720/800x0/images/Tempete-Eric-12-millions-de-personnes-concernees-01-01-2409572.jpg\" />"
+    "title": "Tempête Éric: le trafic ferroviaire toujours à l'arrêt en Normandie",
+    "link": "https://www.bfmtv.com/meteo/video-tempete-eric-le-trafic-ferroviaire-toujours-a-l-arret-en-normandie_VN-202701020061.html",
+    "date": "Sat, 02 Jan 2027 06:03:54 GMT",
+    "summary": "12 départements sont placés en vigilance orange, ce samedi 2 janvier, et deux en rouge, les Landes et la Gironde, pour pluie inondation. Entre 500 et 700 arbres sont tombés sur les voies ferroviaires selon SNCF réseau. Les trains ont été supprimés dans plusieurs régions, en Bretagne, dans les Pays de la Loire, en Normandie. Et sur les routes aussi les dégâts sont importants.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/gn0LR1W1XDxvQltGkdOtOAuQNtw=/0x0:1280x720/800x0/images/Tempete-Eric-le-trafic-ferroviaire-toujours-a-l-arret-en-Normandie-2409598.jpg\" />"
   },
   {
-    "id": "a9d2145d44e0c275e9b777c27338b26a",
+    "id": "162f964061d5346a1494cf7b047fa322",
     "source": "BFMTV",
-    "title": "Huit personnes blessées dans l'explosion d'un camion en pleine rue à New York",
-    "link": "https://www.bfmtv.com/international/amerique-nord/etats-unis/huit-personnes-blessees-dans-l-explosion-d-un-camion-en-pleine-rue-a-new-york_AD-202701010378.html",
-    "date": "Fri, 01 Jan 2027 22:29:01 GMT",
-    "summary": "Huit personnes ont été blessées à New York vendredi 1er décembre dans l'explosion accidentelle d'un camion, selon les autorités locales.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/2olbOX30u9xihKiod4CafK4aqAY=/0x192:2048x1344/800x0/images/Un-camion-a-explose-sur-la-10e-rue-Est-dans-l-arrondissement-de-Manhattan-a-New-York-le-1er-janvier-2027-2409570.jpg\" />"
+    "title": "Tempête Éric: des records de pluie battus en Gironde",
+    "link": "https://www.bfmtv.com/meteo/video-tempete-eric-des-records-de-pluie-battus-en-gironde_VN-202701020060.html",
+    "date": "Sat, 02 Jan 2027 06:01:07 GMT",
+    "summary": "12 départements sont placés en vigilance orange, ce samedi 2 janvier, et deux en rouge, les Landes et la Gironde, pour pluie inondation.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/zssqJsqQxPcOGkiRoEqCIbaTvvk=/0x0:1280x720/800x0/images/Tempete-Eric-des-records-de-pluie-battus-en-Gironde-2409597.jpg\" />"
   },
   {
-    "id": "22f97e3194ee4f51ddd436d35d8812bd",
+    "id": "93dd701d7583969d34391a3f020da1bc",
     "source": "BFMTV",
-    "title": "Tempête Éric: Sophie Brocas, préfète de la Gironde et de la région Nouvelle-Aquitaine, évoque \"des pluies importantes et continues, qui correspondent à un record centennal\"",
-    "link": "https://www.bfmtv.com/politique/video-tempete-eric-sophie-brocas-prefete-de-la-gironde-et-de-la-region-nouvelle-aquitaine-evoque-des-pluies-importantes-et-continues-qui-correspondent-a-un-record-centennal_VN-202701010376.html",
-    "date": "Fri, 01 Jan 2027 22:20:05 GMT",
-    "summary": "La tempête Éric arrive en France ce vendredi 1er janvier, obligeant Météo-France à placer 66 départements en vigilance orange vent, pluie-inondation et neige-verglas dans la journée. Les Landes et la Gironde sont en vigilance rouge pluie. Les forts cumuls de neige aggravent également le risque d'avalanche en montagne.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/deu4JQRimjduUWs3DuGJjRixkRg=/0x0:1280x720/800x0/images/Tempete-Eric-Sophie-Brocas-prefete-de-la-Gironde-et-de-la-region-Nouvelle-Aquitaine-evoque-des-pluies-importantes-et-continues-qui-correspondent-a-un-record-centennal-2409569.jpg\" />"
+    "title": "\"Un cri d'alarme adressé à l'État\": ces maires qui annulent la traditionnelle cérémonie des vœux pour des raisons budgétaires",
+    "link": "https://www.bfmtv.com/societe/un-cri-d-alarme-adresse-a-l-etat-ces-maires-qui-annulent-la-traditionnelle-ceremonie-des-v-ux-pour-des-raisons-budgetaires_AN-202701020039.html",
+    "date": "Sat, 02 Jan 2027 06:00:00 GMT",
+    "summary": "Mettant en avant un contexte budgétaire difficile et les coupes prévues par le budget 2027, certaines communes ont fait le choix d'annuler leur cérémonie des vœux de fin d'année, par souci d'économie. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/yZUNV2UJIQNr6jTc6A37soWNREs=/0x58:768x490/800x0/images/Un-maire-tient-son-echarpe-d-elu-le-6-juin-2025-a-Fontainebleau-2107994.jpg\" />"
   },
   {
-    "id": "47eb59ac7f7370bd650c93afc9d38462",
+    "id": "afcf5ed66734a3cd43a726d5078983bc",
     "source": "BFMTV",
-    "title": "Résultats EuroMillions: le tirage du vendredi 1er janvier 2027",
-    "link": "https://www.bfmtv.com/loto/resultats-euro-millions-le-tirage-du-vendredi-1er-janvier-2027_AN-202701010024.html",
-    "date": "Fri, 01 Jan 2027 22:20:00 GMT",
-    "summary": "Vendredi 1er janvier 2027, le second tirage de la semaine de l'EuroMillions s'est déroulé. Les résultats sont consultables juste en dessous, tels qu'ils ont été enregistrés après le tirage, afin que vous puissiez les comparer à votre grille si vous avez joué. <br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/80Njrm_lj9kgNS2oOrNV-lBiAFs=/6x69:1254x771/800x0/images/Resultats-EuroMillions-du-vendredi-1656359.jpg\" />"
+    "title": "Prévisions du 2 janvier 2027",
+    "link": "https://www.bfmtv.com/meteo/video-previsions-du-2-janvier-2027_VN-202701020047.html",
+    "date": "Sat, 02 Jan 2027 05:58:00 GMT",
+    "summary": "La météo du jour et du lendemain par l'équipe météo de BFMTV.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/aY9EN3VeztuYPXtJJnAhfqgMy3E=/0x0:1280x720/800x0/images/Previsions-du-2-janvier-2027-2409583.jpg\" />"
   },
   {
-    "id": "68b0f78aba5c01efc5092112d6917fc0",
+    "id": "97ade96a98dfb7c853a0417cde99e158",
     "source": "BFMTV",
-    "title": "Tempête Éric : Marcel Cannat, vice-président des Hautes-Alpes, annonce que le département ouvre des lieux pour accueillir les victimes des fortes chutes de neige sur les routes.",
-    "link": "https://www.bfmtv.com/politique/video-tempete-eric-marcel-cannat-vice-president-des-hautes-alpes-annonce-que-le-departement-ouvre-des-lieux-pour-accueillir-les-victimes-des-fortes-chutes-de-neige-sur-les-routes_VN-202701010375.html",
-    "date": "Fri, 01 Jan 2027 22:19:33 GMT",
-    "summary": "Dans l'Oisans, en Isère, 50 à 60 cm de neige sont attendus d'ici samedi soir selon la préfecture qui appelle à reporter ses déplacements si possible et rappelle que des pneus hiver et/ou les chaînes sont obligatoires en zone de montagne.Et comme ailleurs, des solutions d'hébergement d'urgence des éventuels naufragés de la route sont prévues. À Réotier, dans les Hautes-Alpes, 55 personnes ont été prises en charge par la mairie et la Croix-Rouge, selon les autorités.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/63Pie53XlFEsW6XnZ2Hen8z7Hc0=/0x0:1280x720/800x0/images/Tempete-Eric-Marcel-Cannat-vice-president-des-Hautes-Alpes-annonce-que-le-departement-ouvre-des-lieux-pour-accueillir-les-victimes-des-fortes-chutes-de-neige-sur-les-routes-2409567.jpg\" />"
+    "title": "Frappes en Iran: Donald Trump tiendra une conférence de presse ce samedi à 15 heures",
+    "link": "https://www.bfmtv.com/international/moyen-orient/iran/video-frappes-en-iran-donald-trump-tiendra-une-conference-de-presse-ce-samedi-a-15-heures_VN-202701020058.html",
+    "date": "Sat, 02 Jan 2027 05:47:51 GMT",
+    "summary": "Les États-Unis et Israël ont frappé l'Iran tôt samedi matin, avec des explosions entendues à Machhad, Téhéran et Ispahan. Donald Trump a confirmé l'opération, de même que l'armée israélienne. Les forces armées iraniennes ont rapidement riposté, indiquant avoir \"tiré sur des cibles\".<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/xPXPG_hCU2tYe4ViK7cDKAYVfAw=/0x0:1280x720/800x0/images/Frappes-en-Iran-Donald-Trump-tiendra-une-conference-de-presse-ce-samedi-a-15-heures-2409595.jpg\" />"
   },
   {
-    "id": "30937dbf181e4f8741155ca9a5b7e975",
+    "id": "5d6089f830c71053e0aeab8a0a40e3de",
     "source": "BFMTV",
-    "title": "Les obsèques de Joy Valentin, ouvertes \"au plus grand nombre\", auront lieu lundi",
-    "link": "https://www.bfmtv.com/police-justice/les-obseques-de-joy-valentin-ouvertes-au-plus-grand-nombre-auront-lieu-lundi_AN-202701010373.html",
-    "date": "Fri, 01 Jan 2027 22:11:04 GMT",
-    "summary": "Les obsèques de Joy Valentin, adolescente de 15 ans dont le corps a été retrouvé lundi dans le canal de la Marne au Rhin, auront lieu lundi 4 janvier, selon son père.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/kolrtwq0PDg9mNUxPBA_CnRomeI=/0x0:1920x1080/800x0/images/Joy-Valentin-disparue-depuis-le-24-decembre-2408129.jpg\" />"
+    "title": "Israël, Jordanie, Koweït… L'Iran revendique une série de frappes au Moyen-Orient après l'offensive israélo-américaine",
+    "link": "https://www.bfmtv.com/international/moyen-orient/iran/video-israel-jordanie-koweit-l-iran-revendique-une-serie-de-frappes-au-moyen-orient-apres-l-offensive-israelo-americaine_VN-202701020057.html",
+    "date": "Sat, 02 Jan 2027 05:44:25 GMT",
+    "summary": "Les États-Unis et Israël ont frappé l'Iran tôt samedi matin, avec des explosions entendues à Machhad, Téhéran et Ispahan. Donald Trump a confirmé l'opération, de même que l'armée israélienne. Les forces armées iraniennes ont rapidement riposté, indiquant avoir \"tiré sur des cibles\".<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/lWom9MBmCIOb5l3mNssyqelR1Mw=/0x0:1280x720/800x0/images/Israel-Jordanie-Koweit-L-Iran-revendique-une-serie-de-frappes-au-Moyen-Orient-apres-l-offensive-israelo-americaine-2409594.jpg\" />"
   },
   {
-    "id": "c8abc09f90d379ba9206d51550c1a08e",
+    "id": "61d1823ded4cee60a50f4d8ed0c8e944",
     "source": "BFMTV",
-    "title": "Tempête Éric : les sapeurs-pompiers réalisent 234 interventions depuis 7 heures du matin dans le département de la Manche, un blessé grave",
-    "link": "https://www.bfmtv.com/meteo/video-tempete-eric-les-sapeurs-pompiers-realisent-234-interventions-depuis-7-heures-du-matin-dans-le-departement-de-la-manche-un-blesse-grave_VN-202701010372.html",
-    "date": "Fri, 01 Jan 2027 22:03:42 GMT",
-    "summary": "40 départements sont placés en vigilance orange vent, pluie-inondation, neige-verglas ou avalanches. Les Landes et la Gironde qui ont basculé en vigilance rouge.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/-5AguSQR-Hrox2eHZpCnDT_q6GA=/0x0:1280x720/800x0/images/Tempete-Eric-les-sapeurs-pompiers-realisent-234-interventions-depuis-7-heures-du-matin-dans-le-departement-de-la-Manche-un-blesse-grave-2409566.jpg\" />"
+    "title": "Iran: ce que l'on sait des frappes qui auraient notamment visé le guide suprême Mojtaba Khamenei",
+    "link": "https://www.bfmtv.com/international/moyen-orient/iran/video-iran-ce-que-l-on-sait-des-frappes-qui-auraient-notamment-vise-le-guide-supreme-mojtaba-khamenei_VN-202701020056.html",
+    "date": "Sat, 02 Jan 2027 05:38:04 GMT",
+    "summary": "Les États-Unis et Israël ont frappé l'Iran tôt samedi matin, avec des explosions entendues à Machhad, Téhéran et Ispahan. Donald Trump a confirmé l'opération, de même que l'armée israélienne. Les forces armées iraniennes ont rapidement riposté, indiquant avoir \"tiré sur des cibles\".<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/ecCFm3YNfsyuFish66M5NjD-QiM=/0x0:1280x720/800x0/images/Iran-ce-que-l-on-sait-des-frappes-qui-auraient-notamment-vise-le-guide-supreme-Mojtaba-Khamenei-2409593.jpg\" />"
   },
   {
-    "id": "79e1a43e7072309d3b9e4cfe501fe8b4",
+    "id": "5122f0b58cbb36d5bd065a7dd824a01b",
     "source": "BFMTV",
-    "title": "550.000 foyers privés d’électricité, cinq blessés, vigilance rouge dans deux départements... La tempête Éric balaie la France",
-    "link": "https://www.bfmtv.com/meteo/550-000-foyers-prives-d-electricite-trois-blesses-vigilance-rouge-dans-deux-departements-la-tempete-eric-balaie-la-france_AD-202701010342.html",
-    "date": "Fri, 01 Jan 2027 20:04:12 GMT",
-    "summary": "Quarante départements sont en vigilance orange et deux en rouge, les Landes et la Gironde, pour pluie-inondation, jusqu'à samedi matin.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/tJjvoUqiAknJL8ZqjUfMvzhmGZk=/0x107:2048x1259/800x0/images/La-tempete-Eric-a-Saint-Guenole-le-1er-janvier-2027-2409479.jpg\" />"
+    "title": "Tempête Éric: 550.000 foyers sont privés d'électricité en France",
+    "link": "https://www.bfmtv.com/meteo/video-tempete-eric-550-000-foyers-sont-prives-d-electricite-en-france_VN-202701020055.html",
+    "date": "Sat, 02 Jan 2027 05:33:18 GMT",
+    "summary": "12 départements sont placés en vigilance orange, ce samedi 2 janvier, et deux en rouge, les Landes et la Gironde, pour pluie inondation.<br /><br /><img src=\"https://io-fsly-bfmtv.cdn.nextradiotv.com/oltq8XKcF_yj2WZwRVfGf0_qAmo=/0x0:1280x720/800x0/images/Tempete-Eric-550-000-foyers-sont-prives-d-electricite-en-France-2409592.jpg\" />"
   }
 ]
